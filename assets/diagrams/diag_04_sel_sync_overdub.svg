@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="auto" class="litm-diagram" role="img" aria-label="Architettura Sel-Sync di Les Paul per Sovraincisioni Senza Latenza">
+  <style>
+    .litm-diagram { background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; }
+    @media (prefers-color-scheme: light) {
+      .litm-diagram { background-color: #ffffff; border: 1px solid #d0d7de; }
+      text { fill: #24292f !important; }
+      rect[fill="#161b22"] { fill: #f6f8fa !important; stroke: #d0d7de !important; }
+      rect[fill="#21262d"] { fill: #eaeef2 !important; stroke: #d0d7de !important; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c9d1d9" />
+    </marker>
+  </defs>
+  <!-- Titolo Diagramma -->
+  <text x="40" y="50" font-size="18" font-weight="bold" fill="#ffffff">Architettura Sel-Sync di Les Paul per Sovraincisioni Senza Latenza</text>
+  <line x1="40" y1="70" x2="920" y2="70" stroke="#30363d" stroke-width="1.5"/>
+  
+      <rect x="100" y="100" width="760" height="300" fill="#161b22" stroke="#56d364" stroke-width="2" rx="8"/>
+      <text x="130" y="140" fill="#56d364" font-size="16" font-weight="bold">Sincronizzazione Sel-Sync (Selective Synchronization Patent US 3,029,307)</text>
+      <!-- Testina Rec e Riproduzione -->
+      <rect x="220" y="180" width="120" height="90" fill="#21262d" stroke="#3fb950" stroke-width="2"/>
+      <text x="235" y="225" fill="#3fb950" font-size="13">Traccia 1 (Rec Head</text>
+      <text x="235" y="245" fill="#3fb950" font-size="13">commutata in Play)</text>
+
+      <path d="M 340 225 L 480 225" fill="none" stroke="#3fb950" stroke-width="3" marker-end="url(#arrow)"/>
+      <circle cx="520" cy="225" r="30" fill="#1f6feb"/>
+      <text x="502" y="230" fill="#ffffff" font-size="12">Cuffie</text>
+
+      <rect x="620" y="180" width="120" height="90" fill="#21262d" stroke="#f85149" stroke-width="2"/>
+      <text x="635" y="225" fill="#f85149" font-size="13">Traccia 2 (Nuovo</text>
+      <text x="635" y="245" fill="#f85149" font-size="13">Overdub in Rec)</text>
+      <text x="140" y="340" fill="#c9d1d9" font-size="13">Zero ritardo temporale (d=0) perché la riproduzione avviene dalla stessa testina fisica di registrazione.</text>
+    
+</svg>

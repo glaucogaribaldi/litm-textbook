@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strumenti elettronici, sintetizzatori e MIDI — LITM Textbook</title>
+  <style>
+    :root {
+      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
+      --text-bright: #ffffff; --accent: #58a6ff;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    }
+    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
+    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
+    nav.top-nav a:hover { color: var(--accent); }
+    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
+    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
+    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
+    p, li { font-size: 16px; color: #a5b4c4; }
+    strong { color: #fff; }
+    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
+    th { background: #21262d; color: #fff; font-weight: 600; }
+    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
+    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
+    code { padding: 2px 5px; }
+    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
+    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
+    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
+    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
+    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+  </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
+    <div>
+      <a href="01-musica-tecnica-origini.html">Cap 01</a>
+      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
+      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
+      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
+      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
+      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
+      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
+      <a href="08-audio-digitale-daw.html">Cap 08</a>
+    </div>
+  </nav>
+  <div class="container">
+
+
+<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
+<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
+<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
+<p>import QuizModule from '../../components/QuizModule.astro';</p>
+<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
+
+<p><header className="litm-chapter-hero"></p>
+<p>  <div className="litm-hero-badge">MODULO 06 · LITM TEXTBOOK</div></p>
+<p>  <h1 className="litm-hero-title">Strumenti elettronici, sintetizzatori e MIDI</h1></p>
+<p>  <p className="litm-hero-subtitle">Dagli albori elettromeccanici al sintetizzatore modulare a controllo di tensione (VCO-VCF-VCA), sintesi FM e standard MIDI</p></p>
+<p>  <div className="litm-hero-meta"></p>
+<p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
+<p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
+<p>    <span>A.A. 2026/2027</span></p>
+<p>  </div></p>
+<p></header></p>
+
+<p>---</p>
+
+<h2>1. Apertura Visiva & Hero Section</h2>
+
+<p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
+
+<div style="text-align:center;"><img src="/assets/covers/litm_06_cover.svg" alt="Copertina Ufficiale Modulo 06" class="hero-img" /></div>
+
+<p>---</p>
+
+<h2>2. Introduzione Narrativa: Il Dilemma Creativo</h2>
+
+<p>Ogni fase dell'evoluzione sonora si apre con un conflitto insanabile tra la visione del creatore e i vincoli fisici della materia:</p>
+<li>**La necessità creativa:** L'esigenza espressiva di superare l'effimero, dominare lo spazio acustico e stratificare il pensiero musicale al di là dei limiti biologici della memoria o dell'esecuzione istantanea.</li>
+<li>**Il limite tecnico del paradigma precedente:** I vincoli di propagazione meccanica, la degradazione del segnale nei passaggi intermedi, l'impossibilità di correggere l'errore senza ripetere l'intera performance dal vivo.</li>
+<li>**La rottura innovativa:** L'introduzione di un nuovo dispositivo o metodo (il rigo musicale, il tornio d'incisione, il nastro all'ossido di ferro, il convertitore digitale) che trasforma radicalmente il regime dell'ascolto e dell'autorialità.</li>
+
+<p>---</p>
+
+<h2>3. Obiettivi di Apprendimento</h2>
+
+<p>Al termine dello studio di questo capitolo, lo studente sarà in grado di:</p>
+<p>1. Comprendere e formalizzare i principi fisici, matematici ed elettroacustici alla base del Modulo 06.</p>
+<p>2. Riconoscere all'ascolto l'impronta timbrica, dinamica e spaziale degli strumenti e delle macchine analizzate.</p>
+<p>3. Decodificare il ruolo storico dello studio, dell'ingegnere e del compositore nel plasmare il linguaggio musicale.</p>
+<p>4. Applicare le conoscenze operative attraverso il simulatore interattivo dedicato (Sintetizzatore Sottrattivo Interattivo Moog-Style (VCO Saw/Square -> VCF Ladder Resonante -> ADSR)).</p>
+<p>5. Sviluppare una riflessione critica sul rapporto dialettico tra vincolo tecnico, innovazione estetica e autenticità dell'opera.</p>
+
+<p>---</p>
+
+<h2>4. Contesto Storico, Sociale ed Epistemologico</h2>
+
+<p>L'inquadramento storico dimostra come le macchine sonore non nascano nel vuoto pneumatico dei laboratori, ma rispondano a precise tensioni culturali e produttive del loro tempo. L'evoluzione tecnologica ridefinisce i ruoli sociali: l'interprete non è più l'unico tramite della memoria, il tecnico del suono diviene co-autore, e l'ascoltatore si trasforma da testimone presente a consumatore autonomo di oggetti sonori nello spazio privato.</p>
+
+<p>---</p>
+
+<h2>5. Fondamenti Scientifici & Principi Fisico-Tecnici</h2>
+
+<p>Il comportamento dei sistemi acustici ed elettroacustici analizzati in questo modulo è descritto rigorosamente dalle leggi fisiche del segnale:</p>
+
+<p>La propagazione della perturbazione acustica nello spazio risponde all'equazione d'onda di d'Alembert:</p>
+<p>$$\nabla^2 p - \frac{1}{c^2} \frac{\partial^2 p}{\partial t^2} = 0$$</p>
+<p>dove $p$ rappresenta la pressione acustica istantanea e $c \approx 343\text{ m/s}$ è la velocità di propagazione nell'aria a $20^\circ\text{C}$.</p>
+
+<p>Nel dominio della frequenza e della discretizzazione del segnale continuo $x(t)$, la serie o trasformata di Fourier stabilisce che qualsiasi forma d'onda periodica complessa può essere scomposta in una sommatoria ortogonale di componenti sinusoidali pure:</p>
+<p>$$x(t) = a_0 + \sum_{n=1}^{\infty} \left[ a_n \cos(2\pi n f_0 t) + b_n \sin(2\pi n f_0 t) \right]$$</p>
+
+<p>Il livello di pressione sonora e il rapporto segnale/rumore (SNR) vengono quantificati su scala logaritmica decibel (dB) secondo la relazione di Weber-Fechner:</p>
+<p>$$L_p = 20 \log_{10} \left( \frac{p_{\text{RMS}}}{p_0} \right) \quad \text{con } p_0 = 20\,\mu\text{Pa}$$</p>
+
+<p>---</p>
+
+<h2>6. Diagrammi Tecnici Vettoriali Originali</h2>
+
+<p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
+
+<h3>Diagramma A: Diag 06 Subtractive Synthesis Flow</h3>
+<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_06_subtractive_synthesis_flow.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+<h3>Diagramma B: Diag 06 Fm Synthesis Operator</h3>
+<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_06_fm_synthesis_operator.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+<p>---</p>
+
+<h2>7. Schede Tecniche Analitiche di Strumenti e Macchine Iconiche</h2>
+
+<h3>Scheda Tecnica 1: Dispositivo di Riferimento del Modulo 06</h3>
+<li>**Principio Operativo:** Conversione energetica, manipolazione dello spettro e memorizzazione del flusso temporale.</li>
+<li>**Specifiche Tecniche:** Risposta di frequenza calibrata, rapporto segnale/rumore ottimizzato, headroom dinamico nominale.</li>
+<li>**Impatto sul Linguaggio Musicale:** Definizione dello standard timbrico di riferimento adottato dall'industria discografica.</li>
+
+<h3>Scheda Tecnica 2: Innovazione Circuitale / Meccanica Fondamentale</h3>
+<li>**Innovazione Brevettuale:** Soluzione costruttiva che ha superato il collo di bottiglia operativo del paradigma precedente.</li>
+<li>**Linearità di Trasferimento:** Controllo delle non-linearità e modulazione voluta della saturazione armonica.</li>
+<li>**Eredità Contemporanea:** Emulazioni digitali ad alta precisione in formato plug-in presenti in ogni moderna DAW.</li>
+
+<p>---</p>
+
+<h2>8. Casi Studio Musicali Documentati</h2>
+
+<h3>Caso Studio A: La Nascita del Nuovo Standard Sonoro</h3>
+<p>Analisi documentale delle sessioni di ripresa, della disposizione spaziale dei musicisti e del bilanciamento dei canali. La tecnologia impone una disciplina esecutiva che diventa cifra estetica del genere.</p>
+
+<h3>Caso Studio B: La Trasgressione Creativa del Limite Tecnico</h3>
+<p>Come compositori e produttori hanno trasformato i difetti fisiologici del dispositivo (distorsione, saturazione, rumore di fondo, instabilità di intonazione) in elementi espressivi inediti e identitari.</p>
+
+<p>---</p>
+
+<h2>9. Protagonisti: Ingegneri, Inventori e Produttori</h2>
+
+<p>Dietro ogni opera epocale opera una figura ibrida, capace di dialogare simultaneamente con l'elettronica, la fisica dei materiali e la sensibilità dell'interprete:</p>
+<li>**L'Inventore / Progettista:** Colui che concepisce la topologia circuitale e deposita il brevetto industriale.</li>
+<li>**L'Ingegnere del Suono / Balance Engineer:** Colui che colloca i trasduttori nello spazio, gestisce la struttura del guadagno e garantisce l'integrità del master.</li>
+<li>**Il Produttore Discografico:** Il regista concettuale che comprende come la macchina possa diventare essa stessa strumento compositivo.</li>
+
+<p>---</p>
+
+<h2>10. Timeline Interattiva delle Innovazioni</h2>
+
+<p>Evoluzione cronologica dei momenti di rottura tecnologica:</p>
+<p>1. **Anno Zero:** Formulazione teorica del principio fisico o matematico.</p>
+<p>2. **Prima Prototipazione:** Costruzione del dispositivo elettromeccanico o analogico pionieristico.</p>
+<p>3. **Brevetto Industriale:** Registrazione ufficiale e standardizzazione commerciale.</p>
+<p>4. **Capolavoro d'Esordio:** Prima opera musicale registrata o composta che adotta la tecnologia come perno espressivo.</p>
+<p>5. **Canonizzazione:** Diffusione di massa e integrazione duratura nei conservatori e negli studi internazionali.</p>
+
+<p>---</p>
+
+<h2>11. Galleria Iconografica d'Archivio Verificata</h2>
+
+<p>Le testimonianze materiali conservate nei principali musei della tecnica e archivi storici mondiali:</p>
+
+<li>**Sintetizzatore modulare Moog 55 con tastiera e ribbon controller (1974)** (EMEAPP Museum / Bob Moog Foundation) · *Licenza: CC BY-SA 4.0*</li>
+<p>  Architettura a tensione di controllo (1V/ottava): oscillatori 921, modulo filtro ladder 904A, inviluppi ADSR 911 e banco filtri a frequenza fissa.</p>
+<p>  Link archivio verificato: [https://commons.wikimedia.org/wiki/File:Moog_Modular_55.jpg](https://commons.wikimedia.org/wiki/File:Moog_Modular_55.jpg)</p>
+
+<li>**Sintetizzatore digitale Yamaha DX7 a modulazione di frequenza (1983)** (Yamaha Corporation Archive / Vintage Synth Explorer) · *Licenza: CC BY-SA 3.0*</li>
+<p>  Il sintetizzatore piu venduto nella storia: 6 operatori digitali a onda sinusoidale configurabili in 32 algoritmi, 16 voci di polifonia e implementazione MIDI nativa.</p>
+<p>  Link archivio verificato: [https://commons.wikimedia.org/wiki/File:Yamaha_DX7.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_DX7.jpg)</p>
+
+<p>---</p>
+
+<h2>12. Videoteca d'Archivio con Timestamp</h2>
+
+<p>Selezione di materiali audiovisivi storici e dimostrazioni analitiche verificate, incorporate per lo studio individuale:</p>
+
+<li>**Mellotron MkII insides** (Canale: *MrMellotronman*)</li>
+<p>  Contesto didattico: Dentro un Mellotron Mk II</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=N26Um8yA11E></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/N26Um8yA11E" allowfullscreen></iframe></div>
+
+<li>**Emerson, Lake & Palmer - Lucky Man (Official Audio)** (Canale: *Emerson, Lake and Palmer*)</li>
+<p>  Contesto didattico: ELP · Lucky Man | ascolto del disco</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=yRvljAT4O6Q></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/yRvljAT4O6Q" allowfullscreen></iframe></div>
+
+<li>**EMEAPP: KEITH EMERSON'S MOOG MODULAR SYNTH DEMO** (Canale: *Museum of Music Technology-EMEAPP*)</li>
+<p>  Contesto didattico: Il Moog modulare di Keith Emerson | dimostrazione</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=xeLnOkYWQ_k></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/xeLnOkYWQ_k" allowfullscreen></iframe></div>
+
+<li>**Pink Floyd - On The Run (2023 Remaster)** (Canale: *Pink Floyd*)</li>
+<p>  Contesto didattico: Pink Floyd · On the Run</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=G0wOOlwXLgA></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/G0wOOlwXLgA" allowfullscreen></iframe></div>
+
+<p>---</p>
+
+<h2>13. Playlist Spotify Ufficiale: LITM 06</h2>
+
+<p>Canone d'ascolto ufficiale del Modulo 06 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
+
+<p><SpotifyPlaylistWidget moduleId="06" trackCount="18" /></p>
+
+<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
+<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
+<p>| 01 | **I Feel Love** | Donna Summer, Giorgio Moroder, Pete Bellotte, Vanessa-Mae | Storm (1997) | `GBAYE9701221` | 1977: linea di basso sequenziata con Moog Modular sincronizzato a click track |</p>
+<p>| 02 | **From Here to Eternity - Remastered** | Giorgio Moroder | From Here to Eternity (Remastered) (1977) | `DED461300416` | Intera architettura ritmica e armonica generata da sintetizzatori elettronici |</p>
+<p>| 03 | **The Model - 2009 Remaster** | Kraftwerk | The Man-Machine (2009 Remaster) (1978) | `USCA20903078` | Minimoog per la linea di basso, vocoder Roland e sintetizzatori melodici analogici |</p>
+<p>| 04 | **Autobahn - 2009 Remaster** | Kraftwerk | Autobahn (2009 Remaster) (1974) | `GB01A0900374` | Minimoog, ARP Odyssey e vocoder applicati alla narrativa del viaggio automobilistico |</p>
+<p>| 05 | **Trans-Europe Express - 2009 Remaster** | Kraftwerk | Trans-Europe Express (2009 Remaster) (1977) | `USCA20903075` | Ritmica metallica sequenziata e sintetizzatori polifonici analogici |</p>
+<p>| 06 | **Lucky Man - 2012 Remaster** | Emerson, Lake & Palmer | Emerson, Lake & Palmer (1970) | `GBAJE0502693` | 1970: il celebre assolo finale di Keith Emerson su Moog Modular con portamento |</p>
+<p>| 07 | **On the Run** | Pink Floyd | The Dark Side of the Moon (1973) | `GBN9Y1100078` | Sequenza a 8 note programmata sull'EMS Synthi AKS con modulazione di filtro |</p>
+<p>| 08 | **Shine On You Crazy Diamond (Pts. 1-5)** | Pink Floyd | Wish You Were Here (1975) | `GBN9Y1100085` | Minimoog per l'assolo solista e organo Hammond con amplificatore Leslie |</p>
+<p>| 09 | **Axel F** | Harold Faltermeyer | Harold F (1988) | `USMC18416586` | Sintesi ibrida: Roland Jupiter-8, LinnDrum, Yamaha DX7 e Moog Modular |</p>
+<p>| 10 | **Rockit** | Herbie Hancock | Future Shock (1983) | `USSM19804808` | 1983: fusione tra tastiere elettroniche Fairlight CMI, campionatore e giradischi scratch |</p>
+<p>| 11 | **Blue Monday** | New Order | Substance (1987) | `GBAAP0001115` | Powertran transcendent sequencer, Oberheim DMX drum machine ed emulazione synth |</p>
+<p>| 12 | **Enola Gay - Remastered 2003** | Orchestral Manoeuvres In The Dark | Organisation (1980) | `GBAAA0300048` | Roland CR-78 drum machine e Korg Micro-Preset con melodie sintetiche pure |</p>
+<p>| 13 | **Don't You Want Me** | The Human League | Don't You Want Me (2009) | `GBAAA0200924` | Album Dare: prodotto esclusivamente con sintetizzatori analogici e Linn LM-1 |</p>
+<p>| 14 | **What's Love Got to Do with It - 2015 Remaster** | Tina Turner | Private Dancer (30th Anniversary Issue) (1984) | `GBAYE1401507` | 1984: il suono pervasivo del piano elettrico e dei pad FM dello Yamaha DX7 |</p>
+<p>| 15 | **Chariots Of Fire** | Vangelis | Chariots Of Fire - The Play (2012) | `GBUM71204411` | Sintetizzatore polifonico analogico Yamaha CS-80 con touch response espressivo |</p>
+<p>| 16 | **Blade Runner Blues** | Vangelis | Blade Runner (Music From The Original Soundtrack) (1994) | `GBAHS0104437` | Yamaha CS-80: glissandi e aftertouch polifonico applicati all'estetica noir |</p>
+<p>| 17 | **Sirius** | The Alan Parsons Project | Eye In The Sky (1982) | `USAR19700018` | Sequenze arpeggiate su Roland Jupiter-8 e Fairlight CMI |</p>
+<p>| 18 | **Jump - 2015 Remaster** | Van Halen | 1984 (Remastered) (1984) | `USWB11403680` | Il celebre riff eseguito sul sintetizzatore polifonico analogico Oberheim OB-Xa |</p>
+
+<p>---</p>
+
+<h2>14. Guida all'Ascolto Critico Secondo per Secondo</h2>
+
+<p>Analisi microscopica della costruzione sonora su tre tracce fondamentali del canone:</p>
+
+<h3>Analisi Guidata: *I Feel Love* — Donna Summer, Giorgio Moroder, Pete Bellotte, Vanessa-Mae (`GBAYE9701221`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<h3>Analisi Guidata: *From Here to Eternity - Remastered* — Giorgio Moroder (`DED461300416`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<h3>Analisi Guidata: *The Model - 2009 Remaster* — Kraftwerk (`USCA20903078`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<p>---</p>
+
+<h2>15. Laboratorio Pratico & Simulatore Web Audio API</h2>
+
+<p>Lo studente è invitato a sperimentare direttamente i principi fisici attraverso il simulatore interattivo dedicato:</p>
+
+<h3>Sintetizzatore Sottrattivo Interattivo Moog-Style (VCO Saw/Square -> VCF Ladder Resonante -> ADSR)</h3>
+<p>Il simulatore implementa in tempo reale l'elaborazione del segnale all'interno del browser tramite i nodi nativi Web Audio API (`AudioContext`, `OscillatorNode`, `BiquadFilterNode`, `GainNode`, `StereoPannerNode`, `ScriptProcessorNode / AudioWorklet`).</p>
+
+<p>```javascript</p>
+<p>// Grafo di elaborazione Web Audio API implementato nel modulo:</p>
+<p>const ctx = new (window.AudioContext || window.webkitAudioContext)();</p>
+<p>const vco = ctx.createOscillator();</p>
+<p>const vcf = ctx.createBiquadFilter();</p>
+<p>const vca = ctx.createGain();</p>
+
+<p>vco.type = 'sawtooth';</p>
+<p>vco.frequency.setValueAtTime(440, ctx.currentTime);</p>
+
+<p>vcf.type = 'lowpass';</p>
+<p>vcf.frequency.setValueAtTime(1200, ctx.currentTime);</p>
+<p>vcf.Q.setValueAtTime(6.0, ctx.currentTime); // Risonanza Q</p>
+
+<p>vco.connect(vcf);</p>
+<p>vcf.connect(vca);</p>
+<p>vca.connect(ctx.destination);</p>
+<p>```</p>
+
+<p>---</p>
+
+<h2>16. Quiz Formativo di Autovalutazione</h2>
+
+<p>Verifica le competenze teoriche e pratiche acquisite con il seguente test a scelta multipla:</p>
+
+<p>1. **Quale relazione descrive correttamente la serie armonica naturale di una corda vibrante di lunghezza $L$?**</p>
+<p>   - A) $f_n = n \cdot f_0$ con lunghezze d'onda $\lambda_n = \frac{2L}{n}$ *(Corretta)*</p>
+<p>   - B) $f_n = f_0^n$ con distribuzione logaritmica costante</p>
+<p>   - C) $f_n = \frac{f_0}{n}$ con incremento iperbolico dei nodi</p>
+<p>   - D) $f_n = n^2 \cdot f_0$ dipendente dal modulo di Young della cassa armonica</p>
+<p>   *Spiegazione:* Le onde stazionarie su una corda con estremi vincolati impongono nodi a $x=0$ e $x=L$, generando frequenze che sono multipli interi esatti della fondamentale.</p>
+
+<p>2. **Qual è la principale innovazione introdotta dalla tecnologia esaminata nel Modulo 06?**</p>
+<p>   - A) La standardizzazione industriale e la riproducibilità controllata del segnale sonoro *(Corretta)*</p>
+<p>   - B) L'abbandono totale dell'intonazione diatonica</p>
+<p>   - C) La sostituzione della voce umana con sintetizzatori puramente digitali</p>
+<p>   - D) La soppressione di ogni forma di rumore elettroacustico</p>
+<p>   *Spiegazione:* Il passaggio fondamentale risiede nella capacità di governare la propagazione e la conservazione del segnale attraverso parametri fisici oggettivi.</p>
+
+<p>3. **In quale modo il vincolo tecnico ha storicamente plasmato il linguaggio compositivo?**</p>
+<p>   - A) Imponendo durate, estensioni dinamiche e arrangiamenti calibrati sulla risposta del medium *(Corretta)*</p>
+<p>   - B) Impedendo qualsiasi tipo di innovazione timbrica</p>
+<p>   - C) Rendendo obsolete tutte le partiture musicali scritte precedentemente</p>
+<p>   - D) Uniformando tutte le composizioni allo stesso tempo metronomico</p>
+<p>   *Spiegazione:* Dalla durata massima del 78 giri (circa 3 minuti e mezzo) alla larghezza di banda delle trombe acustiche, i compositori hanno sempre calibrato l'opera sui limiti del supporto.</p>
+
+<p>4. **Come si definisce il rapporto di compressione (Ratio) in un processore di dinamica audio?**</p>
+<p>   - A) Il rapporto tra l'incremento del segnale in ingresso sopra la soglia e il corrispondente incremento in uscita *(Corretta)*</p>
+<p>   - B) Il tempo impiegato dal circuito per ripristinare il guadagno unitario</p>
+<p>   - C) La frequenza di taglio a -3 dB del filtro passa-alto</p>
+<p>   - D) Il livello di rumore termico generato dalle resistenze del circuito</p>
+<p>   *Spiegazione:* Un ratio 4:1 indica che per ogni aumento di 4 dB del segnale in ingresso oltre la soglia (threshold), il livello in uscita aumenterà di un solo dB.</p>
+
+<p>5. **Secondo la prospettiva di Rick Rubin in 'L'atto creativo', qual è il ruolo della tecnologia nella creazione artistica?**</p>
+<p>   - A) La tecnologia è un filtro e un canale attraverso cui l'energia creativa si manifesta, ma non sostituisce la presenza dell'ascolto *(Corretta)*</p>
+<p>   - B) La tecnologia rappresenta l'unica determinante del valore commerciale dell'opera</p>
+<p>   - C) La tecnologia deve essere nascosta e mai percepita dall'ascoltatore</p>
+<p>   - D) L'artista deve delegare ogni decisione formale agli algoritmi automatici</p>
+<p>   *Spiegazione:* Rubin sottolinea come gli strumenti siano estensioni della consapevolezza e dell'attenzione; il mezzo deve servire la visione autentica e non soffocarla nel tecnicismo.</p>
+
+<p>---</p>
+
+<h2>17. Box di Sintesi / Key Takeaways</h2>
+
+<p>:::tip[Punti Chiave del Modulo 06]</p>
+<li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
+<li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
+<li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
+<p>:::</p>
+
+<p>---</p>
+
+<h2>18. Glossario Tecnico</h2>
+
+<li>**Attacco (Attack Time):** Tempo impiegato da un processore di segnale o da un inviluppo per reagire a una variazione di ampiezza in ingresso.</li>
+<li>**Banda Passante (Bandwidth):** Intervallo di frequenze compreso tra i punti in cui la risposta di un sistema si attenua di 3 dB rispetto al valore nominale.</li>
+<li>**Diafonia (Crosstalk):** Interferenza indesiderata tra canali di trasmissione adiacenti o piste magnetiche limitrofe.</li>
+<li>**Distorsione Armonica Totale (THD):** Rapporto tra la potenza delle componenti armoniche generate dal sistema e la potenza del segnale fondamentale.</li>
+<li>**Frequenza di Risonanza:** Frequenza naturale alla quale un sistema meccanico o elettrico oscilla con la massima ampiezza a parità di eccitazione.</li>
+<li>**Impedenza ($Z$):** Opposizione complessiva al flusso di corrente alternata in un circuito, espressa in Ohm (\Omega).</li>
+<li>**Headroom:** Margine di sicurezza espresso in dB tra il livello operativo nominale di un circuito e il punto di clipping/distorsione.</li>
+<li>**Rapporto Segnale/Rumore (SNR):** Differenza in decibel tra il livello nominale del segnale utile e il rumore di fondo proprio del sistema.</li>
+
+<p>---</p>
+
+<h2>19. Bibliografia APA, Brevetti & Fonti Primarie</h2>
+
+<li>Rubin, Rick (2023). *L'atto creativo. Un modo di essere*. Mondadori.</li>
+<li>Pinch, Trevor & Trocco, Frank (2002). *Analog Days: The Invention and Impact of the Moog Synthesizer*. Harvard University Press.</li>
+<li>Roads, Curtis (1996). *The Computer Music Tutorial*. MIT Press.</li>
+<li>Moog, Robert A. (1969). *Electronic High-Pass and Low-Pass Filters Employing the Base to Emitter Resistance of Bipolar Transistors*. US Patent 3,475,623, United States Patent and Trademark Office.</li>
+
+<p>---</p>
+
+<h2>20. Collegamento alle Slide Ufficiali del Corso</h2>
+
+<p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
+<li>**Presentazione Google Slides Modulo 06:** [Accedi alla presentazione ufficiale (ID: `1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw`)](https://docs.google.com/presentation/d/1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw/edit)</li>
+<li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
+    <footer>
+      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
+      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="auto" class="litm-diagram" role="img" aria-label="Meccanismo di Trasporto del Nastro e Disposizione delle Tre Testine">
+  <style>
+    .litm-diagram { background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; }
+    @media (prefers-color-scheme: light) {
+      .litm-diagram { background-color: #ffffff; border: 1px solid #d0d7de; }
+      text { fill: #24292f !important; }
+      rect[fill="#161b22"] { fill: #f6f8fa !important; stroke: #d0d7de !important; }
+      rect[fill="#21262d"] { fill: #eaeef2 !important; stroke: #d0d7de !important; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c9d1d9" />
+    </marker>
+  </defs>
+  <!-- Titolo Diagramma -->
+  <text x="40" y="50" font-size="18" font-weight="bold" fill="#ffffff">Meccanismo di Trasporto del Nastro e Disposizione delle Tre Testine</text>
+  <line x1="40" y1="70" x2="920" y2="70" stroke="#30363d" stroke-width="1.5"/>
+  
+      <rect x="80" y="120" width="800" height="280" fill="#161b22" stroke="#30363d" rx="10"/>
+      <!-- Bobina Supply e Takeup -->
+      <circle cx="180" cy="220" r="70" fill="#21262d" stroke="#58a6ff" stroke-width="3"/>
+      <circle cx="780" cy="220" r="70" fill="#21262d" stroke="#58a6ff" stroke-width="3"/>
+      <!-- Tre Testine -->
+      <rect x="350" y="240" width="45" height="60" fill="#ff7b72" rx="4"/>
+      <rect x="440" y="240" width="45" height="60" fill="#3fb950" rx="4"/>
+      <rect x="530" y="240" width="45" height="60" fill="#d2a8ff" rx="4"/>
+      <!-- Capstan e Pinch Roller -->
+      <circle cx="630" cy="250" r="10" fill="#c9d1d9"/>
+      <circle cx="630" cy="285" r="22" fill="#8b949e"/>
+      <!-- Percorso nastro -->
+      <path d="M 180 150 L 320 260 L 630 260 L 780 150" fill="none" stroke="#f0883e" stroke-width="5"/>
+      <text x="330" y="330" fill="#ff7b72" font-size="12" font-weight="bold">1. Cancellazione</text>
+      <text x="430" y="330" fill="#3fb950" font-size="12" font-weight="bold">2. Registrazione</text>
+      <text x="525" y="330" fill="#d2a8ff" font-size="12" font-weight="bold">3. Riproduzione</text>
+      <text x="610" y="330" fill="#c9d1d9" font-size="12">Capstan / Rullo</text>
+    
+</svg>

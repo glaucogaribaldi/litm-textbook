@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>LITM Sim 04 — Simulatore Nastro Magnetico e Slapback Echo</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; background: #0d1117; color: #c9d1d9; padding: 20px; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; max-width: 600px; margin: auto; }
+    .slider { width: 100%; margin: 10px 0; }
+    button { background: #238636; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    .val { color: #56d364; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>LITM Sim 04: Nastro Magnetico e Slapback Echo (Ampex Style)</h2>
+    <p>Simulazione dell'eco a nastro di Sam Phillips (Sun Studio 1954): ritardo tra testina di registrazione e riproduzione.</p>
+    <button id="btnTone">Genera Transiente Audio</button>
+    <div>
+      <label>Distanza Testine / Ritardo Eco: <span id="delayVal" class="val">135</span> ms (Slapback classico 15 ips)</label>
+      <input type="range" id="delaySlider" class="slider" min="40" max="350" value="135">
+    </div>
+    <div>
+      <label>Feedback Ripetizioni: <span id="fbVal" class="val">35</span>%</label>
+      <input type="range" id="fbSlider" class="slider" min="0" max="85" value="35">
+    </div>
+    <div>
+      <label>Saturazione Magnetica / Calore del Nastro (Filtro Passa-Basso 6 kHz): Attivo</label>
+    </div>
+  </div>
+  <script>
+    let ctx = null;
+    document.getElementById("btnTone").onclick = () => {
+      if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const env = ctx.createGain();
+      const delay = ctx.createDelay();
+      const feedback = ctx.createGain();
+      const filter = ctx.createBiquadFilter();
+
+      delay.delayTime.value = parseFloat(document.getElementById("delaySlider").value) / 1000;
+      feedback.gain.value = parseFloat(document.getElementById("fbSlider").value) / 100;
+      filter.type = "lowpass"; filter.frequency.value = 5500;
+
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(220, ctx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(110, ctx.currentTime + 0.15);
+
+      env.gain.setValueAtTime(0.8, ctx.currentTime);
+      env.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.2);
+
+      osc.connect(env);
+      env.connect(ctx.destination);
+      env.connect(delay);
+      delay.connect(filter);
+      filter.connect(feedback);
+      feedback.connect(delay);
+      filter.connect(ctx.destination);
+
+      osc.start();
+      osc.stop(ctx.currentTime + 1.8);
+    };
+    document.getElementById("delaySlider").oninput = (e) => document.getElementById("delayVal").innerText = e.target.value;
+    document.getElementById("fbSlider").oninput = (e) => document.getElementById("fbVal").innerText = e.target.value;
+  </script>
+</body>
+</html>

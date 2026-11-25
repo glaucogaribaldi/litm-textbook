@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="auto" class="litm-diagram" role="img" aria-label="Architettura della Sintesi Sottrattiva: VCO -> VCF -> VCA con Generatori ADSR">
+  <style>
+    .litm-diagram { background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; }
+    @media (prefers-color-scheme: light) {
+      .litm-diagram { background-color: #ffffff; border: 1px solid #d0d7de; }
+      text { fill: #24292f !important; }
+      rect[fill="#161b22"] { fill: #f6f8fa !important; stroke: #d0d7de !important; }
+      rect[fill="#21262d"] { fill: #eaeef2 !important; stroke: #d0d7de !important; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c9d1d9" />
+    </marker>
+  </defs>
+  <!-- Titolo Diagramma -->
+  <text x="40" y="50" font-size="18" font-weight="bold" fill="#ffffff">Architettura della Sintesi Sottrattiva: VCO -> VCF -> VCA con Generatori ADSR</text>
+  <line x1="40" y1="70" x2="920" y2="70" stroke="#30363d" stroke-width="1.5"/>
+  
+      <rect x="80" y="160" width="140" height="90" fill="#161b22" stroke="#58a6ff" stroke-width="2" rx="6"/>
+      <text x="130" y="195" fill="#58a6ff" font-size="14" font-weight="bold">VCO</text>
+      <text x="95" y="225" fill="#8b949e" font-size="11">Saw / Square / Pulse</text>
+
+      <line x1="220" y1="205" x2="300" y2="205" stroke="#c9d1d9" stroke-width="3"/>
+
+      <rect x="300" y="160" width="150" height="90" fill="#161b22" stroke="#f778ba" stroke-width="2" rx="6"/>
+      <text x="350" y="195" fill="#f778ba" font-size="14" font-weight="bold">VCF</text>
+      <text x="315" y="225" fill="#8b949e" font-size="11">Ladder 24dB/oct Low-Pass</text>
+
+      <line x1="450" y1="205" x2="530" y2="205" stroke="#c9d1d9" stroke-width="3"/>
+
+      <rect x="530" y="160" width="140" height="90" fill="#161b22" stroke="#3fb950" stroke-width="2" rx="6"/>
+      <text x="580" y="195" fill="#3fb950" font-size="14" font-weight="bold">VCA</text>
+      <text x="545" y="225" fill="#8b949e" font-size="11">Controllo Ampiezza</text>
+
+      <!-- ADSR Modulators -->
+      <rect x="300" y="300" width="150" height="70" fill="#21262d" stroke="#f778ba" rx="4"/>
+      <text x="330" y="340" fill="#f778ba" font-size="12">EG 1 (Filtro ADSR)</text>
+      <line x1="375" y1="300" x2="375" y2="250" stroke="#f778ba" stroke-width="2" stroke-dasharray="4 4"/>
+
+      <rect x="530" y="300" width="140" height="70" fill="#21262d" stroke="#3fb950" rx="4"/>
+      <text x="550" y="340" fill="#3fb950" font-size="12">EG 2 (Ampiezza ADSR)</text>
+      <line x1="600" y1="300" x2="600" y2="250" stroke="#3fb950" stroke-width="2" stroke-dasharray="4 4"/>
+    
+</svg>

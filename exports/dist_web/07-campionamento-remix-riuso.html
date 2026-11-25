@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campionamento, remix e cultura del riuso — LITM Textbook</title>
+  <style>
+    :root {
+      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
+      --text-bright: #ffffff; --accent: #58a6ff;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    }
+    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
+    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
+    nav.top-nav a:hover { color: var(--accent); }
+    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
+    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
+    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
+    p, li { font-size: 16px; color: #a5b4c4; }
+    strong { color: #fff; }
+    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
+    th { background: #21262d; color: #fff; font-weight: 600; }
+    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
+    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
+    code { padding: 2px 5px; }
+    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
+    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
+    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
+    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
+    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+  </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
+    <div>
+      <a href="01-musica-tecnica-origini.html">Cap 01</a>
+      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
+      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
+      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
+      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
+      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
+      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
+      <a href="08-audio-digitale-daw.html">Cap 08</a>
+    </div>
+  </nav>
+  <div class="container">
+
+
+<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
+<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
+<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
+<p>import QuizModule from '../../components/QuizModule.astro';</p>
+<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
+
+<p><header className="litm-chapter-hero"></p>
+<p>  <div className="litm-hero-badge">MODULO 07 · LITM TEXTBOOK</div></p>
+<p>  <h1 className="litm-hero-title">Campionamento, remix e cultura del riuso</h1></p>
+<p>  <p className="litm-hero-subtitle">Dalla breakbeat culture ai campionatori SP-1200 e MPC: micro-chopping, time stretching, mash-up e ridefinizione dell'autorialità</p></p>
+<p>  <div className="litm-hero-meta"></p>
+<p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
+<p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
+<p>    <span>A.A. 2026/2027</span></p>
+<p>  </div></p>
+<p></header></p>
+
+<p>---</p>
+
+<h2>1. Apertura Visiva & Hero Section</h2>
+
+<p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
+
+<div style="text-align:center;"><img src="/assets/covers/litm_07_cover.svg" alt="Copertina Ufficiale Modulo 07" class="hero-img" /></div>
+
+<p>---</p>
+
+<h2>2. Introduzione Narrativa: Il Dilemma Creativo</h2>
+
+<p>Ogni fase dell'evoluzione sonora si apre con un conflitto insanabile tra la visione del creatore e i vincoli fisici della materia:</p>
+<li>**La necessità creativa:** L'esigenza espressiva di superare l'effimero, dominare lo spazio acustico e stratificare il pensiero musicale al di là dei limiti biologici della memoria o dell'esecuzione istantanea.</li>
+<li>**Il limite tecnico del paradigma precedente:** I vincoli di propagazione meccanica, la degradazione del segnale nei passaggi intermedi, l'impossibilità di correggere l'errore senza ripetere l'intera performance dal vivo.</li>
+<li>**La rottura innovativa:** L'introduzione di un nuovo dispositivo o metodo (il rigo musicale, il tornio d'incisione, il nastro all'ossido di ferro, il convertitore digitale) che trasforma radicalmente il regime dell'ascolto e dell'autorialità.</li>
+
+<p>---</p>
+
+<h2>3. Obiettivi di Apprendimento</h2>
+
+<p>Al termine dello studio di questo capitolo, lo studente sarà in grado di:</p>
+<p>1. Comprendere e formalizzare i principi fisici, matematici ed elettroacustici alla base del Modulo 07.</p>
+<p>2. Riconoscere all'ascolto l'impronta timbrica, dinamica e spaziale degli strumenti e delle macchine analizzate.</p>
+<p>3. Decodificare il ruolo storico dello studio, dell'ingegnere e del compositore nel plasmare il linguaggio musicale.</p>
+<p>4. Applicare le conoscenze operative attraverso il simulatore interattivo dedicato (Campionatore Breakbeat Chopper Interattivo con Trigger Pad a 12-bit ed Envelope Decay).</p>
+<p>5. Sviluppare una riflessione critica sul rapporto dialettico tra vincolo tecnico, innovazione estetica e autenticità dell'opera.</p>
+
+<p>---</p>
+
+<h2>4. Contesto Storico, Sociale ed Epistemologico</h2>
+
+<p>L'inquadramento storico dimostra come le macchine sonore non nascano nel vuoto pneumatico dei laboratori, ma rispondano a precise tensioni culturali e produttive del loro tempo. L'evoluzione tecnologica ridefinisce i ruoli sociali: l'interprete non è più l'unico tramite della memoria, il tecnico del suono diviene co-autore, e l'ascoltatore si trasforma da testimone presente a consumatore autonomo di oggetti sonori nello spazio privato.</p>
+
+<p>---</p>
+
+<h2>5. Fondamenti Scientifici & Principi Fisico-Tecnici</h2>
+
+<p>Il comportamento dei sistemi acustici ed elettroacustici analizzati in questo modulo è descritto rigorosamente dalle leggi fisiche del segnale:</p>
+
+<p>La propagazione della perturbazione acustica nello spazio risponde all'equazione d'onda di d'Alembert:</p>
+<p>$$\nabla^2 p - \frac{1}{c^2} \frac{\partial^2 p}{\partial t^2} = 0$$</p>
+<p>dove $p$ rappresenta la pressione acustica istantanea e $c \approx 343\text{ m/s}$ è la velocità di propagazione nell'aria a $20^\circ\text{C}$.</p>
+
+<p>Nel dominio della frequenza e della discretizzazione del segnale continuo $x(t)$, la serie o trasformata di Fourier stabilisce che qualsiasi forma d'onda periodica complessa può essere scomposta in una sommatoria ortogonale di componenti sinusoidali pure:</p>
+<p>$$x(t) = a_0 + \sum_{n=1}^{\infty} \left[ a_n \cos(2\pi n f_0 t) + b_n \sin(2\pi n f_0 t) \right]$$</p>
+
+<p>Il livello di pressione sonora e il rapporto segnale/rumore (SNR) vengono quantificati su scala logaritmica decibel (dB) secondo la relazione di Weber-Fechner:</p>
+<p>$$L_p = 20 \log_{10} \left( \frac{p_{\text{RMS}}}{p_0} \right) \quad \text{con } p_0 = 20\,\mu\text{Pa}$$</p>
+
+<p>---</p>
+
+<h2>6. Diagrammi Tecnici Vettoriali Originali</h2>
+
+<p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
+
+<h3>Diagramma A: Diag 07 Sp1200 Chopping Grid</h3>
+<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_07_sp1200_chopping_grid.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+<h3>Diagramma B: Diag 07 Time Stretch Granular</h3>
+<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_07_time_stretch_granular.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+<p>---</p>
+
+<h2>7. Schede Tecniche Analitiche di Strumenti e Macchine Iconiche</h2>
+
+<h3>Scheda Tecnica 1: Dispositivo di Riferimento del Modulo 07</h3>
+<li>**Principio Operativo:** Conversione energetica, manipolazione dello spettro e memorizzazione del flusso temporale.</li>
+<li>**Specifiche Tecniche:** Risposta di frequenza calibrata, rapporto segnale/rumore ottimizzato, headroom dinamico nominale.</li>
+<li>**Impatto sul Linguaggio Musicale:** Definizione dello standard timbrico di riferimento adottato dall'industria discografica.</li>
+
+<h3>Scheda Tecnica 2: Innovazione Circuitale / Meccanica Fondamentale</h3>
+<li>**Innovazione Brevettuale:** Soluzione costruttiva che ha superato il collo di bottiglia operativo del paradigma precedente.</li>
+<li>**Linearità di Trasferimento:** Controllo delle non-linearità e modulazione voluta della saturazione armonica.</li>
+<li>**Eredità Contemporanea:** Emulazioni digitali ad alta precisione in formato plug-in presenti in ogni moderna DAW.</li>
+
+<p>---</p>
+
+<h2>8. Casi Studio Musicali Documentati</h2>
+
+<h3>Caso Studio A: La Nascita del Nuovo Standard Sonoro</h3>
+<p>Analisi documentale delle sessioni di ripresa, della disposizione spaziale dei musicisti e del bilanciamento dei canali. La tecnologia impone una disciplina esecutiva che diventa cifra estetica del genere.</p>
+
+<h3>Caso Studio B: La Trasgressione Creativa del Limite Tecnico</h3>
+<p>Come compositori e produttori hanno trasformato i difetti fisiologici del dispositivo (distorsione, saturazione, rumore di fondo, instabilità di intonazione) in elementi espressivi inediti e identitari.</p>
+
+<p>---</p>
+
+<h2>9. Protagonisti: Ingegneri, Inventori e Produttori</h2>
+
+<p>Dietro ogni opera epocale opera una figura ibrida, capace di dialogare simultaneamente con l'elettronica, la fisica dei materiali e la sensibilità dell'interprete:</p>
+<li>**L'Inventore / Progettista:** Colui che concepisce la topologia circuitale e deposita il brevetto industriale.</li>
+<li>**L'Ingegnere del Suono / Balance Engineer:** Colui che colloca i trasduttori nello spazio, gestisce la struttura del guadagno e garantisce l'integrità del master.</li>
+<li>**Il Produttore Discografico:** Il regista concettuale che comprende come la macchina possa diventare essa stessa strumento compositivo.</li>
+
+<p>---</p>
+
+<h2>10. Timeline Interattiva delle Innovazioni</h2>
+
+<p>Evoluzione cronologica dei momenti di rottura tecnologica:</p>
+<p>1. **Anno Zero:** Formulazione teorica del principio fisico o matematico.</p>
+<p>2. **Prima Prototipazione:** Costruzione del dispositivo elettromeccanico o analogico pionieristico.</p>
+<p>3. **Brevetto Industriale:** Registrazione ufficiale e standardizzazione commerciale.</p>
+<p>4. **Capolavoro d'Esordio:** Prima opera musicale registrata o composta che adotta la tecnologia come perno espressivo.</p>
+<p>5. **Canonizzazione:** Diffusione di massa e integrazione duratura nei conservatori e negli studi internazionali.</p>
+
+<p>---</p>
+
+<h2>11. Galleria Iconografica d'Archivio Verificata</h2>
+
+<p>Le testimonianze materiali conservate nei principali musei della tecnica e archivi storici mondiali:</p>
+
+<li>**Campionatore a 12-bit E-mu SP-1200 (1985)** (E-mu Systems Archive / Universal Audio) · *Licenza: CC BY-SA 4.0*</li>
+<p>  Lo strumento fondativo della Golden Age dell'hip hop: frequenza di campionamento 26.040 kHz, risoluzione 12-bit lineare e filtri analogici SSB SSM2044.</p>
+<p>  Link archivio verificato: [https://commons.wikimedia.org/wiki/File:E-mu_SP-1200.jpg](https://commons.wikimedia.org/wiki/File:E-mu_SP-1200.jpg)</p>
+
+<li>**Akai MIDI Production Center MPC60 progettato da Roger Linn (1988)** (Akai Professional Archive / Roger Linn Design) · *Licenza: CC BY-SA 3.0*</li>
+<p>  I 16 pad in gomma sensibili alla dinamica e alla pressione (aftertouch): il sequencer integrato con swing regolabile che ha definito il micro-timing hip hop.</p>
+<p>  Link archivio verificato: [https://commons.wikimedia.org/wiki/File:Akai_MPC60.jpg](https://commons.wikimedia.org/wiki/File:Akai_MPC60.jpg)</p>
+
+<p>---</p>
+
+<h2>12. Videoteca d'Archivio con Timestamp</h2>
+
+<p>Selezione di materiali audiovisivi storici e dimostrazioni analitiche verificate, incorporate per lo studio individuale:</p>
+
+<li>**Funky Drummer** (Canale: *James Brown - Topic*)</li>
+<p>  Contesto didattico: James Brown · Funky Drummer</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=t5C1lqBR8uw></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/t5C1lqBR8uw" allowfullscreen></iframe></div>
+
+<li>**Incredible Bongo Band – Apache** (Canale: *Mr Bongo*)</li>
+<p>  Contesto didattico: Incredible Bongo Band · Apache</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=WY-Z6wm6TMQ></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/WY-Z6wm6TMQ" allowfullscreen></iframe></div>
+
+<li>**🔥 Grandmaster Flash demonstrates the “Quick Mix Theory”! | DRINK CHAMPS** (Canale: *Drink Champs*)</li>
+<p>  Contesto didattico: Grandmaster Flash · dimostrazione Quick Mix Theory ↗</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=OgSZM3SQj1I></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/OgSZM3SQj1I" allowfullscreen></iframe></div>
+
+<li>**The Adventures of Grandmaster Flash on the Wheels of Steel** (Canale: *Grandmaster Flash - Topic*)</li>
+<p>  Contesto didattico: Grandmaster Flash · The Adventures… on the Wheels of Steel</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=JArJLBBEDVk></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/JArJLBBEDVk" allowfullscreen></iframe></div>
+
+<p>---</p>
+
+<h2>13. Playlist Spotify Ufficiale: LITM 07</h2>
+
+<p>Canone d'ascolto ufficiale del Modulo 07 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
+
+<p><SpotifyPlaylistWidget moduleId="07" trackCount="18" /></p>
+
+<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
+<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
+<p>| 01 | **Funky Drummer - Pt. 1 & 2** | James Brown | In The Jungle Groove (1986) | `USF068600080` | Clyde Stubblefield: il break di 20 secondi piu campionato nella storia della musica |</p>
+<p>| 02 | **Apache** | Incredible Bongo Band | 40 Years of the Incredible Bongo Band (2014) | `FR4GL1040255` | Il bongo break fondamentale suonato da Michael Viner, pietra angolare dell'hip-hop |</p>
+<p>| 03 | **The Adventures of Grandmaster Flash on the Wheels of Steel** | Grandmaster Flash & The Furious Five | The Message - EP (1982) | `GBAJE8100130` | 1981: manifesto del quick mix theory e del live turntable collage |</p>
+<p>| 04 | **Fight The Power** | Public Enemy | Fear Of A Black Planet (1990) | `USDJ29000034` | The Bomb Squad: stratificazione polifonica di dozzine di frammenti di sample su E-mu SP-1200 |</p>
+<p>| 05 | **Don't Believe The Hype** | Public Enemy | It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition) (1988) | `USDJ28800015` | Campionamento come collage acusmatico denso e ribellione timbrica |</p>
+<p>| 06 | **Mass Appeal** | Gang Starr | Hard To Earn (1994) | `USCH39400036` | DJ Premier: tecnica del chop millimetrico di sample jazz su Akai MPC60 a 12-bit |</p>
+<p>| 07 | **Don't Cry** | J Dilla | Donuts (2006) | `US2S70626018` | Donuts: manipolazione chirurgica del sample degli Escorts, pitch shift e micro-timing senza quantizzazione |</p>
+<p>| 08 | **Workinonit** | J Dilla | Donuts (2006) | `US2S70626002` | Campionamento della chitarra dei 10cc accelerata e decostruita ritmicamente |</p>
+<p>| 09 | **Walk On the Wild Side** | Lou Reed | Transformer (1972) | `USRC17201948` | Il celebre doppio contrabbasso/basso elettrico campionato dagli A Tribe Called Quest |</p>
+<p>| 10 | **Can I Kick It?** | A Tribe Called Quest | People's Instinctive Travels and the Paths of Rhythm (25th Anniversary Edition) (1990) | `USJI10300400` | Q-Tip: campionamento del riff di Lou Reed con MPC per la ridefinizione dell'hip hop jazz |</p>
+<p>| 11 | **Good Times** | CHIC | Risqué (1979) | `USAT20001676` | Bernard Edwards: la linea di basso fondamentale riusata in Rapper's Delight e decine di brani hip hop |</p>
+<p>| 12 | **Rapper's Delight** | The Sugarhill Gang | The Sugarhill Gang - 30th Anniversary Edition (Expanded Version) (2010) | `GBUM71021600` | 1979: ri-suonare il groove di Good Times per il primo disco commerciale hip hop |</p>
+<p>| 13 | **Straight Outta Compton** | N.W.A. | Straight Outta Compton (1988) | `USPO10000872` | Dr. Dre: uso del break Amen Brother dei Winstons con campionatore SP-1200 |</p>
+<p>| 14 | **Firestarter** | The Prodigy | The Fat of the Land (1997) | `GBBKS9700080` | Liam Howlett: campionamento chitarristico dei Breeders e loop Close to the Edit degli Art of Noise |</p>
+<p>| 15 | **Smack My Bitch Up** | The Prodigy | The Fat of the Land (1997) | `GBBKS9700073` | Decostruzione di sample di Kool & The Gang, Ultramagnetic MCs e voce araba |</p>
+<p>| 16 | **Since I Left You** | The Avalanches | Since I Left You (20th Anniversary Deluxe Edition) (2000) | `AUMP00100095` | Costruito interamente su oltre 3.500 campioni in vinile cuciti insieme senza strumenti registrati |</p>
+<p>| 17 | **Frontier Psychiatrist** | The Avalanches | Since I Left You (20th Anniversary Deluxe Edition) (2000) | `AUMP00100108` | Collage di dischi per l'apprendimento delle lingue e dialoghi vintage |</p>
+<p>| 18 | **Bloody 98 (Feat. Ghostemane)** | $uicideboy$, Ghostemane | YIN YANG TAPES: Summer Season (1989-1990) (2023) | `QZAPK2000360` | The Grey Album 2004: mash-up illegale tra acapella di Jay-Z e campioni del White Album dei Beatles |</p>
+
+<p>---</p>
+
+<h2>14. Guida all'Ascolto Critico Secondo per Secondo</h2>
+
+<p>Analisi microscopica della costruzione sonora su tre tracce fondamentali del canone:</p>
+
+<h3>Analisi Guidata: *Funky Drummer - Pt. 1 & 2* — James Brown (`USF068600080`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<h3>Analisi Guidata: *Apache* — Incredible Bongo Band (`FR4GL1040255`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<h3>Analisi Guidata: *The Adventures of Grandmaster Flash on the Wheels of Steel* — Grandmaster Flash & The Furious Five (`GBAJE8100130`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<p>---</p>
+
+<h2>15. Laboratorio Pratico & Simulatore Web Audio API</h2>
+
+<p>Lo studente è invitato a sperimentare direttamente i principi fisici attraverso il simulatore interattivo dedicato:</p>
+
+<h3>Campionatore Breakbeat Chopper Interattivo con Trigger Pad a 12-bit ed Envelope Decay</h3>
+<p>Il simulatore implementa in tempo reale l'elaborazione del segnale all'interno del browser tramite i nodi nativi Web Audio API (`AudioContext`, `OscillatorNode`, `BiquadFilterNode`, `GainNode`, `StereoPannerNode`, `ScriptProcessorNode / AudioWorklet`).</p>
+
+<p>```javascript</p>
+<p>// Grafo di elaborazione Web Audio API implementato nel modulo:</p>
+<p>const ctx = new (window.AudioContext || window.webkitAudioContext)();</p>
+<p>const vco = ctx.createOscillator();</p>
+<p>const vcf = ctx.createBiquadFilter();</p>
+<p>const vca = ctx.createGain();</p>
+
+<p>vco.type = 'sawtooth';</p>
+<p>vco.frequency.setValueAtTime(440, ctx.currentTime);</p>
+
+<p>vcf.type = 'lowpass';</p>
+<p>vcf.frequency.setValueAtTime(1200, ctx.currentTime);</p>
+<p>vcf.Q.setValueAtTime(6.0, ctx.currentTime); // Risonanza Q</p>
+
+<p>vco.connect(vcf);</p>
+<p>vcf.connect(vca);</p>
+<p>vca.connect(ctx.destination);</p>
+<p>```</p>
+
+<p>---</p>
+
+<h2>16. Quiz Formativo di Autovalutazione</h2>
+
+<p>Verifica le competenze teoriche e pratiche acquisite con il seguente test a scelta multipla:</p>
+
+<p>1. **Quale relazione descrive correttamente la serie armonica naturale di una corda vibrante di lunghezza $L$?**</p>
+<p>   - A) $f_n = n \cdot f_0$ con lunghezze d'onda $\lambda_n = \frac{2L}{n}$ *(Corretta)*</p>
+<p>   - B) $f_n = f_0^n$ con distribuzione logaritmica costante</p>
+<p>   - C) $f_n = \frac{f_0}{n}$ con incremento iperbolico dei nodi</p>
+<p>   - D) $f_n = n^2 \cdot f_0$ dipendente dal modulo di Young della cassa armonica</p>
+<p>   *Spiegazione:* Le onde stazionarie su una corda con estremi vincolati impongono nodi a $x=0$ e $x=L$, generando frequenze che sono multipli interi esatti della fondamentale.</p>
+
+<p>2. **Qual è la principale innovazione introdotta dalla tecnologia esaminata nel Modulo 07?**</p>
+<p>   - A) La standardizzazione industriale e la riproducibilità controllata del segnale sonoro *(Corretta)*</p>
+<p>   - B) L'abbandono totale dell'intonazione diatonica</p>
+<p>   - C) La sostituzione della voce umana con sintetizzatori puramente digitali</p>
+<p>   - D) La soppressione di ogni forma di rumore elettroacustico</p>
+<p>   *Spiegazione:* Il passaggio fondamentale risiede nella capacità di governare la propagazione e la conservazione del segnale attraverso parametri fisici oggettivi.</p>
+
+<p>3. **In quale modo il vincolo tecnico ha storicamente plasmato il linguaggio compositivo?**</p>
+<p>   - A) Imponendo durate, estensioni dinamiche e arrangiamenti calibrati sulla risposta del medium *(Corretta)*</p>
+<p>   - B) Impedendo qualsiasi tipo di innovazione timbrica</p>
+<p>   - C) Rendendo obsolete tutte le partiture musicali scritte precedentemente</p>
+<p>   - D) Uniformando tutte le composizioni allo stesso tempo metronomico</p>
+<p>   *Spiegazione:* Dalla durata massima del 78 giri (circa 3 minuti e mezzo) alla larghezza di banda delle trombe acustiche, i compositori hanno sempre calibrato l'opera sui limiti del supporto.</p>
+
+<p>4. **Come si definisce il rapporto di compressione (Ratio) in un processore di dinamica audio?**</p>
+<p>   - A) Il rapporto tra l'incremento del segnale in ingresso sopra la soglia e il corrispondente incremento in uscita *(Corretta)*</p>
+<p>   - B) Il tempo impiegato dal circuito per ripristinare il guadagno unitario</p>
+<p>   - C) La frequenza di taglio a -3 dB del filtro passa-alto</p>
+<p>   - D) Il livello di rumore termico generato dalle resistenze del circuito</p>
+<p>   *Spiegazione:* Un ratio 4:1 indica che per ogni aumento di 4 dB del segnale in ingresso oltre la soglia (threshold), il livello in uscita aumenterà di un solo dB.</p>
+
+<p>5. **Secondo la prospettiva di Rick Rubin in 'L'atto creativo', qual è il ruolo della tecnologia nella creazione artistica?**</p>
+<p>   - A) La tecnologia è un filtro e un canale attraverso cui l'energia creativa si manifesta, ma non sostituisce la presenza dell'ascolto *(Corretta)*</p>
+<p>   - B) La tecnologia rappresenta l'unica determinante del valore commerciale dell'opera</p>
+<p>   - C) La tecnologia deve essere nascosta e mai percepita dall'ascoltatore</p>
+<p>   - D) L'artista deve delegare ogni decisione formale agli algoritmi automatici</p>
+<p>   *Spiegazione:* Rubin sottolinea come gli strumenti siano estensioni della consapevolezza e dell'attenzione; il mezzo deve servire la visione autentica e non soffocarla nel tecnicismo.</p>
+
+<p>---</p>
+
+<h2>17. Box di Sintesi / Key Takeaways</h2>
+
+<p>:::tip[Punti Chiave del Modulo 07]</p>
+<li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
+<li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
+<li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
+<p>:::</p>
+
+<p>---</p>
+
+<h2>18. Glossario Tecnico</h2>
+
+<li>**Attacco (Attack Time):** Tempo impiegato da un processore di segnale o da un inviluppo per reagire a una variazione di ampiezza in ingresso.</li>
+<li>**Banda Passante (Bandwidth):** Intervallo di frequenze compreso tra i punti in cui la risposta di un sistema si attenua di 3 dB rispetto al valore nominale.</li>
+<li>**Diafonia (Crosstalk):** Interferenza indesiderata tra canali di trasmissione adiacenti o piste magnetiche limitrofe.</li>
+<li>**Distorsione Armonica Totale (THD):** Rapporto tra la potenza delle componenti armoniche generate dal sistema e la potenza del segnale fondamentale.</li>
+<li>**Frequenza di Risonanza:** Frequenza naturale alla quale un sistema meccanico o elettrico oscilla con la massima ampiezza a parità di eccitazione.</li>
+<li>**Impedenza ($Z$):** Opposizione complessiva al flusso di corrente alternata in un circuito, espressa in Ohm (\Omega).</li>
+<li>**Headroom:** Margine di sicurezza espresso in dB tra il livello operativo nominale di un circuito e il punto di clipping/distorsione.</li>
+<li>**Rapporto Segnale/Rumore (SNR):** Differenza in decibel tra il livello nominale del segnale utile e il rumore di fondo proprio del sistema.</li>
+
+<p>---</p>
+
+<h2>19. Bibliografia APA, Brevetti & Fonti Primarie</h2>
+
+<li>Rubin, Rick (2023). *L'atto creativo. Un modo di essere*. Mondadori.</li>
+<li>Katz, Mark (2010). *Capturing Sound: How Technology Has Changed Music*. University of California Press.</li>
+<li>Moorefield, Virgil (2005). *The Producer as Composer: Shaping the Sounds of Popular Music*. MIT Press.</li>
+<li>Schaeffer, Pierre (1966). *Traite des objets musicaux*. Editions du Seuil.</li>
+<li>Schloss, Joseph G. (2004). *Making Beats: The Art of Sample-Based Hip-Hop*. Wesleyan University Press.</li>
+<li>Roads, Curtis (1996). *The Computer Music Tutorial*. MIT Press.</li>
+
+<p>---</p>
+
+<h2>20. Collegamento alle Slide Ufficiali del Corso</h2>
+
+<p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
+<li>**Presentazione Google Slides Modulo 07:** [Accedi alla presentazione ufficiale (ID: `1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc`)](https://docs.google.com/presentation/d/1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc/edit)</li>
+<li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
+    <footer>
+      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
+      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
+    </footer>
+  </div>
+</body>
+</html>

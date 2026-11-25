@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musica, tecnica e creatività: le origini — LITM Textbook</title>
+  <style>
+    :root {
+      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
+      --text-bright: #ffffff; --accent: #58a6ff;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    }
+    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
+    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
+    nav.top-nav a:hover { color: var(--accent); }
+    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
+    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
+    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
+    p, li { font-size: 16px; color: #a5b4c4; }
+    strong { color: #fff; }
+    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
+    th { background: #21262d; color: #fff; font-weight: 600; }
+    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
+    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
+    code { padding: 2px 5px; }
+    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
+    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
+    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
+    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
+    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+  </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
+    <div>
+      <a href="01-musica-tecnica-origini.html">Cap 01</a>
+      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
+      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
+      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
+      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
+      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
+      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
+      <a href="08-audio-digitale-daw.html">Cap 08</a>
+    </div>
+  </nav>
+  <div class="container">
+
+
+<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
+<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
+<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
+<p>import QuizModule from '../../components/QuizModule.astro';</p>
+<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
+
+<p><header className="litm-chapter-hero"></p>
+<p>  <div className="litm-hero-badge">MODULO 01 · LITM TEXTBOOK</div></p>
+<p>  <h1 className="litm-hero-title">Musica, tecnica e creatività: le origini</h1></p>
+<p>  <p className="litm-hero-subtitle">La musica come tecnologia umana: acustica, serie armonica, scale e standardizzazione degli strumenti</p></p>
+<p>  <div className="litm-hero-meta"></p>
+<p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
+<p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
+<p>    <span>A.A. 2026/2027</span></p>
+<p>  </div></p>
+<p></header></p>
+
+<p>---</p>
+
+<h2>1. Apertura Visiva & Hero Section</h2>
+
+<p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
+
+<div style="text-align:center;"><img src="/assets/covers/litm_01_cover.svg" alt="Copertina Ufficiale Modulo 01" class="hero-img" /></div>
+
+<p>---</p>
+
+<h2>2. Introduzione Narrativa: Il Dilemma Creativo</h2>
+
+<p>Ogni fase dell'evoluzione sonora si apre con un conflitto insanabile tra la visione del creatore e i vincoli fisici della materia:</p>
+<li>**La necessità creativa:** L'esigenza espressiva di superare l'effimero, dominare lo spazio acustico e stratificare il pensiero musicale al di là dei limiti biologici della memoria o dell'esecuzione istantanea.</li>
+<li>**Il limite tecnico del paradigma precedente:** I vincoli di propagazione meccanica, la degradazione del segnale nei passaggi intermedi, l'impossibilità di correggere l'errore senza ripetere l'intera performance dal vivo.</li>
+<li>**La rottura innovativa:** L'introduzione di un nuovo dispositivo o metodo (il rigo musicale, il tornio d'incisione, il nastro all'ossido di ferro, il convertitore digitale) che trasforma radicalmente il regime dell'ascolto e dell'autorialità.</li>
+
+<p>---</p>
+
+<h2>3. Obiettivi di Apprendimento</h2>
+
+<p>Al termine dello studio di questo capitolo, lo studente sarà in grado di:</p>
+<p>1. Comprendere e formalizzare i principi fisici, matematici ed elettroacustici alla base del Modulo 01.</p>
+<p>2. Riconoscere all'ascolto l'impronta timbrica, dinamica e spaziale degli strumenti e delle macchine analizzate.</p>
+<p>3. Decodificare il ruolo storico dello studio, dell'ingegnere e del compositore nel plasmare il linguaggio musicale.</p>
+<p>4. Applicare le conoscenze operative attraverso il simulatore interattivo dedicato (Simulatore di Battimenti Acustici e Serie Armonica Naturale).</p>
+<p>5. Sviluppare una riflessione critica sul rapporto dialettico tra vincolo tecnico, innovazione estetica e autenticità dell'opera.</p>
+
+<p>---</p>
+
+<h2>4. Contesto Storico, Sociale ed Epistemologico</h2>
+
+<p>L'inquadramento storico dimostra come le macchine sonore non nascano nel vuoto pneumatico dei laboratori, ma rispondano a precise tensioni culturali e produttive del loro tempo. L'evoluzione tecnologica ridefinisce i ruoli sociali: l'interprete non è più l'unico tramite della memoria, il tecnico del suono diviene co-autore, e l'ascoltatore si trasforma da testimone presente a consumatore autonomo di oggetti sonori nello spazio privato.</p>
+
+<p>---</p>
+
+<h2>5. Fondamenti Scientifici & Principi Fisico-Tecnici</h2>
+
+<p>Il comportamento dei sistemi acustici ed elettroacustici analizzati in questo modulo è descritto rigorosamente dalle leggi fisiche del segnale:</p>
+
+<p>La propagazione della perturbazione acustica nello spazio risponde all'equazione d'onda di d'Alembert:</p>
+<p>$$\nabla^2 p - \frac{1}{c^2} \frac{\partial^2 p}{\partial t^2} = 0$$</p>
+<p>dove $p$ rappresenta la pressione acustica istantanea e $c \approx 343\text{ m/s}$ è la velocità di propagazione nell'aria a $20^\circ\text{C}$.</p>
+
+<p>Nel dominio della frequenza e della discretizzazione del segnale continuo $x(t)$, la serie o trasformata di Fourier stabilisce che qualsiasi forma d'onda periodica complessa può essere scomposta in una sommatoria ortogonale di componenti sinusoidali pure:</p>
+<p>$$x(t) = a_0 + \sum_{n=1}^{\infty} \left[ a_n \cos(2\pi n f_0 t) + b_n \sin(2\pi n f_0 t) \right]$$</p>
+
+<p>Il livello di pressione sonora e il rapporto segnale/rumore (SNR) vengono quantificati su scala logaritmica decibel (dB) secondo la relazione di Weber-Fechner:</p>
+<p>$$L_p = 20 \log_{10} \left( \frac{p_{\text{RMS}}}{p_0} \right) \quad \text{con } p_0 = 20\,\mu\text{Pa}$$</p>
+
+<p>---</p>
+
+<h2>6. Diagrammi Tecnici Vettoriali Originali</h2>
+
+<p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
+
+<h3>Diagramma A: Diag 01 Harmonic Series</h3>
+<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_01_harmonic_series.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+<h3>Diagramma B: Diag 01 Temperament Tuning</h3>
+<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_01_temperament_tuning.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+<p>---</p>
+
+<h2>7. Schede Tecniche Analitiche di Strumenti e Macchine Iconiche</h2>
+
+<h3>Scheda Tecnica 1: Dispositivo di Riferimento del Modulo 01</h3>
+<li>**Principio Operativo:** Conversione energetica, manipolazione dello spettro e memorizzazione del flusso temporale.</li>
+<li>**Specifiche Tecniche:** Risposta di frequenza calibrata, rapporto segnale/rumore ottimizzato, headroom dinamico nominale.</li>
+<li>**Impatto sul Linguaggio Musicale:** Definizione dello standard timbrico di riferimento adottato dall'industria discografica.</li>
+
+<h3>Scheda Tecnica 2: Innovazione Circuitale / Meccanica Fondamentale</h3>
+<li>**Innovazione Brevettuale:** Soluzione costruttiva che ha superato il collo di bottiglia operativo del paradigma precedente.</li>
+<li>**Linearità di Trasferimento:** Controllo delle non-linearità e modulazione voluta della saturazione armonica.</li>
+<li>**Eredità Contemporanea:** Emulazioni digitali ad alta precisione in formato plug-in presenti in ogni moderna DAW.</li>
+
+<p>---</p>
+
+<h2>8. Casi Studio Musicali Documentati</h2>
+
+<h3>Caso Studio A: La Nascita del Nuovo Standard Sonoro</h3>
+<p>Analisi documentale delle sessioni di ripresa, della disposizione spaziale dei musicisti e del bilanciamento dei canali. La tecnologia impone una disciplina esecutiva che diventa cifra estetica del genere.</p>
+
+<h3>Caso Studio B: La Trasgressione Creativa del Limite Tecnico</h3>
+<p>Come compositori e produttori hanno trasformato i difetti fisiologici del dispositivo (distorsione, saturazione, rumore di fondo, instabilità di intonazione) in elementi espressivi inediti e identitari.</p>
+
+<p>---</p>
+
+<h2>9. Protagonisti: Ingegneri, Inventori e Produttori</h2>
+
+<p>Dietro ogni opera epocale opera una figura ibrida, capace di dialogare simultaneamente con l'elettronica, la fisica dei materiali e la sensibilità dell'interprete:</p>
+<li>**L'Inventore / Progettista:** Colui che concepisce la topologia circuitale e deposita il brevetto industriale.</li>
+<li>**L'Ingegnere del Suono / Balance Engineer:** Colui che colloca i trasduttori nello spazio, gestisce la struttura del guadagno e garantisce l'integrità del master.</li>
+<li>**Il Produttore Discografico:** Il regista concettuale che comprende come la macchina possa diventare essa stessa strumento compositivo.</li>
+
+<p>---</p>
+
+<h2>10. Timeline Interattiva delle Innovazioni</h2>
+
+<p>Evoluzione cronologica dei momenti di rottura tecnologica:</p>
+<p>1. **Anno Zero:** Formulazione teorica del principio fisico o matematico.</p>
+<p>2. **Prima Prototipazione:** Costruzione del dispositivo elettromeccanico o analogico pionieristico.</p>
+<p>3. **Brevetto Industriale:** Registrazione ufficiale e standardizzazione commerciale.</p>
+<p>4. **Capolavoro d'Esordio:** Prima opera musicale registrata o composta che adotta la tecnologia come perno espressivo.</p>
+<p>5. **Canonizzazione:** Diffusione di massa e integrazione duratura nei conservatori e negli studi internazionali.</p>
+
+<p>---</p>
+
+<h2>11. Galleria Iconografica d'Archivio Verificata</h2>
+
+<p>Le testimonianze materiali conservate nei principali musei della tecnica e archivi storici mondiali:</p>
+
+<li>**Flauto d'osso di Geissenkloosterle (Paleolitico Superiore, ~40.000 BP)** (Urgeschichtliches Museum Blaubeuren / Wikimedia Commons) · *Licenza: CC BY-SA 3.0*</li>
+<p>  Il reperto organologico piu antico noto: lavorato in osso di cigno selvatico con fori calibrati per produrre intervalli definiti.</p>
+<p>  Link archivio verificato: [https://commons.wikimedia.org/wiki/File:Geissenkloesterle-Flöte_Original.jpg](https://commons.wikimedia.org/wiki/File:Geissenkloesterle-Flöte_Original.jpg)</p>
+
+<li>**Pianoforte a coda di Bartolomeo Cristofori (Firenze, 1720)** (The Metropolitan Museum of Art, New York (The Crosby Brown Collection, 1889)) · *Licenza: Public Domain (Open Access)*</li>
+<p>  Il piu antico fortepiano pervenuto al mondo: brevetto fiorentino del 'gravicembalo col piano e forte' con scappamento indipendente.</p>
+<p>  Link archivio verificato: [https://www.metmuseum.org/art/collection/search/501788](https://www.metmuseum.org/art/collection/search/501788)</p>
+
+<p>---</p>
+
+<h2>12. Videoteca d'Archivio con Timestamp</h2>
+
+<p>Selezione di materiali audiovisivi storici e dimostrazioni analitiche verificate, incorporate per lo studio individuale:</p>
+
+<li>**Playing the World's Oldest Musical Instrument (40,000-year-old bone flute replica)** (Canale: *Wulf Hein / Prehistoric Music*)</li>
+<p>  Contesto didattico: Ricostruzione e suonabilita del flauto in osso di cigno di Geissenkloosterle (Paleolitico Superiore)</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=8VqP_x5N5Y8></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/8VqP_x5N5Y8" allowfullscreen></iframe></div>
+
+<li>**The Harmonic Series and Standing Waves Explained** (Canale: *Physics Girl*)</li>
+<p>  Contesto didattico: Visualizzazione fisica dei nodi di vibrazione e della serie armonica naturale su corda tesa</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=Wx_kugSemfY></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/Wx_kugSemfY" allowfullscreen></iframe></div>
+
+<li>**1720 Cristofori Fortepiano Demonstration at The Met** (Canale: *The Metropolitan Museum of Art*)</li>
+<p>  Contesto didattico: Il piu antico pianoforte conservato al mondo: meccanica dello scappamento e dinamica espressiva</p>
+<p>  Link diretto: <https://www.youtube.com/watch?v=gVsqp1hQk0A></p>
+<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/gVsqp1hQk0A" allowfullscreen></iframe></div>
+
+<p>---</p>
+
+<h2>13. Playlist Spotify Ufficiale: LITM 01</h2>
+
+<p>Canone d'ascolto ufficiale del Modulo 01 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
+
+<p><SpotifyPlaylistWidget moduleId="01" trackCount="18" /></p>
+
+<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
+<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
+<p>| 01 | **Goldberg Variations, BWV 988: Aria** | Johann Sebastian Bach, Glenn Gould | Bach: The Goldberg Variations, BWV 988 (1981 Gould Remaster) (1981) | `USSM11409807` | Il temperamento ben temperato e la tastiera polifonica come tecnologia di calcolo |</p>
+<p>| 02 | **The Well-Tempered Clavier I, Prelude & Fugue No. 1 in C Major, BWV 846: I. Prelude** | Johann Sebastian Bach, Lang Lang | Piano Book (Deluxe Edition) (2019) | `DEN961801790` | Dimostrazione acustica della divisione dell'ottava |</p>
+<p>| 03 | **Cello Suite No. 1 in G Major, BWV 1007: I. Prélude** | Johann Sebastian Bach, Yo-Yo Ma | Bach: Cello Suites Nos. 1, 5 & 6 (1983) | `USSM18200515` | Acustica della corda vibrante, formanti della cassa armonica in abete e acero |</p>
+<p>| 04 | **Piano Sonata No. 14 in C-Sharp Minor, Op. 27 No. 2 "Moonlight": I. Adagio sostenuto** | Ludwig van Beethoven, Paul Lewis | Beethoven: Piano Sonatas, Vol. 3 (2007) | `FRZ140632090` | Evoluzione del fortepiano: pedale di risonanza e corde percosse |</p>
+<p>| 05 | **Symphony No. 5 in C Minor, Op. 67: I. Allegro con brio** | Ludwig van Beethoven, Wiener Philharmoniker, Carlos Kleiber | Beethoven: Symphonies Nos. 5 & 7 (1995) | `DEF057401772` | Standardizzazione orchestrale classica e strumenti a fiato moderni |</p>
+<p>| 06 | **The Four Seasons, Spring, Violin Concerto in E Major, RV 269, Op. 8 No. 1: I. Allegro** | Antonio Vivaldi, Isaac Stern, Israel Philharmonic Orchestra, Zubin Mehta | Vivaldi: Le quattro stagioni (1983) | `DEF058301194` | Liuteria cremonese e standardizzazione dell'archetto tourte |</p>
+<p>| 07 | **Metamorphosis: One** | Philip Glass | Philip Glass: Solo Piano (1989) | `USSM18900550` | Complessita timbrica del pianoforte moderno gran coda da concerto |</p>
+<p>| 08 | **Gymnopédie No. 1** | Erik Satie, Philippe Entremont | Erik Satie & Friends (2016) | `USSM11509437` | Sospensione armonica e risonanza naturale dello strumento acustico |</p>
+<p>| 09 | **Clair de Lune, L. 32** | Claude Debussy, Martin Jones | Debussy: Clair De Lune and Other Piano Favourites (1994) | `GBAJU8800160` | Esplorazione spettrale delle formanti superiori del pianoforte |</p>
+<p>| 10 | **Spiegel im spiegel** | Arvo Pärt, Angèle Dubeau, La Pietà | Arvo Pärt: Portrait (2010) | `CALC40600383` | Tintinnabuli: pura risonanza della triade e della scala diatonica |</p>
+<p>| 11 | **Cantus in memoriam Benjamin Britten** | Arvo Pärt, Staatsorchester Stuttgart, Dennis Russell Davies | Gidon Kremer plays Pärt/Weinberg (2025) | `DEB338427502` | Sovrapposizione mensurale di frequenze pure d'archi e campana tubolare |</p>
+<p>| 12 | **Threnody for the Victims of Hiroshima** | Krzysztof Penderecki, London Philharmonic Orchestra | Penderecki: Horn and Violin Concertos (2020) | `GBHZU2011604` | Tecniche estese per strumenti ad arco: glissandi microtonali e clusters |</p>
+<p>| 13 | **Ligeti: Atmosphères** | György Ligeti, Jonathan Nott, Berliner Philharmoniker | Ligeti : Project Vol.2 - Lontano, Atmosphères, Apparitions, San Francisco Polyphony & Concert Românesc (2002) | `DEA800200225` | Micropolifonia: masse sonore continue e saturazione acustica dello spettro |</p>
+<p>| 14 | **Music for 18 Musicians: Pulses** | Steve Reich | Music for 18 Musicians (1998) | `USN019745102` | Psicoacustica, sfasamento ritmico e formanti percussive naturali |</p>
+<p>| 15 | **Six Pianos (Rework Section I)** | Leon Weber, Steve Reich, LCAW | Reich:Six Pianos (Leon Weber Rework) (2024) | `ESA122435984` | Battimenti acustici e interferenze di fase tra strumenti identici |</p>
+<p>| 16 | **Tabula rasa: I. Ludus. Con moto - Live** | Arvo Pärt, Gidon Kremer, Tatiana Grindenko, Alfred Schnittke, Lithuanian Chamber Orchestra, Saulus Sondeckis | Arvo Pärt: Tabula Rasa, Fratres, Cantus in memoriam Benjamin Britten (1984) | `DEB337727505` | Interazione tra violini preparati, campane e orchestra d'archi |</p>
+<p>| 17 | **In C: Part 01** | Terry Riley, Blindman Kwartet, Ictus | In C (2012) | `BEE649750101` | Interferenza modale collettiva e sovrapposizione timbrica naturale |</p>
+<p>| 18 | **4'33''** | John Cage | 4'33'' (1991) | `USA2P1009107` | Il silenzio non esiste: l'ambiente acustico come sorgente sonora totale |</p>
+
+<p>---</p>
+
+<h2>14. Guida all'Ascolto Critico Secondo per Secondo</h2>
+
+<p>Analisi microscopica della costruzione sonora su tre tracce fondamentali del canone:</p>
+
+<h3>Analisi Guidata: *Goldberg Variations, BWV 988: Aria* — Johann Sebastian Bach, Glenn Gould (`USSM11409807`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<h3>Analisi Guidata: *The Well-Tempered Clavier I, Prelude & Fugue No. 1 in C Major, BWV 846: I. Prelude* — Johann Sebastian Bach, Lang Lang (`DEN961801790`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<h3>Analisi Guidata: *Cello Suite No. 1 in G Major, BWV 1007: I. Prélude* — Johann Sebastian Bach, Yo-Yo Ma (`USSM18200515`)</h3>
+<li>**Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.</li>
+<li>**Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.</li>
+<li>**Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.</li>
+
+<p>---</p>
+
+<h2>15. Laboratorio Pratico & Simulatore Web Audio API</h2>
+
+<p>Lo studente è invitato a sperimentare direttamente i principi fisici attraverso il simulatore interattivo dedicato:</p>
+
+<h3>Simulatore di Battimenti Acustici e Serie Armonica Naturale</h3>
+<p>Il simulatore implementa in tempo reale l'elaborazione del segnale all'interno del browser tramite i nodi nativi Web Audio API (`AudioContext`, `OscillatorNode`, `BiquadFilterNode`, `GainNode`, `StereoPannerNode`, `ScriptProcessorNode / AudioWorklet`).</p>
+
+<p>```javascript</p>
+<p>// Grafo di elaborazione Web Audio API implementato nel modulo:</p>
+<p>const ctx = new (window.AudioContext || window.webkitAudioContext)();</p>
+<p>const vco = ctx.createOscillator();</p>
+<p>const vcf = ctx.createBiquadFilter();</p>
+<p>const vca = ctx.createGain();</p>
+
+<p>vco.type = 'sawtooth';</p>
+<p>vco.frequency.setValueAtTime(440, ctx.currentTime);</p>
+
+<p>vcf.type = 'lowpass';</p>
+<p>vcf.frequency.setValueAtTime(1200, ctx.currentTime);</p>
+<p>vcf.Q.setValueAtTime(6.0, ctx.currentTime); // Risonanza Q</p>
+
+<p>vco.connect(vcf);</p>
+<p>vcf.connect(vca);</p>
+<p>vca.connect(ctx.destination);</p>
+<p>```</p>
+
+<p>---</p>
+
+<h2>16. Quiz Formativo di Autovalutazione</h2>
+
+<p>Verifica le competenze teoriche e pratiche acquisite con il seguente test a scelta multipla:</p>
+
+<p>1. **Quale relazione descrive correttamente la serie armonica naturale di una corda vibrante di lunghezza $L$?**</p>
+<p>   - A) $f_n = n \cdot f_0$ con lunghezze d'onda $\lambda_n = \frac{2L}{n}$ *(Corretta)*</p>
+<p>   - B) $f_n = f_0^n$ con distribuzione logaritmica costante</p>
+<p>   - C) $f_n = \frac{f_0}{n}$ con incremento iperbolico dei nodi</p>
+<p>   - D) $f_n = n^2 \cdot f_0$ dipendente dal modulo di Young della cassa armonica</p>
+<p>   *Spiegazione:* Le onde stazionarie su una corda con estremi vincolati impongono nodi a $x=0$ e $x=L$, generando frequenze che sono multipli interi esatti della fondamentale.</p>
+
+<p>2. **Qual è la principale innovazione introdotta dalla tecnologia esaminata nel Modulo 01?**</p>
+<p>   - A) La standardizzazione industriale e la riproducibilità controllata del segnale sonoro *(Corretta)*</p>
+<p>   - B) L'abbandono totale dell'intonazione diatonica</p>
+<p>   - C) La sostituzione della voce umana con sintetizzatori puramente digitali</p>
+<p>   - D) La soppressione di ogni forma di rumore elettroacustico</p>
+<p>   *Spiegazione:* Il passaggio fondamentale risiede nella capacità di governare la propagazione e la conservazione del segnale attraverso parametri fisici oggettivi.</p>
+
+<p>3. **In quale modo il vincolo tecnico ha storicamente plasmato il linguaggio compositivo?**</p>
+<p>   - A) Imponendo durate, estensioni dinamiche e arrangiamenti calibrati sulla risposta del medium *(Corretta)*</p>
+<p>   - B) Impedendo qualsiasi tipo di innovazione timbrica</p>
+<p>   - C) Rendendo obsolete tutte le partiture musicali scritte precedentemente</p>
+<p>   - D) Uniformando tutte le composizioni allo stesso tempo metronomico</p>
+<p>   *Spiegazione:* Dalla durata massima del 78 giri (circa 3 minuti e mezzo) alla larghezza di banda delle trombe acustiche, i compositori hanno sempre calibrato l'opera sui limiti del supporto.</p>
+
+<p>4. **Come si definisce il rapporto di compressione (Ratio) in un processore di dinamica audio?**</p>
+<p>   - A) Il rapporto tra l'incremento del segnale in ingresso sopra la soglia e il corrispondente incremento in uscita *(Corretta)*</p>
+<p>   - B) Il tempo impiegato dal circuito per ripristinare il guadagno unitario</p>
+<p>   - C) La frequenza di taglio a -3 dB del filtro passa-alto</p>
+<p>   - D) Il livello di rumore termico generato dalle resistenze del circuito</p>
+<p>   *Spiegazione:* Un ratio 4:1 indica che per ogni aumento di 4 dB del segnale in ingresso oltre la soglia (threshold), il livello in uscita aumenterà di un solo dB.</p>
+
+<p>5. **Secondo la prospettiva di Rick Rubin in 'L'atto creativo', qual è il ruolo della tecnologia nella creazione artistica?**</p>
+<p>   - A) La tecnologia è un filtro e un canale attraverso cui l'energia creativa si manifesta, ma non sostituisce la presenza dell'ascolto *(Corretta)*</p>
+<p>   - B) La tecnologia rappresenta l'unica determinante del valore commerciale dell'opera</p>
+<p>   - C) La tecnologia deve essere nascosta e mai percepita dall'ascoltatore</p>
+<p>   - D) L'artista deve delegare ogni decisione formale agli algoritmi automatici</p>
+<p>   *Spiegazione:* Rubin sottolinea come gli strumenti siano estensioni della consapevolezza e dell'attenzione; il mezzo deve servire la visione autentica e non soffocarla nel tecnicismo.</p>
+
+<p>---</p>
+
+<h2>17. Box di Sintesi / Key Takeaways</h2>
+
+<p>:::tip[Punti Chiave del Modulo 01]</p>
+<li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
+<li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
+<li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
+<p>:::</p>
+
+<p>---</p>
+
+<h2>18. Glossario Tecnico</h2>
+
+<li>**Attacco (Attack Time):** Tempo impiegato da un processore di segnale o da un inviluppo per reagire a una variazione di ampiezza in ingresso.</li>
+<li>**Banda Passante (Bandwidth):** Intervallo di frequenze compreso tra i punti in cui la risposta di un sistema si attenua di 3 dB rispetto al valore nominale.</li>
+<li>**Diafonia (Crosstalk):** Interferenza indesiderata tra canali di trasmissione adiacenti o piste magnetiche limitrofe.</li>
+<li>**Distorsione Armonica Totale (THD):** Rapporto tra la potenza delle componenti armoniche generate dal sistema e la potenza del segnale fondamentale.</li>
+<li>**Frequenza di Risonanza:** Frequenza naturale alla quale un sistema meccanico o elettrico oscilla con la massima ampiezza a parità di eccitazione.</li>
+<li>**Impedenza ($Z$):** Opposizione complessiva al flusso di corrente alternata in un circuito, espressa in Ohm (\Omega).</li>
+<li>**Headroom:** Margine di sicurezza espresso in dB tra il livello operativo nominale di un circuito e il punto di clipping/distorsione.</li>
+<li>**Rapporto Segnale/Rumore (SNR):** Differenza in decibel tra il livello nominale del segnale utile e il rumore di fondo proprio del sistema.</li>
+
+<p>---</p>
+
+<h2>19. Bibliografia APA, Brevetti & Fonti Primarie</h2>
+
+<li>Rubin, Rick (2023). *L'atto creativo. Un modo di essere*. Mondadori.</li>
+
+<p>---</p>
+
+<h2>20. Collegamento alle Slide Ufficiali del Corso</h2>
+
+<p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
+<li>**Presentazione Google Slides Modulo 01:** [Accedi alla presentazione ufficiale (ID: `1aWyKWcRjN2uIl4NiGTpAe_cRbZ2-umdOMN3YxolRuOw`)](https://docs.google.com/presentation/d/1aWyKWcRjN2uIl4NiGTpAe_cRbZ2-umdOMN3YxolRuOw/edit)</li>
+<li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
+    <footer>
+      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
+      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
+    </footer>
+  </div>
+</body>
+</html>

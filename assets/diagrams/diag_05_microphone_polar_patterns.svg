@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="auto" class="litm-diagram" role="img" aria-label="Diagrammi Polari dei Microfoni: Cardioide, Figura di 8 e Omnidirezionale">
+  <style>
+    .litm-diagram { background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; }
+    @media (prefers-color-scheme: light) {
+      .litm-diagram { background-color: #ffffff; border: 1px solid #d0d7de; }
+      text { fill: #24292f !important; }
+      rect[fill="#161b22"] { fill: #f6f8fa !important; stroke: #d0d7de !important; }
+      rect[fill="#21262d"] { fill: #eaeef2 !important; stroke: #d0d7de !important; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c9d1d9" />
+    </marker>
+  </defs>
+  <!-- Titolo Diagramma -->
+  <text x="40" y="50" font-size="18" font-weight="bold" fill="#ffffff">Diagrammi Polari dei Microfoni: Cardioide, Figura di 8 e Omnidirezionale</text>
+  <line x1="40" y1="70" x2="920" y2="70" stroke="#30363d" stroke-width="1.5"/>
+  
+      <!-- Omni -->
+      <circle cx="220" cy="240" r="80" fill="none" stroke="#58a6ff" stroke-width="3"/>
+      <circle cx="220" cy="240" r="4" fill="#ffffff"/>
+      <text x="165" y="360" fill="#58a6ff" font-size="14" font-weight="bold">Omnidirezionale</text>
+      <text x="160" y="380" fill="#8b949e" font-size="12">Sensore di sola pressione</text>
+
+      <!-- Cardioide -->
+      <path d="M 470 240 C 470 170 540 160 540 240 C 540 310 470 290 470 240 Z" fill="none" stroke="#3fb950" stroke-width="3" transform="rotate(-90 470 240) translate(-30, 0)"/>
+      <circle cx="470" cy="240" r="4" fill="#ffffff"/>
+      <text x="435" y="360" fill="#3fb950" font-size="14" font-weight="bold">Cardioide</text>
+      <text x="410" y="380" fill="#8b949e" font-size="12">Pressione + Gradiente (Nullo a 180°)</text>
+
+      <!-- Figura 8 -->
+      <circle cx="720" cy="190" r="50" fill="none" stroke="#d2a8ff" stroke-width="3"/>
+      <circle cx="720" cy="290" r="50" fill="none" stroke="#d2a8ff" stroke-width="3"/>
+      <circle cx="720" cy="240" r="4" fill="#ffffff"/>
+      <text x="680" y="360" fill="#d2a8ff" font-size="14" font-weight="bold">Figura di 8 (Bidirezionale)</text>
+      <text x="660" y="380" fill="#8b949e" font-size="12">Puro gradiente di pressione (Nullo a 90°/270°)</text>
+    
+</svg>

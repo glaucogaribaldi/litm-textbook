@@ -1,0 +1,4057 @@
+{
+  "course_doc": {
+    "documentId": "1gDvF3wPVYFlEEdIh80SoMXfwmNTose9JtasnpQGVc68",
+    "title": "LIMEC SSML – Indice del corso – Descrizioni e presentazioni",
+    "url": "https://docs.google.com/document/d/1gDvF3wPVYFlEEdIh80SoMXfwmNTose9JtasnpQGVc68/edit?tab=t.0",
+    "links_count": 8,
+    "links": [
+      {
+        "anchor": "Apri la presentazione Google Slides",
+        "url": "https://docs.google.com/presentation/d/1aWyKWcRjN2uIl4NiGTpAe_cRbZ2-umdOMN3YxolRuOw/edit?usp=drivesdk",
+        "source_type": "doc_text_link"
+      },
+      {
+        "anchor": "Apri la presentazione Google Slides",
+        "url": "https://docs.google.com/presentation/d/1wj0je6DdL16GnD1XF-PuqeWQWBikatAsbbPi5oGCCPM/edit?usp=drivesdk",
+        "source_type": "doc_text_link"
+      },
+      {
+        "anchor": "Apri la presentazione Google Slides",
+        "url": "https://docs.google.com/presentation/d/1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo/edit?usp=drivesdk",
+        "source_type": "doc_text_link"
+      },
+      {
+        "anchor": "Apri la presentazione Google Slides",
+        "url": "https://docs.google.com/presentation/d/1aBxzvyfbAKJExaRd0fhROM8STCM7E3Wj7PDdtYCT05E/edit?usp=drivesdk",
+        "source_type": "doc_text_link"
+      },
+      {
+        "anchor": "Apri la presentazione Google Slides",
+        "url": "https://docs.google.com/presentation/d/1YXhFjYQxN_N8Nx8QWSY2fviHmziVMZkU45s1lwRdGow/edit?usp=drivesdk",
+        "source_type": "doc_text_link"
+      },
+      {
+        "anchor": "Apri la presentazione Google Slides",
+        "url": "https://docs.google.com/presentation/d/1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw/edit?usp=drivesdk",
+        "source_type": "doc_text_link"
+      },
+      {
+        "anchor": "Apri la presentazione Google Slides",
+        "url": "https://docs.google.com/presentation/d/1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc/edit?usp=drivesdk",
+        "source_type": "doc_text_link"
+      },
+      {
+        "anchor": "Apri la presentazione Google Slides",
+        "url": "https://docs.google.com/presentation/d/1HrJLDGzWLeOgoqvQpn4jiIM_gmcXlfATlj8BXUVzQFM/edit?usp=drivesdk",
+        "source_type": "doc_text_link"
+      }
+    ]
+  },
+  "service_account_used": "gsheet-bot@gen-lang-client-0065204980.iam.gserviceaccount.com",
+  "modules_summary": [
+    {
+      "module": "01",
+      "official_title": "Musica, tecnica e creatività: le origini",
+      "presentation_title": "LIMEC SSML – Modulo 1 – Musica, tecnica e creatività: le origini",
+      "presentationId": "1aWyKWcRjN2uIl4NiGTpAe_cRbZ2-umdOMN3YxolRuOw",
+      "status": "ingested_ok",
+      "slides_count": 21,
+      "slides_with_notes_count": 21,
+      "links_count": 9,
+      "videos_count": 0,
+      "media_files_count": 4
+    },
+    {
+      "module": "02",
+      "official_title": "Dalla tradizione orale alla notazione musicale",
+      "presentation_title": "LIMEC SSML – Modulo 2 – Dalla tradizione orale alla notazione musicale",
+      "presentationId": "1wj0je6DdL16GnD1XF-PuqeWQWBikatAsbbPi5oGCCPM",
+      "status": "ingested_ok",
+      "slides_count": 19,
+      "slides_with_notes_count": 19,
+      "links_count": 12,
+      "videos_count": 0,
+      "media_files_count": 4
+    },
+    {
+      "module": "03",
+      "official_title": "La nascita della registrazione sonora",
+      "presentation_title": "LIMEC SSML – Modulo 3 – La nascita della registrazione sonora",
+      "presentationId": "1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo",
+      "status": "ingested_ok",
+      "slides_count": 33,
+      "slides_with_notes_count": 33,
+      "links_count": 86,
+      "videos_count": 12,
+      "media_files_count": 13
+    },
+    {
+      "module": "04",
+      "official_title": "Nastro magnetico, montaggio e studio di registrazione",
+      "presentation_title": "LIMEC SSML – Modulo 4 – Nastro magnetico, montaggio e studio di registrazione",
+      "presentationId": "1aBxzvyfbAKJExaRd0fhROM8STCM7E3Wj7PDdtYCT05E",
+      "status": "ingested_ok",
+      "slides_count": 48,
+      "slides_with_notes_count": 48,
+      "links_count": 131,
+      "videos_count": 23,
+      "media_files_count": 17
+    },
+    {
+      "module": "05",
+      "official_title": "Laboratorio in studio: ascolto, segnale e costruzione del suono",
+      "presentation_title": "LIMEC SSML – Modulo 5 – Laboratorio in studio: ascolto, segnale e costruzione del suono",
+      "presentationId": "1YXhFjYQxN_N8Nx8QWSY2fviHmziVMZkU45s1lwRdGow",
+      "status": "ingested_ok",
+      "slides_count": 12,
+      "slides_with_notes_count": 12,
+      "links_count": 3,
+      "videos_count": 0,
+      "media_files_count": 0
+    },
+    {
+      "module": "06",
+      "official_title": "Strumenti elettronici, sintetizzatori e MIDI",
+      "presentation_title": "LIMEC SSML – Modulo 6 – Strumenti elettronici, sintetizzatori e MIDI",
+      "presentationId": "1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw",
+      "status": "ingested_ok",
+      "slides_count": 21,
+      "slides_with_notes_count": 21,
+      "links_count": 25,
+      "videos_count": 25,
+      "media_files_count": 4
+    },
+    {
+      "module": "07",
+      "official_title": "Campionamento, remix e cultura del riuso",
+      "presentation_title": "LIMEC SSML – Modulo 7 – Campionamento, remix e cultura del riuso",
+      "presentationId": "1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc",
+      "status": "ingested_ok",
+      "slides_count": 37,
+      "slides_with_notes_count": 36,
+      "links_count": 47,
+      "videos_count": 31,
+      "media_files_count": 7
+    },
+    {
+      "module": "08",
+      "official_title": "Audio digitale, DAW e home studio",
+      "presentation_title": "LIMEC SSML – Modulo 8 – Audio digitale, DAW e home studio",
+      "presentationId": "1HrJLDGzWLeOgoqvQpn4jiIM_gmcXlfATlj8BXUVzQFM",
+      "status": "ingested_ok",
+      "slides_count": 40,
+      "slides_with_notes_count": 40,
+      "links_count": 56,
+      "videos_count": 21,
+      "media_files_count": 12
+    }
+  ],
+  "all_links": [
+    {
+      "module": "00_COURSE_DOC",
+      "slide_number": 0,
+      "source_section": "course_doc",
+      "rel_type": "doc_text_link",
+      "anchor": "Apri la presentazione Google Slides",
+      "url": "https://docs.google.com/presentation/d/1aWyKWcRjN2uIl4NiGTpAe_cRbZ2-umdOMN3YxolRuOw/edit?usp=drivesdk"
+    },
+    {
+      "module": "00_COURSE_DOC",
+      "slide_number": 0,
+      "source_section": "course_doc",
+      "rel_type": "doc_text_link",
+      "anchor": "Apri la presentazione Google Slides",
+      "url": "https://docs.google.com/presentation/d/1wj0je6DdL16GnD1XF-PuqeWQWBikatAsbbPi5oGCCPM/edit?usp=drivesdk"
+    },
+    {
+      "module": "00_COURSE_DOC",
+      "slide_number": 0,
+      "source_section": "course_doc",
+      "rel_type": "doc_text_link",
+      "anchor": "Apri la presentazione Google Slides",
+      "url": "https://docs.google.com/presentation/d/1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo/edit?usp=drivesdk"
+    },
+    {
+      "module": "00_COURSE_DOC",
+      "slide_number": 0,
+      "source_section": "course_doc",
+      "rel_type": "doc_text_link",
+      "anchor": "Apri la presentazione Google Slides",
+      "url": "https://docs.google.com/presentation/d/1aBxzvyfbAKJExaRd0fhROM8STCM7E3Wj7PDdtYCT05E/edit?usp=drivesdk"
+    },
+    {
+      "module": "00_COURSE_DOC",
+      "slide_number": 0,
+      "source_section": "course_doc",
+      "rel_type": "doc_text_link",
+      "anchor": "Apri la presentazione Google Slides",
+      "url": "https://docs.google.com/presentation/d/1YXhFjYQxN_N8Nx8QWSY2fviHmziVMZkU45s1lwRdGow/edit?usp=drivesdk"
+    },
+    {
+      "module": "00_COURSE_DOC",
+      "slide_number": 0,
+      "source_section": "course_doc",
+      "rel_type": "doc_text_link",
+      "anchor": "Apri la presentazione Google Slides",
+      "url": "https://docs.google.com/presentation/d/1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw/edit?usp=drivesdk"
+    },
+    {
+      "module": "00_COURSE_DOC",
+      "slide_number": 0,
+      "source_section": "course_doc",
+      "rel_type": "doc_text_link",
+      "anchor": "Apri la presentazione Google Slides",
+      "url": "https://docs.google.com/presentation/d/1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc/edit?usp=drivesdk"
+    },
+    {
+      "module": "00_COURSE_DOC",
+      "slide_number": 0,
+      "source_section": "course_doc",
+      "rel_type": "doc_text_link",
+      "anchor": "Apri la presentazione Google Slides",
+      "url": "https://docs.google.com/presentation/d/1HrJLDGzWLeOgoqvQpn4jiIM_gmcXlfATlj8BXUVzQFM/edit?usp=drivesdk"
+    },
+    {
+      "module": "01",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Per inquadramento storico: The Metropolitan Museum of Art, Musical Instruments Department, https://www.metmuseum.org/departments/musical-ins",
+      "url": "https://www.metmuseum.org/departments/musical-instruments"
+    },
+    {
+      "module": "01",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Per inquadramento storico: The Metropolitan Museum of Art, Musical Instruments Department, https://www.metmuseum.org/departments/musical-ins",
+      "url": "https://www.metmuseum.org/departments/musical-instruments"
+    },
+    {
+      "module": "01",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Per inquadramento storico: The Metropolitan Museum of Art, Musical Instruments Department, https://www.metmuseum.org/departments/musical-ins",
+      "url": "https://www.metmuseum.org/departments/musical-instruments"
+    },
+    {
+      "module": "01",
+      "slide_number": 13,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Per approfondire il rapporto tra strumenti, storia della performance e contesto sociale: The Metropolitan Museum of Art, Musical Instruments",
+      "url": "https://www.metmuseum.org/departments/musical-instruments"
+    },
+    {
+      "module": "01",
+      "slide_number": 14,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Per inquadramento storico: The Metropolitan Museum of Art, Musical Instruments Department, https://www.metmuseum.org/departments/musical-ins",
+      "url": "https://www.metmuseum.org/departments/musical-instruments"
+    },
+    {
+      "module": "01",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Per inquadramento storico: The Metropolitan Museum of Art, Musical Instruments Department, https://www.metmuseum.org/departments/musical-ins",
+      "url": "https://www.metmuseum.org/departments/musical-instruments"
+    },
+    {
+      "module": "01",
+      "slide_number": 18,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Per inquadramento storico: The Metropolitan Museum of Art, Musical Instruments Department, https://www.metmuseum.org/departments/musical-ins",
+      "url": "https://www.metmuseum.org/departments/musical-instruments"
+    },
+    {
+      "module": "01",
+      "slide_number": 21,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Fonti di quadro per il modulo: Metropolitan Museum of Art, Musical Instruments Department, https://www.metmuseum.org/departments/musical-ins",
+      "url": "https://www.metmuseum.org/departments/musical-instruments"
+    },
+    {
+      "module": "01",
+      "slide_number": 21,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Fonti di quadro per il modulo: Metropolitan Museum of Art, Musical Instruments Department, https://www.metmuseum.org/departments/musical-ins",
+      "url": "https://music.si.edu/feature/music-and-science"
+    },
+    {
+      "module": "02",
+      "slide_number": 1,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Immagine: Library of Congress · Mano guidoniana",
+      "url": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/the-musical-hand/"
+    },
+    {
+      "module": "02",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Foto contemporanea · Wikimedia Commons CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Folk_Singer_performance_in_Janapada_Jathara_(2016).jpg"
+    },
+    {
+      "module": "02",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "VIDEO · Early Music Sources: Gregorian Chant",
+      "url": "https://www.earlymusicsources.com/youtube/gregorian-chant"
+    },
+    {
+      "module": "02",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Immagine · Archivio di Stato di Benevento",
+      "url": "https://cultura.gov.it/luogo/archivio-di-stato-di-benevento-1"
+    },
+    {
+      "module": "02",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ARCHIVIO · Library of Congress: canti liturgici dal X al XVI secolo",
+      "url": "https://www.loc.gov/collections/tenth-to-sixteenth-century-liturgical-chants/about-this-collection/"
+    },
+    {
+      "module": "02",
+      "slide_number": 12,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ESPLORA · La mano guidoniana, Library of Congress",
+      "url": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/the-musical-hand/"
+    },
+    {
+      "module": "02",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ARCHIVIO · Manoscritti di Beethoven, Library of Congress",
+      "url": "https://guides.loc.gov/beethoven/manuscripts"
+    },
+    {
+      "module": "02",
+      "slide_number": 16,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Apri risorsa",
+      "url": "https://www.earlymusicsources.com/youtube/gregorian-chant"
+    },
+    {
+      "module": "02",
+      "slide_number": 16,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Apri risorsa",
+      "url": "https://www.earlymusicsources.com/youtube/mensural"
+    },
+    {
+      "module": "02",
+      "slide_number": 16,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Apri risorsa",
+      "url": "https://boethius.mus.cam.ac.uk/reconstruction/reading-neumes"
+    },
+    {
+      "module": "02",
+      "slide_number": 16,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Apri risorsa",
+      "url": "https://www.loc.gov/collections/historic-sheet-music/about-this-collection/"
+    },
+    {
+      "module": "03",
+      "slide_number": 1,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ASCOLTO INIZIALE · un frammento del 1860",
+      "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 2,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/scott.php",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AUDIO · ricostruzione First Sounds, edizione maggio 2010",
+      "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · First Sounds, il progetto di recupero",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/scott.php",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://allthatsinteresting.com/edouard-leon-scott-de-martinville",
+      "url": "https://allthatsinteresting.com/edouard-leon-scott-de-martinville"
+    },
+    {
+      "module": "03",
+      "slide_number": 9,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 9,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "03",
+      "slide_number": 10,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · apri il video dello Smithsonian",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 10,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.si.edu/object/yt_KRnTFiXkNFw",
+      "url": "https://www.si.edu/object/yt_KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 11,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history.php",
+      "url": "https://cylinders.library.ucsb.edu/history.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 11,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://collection.sciencemuseumgroup.org.uk/objects/co10557/blue-amberol-phonograph-recording-cylinder",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co10557/blue-amberol-phonograph-recording-cylinder"
+    },
+    {
+      "module": "03",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history.php",
+      "url": "https://cylinders.library.ucsb.edu/history.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AUDIO · archivio Thomas Edison National Historical Park",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 13,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 14,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/h",
+      "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/"
+    },
+    {
+      "module": "03",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history.php",
+      "url": "https://cylinders.library.ucsb.edu/history.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 17,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 17,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "03",
+      "slide_number": 18,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AUDIO · il test conservato e commentato da CHARM",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 18,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 19,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "03",
+      "slide_number": 19,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · Making a Record",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 20,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 21,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/",
+      "url": "https://www.loc.gov/collections/national-jukebox/"
+    },
+    {
+      "module": "03",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://mainspringpress.org/2025/08/01/early-victor-advertisements-1901-1909/",
+      "url": "https://mainspringpress.org/2025/08/01/early-victor-advertisements-1901-1909/"
+    },
+    {
+      "module": "03",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AUDIO · Caruso, esempio storico CHARM",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 24,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 25,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 27,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 27,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/scott.php",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 31,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "03",
+      "slide_number": 31,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Au clair de la lune · First Sounds",
+      "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cilindro Edison · Sousa’s Band, 1909",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Melba · test della distanza",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Caruso · campione del 1902",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · fonografo, Smithsonian",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · Making a Record, British Pathé",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · Capturing Sound, Mark Katz / LOC",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · progetto First Sounds",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/scott.php",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "First Sounds · tracce e ricostruzioni di Scott",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "National Park Service · Edison e archivio audio",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "UCSB · storia e collezioni di cilindri",
+      "url": "https://cylinders.library.ucsb.edu/history.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Science Museum Group · fabbricazione del disco",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "CHARM · storia e ascolti comparati",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Library of Congress · National Jukebox",
+      "url": "https://www.loc.gov/collections/national-jukebox/"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3",
+      "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/1860-Scott-Torquato-Tassos-Aminta.mp3",
+      "url": "https://firstsounds.org/sounds/1860-Scott-Torquato-Tassos-Aminta.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=Pn1r2-t59gA",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/redist/audio/History_01.mp3",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_01.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "04",
+      "slide_number": 1,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/revolver",
+      "url": "https://www.thebeatles.com/revolver"
+    },
+    {
+      "module": "04",
+      "slide_number": 1,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240",
+      "url": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240"
+    },
+    {
+      "module": "04",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Junior Parker · 1953",
+      "url": "https://www.youtube.com/watch?v=rsLhbFq7O5g"
+    },
+    {
+      "module": "04",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Elvis Presley · 1955",
+      "url": "https://www.youtube.com/watch?v=njw2oB8oRTs"
+    },
+    {
+      "module": "04",
+      "slide_number": 2,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://sunrecords.com/junior-parker/",
+      "url": "https://sunrecords.com/junior-parker/"
+    },
+    {
+      "module": "04",
+      "slide_number": 2,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.elvisthemusic.com/track/mystery-train/",
+      "url": "https://www.elvisthemusic.com/track/mystery-train/"
+    },
+    {
+      "module": "04",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Approfondimento · storia Sun Records",
+      "url": "https://sunrecords.com/sam-phillips/"
+    },
+    {
+      "module": "04",
+      "slide_number": 3,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://sunrecords.com/junior-parker/",
+      "url": "https://sunrecords.com/junior-parker/"
+    },
+    {
+      "module": "04",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+      "url": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+    },
+    {
+      "module": "04",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-US/insights/the-history-of-carbon-microphones-and-artifacts-from-the-shure-archives",
+      "url": "https://www.shure.com/en-US/insights/the-history-of-carbon-microphones-and-artifacts-from-the-shure-archives"
+    },
+    {
+      "module": "04",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://aes.org/wp-content/uploads/2024/07/12-Microphones-that-made-history.pdf",
+      "url": "https://aes.org/wp-content/uploads/2024/07/12-Microphones-that-made-history.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.neumann.com/en-us/knowledge-base/history-products",
+      "url": "https://www.neumann.com/en-us/knowledge-base/history-products"
+    },
+    {
+      "module": "04",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.neumann.com/en-us/products/historical/u-47",
+      "url": "https://www.neumann.com/en-us/products/historical/u-47"
+    },
+    {
+      "module": "04",
+      "slide_number": 7,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-US/insights/the-history-of-carbon-microphones-and-artifacts-from-the-shure-archives",
+      "url": "https://www.shure.com/en-US/insights/the-history-of-carbon-microphones-and-artifacts-from-the-shure-archives"
+    },
+    {
+      "module": "04",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+      "url": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+    },
+    {
+      "module": "04",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://aes.org/wp-content/uploads/2024/07/12-Microphones-that-made-history.pdf",
+      "url": "https://aes.org/wp-content/uploads/2024/07/12-Microphones-that-made-history.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 9,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+      "url": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+    },
+    {
+      "module": "04",
+      "slide_number": 9,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://aes.org/wp-content/uploads/2024/07/12-Microphones-that-made-history.pdf",
+      "url": "https://aes.org/wp-content/uploads/2024/07/12-Microphones-that-made-history.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 10,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.neumann.com/en-us/products/historical/u-47",
+      "url": "https://www.neumann.com/en-us/products/historical/u-47"
+    },
+    {
+      "module": "04",
+      "slide_number": 10,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+      "url": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+    },
+    {
+      "module": "04",
+      "slide_number": 10,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.neumann.com/en-us/knowledge-base/history-products",
+      "url": "https://www.neumann.com/en-us/knowledge-base/history-products"
+    },
+    {
+      "module": "04",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Video facoltativo · Shure, tipi di microfono",
+      "url": "https://www.youtube.com/watch?v=NVbFS8kM2Ms"
+    },
+    {
+      "module": "04",
+      "slide_number": 11,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+      "url": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+    },
+    {
+      "module": "04",
+      "slide_number": 11,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+      "url": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+    },
+    {
+      "module": "04",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/revolver",
+      "url": "https://www.thebeatles.com/revolver"
+    },
+    {
+      "module": "04",
+      "slide_number": 13,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+      "url": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/"
+    },
+    {
+      "module": "04",
+      "slide_number": 14,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 14,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195",
+      "url": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195"
+    },
+    {
+      "module": "04",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 17,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 18,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Riascolto · Elvis, Mystery Train",
+      "url": "https://www.youtube.com/watch?v=njw2oB8oRTs"
+    },
+    {
+      "module": "04",
+      "slide_number": 18,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://sunrecords.com/sam-phillips/",
+      "url": "https://sunrecords.com/sam-phillips/"
+    },
+    {
+      "module": "04",
+      "slide_number": 18,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 19,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/",
+      "url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/"
+    },
+    {
+      "module": "04",
+      "slide_number": 19,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.ampex.com/wp-content/uploads/2023/08/History-of-the-Early-Days-of-Ampex.pdf",
+      "url": "https://www.ampex.com/wp-content/uploads/2023/08/History-of-the-Early-Days-of-Ampex.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 20,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/",
+      "url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/"
+    },
+    {
+      "module": "04",
+      "slide_number": 20,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.ampex.com/wp-content/uploads/2023/08/History-of-the-Early-Days-of-Ampex.pdf",
+      "url": "https://www.ampex.com/wp-content/uploads/2023/08/History-of-the-Early-Days-of-Ampex.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 21,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/",
+      "url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/"
+    },
+    {
+      "module": "04",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/tomorrow-never-knows",
+      "url": "https://www.thebeatles.com/tomorrow-never-knows"
+    },
+    {
+      "module": "04",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/rain-0",
+      "url": "https://www.thebeatles.com/rain-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/strawberry-fields-forever-0",
+      "url": "https://www.thebeatles.com/strawberry-fields-forever-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.les-paul.com/mary-ford/",
+      "url": "https://www.les-paul.com/mary-ford/"
+    },
+    {
+      "module": "04",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.les-paul.com/sound-on-sound/",
+      "url": "https://www.les-paul.com/sound-on-sound/"
+    },
+    {
+      "module": "04",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.les-paul.com/home-studios/",
+      "url": "https://www.les-paul.com/home-studios/"
+    },
+    {
+      "module": "04",
+      "slide_number": 24,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.les-paul.com/sound-on-sound/",
+      "url": "https://www.les-paul.com/sound-on-sound/"
+    },
+    {
+      "module": "04",
+      "slide_number": 24,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 25,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.les-paul.com/sound-on-sound/",
+      "url": "https://www.les-paul.com/sound-on-sound/"
+    },
+    {
+      "module": "04",
+      "slide_number": 25,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ASCOLTO · How High the Moon",
+      "url": "https://www.youtube.com/watch?v=vaAgiEcBMHI"
+    },
+    {
+      "module": "04",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.les-paul.com/mary-ford/",
+      "url": "https://www.les-paul.com/mary-ford/"
+    },
+    {
+      "module": "04",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 28,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/revolver",
+      "url": "https://www.thebeatles.com/revolver"
+    },
+    {
+      "module": "04",
+      "slide_number": 28,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/announcing-revolver-special-editions",
+      "url": "https://www.thebeatles.com/announcing-revolver-special-editions"
+    },
+    {
+      "module": "04",
+      "slide_number": 28,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240",
+      "url": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240"
+    },
+    {
+      "module": "04",
+      "slide_number": 29,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195",
+      "url": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195"
+    },
+    {
+      "module": "04",
+      "slide_number": 29,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240",
+      "url": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240"
+    },
+    {
+      "module": "04",
+      "slide_number": 31,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195",
+      "url": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195"
+    },
+    {
+      "module": "04",
+      "slide_number": 31,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240",
+      "url": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240"
+    },
+    {
+      "module": "04",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "01 · Take 1, pubblicata nell’edizione 2022",
+      "url": "https://www.youtube.com/watch?v=qXUm4lAA4ac"
+    },
+    {
+      "module": "04",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "02 · Brano nell’edizione 2022 Mix",
+      "url": "https://www.youtube.com/watch?v=O58ouPdjgo0"
+    },
+    {
+      "module": "04",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/tomorrow-never-knows",
+      "url": "https://www.thebeatles.com/tomorrow-never-knows"
+    },
+    {
+      "module": "04",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/announcing-revolver-special-editions",
+      "url": "https://www.thebeatles.com/announcing-revolver-special-editions"
+    },
+    {
+      "module": "04",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/tomorrow-never-knows",
+      "url": "https://www.thebeatles.com/tomorrow-never-knows"
+    },
+    {
+      "module": "04",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240",
+      "url": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240"
+    },
+    {
+      "module": "04",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/inside-abbey-road-artificial-double-tracking-2530",
+      "url": "https://www.abbeyroad.com/news/inside-abbey-road-artificial-double-tracking-2530"
+    },
+    {
+      "module": "04",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/abbey-road-meets-ken-townsend-2058",
+      "url": "https://www.abbeyroad.com/news/abbey-road-meets-ken-townsend-2058"
+    },
+    {
+      "module": "04",
+      "slide_number": 35,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "01 · Take 5 / Actual Speed",
+      "url": "https://www.youtube.com/watch?v=P3IuNGxGVXk"
+    },
+    {
+      "module": "04",
+      "slide_number": 35,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "02 · Take 5 / Slowed Down for Master Tape",
+      "url": "https://www.youtube.com/watch?v=RhndH5-aWvY"
+    },
+    {
+      "module": "04",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/announcing-revolver-special-editions",
+      "url": "https://www.thebeatles.com/announcing-revolver-special-editions"
+    },
+    {
+      "module": "04",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/rain-0",
+      "url": "https://www.thebeatles.com/rain-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rain · videoclip ufficiale, ascoltare la coda",
+      "url": "https://www.youtube.com/watch?v=cK5G8fPmWeA"
+    },
+    {
+      "module": "04",
+      "slide_number": 36,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/rain-0",
+      "url": "https://www.thebeatles.com/rain-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ASCOLTO · Strawberry Fields Forever",
+      "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+    },
+    {
+      "module": "04",
+      "slide_number": 37,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/strawberry-fields-forever-0",
+      "url": "https://www.thebeatles.com/strawberry-fields-forever-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 38,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/strawberry-fields-forever-0",
+      "url": "https://www.thebeatles.com/strawberry-fields-forever-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 39,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "VIDEO · A Day in the Life",
+      "url": "https://www.youtube.com/watch?v=usNsCeOV4GM"
+    },
+    {
+      "module": "04",
+      "slide_number": 39,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/day-life-0",
+      "url": "https://www.thebeatles.com/day-life-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 39,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195",
+      "url": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195"
+    },
+    {
+      "module": "04",
+      "slide_number": 40,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/eleanor-rigby-0",
+      "url": "https://www.thebeatles.com/eleanor-rigby-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 40,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/day-life-0",
+      "url": "https://www.thebeatles.com/day-life-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 40,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/in-remembrance-of-legendary-recording-engineer-geoff-emerick-2436",
+      "url": "https://www.abbeyroad.com/news/in-remembrance-of-legendary-recording-engineer-geoff-emerick-2436"
+    },
+    {
+      "module": "04",
+      "slide_number": 41,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/in-remembrance-of-legendary-recording-engineer-geoff-emerick-2436",
+      "url": "https://www.abbeyroad.com/news/in-remembrance-of-legendary-recording-engineer-geoff-emerick-2436"
+    },
+    {
+      "module": "04",
+      "slide_number": 41,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/geoff-emerick",
+      "url": "https://www.thebeatles.com/geoff-emerick"
+    },
+    {
+      "module": "04",
+      "slide_number": 41,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/inside-abbey-road-artificial-double-tracking-2530",
+      "url": "https://www.abbeyroad.com/news/inside-abbey-road-artificial-double-tracking-2530"
+    },
+    {
+      "module": "04",
+      "slide_number": 41,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/abbey-road-meets-ken-townsend-2058",
+      "url": "https://www.abbeyroad.com/news/abbey-road-meets-ken-townsend-2058"
+    },
+    {
+      "module": "04",
+      "slide_number": 42,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://sunrecords.com/sam-phillips/",
+      "url": "https://sunrecords.com/sam-phillips/"
+    },
+    {
+      "module": "04",
+      "slide_number": 42,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/27th-august-1967-brian-epstein-beatles-manager-passed-away",
+      "url": "https://www.thebeatles.com/27th-august-1967-brian-epstein-beatles-manager-passed-away"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Junior Parker · Mystery Train (1953)",
+      "url": "https://www.youtube.com/watch?v=rsLhbFq7O5g"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Elvis Presley · Mystery Train (1955)",
+      "url": "https://www.youtube.com/watch?v=njw2oB8oRTs"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Les Paul & Mary Ford · How High the Moon (1951)",
+      "url": "https://www.youtube.com/watch?v=vaAgiEcBMHI"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Shure · tipi di microfono, approfondimento video",
+      "url": "https://www.youtube.com/watch?v=NVbFS8kM2Ms"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Les Paul Foundation · sound-on-sound",
+      "url": "https://www.les-paul.com/sound-on-sound/"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Sun Records · Sam Phillips",
+      "url": "https://sunrecords.com/sam-phillips/"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Tomorrow Never Knows · Take 1",
+      "url": "https://www.youtube.com/watch?v=qXUm4lAA4ac"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Tomorrow Never Knows · 2022 Mix",
+      "url": "https://www.youtube.com/watch?v=O58ouPdjgo0"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rain · Take 5, Actual Speed",
+      "url": "https://www.youtube.com/watch?v=P3IuNGxGVXk"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rain · Take 5, Slowed Down for Master Tape",
+      "url": "https://www.youtube.com/watch?v=RhndH5-aWvY"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rain · videoclip ufficiale, coda invertita",
+      "url": "https://www.youtube.com/watch?v=cK5G8fPmWeA"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Strawberry Fields Forever · videoclip ufficiale",
+      "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "A Day in the Life · videoclip ufficiale",
+      "url": "https://www.youtube.com/watch?v=usNsCeOV4GM"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Shure · carbone, trasduzione e tecniche di ripresa",
+      "url": "https://www.shure.com/en-US/insights/the-history-of-carbon-microphones-and-artifacts-from-the-shure-archives"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AES / Jim Webb · Twelve Microphones That Made History",
+      "url": "https://aes.org/wp-content/uploads/2024/07/12-Microphones-that-made-history.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Neumann · storia del modello U 47",
+      "url": "https://www.neumann.com/en-us/products/historical/u-47"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Computer History Museum · registrazione su nastro",
+      "url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ampex · storia dei primi anni",
+      "url": "https://www.ampex.com/wp-content/uploads/2023/08/History-of-the-Early-Days-of-Ampex.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Library of Congress · How High the Moon",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+      "url": "https://www.shure.com/en-GB/insights/microphone-basics-transducers-polar-patterns-frequency-response"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.p",
+      "url": "https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.neumann.com/en-us/knowledge-base/history-products",
+      "url": "https://www.neumann.com/en-us/knowledge-base/history-products"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://sunrecords.com/junior-parker/",
+      "url": "https://sunrecords.com/junior-parker/"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://sunrecords.com/sam-phillips/",
+      "url": "https://sunrecords.com/sam-phillips/"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.les-paul.com/mary-ford/",
+      "url": "https://www.les-paul.com/mary-ford/"
+    },
+    {
+      "module": "04",
+      "slide_number": 47,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.les-paul.com/sound-on-sound/",
+      "url": "https://www.les-paul.com/sound-on-sound/"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Beatles · Revolver e Special Editions 2022",
+      "url": "https://www.thebeatles.com/announcing-revolver-special-editions"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Abbey Road · Studer J37",
+      "url": "https://www.abbeyroad.com/news/studer-j37-gearthatmadeus-3195"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Abbey Road · la storia dell’ADT",
+      "url": "https://www.abbeyroad.com/news/inside-abbey-road-artificial-double-tracking-2530"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Beatles · Strawberry Fields Forever",
+      "url": "https://www.thebeatles.com/strawberry-fields-forever-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Beatles · A Day in the Life",
+      "url": "https://www.thebeatles.com/day-life-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Abbey Road · Geoff Emerick",
+      "url": "https://www.abbeyroad.com/news/in-remembrance-of-legendary-recording-engineer-geoff-emerick-2436"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/revolver",
+      "url": "https://www.thebeatles.com/revolver"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240",
+      "url": "https://www.abbeyroad.com/news/the-beatles-revolver-special-edition-out-now-3240"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/tomorrow-never-knows",
+      "url": "https://www.thebeatles.com/tomorrow-never-knows"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/rain-0",
+      "url": "https://www.thebeatles.com/rain-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/eleanor-rigby-0",
+      "url": "https://www.thebeatles.com/eleanor-rigby-0"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.abbeyroad.com/news/abbey-road-meets-ken-townsend-2058",
+      "url": "https://www.abbeyroad.com/news/abbey-road-meets-ken-townsend-2058"
+    },
+    {
+      "module": "04",
+      "slide_number": 48,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.thebeatles.com/27th-august-1967-brian-epstein-beatles-manager-passed-away",
+      "url": "https://www.thebeatles.com/27th-august-1967-brian-epstein-beatles-manager-passed-away"
+    },
+    {
+      "module": "05",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Risorse del docente: https://professional.dolby.com/product/dolby-atmos-content-creation/dolby-atmos-renderer ; https://professionalsupport.",
+      "url": "https://professional.dolby.com/product/dolby-atmos-content-creation/dolby-atmos-renderer"
+    },
+    {
+      "module": "05",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Risorse del docente: https://professional.dolby.com/product/dolby-atmos-content-creation/dolby-atmos-renderer ; https://professionalsupport.",
+      "url": "https://professionalsupport.dolby.com/s/article/What-is-Binaural-Render-Mode-and-how-do-the-settings-affect-my-mix"
+    },
+    {
+      "module": "05",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Risorse del docente: https://professional.dolby.com/product/dolby-atmos-content-creation/dolby-atmos-renderer ; https://professionalsupport.",
+      "url": "https://www.dolby.com/creator-lab/music-accelerator/"
+    },
+    {
+      "module": "06",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Beatles · Strawberry Fields Forever",
+      "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+    },
+    {
+      "module": "06",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Dentro un Mellotron Mk II",
+      "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Mellotron Mk II aperto · MrMellotronman · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ELP · Lucky Man | ascolto del disco",
+      "url": "https://www.youtube.com/watch?v=yRvljAT4O6Q"
+    },
+    {
+      "module": "06",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Il Moog modulare di Keith Emerson | dimostrazione",
+      "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 6,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Moog modulare di Emerson · EMEAPP · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 6,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Pink Floyd · On the Run",
+      "url": "https://www.youtube.com/watch?v=G0wOOlwXLgA"
+    },
+    {
+      "module": "06",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ricostruzione della sequenza su EMS Synthi AKS",
+      "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 8,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ricostruzione su Synthi AKS · inSynthesis · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 8,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Pink Floyd · Shine On You Crazy Diamond, parti I–V",
+      "url": "https://www.youtube.com/watch?v=Tu7oq3VNgpY"
+    },
+    {
+      "module": "06",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Bob Moog Foundation · il filtro del Minimoog",
+      "url": "https://www.youtube.com/watch?v=yPHJA092a9w"
+    },
+    {
+      "module": "06",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Donna Summer · I Feel Love",
+      "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+    },
+    {
+      "module": "06",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Giorgio Moroder · From Here to Eternity",
+      "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+    },
+    {
+      "module": "06",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "From Here to Eternity · apertura e ingresso della voce",
+      "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+    },
+    {
+      "module": "06",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "I Feel Love · riascolto della stessa sezione",
+      "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+    },
+    {
+      "module": "06",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ascolta A e B · breve esempio preparato per la classe",
+      "url": "https://drive.google.com/file/d/1GnIOMO_nXZnkZ-Ry01VmdbiCSjkGq3Cq/view?usp=drivesdk"
+    },
+    {
+      "module": "06",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "32 programmi di fabbrica del DX7 · SynthMania · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Yamaha DX7 · Classic E-Piano",
+      "url": "https://www.youtube.com/watch?v=FJppOndaD0I"
+    },
+    {
+      "module": "06",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "SynthMania · confronto fra i programmi del DX7",
+      "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Sirius · ascolto integrale",
+      "url": "https://www.youtube.com/watch?v=OkC_oi0ksuw"
+    },
+    {
+      "module": "06",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Eye in the Sky · avvio subito dopo Sirius",
+      "url": "https://www.youtube.com/watch?v=56hqrlQxMMI"
+    },
+    {
+      "module": "07",
+      "slide_number": 3,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Fonte: https://www.capradio.org/news/npr/story?storyid=1186407223",
+      "url": "https://www.capradio.org/news/npr/story?storyid=1186407223"
+    },
+    {
+      "module": "07",
+      "slide_number": 4,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "James Brown · Funky Drummer",
+      "url": "https://www.youtube.com/watch?v=t5C1lqBR8uw"
+    },
+    {
+      "module": "07",
+      "slide_number": 4,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Incredible Bongo Band · Apache",
+      "url": "https://www.youtube.com/watch?v=WY-Z6wm6TMQ"
+    },
+    {
+      "module": "07",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · dimostrazione Quick Mix Theory ↗",
+      "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · The Adventures… on the Wheels of Steel",
+      "url": "https://www.youtube.com/watch?v=JArJLBBEDVk"
+    },
+    {
+      "module": "07",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · dimostrazione delle mani",
+      "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Scegliere un transiente netto per la prima spiegazione. Un campione con 50 ms di silenzio davanti risulterà in ritardo anche se l’evento MID",
+      "url": "https://www.ableton.com/en/manual/live-instrument-reference/"
+    },
+    {
+      "module": "07",
+      "slide_number": 13,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Il grafico mostra il caso sintetico usato nella clip: ingresso netto di una cosinusoide contro ingresso con rampa di 5 ms. Il passaggio per ",
+      "url": "https://help.ableton.com/hc/en-us/articles/209072629-Warping-in-Simpler"
+    },
+    {
+      "module": "07",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 01 · cinque attacchi netti, poi cinque con fade",
+      "url": "https://drive.google.com/file/d/1lQZvkeVks0mqcjMEEtb5_PVKS8BthikP/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · slicing in Simpler",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Esempio utile per misurare un loop: in 4/4, una battuta a 90 BPM dura 4 × 60 / 90 = circa 2,67 secondi. Un loop tagliato più corto riparte p",
+      "url": "https://www.ableton.com/en/manual/live-instrument-reference/"
+    },
+    {
+      "module": "07",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "TRASFORMAZIONI: slide 16–20, 25 minuti. Non basta cambiare l’etichetta BPM di un file per trasformarne l’audio. Gli algoritmi possono introd",
+      "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+    },
+    {
+      "module": "07",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 02 · originale → playback lento → time stretch",
+      "url": "https://drive.google.com/file/d/1WXMgupsxVMUiCm0u-XGf3hBvVvzNZP3f/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · slicing e lettura del campione",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 03 · A B C D ripetuto → A C B C D A D B",
+      "url": "https://drive.google.com/file/d/1wAQNfD1QA01jAOCSP8CoO9-il_4VjQcV/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · dimostrazione ufficiale di slicing",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Akai Professional · Sampling & Chops ↗",
+      "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 21,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "TONELAB · tutorial E-mu SP-1200 ↗",
+      "url": "https://www.youtube.com/watch?v=w7EXV9bGDGI"
+    },
+    {
+      "module": "07",
+      "slide_number": 21,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=w7EXV9bGDGI"
+    },
+    {
+      "module": "07",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Richiamare il modulo precedente sul MIDI. La MPC60 del 1988 combina campionamento e sequencer; non è un convertitore MIDI→audio indipendente",
+      "url": "https://www.rogerlinndesign.com/about/roger-faq"
+    },
+    {
+      "module": "07",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Il grafico mostra posizioni d’inizio, non forme d’onda. Nell’esempio swing il secondo sedicesimo di ciascuna coppia è ritardato di 25 ms: no",
+      "url": "https://www.akaipro.com/guides/mpc-sample/sequence_mode.htm"
+    },
+    {
+      "module": "07",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 04 · griglia → swing → variazioni manuali",
+      "url": "https://drive.google.com/file/d/1-PB3qA8MJ6rDWz-5qhn_f8b4ESzR_Ge0/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Akai Professional · dal campione ai pad",
+      "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 25,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "DJ Premier · So Wassup? | Mass Appeal",
+      "url": "https://www.youtube.com/watch?v=YfmPSZDuNp8"
+    },
+    {
+      "module": "07",
+      "slide_number": 25,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Gang Starr · Mass Appeal | ascolto del brano",
+      "url": "https://www.youtube.com/watch?v=mEgTtsHUnrQ"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Escorts · I Can’t Stand (To See You Cry)",
+      "url": "https://www.youtube.com/watch?v=U9hJZLQr2_E"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "J Dilla · Don’t Cry | Stones Throw",
+      "url": "https://www.youtube.com/watch?v=NHn-G_YpQB0"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Ascoltare l’apertura del brano degli Escorts e cercare la porzione vocale riconoscibile; passare a Don’t Cry, prima l’introduzione e poi l’e",
+      "url": "https://flypaper.soundfly.com/produce/common-approaches-to-flipping-vinyl-samples/"
+    },
+    {
+      "module": "07",
+      "slide_number": 28,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Una voce può iniziare prima dell’uno: non far coincidere automaticamente il primo suono con il primo movimento. Ascoltare una frase completa",
+      "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+    },
+    {
+      "module": "07",
+      "slide_number": 29,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Public Enemy · Fight the Power",
+      "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+    },
+    {
+      "module": "07",
+      "slide_number": 29,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Fight the Power · remix 2020 con nuovi interpreti",
+      "url": "https://www.youtube.com/watch?v=nNUl8bAKdi4"
+    },
+    {
+      "module": "07",
+      "slide_number": 30,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Danger Mouse · 99 Problems | The Grey Album",
+      "url": "https://www.youtube.com/watch?v=DtfEYuZhDjo"
+    },
+    {
+      "module": "07",
+      "slide_number": 30,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Public Enemy · confronto con il remix",
+      "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "CHIC · Good Times",
+      "url": "https://www.youtube.com/watch?v=c3Hqy88oLIg"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Sugarhill Gang · Rapper’s Delight",
+      "url": "https://www.youtube.com/watch?v=H8yUxDOHlh8"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "DIRITTI: slide 31–34, 15 minuti. Interpolazione: nuova esecuzione di materiale compositivo preesistente; sample: prelievo di audio da una re",
+      "url": "https://www.youtube.com/watch?v=UkjJx6rYrOo"
+    },
+    {
+      "module": "07",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Quadro introduttivo italiano/UE, con confronto storico USA senza trasferire automaticamente il fair use. Il sampling può coinvolgere entramb",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633"
+    },
+    {
+      "module": "07",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Quadro introduttivo italiano/UE, con confronto storico USA senza trasferire automaticamente il fair use. Il sampling può coinvolgere entramb",
+      "url": "https://www.copyright.gov/engage/musicians/"
+    },
+    {
+      "module": "07",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A62017CJ0476"
+    },
+    {
+      "module": "07",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+      "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/cp260050fr.pdf"
+    },
+    {
+      "module": "07",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+      "url": "https://www.copyright.gov/engage/musicians/"
+    },
+    {
+      "module": "07",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Mini-caso: quattro secondi di una registrazione soul tagliati in otto porzioni e risuonati sotto un nuovo rap. Cosa scrivere nella richiesta",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633"
+    },
+    {
+      "module": "07",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Mini-caso: quattro secondi di una registrazione soul tagliati in otto porzioni e risuonati sotto un nuovo rap. Cosa scrivere nella richiesta",
+      "url": "https://www.copyright.gov/engage/musicians/"
+    },
+    {
+      "module": "07",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Lou Reed · Walk on the Wild Side",
+      "url": "https://www.youtube.com/watch?v=oG6fayQBm9w"
+    },
+    {
+      "module": "07",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "A Tribe Called Quest · Can I Kick It?",
+      "url": "https://www.youtube.com/watch?v=D-uV8TGjaGU"
+    },
+    {
+      "module": "08",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Billie Eilish · bad guy",
+      "url": "https://www.youtube.com/watch?v=DyDfgMOUjCI"
+    },
+    {
+      "module": "08",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Billie e Finneas · dentro la produzione",
+      "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 4,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. DAW = Digital Audio Workstation. Parlare di funzioni, non di marchi. Non tutte queste funzioni nascono col computer: il software le i",
+      "url": "https://www.ableton.com/en/manual/live-concepts/"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cubase su Atari · filmato d’archivio ripubblicato da Ragtime ↗",
+      "url": "https://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "5 min. Mostrare 2–3 minuti nei quali il dimostratore manipola le parti e avvia il sequencer. Filmato presentato dall’uploader come archivio ",
+      "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Early Pro Tools demo · ripresa indicata come 1993 ↗",
+      "url": "https://www.youtube.com/watch?v=4EUPmcRipio"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=4EUPmcRipio"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "5 min. Video caricato da The Spot Studio con titolo Hi-Tech Recording Studio (1993). Mostrare un breve segmento nel quale si vede l’editing ",
+      "url": "https://www.soundonsound.com/people/digidesign-past-present"
+    },
+    {
+      "module": "08",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Date di uscita dei prodotti, non date di invenzione di tutte le tecniche. È una selezione, non una classifica di primi assoluti: esis",
+      "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+    },
+    {
+      "module": "08",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.soundonsound.com/people/digidesign-past-present",
+      "url": "https://www.soundonsound.com/people/digidesign-past-present"
+    },
+    {
+      "module": "08",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.ableton.com/en/pages/press/releases/2003_03_31/",
+      "url": "https://www.ableton.com/en/pages/press/releases/2003_03_31/"
+    },
+    {
+      "module": "08",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Fatboy Slim · The Rockafeller Skank",
+      "url": "https://www.youtube.com/watch?v=nmsTwQb1csc"
+    },
+    {
+      "module": "08",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Norman Cook · ricostruzione nel suo studio",
+      "url": "https://www.youtube.com/watch?v=qLjgXPDzeZo"
+    },
+    {
+      "module": "08",
+      "slide_number": 10,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "3 min. Il richiamo dipende anche da file, versioni, plug-in e hardware: salvare il progetto non garantisce da solo una sessione autosufficie",
+      "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+    },
+    {
+      "module": "08",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton Live · Arrangement View, manuale ufficiale ↗",
+      "url": "https://www.ableton.com/en/manual/arrangement-view/"
+    },
+    {
+      "module": "08",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Esempio: voce su traccia audio, piano virtuale su MIDI, cori raccolti in un gruppo. Il bus è una destinazione di routing, non una cat",
+      "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+    },
+    {
+      "module": "08",
+      "slide_number": 13,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Lo schema comprime i due percorsi: in ingresso preamplificatore e conversione A/D; in uscita conversione D/A e riproduzione. I diffus",
+      "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+    },
+    {
+      "module": "08",
+      "slide_number": 14,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Formula per un buffer: N / frequenza di campionamento, in secondi. L’andata e ritorno comprende anche altri buffer, conversioni, driv",
+      "url": "https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works"
+    },
+    {
+      "module": "08",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Il direct monitoring può essere analogico o DSP: non promettere zero latenza assoluta. L’effetto inserito nella DAW non è automaticam",
+      "url": "https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works"
+    },
+    {
+      "module": "08",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.ableton.com/en/manual/routing-and-i-o/",
+      "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+    },
+    {
+      "module": "08",
+      "slide_number": 17,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Nell’editing non distruttivo il progetto conserva riferimenti e decisioni; molte operazioni non riscrivono il file sorgente. Esistono",
+      "url": "https://www.ableton.com/en/manual/arrangement-view/"
+    },
+    {
+      "module": "08",
+      "slide_number": 18,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Il diagramma è originale e schematico. Comping non significa sovrapporre tutte le take: si selezionano porzioni per una linea finale.",
+      "url": "https://www.ableton.com/en/manual/comping/"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Comping ↗",
+      "url": "https://www.youtube.com/watch?v=uSzDKw-GFIU"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=uSzDKw-GFIU"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "7 min. Video ufficiale Ableton del 2021, dimostrazione moderna. Mostrare circa 3 minuti della selezione nelle take lanes, fermandosi dopo un",
+      "url": "https://www.ableton.com/en/manual/comping/"
+    },
+    {
+      "module": "08",
+      "slide_number": 20,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Correggere una nota MIDI non richiede il time stretching di una registrazione. Nell’audio si può scegliere tra tagli/spostamenti e de",
+      "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+    },
+    {
+      "module": "08",
+      "slide_number": 21,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Altri esempi: volume su una parola, invio al delay sull’ultima sillaba, panorama di un effetto. Non ogni movimento richiede un effett",
+      "url": "https://www.ableton.com/en/manual/automation-and-editing-envelopes/"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Session View ↗",
+      "url": "https://www.youtube.com/watch?v=qv_N3plJYx4"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=qv_N3plJYx4"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "6 min. Mostrare 2–3 minuti nei quali si lanciano clip e scene. Chiedere quale combinazione produrrebbe una strofa più vuota. Le clip non dev",
+      "url": "https://www.ableton.com/en/pages/press/releases/2003_03_31/"
+    },
+    {
+      "module": "08",
+      "slide_number": 24,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Distinguere plug-in da preset: il primo è il programma, il secondo una configurazione. Non presentare i formati come generi di suono.",
+      "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+    },
+    {
+      "module": "08",
+      "slide_number": 25,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Non tutte queste tecniche nascono nel computer: il software le rende disponibili, richiamabili e automatizzabili dentro la sessione. ",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/"
+    },
+    {
+      "module": "08",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. La cassa può sia suonare nel mix sia pilotare il rilevatore; non deve necessariamente essere sommata al pad. Threshold, ratio, attack",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/"
+    },
+    {
+      "module": "08",
+      "slide_number": 27,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Sidechaining audio ↗",
+      "url": "https://www.youtube.com/watch?v=rbuTKgcteKo"
+    },
+    {
+      "module": "08",
+      "slide_number": 27,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=rbuTKgcteKo"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rolling Stone · Billie Eilish e Finneas spiegano bad guy ↗",
+      "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom",
+      "url": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom"
+    },
+    {
+      "module": "08",
+      "slide_number": 29,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Finneas descrive un lavoro creativo già definito prima del mix, non una bozza da far salvare ad altri. Kinelski e Greenham aiutano a ",
+      "url": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom"
+    },
+    {
+      "module": "08",
+      "slide_number": 30,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Chiedere: quale consegna permette di alzare soltanto il rullante? Un progetto può richiedere plug-in e file aggiuntivi; gli stem offr",
+      "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+    },
+    {
+      "module": "08",
+      "slide_number": 31,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. WAV è un contenitore: in questa slide si intende WAV con audio PCM. MP3 usa compressione con perdita; FLAC è lossless. Cambiare esten",
+      "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+    },
+    {
+      "module": "08",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · esportare un file audio",
+      "url": "https://www.youtube.com/watch?v=JTtSihQ8QX0"
+    },
+    {
+      "module": "08",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Manuale · raccogliere e gestire i file",
+      "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+    },
+    {
+      "module": "08",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cher · Believe",
+      "url": "https://www.youtube.com/watch?v=nZXRV4MezEw"
+    },
+    {
+      "module": "08",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Il racconto della produzione · Sound On Sound",
+      "url": "https://www.soundonsound.com/techniques/recording-cher-believe"
+    },
+    {
+      "module": "08",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. In modalità automatica si definisce un insieme di note verso cui correggere. La precisione del rilevamento dipende anche dal segnale.",
+      "url": "https://help.antarestech.com/hc/en-us/articles/41076455881364-How-can-I-get-that-classic-Auto-Tune-effect"
+    },
+    {
+      "module": "08",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Una scala sbagliata può portare la voce verso note indesiderate. Una correzione molto rapida è una possibilità espressiva, non un giu",
+      "url": "https://help.antarestech.com/hc/en-us/articles/41076455881364-How-can-I-get-that-classic-Auto-Tune-effect"
+    },
+    {
+      "module": "08",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://help.antarestech.com/hc/en-us/articles/42855736822932-AutoTune-FAQ",
+      "url": "https://help.antarestech.com/hc/en-us/articles/42855736822932-AutoTune-FAQ"
+    },
+    {
+      "module": "08",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1",
+      "url": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1"
+    },
+    {
+      "module": "08",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Antares · dimostrazione di AutoTune Advanced",
+      "url": "https://www.youtube.com/watch?v=8aTxQgEKRb0"
+    },
+    {
+      "module": "08",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Celemony · che cosa fa Melodyne",
+      "url": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1"
+    },
+    {
+      "module": "08",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "T-Pain · Buy U A Drank",
+      "url": "https://www.youtube.com/watch?v=dBrRBZy8OTs"
+    },
+    {
+      "module": "08",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "T-Pain · NPR Tiny Desk Concert",
+      "url": "https://www.youtube.com/watch?v=CIjXUg1s5gc"
+    },
+    {
+      "module": "08",
+      "slide_number": 40,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · video ufficiali Learn Live",
+      "url": "https://www.ableton.com/en/live/learn-live/"
+    },
+    {
+      "module": "08",
+      "slide_number": 40,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Storia della DAW · Yamaha",
+      "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+    }
+  ],
+  "all_videos": [
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · First Sounds, il progetto di recupero",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 10,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · apri il video dello Smithsonian",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · Making a Record",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · fonografo, Smithsonian",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · Making a Record, British Pathé",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · Capturing Sound, Mark Katz / LOC",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · progetto First Sounds",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=Pn1r2-t59gA",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "04",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Junior Parker · 1953",
+      "url": "https://www.youtube.com/watch?v=rsLhbFq7O5g"
+    },
+    {
+      "module": "04",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Elvis Presley · 1955",
+      "url": "https://www.youtube.com/watch?v=njw2oB8oRTs"
+    },
+    {
+      "module": "04",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Video facoltativo · Shure, tipi di microfono",
+      "url": "https://www.youtube.com/watch?v=NVbFS8kM2Ms"
+    },
+    {
+      "module": "04",
+      "slide_number": 18,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Riascolto · Elvis, Mystery Train",
+      "url": "https://www.youtube.com/watch?v=njw2oB8oRTs"
+    },
+    {
+      "module": "04",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ASCOLTO · How High the Moon",
+      "url": "https://www.youtube.com/watch?v=vaAgiEcBMHI"
+    },
+    {
+      "module": "04",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "01 · Take 1, pubblicata nell’edizione 2022",
+      "url": "https://www.youtube.com/watch?v=qXUm4lAA4ac"
+    },
+    {
+      "module": "04",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "02 · Brano nell’edizione 2022 Mix",
+      "url": "https://www.youtube.com/watch?v=O58ouPdjgo0"
+    },
+    {
+      "module": "04",
+      "slide_number": 35,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "01 · Take 5 / Actual Speed",
+      "url": "https://www.youtube.com/watch?v=P3IuNGxGVXk"
+    },
+    {
+      "module": "04",
+      "slide_number": 35,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "02 · Take 5 / Slowed Down for Master Tape",
+      "url": "https://www.youtube.com/watch?v=RhndH5-aWvY"
+    },
+    {
+      "module": "04",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rain · videoclip ufficiale, ascoltare la coda",
+      "url": "https://www.youtube.com/watch?v=cK5G8fPmWeA"
+    },
+    {
+      "module": "04",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ASCOLTO · Strawberry Fields Forever",
+      "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+    },
+    {
+      "module": "04",
+      "slide_number": 39,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "VIDEO · A Day in the Life",
+      "url": "https://www.youtube.com/watch?v=usNsCeOV4GM"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Junior Parker · Mystery Train (1953)",
+      "url": "https://www.youtube.com/watch?v=rsLhbFq7O5g"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Elvis Presley · Mystery Train (1955)",
+      "url": "https://www.youtube.com/watch?v=njw2oB8oRTs"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Les Paul & Mary Ford · How High the Moon (1951)",
+      "url": "https://www.youtube.com/watch?v=vaAgiEcBMHI"
+    },
+    {
+      "module": "04",
+      "slide_number": 45,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Shure · tipi di microfono, approfondimento video",
+      "url": "https://www.youtube.com/watch?v=NVbFS8kM2Ms"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Tomorrow Never Knows · Take 1",
+      "url": "https://www.youtube.com/watch?v=qXUm4lAA4ac"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Tomorrow Never Knows · 2022 Mix",
+      "url": "https://www.youtube.com/watch?v=O58ouPdjgo0"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rain · Take 5, Actual Speed",
+      "url": "https://www.youtube.com/watch?v=P3IuNGxGVXk"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rain · Take 5, Slowed Down for Master Tape",
+      "url": "https://www.youtube.com/watch?v=RhndH5-aWvY"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rain · videoclip ufficiale, coda invertita",
+      "url": "https://www.youtube.com/watch?v=cK5G8fPmWeA"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Strawberry Fields Forever · videoclip ufficiale",
+      "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+    },
+    {
+      "module": "04",
+      "slide_number": 46,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "A Day in the Life · videoclip ufficiale",
+      "url": "https://www.youtube.com/watch?v=usNsCeOV4GM"
+    },
+    {
+      "module": "06",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Beatles · Strawberry Fields Forever",
+      "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+    },
+    {
+      "module": "06",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Dentro un Mellotron Mk II",
+      "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Mellotron Mk II aperto · MrMellotronman · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ELP · Lucky Man | ascolto del disco",
+      "url": "https://www.youtube.com/watch?v=yRvljAT4O6Q"
+    },
+    {
+      "module": "06",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Il Moog modulare di Keith Emerson | dimostrazione",
+      "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 6,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Moog modulare di Emerson · EMEAPP · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 6,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Pink Floyd · On the Run",
+      "url": "https://www.youtube.com/watch?v=G0wOOlwXLgA"
+    },
+    {
+      "module": "06",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ricostruzione della sequenza su EMS Synthi AKS",
+      "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 8,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ricostruzione su Synthi AKS · inSynthesis · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 8,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Pink Floyd · Shine On You Crazy Diamond, parti I–V",
+      "url": "https://www.youtube.com/watch?v=Tu7oq3VNgpY"
+    },
+    {
+      "module": "06",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Bob Moog Foundation · il filtro del Minimoog",
+      "url": "https://www.youtube.com/watch?v=yPHJA092a9w"
+    },
+    {
+      "module": "06",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Donna Summer · I Feel Love",
+      "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+    },
+    {
+      "module": "06",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Giorgio Moroder · From Here to Eternity",
+      "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+    },
+    {
+      "module": "06",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "From Here to Eternity · apertura e ingresso della voce",
+      "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+    },
+    {
+      "module": "06",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "I Feel Love · riascolto della stessa sezione",
+      "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+    },
+    {
+      "module": "06",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ascolta A e B · breve esempio preparato per la classe",
+      "url": "https://drive.google.com/file/d/1GnIOMO_nXZnkZ-Ry01VmdbiCSjkGq3Cq/view?usp=drivesdk"
+    },
+    {
+      "module": "06",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "32 programmi di fabbrica del DX7 · SynthMania · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Yamaha DX7 · Classic E-Piano",
+      "url": "https://www.youtube.com/watch?v=FJppOndaD0I"
+    },
+    {
+      "module": "06",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "SynthMania · confronto fra i programmi del DX7",
+      "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Sirius · ascolto integrale",
+      "url": "https://www.youtube.com/watch?v=OkC_oi0ksuw"
+    },
+    {
+      "module": "06",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Eye in the Sky · avvio subito dopo Sirius",
+      "url": "https://www.youtube.com/watch?v=56hqrlQxMMI"
+    },
+    {
+      "module": "07",
+      "slide_number": 4,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "James Brown · Funky Drummer",
+      "url": "https://www.youtube.com/watch?v=t5C1lqBR8uw"
+    },
+    {
+      "module": "07",
+      "slide_number": 4,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Incredible Bongo Band · Apache",
+      "url": "https://www.youtube.com/watch?v=WY-Z6wm6TMQ"
+    },
+    {
+      "module": "07",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · dimostrazione Quick Mix Theory ↗",
+      "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · The Adventures… on the Wheels of Steel",
+      "url": "https://www.youtube.com/watch?v=JArJLBBEDVk"
+    },
+    {
+      "module": "07",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · dimostrazione delle mani",
+      "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 01 · cinque attacchi netti, poi cinque con fade",
+      "url": "https://drive.google.com/file/d/1lQZvkeVks0mqcjMEEtb5_PVKS8BthikP/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · slicing in Simpler",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 02 · originale → playback lento → time stretch",
+      "url": "https://drive.google.com/file/d/1WXMgupsxVMUiCm0u-XGf3hBvVvzNZP3f/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · slicing e lettura del campione",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 03 · A B C D ripetuto → A C B C D A D B",
+      "url": "https://drive.google.com/file/d/1wAQNfD1QA01jAOCSP8CoO9-il_4VjQcV/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · dimostrazione ufficiale di slicing",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Akai Professional · Sampling & Chops ↗",
+      "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 21,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "TONELAB · tutorial E-mu SP-1200 ↗",
+      "url": "https://www.youtube.com/watch?v=w7EXV9bGDGI"
+    },
+    {
+      "module": "07",
+      "slide_number": 21,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=w7EXV9bGDGI"
+    },
+    {
+      "module": "07",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 04 · griglia → swing → variazioni manuali",
+      "url": "https://drive.google.com/file/d/1-PB3qA8MJ6rDWz-5qhn_f8b4ESzR_Ge0/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Akai Professional · dal campione ai pad",
+      "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 25,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "DJ Premier · So Wassup? | Mass Appeal",
+      "url": "https://www.youtube.com/watch?v=YfmPSZDuNp8"
+    },
+    {
+      "module": "07",
+      "slide_number": 25,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Gang Starr · Mass Appeal | ascolto del brano",
+      "url": "https://www.youtube.com/watch?v=mEgTtsHUnrQ"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Escorts · I Can’t Stand (To See You Cry)",
+      "url": "https://www.youtube.com/watch?v=U9hJZLQr2_E"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "J Dilla · Don’t Cry | Stones Throw",
+      "url": "https://www.youtube.com/watch?v=NHn-G_YpQB0"
+    },
+    {
+      "module": "07",
+      "slide_number": 29,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Public Enemy · Fight the Power",
+      "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+    },
+    {
+      "module": "07",
+      "slide_number": 29,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Fight the Power · remix 2020 con nuovi interpreti",
+      "url": "https://www.youtube.com/watch?v=nNUl8bAKdi4"
+    },
+    {
+      "module": "07",
+      "slide_number": 30,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Danger Mouse · 99 Problems | The Grey Album",
+      "url": "https://www.youtube.com/watch?v=DtfEYuZhDjo"
+    },
+    {
+      "module": "07",
+      "slide_number": 30,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Public Enemy · confronto con il remix",
+      "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "CHIC · Good Times",
+      "url": "https://www.youtube.com/watch?v=c3Hqy88oLIg"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Sugarhill Gang · Rapper’s Delight",
+      "url": "https://www.youtube.com/watch?v=H8yUxDOHlh8"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "DIRITTI: slide 31–34, 15 minuti. Interpolazione: nuova esecuzione di materiale compositivo preesistente; sample: prelievo di audio da una re",
+      "url": "https://www.youtube.com/watch?v=UkjJx6rYrOo"
+    },
+    {
+      "module": "07",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Lou Reed · Walk on the Wild Side",
+      "url": "https://www.youtube.com/watch?v=oG6fayQBm9w"
+    },
+    {
+      "module": "07",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "A Tribe Called Quest · Can I Kick It?",
+      "url": "https://www.youtube.com/watch?v=D-uV8TGjaGU"
+    },
+    {
+      "module": "08",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Billie Eilish · bad guy",
+      "url": "https://www.youtube.com/watch?v=DyDfgMOUjCI"
+    },
+    {
+      "module": "08",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Billie e Finneas · dentro la produzione",
+      "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cubase su Atari · filmato d’archivio ripubblicato da Ragtime ↗",
+      "url": "https://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Early Pro Tools demo · ripresa indicata come 1993 ↗",
+      "url": "https://www.youtube.com/watch?v=4EUPmcRipio"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=4EUPmcRipio"
+    },
+    {
+      "module": "08",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Fatboy Slim · The Rockafeller Skank",
+      "url": "https://www.youtube.com/watch?v=nmsTwQb1csc"
+    },
+    {
+      "module": "08",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Norman Cook · ricostruzione nel suo studio",
+      "url": "https://www.youtube.com/watch?v=qLjgXPDzeZo"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Comping ↗",
+      "url": "https://www.youtube.com/watch?v=uSzDKw-GFIU"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=uSzDKw-GFIU"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Session View ↗",
+      "url": "https://www.youtube.com/watch?v=qv_N3plJYx4"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=qv_N3plJYx4"
+    },
+    {
+      "module": "08",
+      "slide_number": 27,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Sidechaining audio ↗",
+      "url": "https://www.youtube.com/watch?v=rbuTKgcteKo"
+    },
+    {
+      "module": "08",
+      "slide_number": 27,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=rbuTKgcteKo"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rolling Stone · Billie Eilish e Finneas spiegano bad guy ↗",
+      "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · esportare un file audio",
+      "url": "https://www.youtube.com/watch?v=JTtSihQ8QX0"
+    },
+    {
+      "module": "08",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cher · Believe",
+      "url": "https://www.youtube.com/watch?v=nZXRV4MezEw"
+    },
+    {
+      "module": "08",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Antares · dimostrazione di AutoTune Advanced",
+      "url": "https://www.youtube.com/watch?v=8aTxQgEKRb0"
+    },
+    {
+      "module": "08",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "T-Pain · Buy U A Drank",
+      "url": "https://www.youtube.com/watch?v=dBrRBZy8OTs"
+    },
+    {
+      "module": "08",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "T-Pain · NPR Tiny Desk Concert",
+      "url": "https://www.youtube.com/watch?v=CIjXUg1s5gc"
+    }
+  ]
+}

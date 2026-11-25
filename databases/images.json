@@ -1,0 +1,150 @@
+{
+  "total_images": 16,
+  "generated_at": "2026-11-25T06:20:40Z",
+  "images": [
+    {
+      "id": "img_01_01",
+      "module": "01",
+      "title": "Flauto d'osso di Geissenkloosterle (Paleolitico Superiore, ~40.000 BP)",
+      "source": "Urgeschichtliches Museum Blaubeuren / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Geissenkloesterle-Flöte_Original.jpg",
+      "caption": "Il reperto organologico piu antico noto: lavorato in osso di cigno selvatico con fori calibrati per produrre intervalli definiti."
+    },
+    {
+      "id": "img_01_02",
+      "module": "01",
+      "title": "Pianoforte a coda di Bartolomeo Cristofori (Firenze, 1720)",
+      "source": "The Metropolitan Museum of Art, New York (The Crosby Brown Collection, 1889)",
+      "license": "Public Domain (Open Access)",
+      "url": "https://www.metmuseum.org/art/collection/search/501788",
+      "caption": "Il piu antico fortepiano pervenuto al mondo: brevetto fiorentino del 'gravicembalo col piano e forte' con scappamento indipendente."
+    },
+    {
+      "id": "img_02_01",
+      "module": "02",
+      "title": "La Mano Guidoniana (Manoscritto del XII secolo)",
+      "source": "Library of Congress, Music Division, Washington D.C.",
+      "license": "Public Domain (LOC Digital Collections)",
+      "url": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/the-musical-hand/",
+      "caption": "Diagramma mnemonico per l'apprendimento degli esacordi (naturale, molle, duro) e della solmisazione ideato nella scuola di Guido d'Arezzo."
+    },
+    {
+      "id": "img_02_02",
+      "module": "02",
+      "title": "Harmonice Musices Odhecaton A di Ottaviano Petrucci (Venezia, 1501)",
+      "source": "Museo internazionale e biblioteca della musica di Bologna / IMSLP",
+      "license": "Public Domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Harmonice_Musices_Odhecaton.jpg",
+      "caption": "La prima raccolta polifonica a stampa della storia musicale: la tecnica a tripla impressione a caratteri mobili di Petrucci."
+    },
+    {
+      "id": "img_03_01",
+      "module": "03",
+      "title": "Fonografo originale a tinfoil di Thomas Edison (1877-1878)",
+      "source": "National Museum of American History, Smithsonian Institution",
+      "license": "Public Domain / Smithsonian Open Access",
+      "url": "https://americanhistory.si.edu/collections/search/object/nmah_1399863",
+      "caption": "Il prototipo del fonografo: cilindro scanalato in ottone avvolto da foglio di stagno, solcato da una puntina collegata a diaframma in mica."
+    },
+    {
+      "id": "img_03_02",
+      "module": "03",
+      "title": "Grammofono a disco piano di Emile Berliner (1889-1893)",
+      "source": "Science Museum Group, London",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8206140",
+      "caption": "Il passaggio rivoluzionario dal cilindro al disco: tracciamento laterale a profondita costante che consentiva lo stampaggio industriale da matrice metallica."
+    },
+    {
+      "id": "img_04_01",
+      "module": "04",
+      "title": "Registratore a nastro Studer J37 4-tracce (Abbey Road Studios, 1965)",
+      "source": "Abbey Road Studios Archive / Studer Professional Audio",
+      "license": "Fair Use Educational",
+      "url": "https://commons.wikimedia.org/wiki/File:Studer_J37_Tape_Recorder.jpg",
+      "caption": "La macchina valvolare da 1 pollice su cui i Beatles registrarono Revolver e Sgt. Pepper: 52 valvole, velocita di scorrimento 15 ips."
+    },
+    {
+      "id": "img_04_02",
+      "module": "04",
+      "title": "Les Paul e 'The Octopus' (Registratore Ampex a 8 tracce su nastro da 1 pollice, 1957)",
+      "source": "Les Paul Foundation Archives",
+      "license": "Editorial Educational Use",
+      "url": "https://www.les-paul.com/home-studios/",
+      "caption": "Les Paul nel suo home studio di Mahwah con il primo registratore a 8 tracce al mondo progettato su sua specifica da Ampex con sincronizzazione Sel-Sync."
+    },
+    {
+      "id": "img_05_01",
+      "module": "05",
+      "title": "Microfono a nastro bidirezionale a figura di 8 RCA 77-DX (1954)",
+      "source": "National Museum of American History / Smithsonian",
+      "license": "Public Domain",
+      "url": "https://americanhistory.si.edu/collections/search/object/nmah_1399990",
+      "caption": "Il classico trasduttore a nastro d'alluminio corrugato: risposta polare regolabile, fondamentale per il suono del Sun Studio e della radiofonica americana."
+    },
+    {
+      "id": "img_05_02",
+      "module": "05",
+      "title": "Console di mixaggio Solid State Logic SSL 4000 E Series (1979)",
+      "source": "SSL Archives / Sound On Sound",
+      "license": "Editorial Educational Use",
+      "url": "https://commons.wikimedia.org/wiki/File:SSL_4000E_Console.jpg",
+      "caption": "La console che ha definito il sound degli anni '80: equalizzatore Black/Brown knob, compressore e gate dedicati su ciascun canale e Total Recall."
+    },
+    {
+      "id": "img_06_01",
+      "module": "06",
+      "title": "Sintetizzatore modulare Moog 55 con tastiera e ribbon controller (1974)",
+      "source": "EMEAPP Museum / Bob Moog Foundation",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Moog_Modular_55.jpg",
+      "caption": "Architettura a tensione di controllo (1V/ottava): oscillatori 921, modulo filtro ladder 904A, inviluppi ADSR 911 e banco filtri a frequenza fissa."
+    },
+    {
+      "id": "img_06_02",
+      "module": "06",
+      "title": "Sintetizzatore digitale Yamaha DX7 a modulazione di frequenza (1983)",
+      "source": "Yamaha Corporation Archive / Vintage Synth Explorer",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_DX7.jpg",
+      "caption": "Il sintetizzatore piu venduto nella storia: 6 operatori digitali a onda sinusoidale configurabili in 32 algoritmi, 16 voci di polifonia e implementazione MIDI nativa."
+    },
+    {
+      "id": "img_07_01",
+      "module": "07",
+      "title": "Campionatore a 12-bit E-mu SP-1200 (1985)",
+      "source": "E-mu Systems Archive / Universal Audio",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:E-mu_SP-1200.jpg",
+      "caption": "Lo strumento fondativo della Golden Age dell'hip hop: frequenza di campionamento 26.040 kHz, risoluzione 12-bit lineare e filtri analogici SSB SSM2044."
+    },
+    {
+      "id": "img_07_02",
+      "module": "07",
+      "title": "Akai MIDI Production Center MPC60 progettato da Roger Linn (1988)",
+      "source": "Akai Professional Archive / Roger Linn Design",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Akai_MPC60.jpg",
+      "caption": "I 16 pad in gomma sensibili alla dinamica e alla pressione (aftertouch): il sequencer integrato con swing regolabile che ha definito il micro-timing hip hop."
+    },
+    {
+      "id": "img_08_01",
+      "module": "08",
+      "title": "Interfaccia Pro Tools Sound Designer II e Audiomedia su Apple Macintosh (1991)",
+      "source": "Digidesign Archive / Computer History Museum",
+      "license": "Editorial Educational Use",
+      "url": "https://commons.wikimedia.org/wiki/File:Digidesign_Audiomedia_ProTools.jpg",
+      "caption": "La transizione al montaggio digitale su disco rigido (DAW): editing non distruttivo della forma d'onda con crossfade in tempo reale."
+    },
+    {
+      "id": "img_08_02",
+      "module": "08",
+      "title": "Interfaccia grafica originale del plug-in Antares Auto-Tune VST (1997)",
+      "source": "Antares Audio Technologies Archive",
+      "license": "Fair Use Educational",
+      "url": "https://www.soundonsound.com/techniques/recording-cher-believe",
+      "caption": "Il controllo 'Tracking' e il parametro 'Retune Speed': impostando la velocita a zero, la quantizzazione dell'intonazione diventa istantanea generando il caratteristico effetto a gradino."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="auto" class="litm-diagram" role="img" aria-label="Curva di Risposta Dinamica del Compressore Audio (Soglia e Ratio)">
+  <style>
+    .litm-diagram { background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; }
+    @media (prefers-color-scheme: light) {
+      .litm-diagram { background-color: #ffffff; border: 1px solid #d0d7de; }
+      text { fill: #24292f !important; }
+      rect[fill="#161b22"] { fill: #f6f8fa !important; stroke: #d0d7de !important; }
+      rect[fill="#21262d"] { fill: #eaeef2 !important; stroke: #d0d7de !important; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c9d1d9" />
+    </marker>
+  </defs>
+  <!-- Titolo Diagramma -->
+  <text x="40" y="50" font-size="18" font-weight="bold" fill="#ffffff">Curva di Risposta Dinamica del Compressore Audio (Soglia e Ratio)</text>
+  <line x1="40" y1="70" x2="920" y2="70" stroke="#30363d" stroke-width="1.5"/>
+  
+      <line x1="150" y1="360" x2="750" y2="360" stroke="#8b949e" stroke-width="2"/>
+      <line x1="150" y1="120" x2="150" y2="360" stroke="#8b949e" stroke-width="2"/>
+      <!-- Linea 1:1 -->
+      <line x1="150" y1="360" x2="600" y2="120" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <!-- Curva compressa -->
+      <line x1="150" y1="360" x2="420" y2="216" stroke="#7ee787" stroke-width="4"/>
+      <line x1="420" y1="216" x2="750" y2="160" stroke="#7ee787" stroke-width="4"/>
+      <circle cx="420" cy="216" r="6" fill="#f85149"/>
+      <text x="410" y="200" fill="#f85149" font-size="13" font-weight="bold">Threshold (Soglia: -20 dBFS)</text>
+      <text x="550" y="150" fill="#7ee787" font-size="14" font-weight="bold">Ratio 4:1 (Slope compresso)</text>
+      <text x="620" y="230" fill="#8b949e" font-size="12">Linear 1:1 (Nessuna riduzione)</text>
+      <text x="400" y="390" fill="#c9d1d9" font-size="13">Livello Ingresso (dB) -> Output = T + (Input - T)/Ratio</text>
+    
+</svg>

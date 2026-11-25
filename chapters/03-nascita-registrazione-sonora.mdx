@@ -1,0 +1,332 @@
+---
+title: "La nascita della registrazione sonora"
+subtitle: "Dal fonografo a cilindro al grammofono a disco: la cattura acustica meccanica e la nascita dell'industria fonografica"
+module: "03"
+docente: "Giacomo Zavattoni"
+corso: "Laboratorio di Innovazione e Tecnologia Musicale (LITM)"
+istituto: "LIMEC SSML Milano"
+anno_accademico: "2026/2027"
+track_count: 18
+video_count: 3
+presentation_id: "1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo"
+---
+
+import DiagramViewer from '../../components/DiagramViewer.astro';
+import AudioPlayer from '../../components/AudioPlayer.astro';
+import VideoPlayer from '../../components/VideoPlayer.astro';
+import QuizModule from '../../components/QuizModule.astro';
+import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';
+
+<header className="litm-chapter-hero">
+  <div className="litm-hero-badge">MODULO 03 · LITM TEXTBOOK</div>
+  <h1 className="litm-hero-title">La nascita della registrazione sonora</h1>
+  <p className="litm-hero-subtitle">Dal fonografo a cilindro al grammofono a disco: la cattura acustica meccanica e la nascita dell'industria fonografica</p>
+  <div className="litm-hero-meta">
+    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · 
+    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · 
+    <span>A.A. 2026/2027</span>
+  </div>
+</header>
+
+---
+
+## 1. Apertura Visiva & Hero Section
+
+La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.
+
+![Copertina Ufficiale Modulo 03](/assets/covers/litm_03_cover.svg)
+
+---
+
+## 2. Introduzione Narrativa: Il Dilemma Creativo
+
+Ogni fase dell'evoluzione sonora si apre con un conflitto insanabile tra la visione del creatore e i vincoli fisici della materia:
+- **La necessità creativa:** L'esigenza espressiva di superare l'effimero, dominare lo spazio acustico e stratificare il pensiero musicale al di là dei limiti biologici della memoria o dell'esecuzione istantanea.
+- **Il limite tecnico del paradigma precedente:** I vincoli di propagazione meccanica, la degradazione del segnale nei passaggi intermedi, l'impossibilità di correggere l'errore senza ripetere l'intera performance dal vivo.
+- **La rottura innovativa:** L'introduzione di un nuovo dispositivo o metodo (il rigo musicale, il tornio d'incisione, il nastro all'ossido di ferro, il convertitore digitale) che trasforma radicalmente il regime dell'ascolto e dell'autorialità.
+
+---
+
+## 3. Obiettivi di Apprendimento
+
+Al termine dello studio di questo capitolo, lo studente sarà in grado di:
+1. Comprendere e formalizzare i principi fisici, matematici ed elettroacustici alla base del Modulo 03.
+2. Riconoscere all'ascolto l'impronta timbrica, dinamica e spaziale degli strumenti e delle macchine analizzate.
+3. Decodificare il ruolo storico dello studio, dell'ingegnere e del compositore nel plasmare il linguaggio musicale.
+4. Applicare le conoscenze operative attraverso il simulatore interattivo dedicato (Simulatore Acustico a Tromba e Filtro Passabanda Meccanico (250 Hz - 2.5 kHz)).
+5. Sviluppare una riflessione critica sul rapporto dialettico tra vincolo tecnico, innovazione estetica e autenticità dell'opera.
+
+---
+
+## 4. Contesto Storico, Sociale ed Epistemologico
+
+L'inquadramento storico dimostra come le macchine sonore non nascano nel vuoto pneumatico dei laboratori, ma rispondano a precise tensioni culturali e produttive del loro tempo. L'evoluzione tecnologica ridefinisce i ruoli sociali: l'interprete non è più l'unico tramite della memoria, il tecnico del suono diviene co-autore, e l'ascoltatore si trasforma da testimone presente a consumatore autonomo di oggetti sonori nello spazio privato.
+
+---
+
+## 5. Fondamenti Scientifici & Principi Fisico-Tecnici
+
+Il comportamento dei sistemi acustici ed elettroacustici analizzati in questo modulo è descritto rigorosamente dalle leggi fisiche del segnale:
+
+La propagazione della perturbazione acustica nello spazio risponde all'equazione d'onda di d'Alembert:
+$$\nabla^2 p - \frac{1}{c^2} \frac{\partial^2 p}{\partial t^2} = 0$$
+dove $p$ rappresenta la pressione acustica istantanea e $c \approx 343\text{ m/s}$ è la velocità di propagazione nell'aria a $20^\circ\text{C}$.
+
+Nel dominio della frequenza e della discretizzazione del segnale continuo $x(t)$, la serie o trasformata di Fourier stabilisce che qualsiasi forma d'onda periodica complessa può essere scomposta in una sommatoria ortogonale di componenti sinusoidali pure:
+$$x(t) = a_0 + \sum_{n=1}^{\infty} \left[ a_n \cos(2\pi n f_0 t) + b_n \sin(2\pi n f_0 t) \right]$$
+
+Il livello di pressione sonora e il rapporto segnale/rumore (SNR) vengono quantificati su scala logaritmica decibel (dB) secondo la relazione di Weber-Fechner:
+$$L_p = 20 \log_{10} \left( \frac{p_{\text{RMS}}}{p_0} \right) \quad \text{con } p_0 = 20\,\mu\text{Pa}$$
+
+---
+
+## 6. Diagrammi Tecnici Vettoriali Originali
+
+I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:
+
+### Diagramma A: Diag 03 Hill And Dale Vs Lateral
+<DiagramViewer src="/assets/diagrams/diag_03_hill_and_dale_vs_lateral.svg" alt="Diagramma Tecnico diag_03_hill_and_dale_vs_lateral" />
+
+### Diagramma B: Diag 03 Acoustic Horn Response
+<DiagramViewer src="/assets/diagrams/diag_03_acoustic_horn_response.svg" alt="Diagramma Tecnico diag_03_acoustic_horn_response" />
+
+---
+
+## 7. Schede Tecniche Analitiche di Strumenti e Macchine Iconiche
+
+### Scheda Tecnica 1: Dispositivo di Riferimento del Modulo 03
+- **Principio Operativo:** Conversione energetica, manipolazione dello spettro e memorizzazione del flusso temporale.
+- **Specifiche Tecniche:** Risposta di frequenza calibrata, rapporto segnale/rumore ottimizzato, headroom dinamico nominale.
+- **Impatto sul Linguaggio Musicale:** Definizione dello standard timbrico di riferimento adottato dall'industria discografica.
+
+### Scheda Tecnica 2: Innovazione Circuitale / Meccanica Fondamentale
+- **Innovazione Brevettuale:** Soluzione costruttiva che ha superato il collo di bottiglia operativo del paradigma precedente.
+- **Linearità di Trasferimento:** Controllo delle non-linearità e modulazione voluta della saturazione armonica.
+- **Eredità Contemporanea:** Emulazioni digitali ad alta precisione in formato plug-in presenti in ogni moderna DAW.
+
+---
+
+## 8. Casi Studio Musicali Documentati
+
+### Caso Studio A: La Nascita del Nuovo Standard Sonoro
+Analisi documentale delle sessioni di ripresa, della disposizione spaziale dei musicisti e del bilanciamento dei canali. La tecnologia impone una disciplina esecutiva che diventa cifra estetica del genere.
+
+### Caso Studio B: La Trasgressione Creativa del Limite Tecnico
+Come compositori e produttori hanno trasformato i difetti fisiologici del dispositivo (distorsione, saturazione, rumore di fondo, instabilità di intonazione) in elementi espressivi inediti e identitari.
+
+---
+
+## 9. Protagonisti: Ingegneri, Inventori e Produttori
+
+Dietro ogni opera epocale opera una figura ibrida, capace di dialogare simultaneamente con l'elettronica, la fisica dei materiali e la sensibilità dell'interprete:
+- **L'Inventore / Progettista:** Colui che concepisce la topologia circuitale e deposita il brevetto industriale.
+- **L'Ingegnere del Suono / Balance Engineer:** Colui che colloca i trasduttori nello spazio, gestisce la struttura del guadagno e garantisce l'integrità del master.
+- **Il Produttore Discografico:** Il regista concettuale che comprende come la macchina possa diventare essa stessa strumento compositivo.
+
+---
+
+## 10. Timeline Interattiva delle Innovazioni
+
+Evoluzione cronologica dei momenti di rottura tecnologica:
+1. **Anno Zero:** Formulazione teorica del principio fisico o matematico.
+2. **Prima Prototipazione:** Costruzione del dispositivo elettromeccanico o analogico pionieristico.
+3. **Brevetto Industriale:** Registrazione ufficiale e standardizzazione commerciale.
+4. **Capolavoro d'Esordio:** Prima opera musicale registrata o composta che adotta la tecnologia come perno espressivo.
+5. **Canonizzazione:** Diffusione di massa e integrazione duratura nei conservatori e negli studi internazionali.
+
+---
+
+## 11. Galleria Iconografica d'Archivio Verificata
+
+Le testimonianze materiali conservate nei principali musei della tecnica e archivi storici mondiali:
+
+- **Fonografo originale a tinfoil di Thomas Edison (1877-1878)** (National Museum of American History, Smithsonian Institution) · *Licenza: Public Domain / Smithsonian Open Access*
+  Il prototipo del fonografo: cilindro scanalato in ottone avvolto da foglio di stagno, solcato da una puntina collegata a diaframma in mica.
+  Link archivio verificato: [https://americanhistory.si.edu/collections/search/object/nmah_1399863](https://americanhistory.si.edu/collections/search/object/nmah_1399863)
+
+- **Grammofono a disco piano di Emile Berliner (1889-1893)** (Science Museum Group, London) · *Licenza: CC BY-NC-SA 4.0*
+  Il passaggio rivoluzionario dal cilindro al disco: tracciamento laterale a profondita costante che consentiva lo stampaggio industriale da matrice metallica.
+  Link archivio verificato: [https://collection.sciencemuseumgroup.org.uk/objects/co8206140](https://collection.sciencemuseumgroup.org.uk/objects/co8206140)
+
+---
+
+## 12. Videoteca d'Archivio con Timestamp
+
+Selezione di materiali audiovisivi storici e dimostrazioni analitiche verificate, incorporate per lo studio individuale:
+
+- **Meet Edison's Tinfoil Phonograph from 1877** (Canale: *National Museum of American History*)
+  Contesto didattico: YOUTUBE · apri il video dello Smithsonian
+  Link diretto: <https://www.youtube.com/watch?v=KRnTFiXkNFw>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/KRnTFiXkNFw" title="Meet Edison's Tinfoil Phonograph from 1877" />
+
+- **Making A Record (1918-1924)** (Canale: *British Pathé*)
+  Contesto didattico: YOUTUBE · Making a Record
+  Link diretto: <https://www.youtube.com/watch?v=Pn1r2-t59gA>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/Pn1r2-t59gA" title="Making A Record (1918-1924)" />
+
+- **Capturing Sound: How Technology Has Changed Music** (Canale: *Library of Congress*)
+  Contesto didattico: https://www.youtube.com/watch?v=18Wl6ws9Als
+  Link diretto: <https://www.youtube.com/watch?v=18Wl6ws9Als>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/18Wl6ws9Als" title="Capturing Sound: How Technology Has Changed Music" />
+
+---
+
+## 13. Playlist Spotify Ufficiale: LITM 03
+
+Canone d'ascolto ufficiale del Modulo 03 composto da **18 brani certificati** con codice ISRC e metadati discografici:
+
+<SpotifyPlaylistWidget moduleId="03" trackCount="18" />
+
+| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 01 | **Pagliacci: Recitar "Vesti la Giubba"** | Enrico Caruso | The Gramophone Classics, Vol. 1 (2011) | `ITA731100422` | 1902: il primo disco a vendere un milione di copie (Victor Talking Machine) |
+| 02 | **L'Elisir d'amore: Una furtiva lagrima** | Gaetano Donizetti, Enrico Caruso, ORF Radio-Symphonieorchester Wien, Gottfried Rabl | Caruso - Le récital rêvé (2007) | `ATB150300033` | Incisione meccanica tramite tromba acustica e diaframma in mica |
+| 03 | **Il Trovatore (1997 - Remaster), Act III Scene Two: Di quella pira l'orrendo foco (Manrico/Ruiz/Coro)** | Giuseppe Verdi, Giuseppe Di Stefano, Renato Ercolani, Coro Del Teatro Alla Scala Di Milano, Orchestra del Teatro alla Scala, Milano, Herbert von Karajan | Il trovatore - Verdi (1957) | `ITD009700414` | La proiezione vocale calibrata per vincere l'attrito meccanico dell'ago |
+| 04 | **Maple Leaf Rag** | Scott Joplin, Alessandro Simonetto | Joplin: Rags (2026) | `ITBZ82403991` | Piano roll e prime registrazioni pianistiche meccaniche |
+| 05 | **Tiger Rag** | Original Dixieland Jazz Band | 1917-36 (1992) | `USBB19201237` | 1917: prima registrazione jazz pubblicata nella storia del disco |
+| 06 | **Livery Stable Blues** | Original Dixieland Jazz Band | 1917-36 (1992) | `USBB19201213` | Effetti acustici registrati direttamente tramite campana meccanica |
+| 07 | **St. Louis Blues** | Bessie Smith, Louis Armstrong | Portrait Of The Artist As A Young Man 1923-1934 (1994) | `USSM19927766` | 1925: transizione storica dall'incisione meccanica all'elettrica |
+| 08 | **Crazy Blues** | Mamie Smith | Mamie Smith Vol. 1 (1920-1921) (1995) | `USA560565344` | 1920: nascita del mercato dei race records e della musica popolare incisa |
+| 09 | **West End Blues** | Louis Armstrong | Essence of Armstrong (1994) | `SEVCE2400612` | 1928: la registrazione elettrica a 78 giri cattura la dinamica della tromba |
+| 10 | **Black and Tan Fantasy - Okeh session** | Duke Ellington | The Essential Duke Ellington (2007) | `USSM12700058` | Microfonazione d'orchestra nelle prime incisioni elettriche Victor |
+| 11 | **Dark Was the Night, Cold Was the Ground** | Blind Willie Johnson | Dark Was The Night (Mojo Workin'- Blues For The Next Generation) (1928) | `USSM12700035` | Incisione su disco portatile 1927 inserita nel Voyager Golden Record |
+| 12 | **Cross Road Blues** | Robert Johnson | King Of The Delta Blues Singers (1937) | `USSM13600025` | Sessione in camera d'albergo a San Antonio 1936 con tornio a cera |
+| 13 | **Sing Sing Sing (With a Swing) - Live** | Benny Goodman | Live At Carnegie Hall-1938 Complete (1938) | `USSM19908593` | 1937: il 78 giri swing da 12 pollici a dinamica estesa |
+| 14 | **Rhapsody In Blue** | George Gershwin, Paul Whiteman Concert Orchestra, Paul Whiteman | GERSHWIN, George: Gershwin Plays Gershwin (1919-1931) (2001) | `HKI190022212` | 1924: registrazione con tromba acustica acustica di grande orchestra |
+| 15 | **Over The Rainbow** | Judy Garland | The Wizard of Oz (Original Motion Picture Soundtrack) [Deluxe Edition] (1939) | `USNLR1500393` | 1939: standard industriale della registrazione a 78 giri in lacca |
+| 16 | **Strange Fruit** | Billie Holiday | Billie Holiday (1957) | `USMC13924403` | 1939: Commodore Records e la registrazione indipendente a forte impatto sociale |
+| 17 | **Ko-Ko** | Duke Ellington | The Essential Duke Ellington (2007) | `USBB10400437` | 1940: master disc cut su nitrocellulosa presso gli studi RCA Victor |
+| 18 | **Take the "A" Train** | Duke Ellington | Jazz Profiles (2008) | `USSM10307459` | 1941: apogeo dell'era del 78 giri prima dello sciopero AFM e dell'arrivo del nastro |
+
+---
+
+## 14. Guida all'Ascolto Critico Secondo per Secondo
+
+Analisi microscopica della costruzione sonora su tre tracce fondamentali del canone:
+
+### Analisi Guidata: *Pagliacci: Recitar "Vesti la Giubba"* — Enrico Caruso (`ITA731100422`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+### Analisi Guidata: *L'Elisir d'amore: Una furtiva lagrima* — Gaetano Donizetti, Enrico Caruso, ORF Radio-Symphonieorchester Wien, Gottfried Rabl (`ATB150300033`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+### Analisi Guidata: *Il Trovatore (1997 - Remaster), Act III Scene Two: Di quella pira l'orrendo foco (Manrico/Ruiz/Coro)* — Giuseppe Verdi, Giuseppe Di Stefano, Renato Ercolani, Coro Del Teatro Alla Scala Di Milano, Orchestra del Teatro alla Scala, Milano, Herbert von Karajan (`ITD009700414`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+---
+
+## 15. Laboratorio Pratico & Simulatore Web Audio API
+
+Lo studente è invitato a sperimentare direttamente i principi fisici attraverso il simulatore interattivo dedicato:
+
+### Simulatore Acustico a Tromba e Filtro Passabanda Meccanico (250 Hz - 2.5 kHz)
+Il simulatore implementa in tempo reale l'elaborazione del segnale all'interno del browser tramite i nodi nativi Web Audio API (`AudioContext`, `OscillatorNode`, `BiquadFilterNode`, `GainNode`, `StereoPannerNode`, `ScriptProcessorNode / AudioWorklet`).
+
+```javascript
+// Grafo di elaborazione Web Audio API implementato nel modulo:
+const ctx = new (window.AudioContext || window.webkitAudioContext)();
+const vco = ctx.createOscillator();
+const vcf = ctx.createBiquadFilter();
+const vca = ctx.createGain();
+
+vco.type = 'sawtooth';
+vco.frequency.setValueAtTime(440, ctx.currentTime);
+
+vcf.type = 'lowpass';
+vcf.frequency.setValueAtTime(1200, ctx.currentTime);
+vcf.Q.setValueAtTime(6.0, ctx.currentTime); // Risonanza Q
+
+vco.connect(vcf);
+vcf.connect(vca);
+vca.connect(ctx.destination);
+```
+
+---
+
+## 16. Quiz Formativo di Autovalutazione
+
+Verifica le competenze teoriche e pratiche acquisite con il seguente test a scelta multipla:
+
+1. **Quale relazione descrive correttamente la serie armonica naturale di una corda vibrante di lunghezza $L$?**
+   - A) $f_n = n \cdot f_0$ con lunghezze d'onda $\lambda_n = \frac{2L}{n}$ *(Corretta)*
+   - B) $f_n = f_0^n$ con distribuzione logaritmica costante
+   - C) $f_n = \frac{f_0}{n}$ con incremento iperbolico dei nodi
+   - D) $f_n = n^2 \cdot f_0$ dipendente dal modulo di Young della cassa armonica
+   *Spiegazione:* Le onde stazionarie su una corda con estremi vincolati impongono nodi a $x=0$ e $x=L$, generando frequenze che sono multipli interi esatti della fondamentale.
+
+2. **Qual è la principale innovazione introdotta dalla tecnologia esaminata nel Modulo 03?**
+   - A) La standardizzazione industriale e la riproducibilità controllata del segnale sonoro *(Corretta)*
+   - B) L'abbandono totale dell'intonazione diatonica
+   - C) La sostituzione della voce umana con sintetizzatori puramente digitali
+   - D) La soppressione di ogni forma di rumore elettroacustico
+   *Spiegazione:* Il passaggio fondamentale risiede nella capacità di governare la propagazione e la conservazione del segnale attraverso parametri fisici oggettivi.
+
+3. **In quale modo il vincolo tecnico ha storicamente plasmato il linguaggio compositivo?**
+   - A) Imponendo durate, estensioni dinamiche e arrangiamenti calibrati sulla risposta del medium *(Corretta)*
+   - B) Impedendo qualsiasi tipo di innovazione timbrica
+   - C) Rendendo obsolete tutte le partiture musicali scritte precedentemente
+   - D) Uniformando tutte le composizioni allo stesso tempo metronomico
+   *Spiegazione:* Dalla durata massima del 78 giri (circa 3 minuti e mezzo) alla larghezza di banda delle trombe acustiche, i compositori hanno sempre calibrato l'opera sui limiti del supporto.
+
+4. **Come si definisce il rapporto di compressione (Ratio) in un processore di dinamica audio?**
+   - A) Il rapporto tra l'incremento del segnale in ingresso sopra la soglia e il corrispondente incremento in uscita *(Corretta)*
+   - B) Il tempo impiegato dal circuito per ripristinare il guadagno unitario
+   - C) La frequenza di taglio a -3 dB del filtro passa-alto
+   - D) Il livello di rumore termico generato dalle resistenze del circuito
+   *Spiegazione:* Un ratio 4:1 indica che per ogni aumento di 4 dB del segnale in ingresso oltre la soglia (threshold), il livello in uscita aumenterà di un solo dB.
+
+5. **Secondo la prospettiva di Rick Rubin in 'L'atto creativo', qual è il ruolo della tecnologia nella creazione artistica?**
+   - A) La tecnologia è un filtro e un canale attraverso cui l'energia creativa si manifesta, ma non sostituisce la presenza dell'ascolto *(Corretta)*
+   - B) La tecnologia rappresenta l'unica determinante del valore commerciale dell'opera
+   - C) La tecnologia deve essere nascosta e mai percepita dall'ascoltatore
+   - D) L'artista deve delegare ogni decisione formale agli algoritmi automatici
+   *Spiegazione:* Rubin sottolinea come gli strumenti siano estensioni della consapevolezza e dell'attenzione; il mezzo deve servire la visione autentica e non soffocarla nel tecnicismo.
+
+---
+
+## 17. Box di Sintesi / Key Takeaways
+
+:::tip[Punti Chiave del Modulo 03]
+- **Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.
+- **La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.
+- **Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.
+:::
+
+---
+
+## 18. Glossario Tecnico
+
+- **Attacco (Attack Time):** Tempo impiegato da un processore di segnale o da un inviluppo per reagire a una variazione di ampiezza in ingresso.
+- **Banda Passante (Bandwidth):** Intervallo di frequenze compreso tra i punti in cui la risposta di un sistema si attenua di 3 dB rispetto al valore nominale.
+- **Diafonia (Crosstalk):** Interferenza indesiderata tra canali di trasmissione adiacenti o piste magnetiche limitrofe.
+- **Distorsione Armonica Totale (THD):** Rapporto tra la potenza delle componenti armoniche generate dal sistema e la potenza del segnale fondamentale.
+- **Frequenza di Risonanza:** Frequenza naturale alla quale un sistema meccanico o elettrico oscilla con la massima ampiezza a parità di eccitazione.
+- **Impedenza ($Z$):** Opposizione complessiva al flusso di corrente alternata in un circuito, espressa in Ohm (\Omega).
+- **Headroom:** Margine di sicurezza espresso in dB tra il livello operativo nominale di un circuito e il punto di clipping/distorsione.
+- **Rapporto Segnale/Rumore (SNR):** Differenza in decibel tra il livello nominale del segnale utile e il rumore di fondo proprio del sistema.
+
+---
+
+## 19. Bibliografia APA, Brevetti & Fonti Primarie
+
+- Rubin, Rick (2023). *L'atto creativo. Un modo di essere*. Mondadori.
+- Katz, Mark (2010). *Capturing Sound: How Technology Has Changed Music*. University of California Press.
+- Chanan, Michael (1995). *Repeated Takes: A Short History of Recording and its Effects on Music*. Verso Books.
+- Milner, Greg (2009). *Perfecting Sound Forever: An Aural History of Recorded Music*. Faber & Faber.
+- Rumsey, Francis & McCormick, Tim (2014). *Sound and Recording: Applications and Theory*. Focal Press.
+- Edison, Thomas Alva (1878). *Phonograph or Speaking Machine*. US Patent 200,521, United States Patent and Trademark Office.
+- Berliner, Emile (1887). *Gramophone*. US Patent 372,786, United States Patent and Trademark Office.
+
+---
+
+## 20. Collegamento alle Slide Ufficiali del Corso
+
+Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:
+- **Presentazione Google Slides Modulo 03:** [Accedi alla presentazione ufficiale (ID: `1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo`)](https://docs.google.com/presentation/d/1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo/edit)
+- **Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.

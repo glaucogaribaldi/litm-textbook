@@ -1,0 +1,261 @@
+{
+  "total_entries": 16,
+  "generated_at": "2026-11-25T06:20:40Z",
+  "references": [
+    {
+      "id": "rubin2023",
+      "citation_key": "Rubin, 2023",
+      "type": "book",
+      "title": "L'atto creativo. Un modo di essere",
+      "author": "Rubin, Rick",
+      "year": 2023,
+      "publisher": "Mondadori",
+      "location": "Milano",
+      "isbn": "978-8804771746",
+      "notes": "Testo trasversale di riferimento per l'intero corso LIMEC SSML",
+      "modules": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ]
+    },
+    {
+      "id": "katz2010",
+      "citation_key": "Katz, 2010",
+      "type": "book",
+      "title": "Capturing Sound: How Technology Has Changed Music",
+      "author": "Katz, Mark",
+      "year": 2010,
+      "publisher": "University of California Press",
+      "edition": "Revised Edition",
+      "isbn": "978-0520261051",
+      "notes": "Concetti di 'phonograph effect', portabilita, ripetibilita e manipolazione del timbro",
+      "modules": [
+        "03",
+        "04",
+        "07"
+      ]
+    },
+    {
+      "id": "chanan1995",
+      "citation_key": "Chanan, 1995",
+      "type": "book",
+      "title": "Repeated Takes: A Short History of Recording and its Effects on Music",
+      "author": "Chanan, Michael",
+      "year": 1995,
+      "publisher": "Verso Books",
+      "isbn": "978-1859840245",
+      "notes": "Analisi sociologica ed estetica della registrazione acustica e del multitraccia",
+      "modules": [
+        "03",
+        "04",
+        "05"
+      ]
+    },
+    {
+      "id": "milner2009",
+      "citation_key": "Milner, 2009",
+      "type": "book",
+      "title": "Perfecting Sound Forever: An Aural History of Recorded Music",
+      "author": "Milner, Greg",
+      "year": 2009,
+      "publisher": "Faber & Faber",
+      "isbn": "978-0865479388",
+      "notes": "Evoluzione della fedelta sonora, dai test a confronto di Edison alla Loudness War",
+      "modules": [
+        "03",
+        "04",
+        "05",
+        "08"
+      ]
+    },
+    {
+      "id": "moorefield2005",
+      "citation_key": "Moorefield, 2005",
+      "type": "book",
+      "title": "The Producer as Composer: Shaping the Sounds of Popular Music",
+      "author": "Moorefield, Virgil",
+      "year": 2005,
+      "publisher": "MIT Press",
+      "isbn": "978-0262134576",
+      "notes": "Lo studio di registrazione come strumento compositivo: da Phil Spector e George Martin a Brian Eno e Dr. Dre",
+      "modules": [
+        "04",
+        "05",
+        "07",
+        "08"
+      ]
+    },
+    {
+      "id": "lewisohn1988",
+      "citation_key": "Lewisohn, 1988",
+      "type": "book",
+      "title": "The Beatles Recording Sessions: The Official Abbey Road Studio Session Notes 1962-1970",
+      "author": "Lewisohn, Mark",
+      "year": 1988,
+      "publisher": "Harmony Books",
+      "isbn": "978-0517570661",
+      "notes": "Documentazione documentale giorno per giorno delle innovazioni tecniche di Tomorrow Never Knows e Sgt. Pepper",
+      "modules": [
+        "04"
+      ]
+    },
+    {
+      "id": "schaeffer1966",
+      "citation_key": "Schaeffer, 1966",
+      "type": "book",
+      "title": "Traite des objets musicaux",
+      "author": "Schaeffer, Pierre",
+      "year": 1966,
+      "publisher": "Editions du Seuil",
+      "location": "Paris",
+      "notes": "Fondamento teorico della Musique Concrete, dell'ascolto ridotto e dell'oggetto sonoro acusmatico",
+      "modules": [
+        "04",
+        "07"
+      ]
+    },
+    {
+      "id": "pinchtrocco2002",
+      "citation_key": "Pinch & Trocco, 2002",
+      "type": "book",
+      "title": "Analog Days: The Invention and Impact of the Moog Synthesizer",
+      "author": "Pinch, Trevor & Trocco, Frank",
+      "year": 2002,
+      "publisher": "Harvard University Press",
+      "isbn": "978-0674016170",
+      "notes": "Storia sociotecnica dell'invenzione dei sintetizzatori Moog e Buchla",
+      "modules": [
+        "06"
+      ]
+    },
+    {
+      "id": "schloss2004",
+      "citation_key": "Schloss, 2004",
+      "type": "book",
+      "title": "Making Beats: The Art of Sample-Based Hip-Hop",
+      "author": "Schloss, Joseph G.",
+      "year": 2004,
+      "publisher": "Wesleyan University Press",
+      "isbn": "978-0819566980",
+      "notes": "Etnografia e regole etiche ed estetiche del campionamento hip-hop: chopping, flipping, vinile originale",
+      "modules": [
+        "07"
+      ]
+    },
+    {
+      "id": "roads1996",
+      "citation_key": "Roads, 1996",
+      "type": "book",
+      "title": "The Computer Music Tutorial",
+      "author": "Roads, Curtis",
+      "year": 1996,
+      "publisher": "MIT Press",
+      "isbn": "978-0262680820",
+      "notes": "Il testo enciclopedico di riferimento per sintesi digitale, campionamento, filtri e audio processing",
+      "modules": [
+        "06",
+        "07",
+        "08"
+      ]
+    },
+    {
+      "id": "rumsey2014",
+      "citation_key": "Rumsey & McCormick, 2014",
+      "type": "book",
+      "title": "Sound and Recording: Applications and Theory",
+      "author": "Rumsey, Francis & McCormick, Tim",
+      "year": 2014,
+      "edition": "7th Edition",
+      "publisher": "Focal Press",
+      "isbn": "978-0415843379",
+      "notes": "Manuale tecnico di ingegneria del suono: microfoni, console, conversioni AD/DA e processori di dinamica",
+      "modules": [
+        "03",
+        "04",
+        "05",
+        "08"
+      ]
+    },
+    {
+      "id": "edison_patent_1878",
+      "citation_key": "US Patent 200,521",
+      "type": "patent",
+      "title": "Phonograph or Speaking Machine",
+      "author": "Edison, Thomas Alva",
+      "year": 1878,
+      "patent_number": "US200521A",
+      "filing_date": "1877-12-24",
+      "issue_date": "1878-02-19",
+      "notes": "Brevetto originale del fonografo a cilindro su foglio di stagno",
+      "modules": [
+        "03"
+      ]
+    },
+    {
+      "id": "berliner_patent_1887",
+      "citation_key": "US Patent 372,786",
+      "type": "patent",
+      "title": "Gramophone",
+      "author": "Berliner, Emile",
+      "year": 1887,
+      "patent_number": "US372786A",
+      "filing_date": "1887-05-04",
+      "issue_date": "1887-11-08",
+      "notes": "Brevetto del grammofono a disco piano con incisione a solco laterale",
+      "modules": [
+        "03"
+      ]
+    },
+    {
+      "id": "lespaul_patent_1961",
+      "citation_key": "US Patent 3,029,307",
+      "type": "patent",
+      "title": "Sound Recording Device and Method (Sel-Sync)",
+      "author": "Paul, Lester W.",
+      "year": 1962,
+      "patent_number": "US3029307A",
+      "filing_date": "1954-10-21",
+      "issue_date": "1962-04-10",
+      "notes": "Brevetto della commutazione delle testine di registrazione in testine di riproduzione per sovraincisioni sincronizzate",
+      "modules": [
+        "04"
+      ]
+    },
+    {
+      "id": "moog_patent_1969",
+      "citation_key": "US Patent 3,475,623",
+      "type": "patent",
+      "title": "Electronic High-Pass and Low-Pass Filters Employing the Base to Emitter Resistance of Bipolar Transistors",
+      "author": "Moog, Robert A.",
+      "year": 1969,
+      "patent_number": "US3475623A",
+      "filing_date": "1966-10-10",
+      "issue_date": "1969-10-28",
+      "notes": "Il celebre brevetto del Transistor Ladder Filter (filtro a scala risonante a 24 dB/oct)",
+      "modules": [
+        "06"
+      ]
+    },
+    {
+      "id": "hildebrand_patent_1999",
+      "citation_key": "US Patent 5,974,379",
+      "type": "patent",
+      "title": "Pitch Detection and Intonation Correction Apparatus and Method",
+      "author": "Hildebrand, Harold A.",
+      "year": 1999,
+      "patent_number": "US5974379A",
+      "filing_date": "1997-10-09",
+      "issue_date": "1999-10-26",
+      "notes": "Il brevetto fondativo dell'algoritmo Auto-Tune basato su autocorrelazione e pitch shifting in tempo reale",
+      "modules": [
+        "08"
+      ]
+    }
+  ]
+}

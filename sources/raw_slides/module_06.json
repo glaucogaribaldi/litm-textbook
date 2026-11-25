@@ -1,0 +1,1013 @@
+{
+  "module": "06",
+  "official_title": "Strumenti elettronici, sintetizzatori e MIDI",
+  "presentation_title": "LIMEC SSML – Modulo 6 – Strumenti elettronici, sintetizzatori e MIDI",
+  "presentationId": "1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw",
+  "modifiedTime": "2026-11-24T19:37:46.267Z",
+  "url": "https://docs.google.com/presentation/d/1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw/edit",
+  "status": "ingested_ok",
+  "pptx_size_bytes": 224249,
+  "slides_count": 21,
+  "slides_with_notes_count": 21,
+  "total_links": 25,
+  "total_videos": 25,
+  "total_media_files": 4,
+  "media_files": [
+    {
+      "filename": "image1.jpg",
+      "zip_path": "ppt/media/image1.jpg",
+      "size_bytes": 25767,
+      "sha256_12": "f0fb23beb2b5"
+    },
+    {
+      "filename": "image2.jpg",
+      "zip_path": "ppt/media/image2.jpg",
+      "size_bytes": 39059,
+      "sha256_12": "3705fe3aa39f"
+    },
+    {
+      "filename": "image3.jpg",
+      "zip_path": "ppt/media/image3.jpg",
+      "size_bytes": 23978,
+      "sha256_12": "0f11b9d93c52"
+    },
+    {
+      "filename": "image4.jpg",
+      "zip_path": "ppt/media/image4.jpg",
+      "size_bytes": 41615,
+      "sha256_12": "a823d63744ea"
+    }
+  ],
+  "videos": [
+    {
+      "module": "06",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Beatles · Strawberry Fields Forever",
+      "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+    },
+    {
+      "module": "06",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Dentro un Mellotron Mk II",
+      "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Mellotron Mk II aperto · MrMellotronman · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ELP · Lucky Man | ascolto del disco",
+      "url": "https://www.youtube.com/watch?v=yRvljAT4O6Q"
+    },
+    {
+      "module": "06",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Il Moog modulare di Keith Emerson | dimostrazione",
+      "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 6,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Moog modulare di Emerson · EMEAPP · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 6,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Pink Floyd · On the Run",
+      "url": "https://www.youtube.com/watch?v=G0wOOlwXLgA"
+    },
+    {
+      "module": "06",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ricostruzione della sequenza su EMS Synthi AKS",
+      "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 8,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ricostruzione su Synthi AKS · inSynthesis · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 8,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Pink Floyd · Shine On You Crazy Diamond, parti I–V",
+      "url": "https://www.youtube.com/watch?v=Tu7oq3VNgpY"
+    },
+    {
+      "module": "06",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Bob Moog Foundation · il filtro del Minimoog",
+      "url": "https://www.youtube.com/watch?v=yPHJA092a9w"
+    },
+    {
+      "module": "06",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Donna Summer · I Feel Love",
+      "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+    },
+    {
+      "module": "06",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Giorgio Moroder · From Here to Eternity",
+      "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+    },
+    {
+      "module": "06",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "From Here to Eternity · apertura e ingresso della voce",
+      "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+    },
+    {
+      "module": "06",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "I Feel Love · riascolto della stessa sezione",
+      "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+    },
+    {
+      "module": "06",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ascolta A e B · breve esempio preparato per la classe",
+      "url": "https://drive.google.com/file/d/1GnIOMO_nXZnkZ-Ry01VmdbiCSjkGq3Cq/view?usp=drivesdk"
+    },
+    {
+      "module": "06",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "32 programmi di fabbrica del DX7 · SynthMania · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Yamaha DX7 · Classic E-Piano",
+      "url": "https://www.youtube.com/watch?v=FJppOndaD0I"
+    },
+    {
+      "module": "06",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "SynthMania · confronto fra i programmi del DX7",
+      "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Sirius · ascolto integrale",
+      "url": "https://www.youtube.com/watch?v=OkC_oi0ksuw"
+    },
+    {
+      "module": "06",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Eye in the Sky · avvio subito dopo Sirius",
+      "url": "https://www.youtube.com/watch?v=56hqrlQxMMI"
+    }
+  ],
+  "links": [
+    {
+      "module": "06",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Beatles · Strawberry Fields Forever",
+      "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+    },
+    {
+      "module": "06",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Dentro un Mellotron Mk II",
+      "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Mellotron Mk II aperto · MrMellotronman · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 3,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=N26Um8yA11E"
+    },
+    {
+      "module": "06",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ELP · Lucky Man | ascolto del disco",
+      "url": "https://www.youtube.com/watch?v=yRvljAT4O6Q"
+    },
+    {
+      "module": "06",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Il Moog modulare di Keith Emerson | dimostrazione",
+      "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 6,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Moog modulare di Emerson · EMEAPP · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 6,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=xeLnOkYWQ_k"
+    },
+    {
+      "module": "06",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Pink Floyd · On the Run",
+      "url": "https://www.youtube.com/watch?v=G0wOOlwXLgA"
+    },
+    {
+      "module": "06",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ricostruzione della sequenza su EMS Synthi AKS",
+      "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 8,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ricostruzione su Synthi AKS · inSynthesis · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 8,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=u4Hz_srWWVg"
+    },
+    {
+      "module": "06",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Pink Floyd · Shine On You Crazy Diamond, parti I–V",
+      "url": "https://www.youtube.com/watch?v=Tu7oq3VNgpY"
+    },
+    {
+      "module": "06",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Bob Moog Foundation · il filtro del Minimoog",
+      "url": "https://www.youtube.com/watch?v=yPHJA092a9w"
+    },
+    {
+      "module": "06",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Donna Summer · I Feel Love",
+      "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+    },
+    {
+      "module": "06",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Giorgio Moroder · From Here to Eternity",
+      "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+    },
+    {
+      "module": "06",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "From Here to Eternity · apertura e ingresso della voce",
+      "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+    },
+    {
+      "module": "06",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "I Feel Love · riascolto della stessa sezione",
+      "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+    },
+    {
+      "module": "06",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ascolta A e B · breve esempio preparato per la classe",
+      "url": "https://drive.google.com/file/d/1GnIOMO_nXZnkZ-Ry01VmdbiCSjkGq3Cq/view?usp=drivesdk"
+    },
+    {
+      "module": "06",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "32 programmi di fabbrica del DX7 · SynthMania · Apri il video ↗",
+      "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Yamaha DX7 · Classic E-Piano",
+      "url": "https://www.youtube.com/watch?v=FJppOndaD0I"
+    },
+    {
+      "module": "06",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "SynthMania · confronto fra i programmi del DX7",
+      "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+    },
+    {
+      "module": "06",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Sirius · ascolto integrale",
+      "url": "https://www.youtube.com/watch?v=OkC_oi0ksuw"
+    },
+    {
+      "module": "06",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Eye in the Sky · avvio subito dopo Sirius",
+      "url": "https://www.youtube.com/watch?v=56hqrlQxMMI"
+    }
+  ],
+  "slides": [
+    {
+      "slide_number": 1,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "01",
+        "Strumenti elettronici, sintetizzatori e MIDI",
+        "Dal Mellotron al DX7:",
+        "il sintetizzatore entra nella band",
+        "Laboratorio di innovazione e tecnologia musicale",
+        "Giacomo Zavattoni · LIMEC SSML"
+      ],
+      "speaker_notes": "0–20 min, slide 1–3. Proiettore e impianto stereo. Aprire prima i link, disattivare la riproduzione automatica e verificare il volume. Iniziare dall’audio dei Beatles, a schermo coperto. Chiedere di scrivere separatamente quale suono si sente e con quale gesto potrebbe essere stato prodotto.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 2,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "02",
+        "Chi suona il flauto?",
+        "The Beatles · Strawberry Fields Forever",
+        "Dentro un Mellotron Mk II",
+        "Primo ascolto: imitate le prime quattro note.",
+        "Secondo ascolto: il respiro cambia come vi aspettate?",
+        "The Beatles, 1967 · Confronto tra disco e meccanismo"
+      ],
+      "speaker_notes": "Usare l’apertura, fermarsi appena entra la voce. Paul McCartney suona la tastiera del Mellotron: il fiato che si sente è già inciso. Nel secondo filmato osservare cosa si muove premendo un tasto. Non aspettarsi di dedurre il dispositivo dal solo ascolto.\nMateriali: https://www.youtube.com/watch?v=HtUH9z_Oey8\nhttps://www.youtube.com/watch?v=N26Um8yA11E",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 2,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "The Beatles · Strawberry Fields Forever",
+          "url": "https://www.youtube.com/watch?v=HtUH9z_Oey8"
+        },
+        {
+          "module": "06",
+          "slide_number": 2,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Dentro un Mellotron Mk II",
+          "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 3,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "03",
+        "Un nastro per ogni tasto",
+        "Premendo un tasto, il nastro passa sulla testina.",
+        "La nota comincia da una vera esecuzione registrata. Il tastierista ne sceglie ingresso e durata, entro la lunghezza del nastro.",
+        "Mellotron Mk II aperto · MrMellotronman · Apri il video ↗"
+      ],
+      "speaker_notes": "Far indicare nastro, testina e trascinamento. Tenendo premuto il tasto il nastro disponibile prima o poi finisce; al rilascio torna alla posizione di partenza. Domanda: cosa avviene attaccando più volte la stessa nota? Collegamento con il campionamento, distinguendo nastro analogico e memoria digitale.\nMateriali: https://www.youtube.com/watch?v=N26Um8yA11E",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 3,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Mellotron Mk II aperto · MrMellotronman · Apri il video ↗",
+          "url": "https://www.youtube.com/watch?v=N26Um8yA11E"
+        },
+        {
+          "module": "06",
+          "slide_number": 3,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=N26Um8yA11E"
+        }
+      ],
+      "media_refs": [
+        "image1.jpg"
+      ]
+    },
+    {
+      "slide_number": 4,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "04",
+        "Una tastiera: sorgenti sonore e controllo",
+        "Mellotron",
+        "Ogni tasto richiama una nota già incisa.",
+        "Synth analogico",
+        "Il circuito genera il segnale; i controlli ne modellano il timbro.",
+        "Sintesi FM",
+        "Un oscillatore ne modula un altro, cambiando lo spettro.",
+        "MIDI",
+        "La tastiera invia istruzioni a uno strumento che produce audio."
+      ],
+      "speaker_notes": "20–40 min, slide 4–6. Mappa iniziale da riprendere alla fine. Chiedere quali righe descrivono come nasce il suono e quale descrive come passa un gesto. Ricordare che il DX7 è sia sintetizzatore sia dispositivo MIDI.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 5,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "05",
+        "Lucky Man: quando il synth prende la parola",
+        "ELP · Lucky Man | ascolto del disco",
+        "Il Moog modulare di Keith Emerson | dimostrazione",
+        "Entrate dall’ultima strofa. Seguite una nota del solo:",
+        "scivola verso la successiva o riparte con un nuovo attacco?",
+        "Emerson, Lake & Palmer, 1970 · Dimostrazione: Museum of Music Technology / EMEAPP"
+      ],
+      "speaker_notes": "Entrare poco prima della coda strumentale; ascoltare poi tutta la coda. Prima nominare gli strumenti già presenti, poi descrivere il nuovo primo piano. Ripetere un passaggio e tracciare nell’aria il profilo dell’altezza. La seconda fonte mostra il sistema di Emerson, non la seduta originale.\nMateriali: https://www.youtube.com/watch?v=yRvljAT4O6Q\nhttps://www.youtube.com/watch?v=xeLnOkYWQ_k",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 5,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "ELP · Lucky Man | ascolto del disco",
+          "url": "https://www.youtube.com/watch?v=yRvljAT4O6Q"
+        },
+        {
+          "module": "06",
+          "slide_number": 5,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Il Moog modulare di Keith Emerson | dimostrazione",
+          "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 6,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "06",
+        "Che cosa controlla il musicista?",
+        "L’oscillatore fornisce il suono di partenza. Il filtro ne modifica la brillantezza.",
+        "L’inviluppo regola come il suono entra e si spegne. Il portamento fa scivolare l’altezza tra due note.",
+        "Moog modulare di Emerson · EMEAPP · Apri il video ↗"
+      ],
+      "speaker_notes": "Mettere in pausa sul pannello. I cavi collegano i moduli; una patch è una configurazione, non un singolo timbro immutabile. Separare l’altezza che scivola dal filtro che cambia la brillantezza. Far cantare lo stesso intervallo con e senza scivolamento.\nMateriali: https://www.youtube.com/watch?v=xeLnOkYWQ_k",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 6,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Moog modulare di Emerson · EMEAPP · Apri il video ↗",
+          "url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k"
+        },
+        {
+          "module": "06",
+          "slide_number": 6,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=xeLnOkYWQ_k"
+        }
+      ],
+      "media_refs": [
+        "image2.jpg"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "07",
+        "Pink Floyd: una sequenza in fuga",
+        "Pink Floyd · On the Run",
+        "Ricostruzione della sequenza su EMS Synthi AKS",
+        "Battete il giro con un dito. Poi seguite un suono",
+        "che sembra avvicinarsi o allontanarsi: è lo stesso strato?",
+        "The Dark Side of the Moon, 1973 · Ricostruzione tecnica: inSynthesis"
+      ],
+      "speaker_notes": "40–75 min, slide 7–10. Avviare dall’inizio e ascoltare finché il pattern è riconoscibile sotto gli altri suoni. Dividere la classe: metà segue la figura ripetuta, metà annota entrate, uscite e movimento. Nel secondo video individuare programmazione e avvio del sequencer. Non attribuire ogni effetto del master al solo EMS.\nMateriali: https://www.youtube.com/watch?v=G0wOOlwXLgA\nhttps://www.youtube.com/watch?v=u4Hz_srWWVg",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 7,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Pink Floyd · On the Run",
+          "url": "https://www.youtube.com/watch?v=G0wOOlwXLgA"
+        },
+        {
+          "module": "06",
+          "slide_number": 7,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ricostruzione della sequenza su EMS Synthi AKS",
+          "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 8,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "08",
+        "EMS Synthi AKS: la macchina ripete il gesto",
+        "Il sequencer ripete una successione di passi. Chi suona può cambiare i controlli mentre il giro continua.",
+        "Quando il timbro si apre, è cambiata anche la melodia?",
+        "Ricostruzione su Synthi AKS · inSynthesis · Apri il video ↗"
+      ],
+      "speaker_notes": "Fermare il video sul pannello: distinguere la matrice di collegamento dal controllo delle note. Riascoltare il disco pochi secondi. Chiedere se una figura ripetuta è necessariamente una registrazione in loop. Risposta: può essere anche un ordine di note ripetuto che pilota un generatore.\nMateriali: https://www.youtube.com/watch?v=u4Hz_srWWVg",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 8,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ricostruzione su Synthi AKS · inSynthesis · Apri il video ↗",
+          "url": "https://www.youtube.com/watch?v=u4Hz_srWWVg"
+        },
+        {
+          "module": "06",
+          "slide_number": 8,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=u4Hz_srWWVg"
+        }
+      ],
+      "media_refs": [
+        "image4.jpg"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "09",
+        "Shine On: uno sfondo e una voce solista",
+        "Pink Floyd · Shine On You Crazy Diamond, parti I–V",
+        "Bob Moog Foundation · il filtro del Minimoog",
+        "Ascoltate l’apertura. Indicate prima il tappeto continuo,",
+        "poi la linea che si stacca e infine l’ingresso della chitarra.",
+        "Wish You Were Here, 1975 · Richard Wright alle tastiere"
+      ],
+      "speaker_notes": "Riprodurre i primi 2–3 minuti; non saltare subito al celebre motivo di quattro note della chitarra. Far segnare quando si percepisce una linea melodica davanti allo sfondo. Il Minimoog è una delle voci della stratificazione: non descrivere l’intera introduzione come un solo sintetizzatore.\nMateriali: https://www.youtube.com/watch?v=Tu7oq3VNgpY\nhttps://www.youtube.com/watch?v=yPHJA092a9w",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 9,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Pink Floyd · Shine On You Crazy Diamond, parti I–V",
+          "url": "https://www.youtube.com/watch?v=Tu7oq3VNgpY"
+        },
+        {
+          "module": "06",
+          "slide_number": 9,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Bob Moog Foundation · il filtro del Minimoog",
+          "url": "https://www.youtube.com/watch?v=yPHJA092a9w"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 10,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "10",
+        "Due brani, due incarichi per il synth",
+        "On the Run",
+        "La sequenza insiste; il paesaggio attorno cambia.",
+        "Shine On",
+        "Una linea lenta si distingue sopra suoni sostenuti.",
+        "Prova d’ascolto",
+        "Confrontate venti secondi di ciascun brano senza guardare lo schermo.",
+        "Discussione",
+        "Che cosa perderemmo togliendo la sequenza? E togliendo la melodia?"
+      ],
+      "speaker_notes": "Concludere il blocco Floyd facendo proporre un titolo alternativo per ciascun estratto basato sul movimento udito. Invitare a sostenere ogni lettura con un momento preciso. Pausa 75–85 minuti.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 11,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "11",
+        "I Feel Love: dove finisce la cassa e inizia il basso?",
+        "Donna Summer · I Feel Love",
+        "Giorgio Moroder · From Here to Eternity",
+        "Prima battete il piede sulla pulsazione. Poi lasciate fermo",
+        "il piede e provate a cantare la figura elettronica.",
+        "1977 · Due produzioni da confrontare sullo stesso impianto"
+      ],
+      "speaker_notes": "85–115 min, slide 11–13. Primo ascolto dall’introduzione fino alla voce. Secondo giro: un gruppo batte la cassa, uno vocalizza gli attacchi del basso. La voce lunga contrasta con la suddivisione regolare. Chiedere come cambia l’effetto rispetto a On the Run.\nMateriali: https://www.youtube.com/watch?v=nTNcCKq6V2c\nhttps://www.youtube.com/watch?v=qTFEyFEu1Fk",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 11,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Donna Summer · I Feel Love",
+          "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+        },
+        {
+          "module": "06",
+          "slide_number": 11,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Giorgio Moroder · From Here to Eternity",
+          "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 12,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "12",
+        "Il sequencer prima del MIDI",
+        "Passo",
+        "Una posizione del giro può contenere una nota o una pausa.",
+        "Clock",
+        "Gli impulsi stabiliscono quando avanzare al passo seguente.",
+        "Controllo analogico",
+        "Tensioni di controllo e segnali di gate possono pilotare altezza e attacco.",
+        "Ascolto",
+        "Cambiare un filtro durante il giro modifica il timbro senza riscrivere le note."
+      ],
+      "speaker_notes": "Non ricostruire il cablaggio specifico di I Feel Love come se fosse noto. Usare questo modello per distinguere tre cose: contenuto del giro, sincronizzazione e audio. Far scandire otto passi a un gruppo mentre il docente indica le pause: la classe è il clock, il gesto del docente è la sequenza.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 13,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "13",
+        "Moroder: che cosa lascia spazio alla voce?",
+        "From Here to Eternity · apertura e ingresso della voce",
+        "I Feel Love · riascolto della stessa sezione",
+        "Confrontate voce, basso e pulsazione.",
+        "Quale elemento resta riconoscibile quando entra il canto?",
+        "Giorgio Moroder / Donna Summer · ascolto comparato"
+      ],
+      "speaker_notes": "Per From Here to Eternity far partire l’apertura e fermarsi dopo la prima frase cantata. Mantenere un volume confrontabile. Far descrivere con due verbi le relazioni: il basso insiste, la voce si distende, un effetto risponde. Accettare descrizioni diverse se legate a un punto udibile.\nMateriali: https://www.youtube.com/watch?v=qTFEyFEu1Fk\nhttps://www.youtube.com/watch?v=nTNcCKq6V2c",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 13,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "From Here to Eternity · apertura e ingresso della voce",
+          "url": "https://www.youtube.com/watch?v=qTFEyFEu1Fk"
+        },
+        {
+          "module": "06",
+          "slide_number": 13,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "I Feel Love · riascolto della stessa sezione",
+          "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 14,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "14",
+        "Otto note, due timbri",
+        "Ascolta A e B · breve esempio preparato per la classe",
+        "Riascolta · conta le otto note in ciascuna versione",
+        "A: un basso. B: un timbro di campane.",
+        "Che cosa è rimasto identico durante la pausa?",
+        "Clip originale · due rese audio della stessa frase; nessun software necessario"
+      ],
+      "speaker_notes": "115–135 min, slide 14–16. Riprodurre tutto il file, circa sette secondi. Note MIDI di riferimento: 48, 55, 60, 58, 55, 51, 53, 55. Stessi attacchi e altezze di base, generatori timbrici diversi. Il file è un WAV didattico: la classe sente audio, non messaggi MIDI. Non è una registrazione del DX7.\nMateriali: https://drive.google.com/file/d/1GnIOMO_nXZnkZ-Ry01VmdbiCSjkGq3Cq/view?usp=drivesdk",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 14,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ascolta A e B · breve esempio preparato per la classe",
+          "url": "https://drive.google.com/file/d/1GnIOMO_nXZnkZ-Ry01VmdbiCSjkGq3Cq/view?usp=drivesdk"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 15,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "15",
+        "Il cavo MIDI e il cavo audio",
+        "1 · Tastiera",
+        "Premo un tasto. La tastiera codifica nota e velocity.",
+        "2 · MIDI OUT → IN",
+        "Il ricevitore legge il messaggio sul canale previsto.",
+        "3 · Generatore",
+        "Il programma selezionato determina con quale timbro suona la nota.",
+        "4 · Uscita audio",
+        "Dal sintetizzatore il segnale va al mixer, poi ai diffusori."
+      ],
+      "speaker_notes": "Chiedere: se stacco il cavo audio dal sintetizzatore esterno, continuerà a ricevere note? Sì, ma il mixer non riceve il suo suono. Se il sequencer continua a funzionare ma scollego il MIDI prima della prossima nota, quella nota non arriva. Distinguere questi casi dal sintetizzatore che suona con la propria tastiera interna.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 16,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "16",
+        "Che cosa viaggia nel MIDI?",
+        "Note On",
+        "Quale nota inizia, su quale canale e con quale velocity.",
+        "Note Off",
+        "Quando la nota viene rilasciata; la coda dipende dal suono.",
+        "Control Change",
+        "Per esempio: movimento della ruota di modulazione o pedale sustain.",
+        "Program Change",
+        "Seleziona un programma del ricevitore. Il timbro dipende dallo strumento."
+      ],
+      "speaker_notes": "Collocare l’affermazione dello standard nel 1983. Una nota non invia l’onda sonora dello strumento che la trasmette. Velocity indica la velocità d’attacco del tasto, non un comando universale di volume: una patch può usarla anche per variare il timbro. Richiamare la clip A/B.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 17,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "17",
+        "Yamaha DX7: ascoltare il programma",
+        "Nel 1983 il DX7 porta la sintesi FM digitale in una tastiera polifonica con MIDI.",
+        "Nel video scegliete tre famiglie: piano elettrico, basso, campana. Come riconoscete ogni attacco?",
+        "32 programmi di fabbrica del DX7 · SynthMania · Apri il video ↗"
+      ],
+      "speaker_notes": "135–160 min, slide 17–19. La dimostrazione su hardware identifica lo strumento senza dedurlo da un disco. Selezionare programmi mostrati sul display o indicati nel video; far sentire almeno un attacco e una coda di ciascuna famiglia. Il primo DX7 ha 16 voci di polifonia e sei operatori per voce.\nMateriali: https://www.youtube.com/watch?v=F3rrjQtQe5A",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 17,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "32 programmi di fabbrica del DX7 · SynthMania · Apri il video ↗",
+          "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+        },
+        {
+          "module": "06",
+          "slide_number": 17,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=F3rrjQtQe5A"
+        }
+      ],
+      "media_refs": [
+        "image3.jpg"
+      ]
+    },
+    {
+      "slide_number": 18,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "18",
+        "FM: perché una nota può diventare metallica?",
+        "Portante",
+        "È l’operatore che, in questo esempio, sentiamo in uscita.",
+        "Modulante",
+        "Un secondo operatore modifica la portante e genera nuove componenti sonore.",
+        "Attacco",
+        "Con molta modulazione all’inizio, la nota può partire brillante e poi addolcirsi.",
+        "DX7",
+        "Sei operatori si combinano secondo 32 schemi di collegamento, detti algoritmi."
+      ],
+      "speaker_notes": "Partire da una sinusoide immaginata come un fischio puro. Confrontarla con l’attacco ricco del piano elettrico. Il rapporto di frequenza tra gli operatori influisce sulla distribuzione delle componenti; rapporti non interi possono dare timbri campaniformi. L’inviluppo del modulante può far svanire la brillantezza prima del volume. Non ogni patch è organizzata in una sola coppia.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 19,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "19",
+        "Il tocco cambia anche l’attacco?",
+        "Yamaha DX7 · Classic E-Piano",
+        "SynthMania · confronto fra i programmi del DX7",
+        "Seguite l’attacco di una nota più accentata.",
+        "Oltre al volume cambia anche la brillantezza?",
+        "Confronto di dimostrazioni; la risposta al tocco dipende dal programma."
+      ],
+      "speaker_notes": "Scegliere nel primo video una frase con accenti e ripeterla. Far separare tre osservazioni: forza percepita, brillantezza iniziale, durata della coda. Non presentare il video come un test a velocity controllata. Spiegare che una patch può associare la velocity al livello di operatori diversi.\nMateriali: https://www.youtube.com/watch?v=FJppOndaD0I\nhttps://www.youtube.com/watch?v=F3rrjQtQe5A",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 19,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Yamaha DX7 · Classic E-Piano",
+          "url": "https://www.youtube.com/watch?v=FJppOndaD0I"
+        },
+        {
+          "module": "06",
+          "slide_number": 19,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "SynthMania · confronto fra i programmi del DX7",
+          "url": "https://www.youtube.com/watch?v=F3rrjQtQe5A"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 20,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "20",
+        "Alan Parsons Project: l’ingresso della canzone",
+        "Sirius · ascolto integrale",
+        "Eye in the Sky · avvio subito dopo Sirius",
+        "Un gruppo segue il motivo ripetuto, uno gli ingressi,",
+        "uno il primo piano. Quando cambia il vostro punto di ascolto?",
+        "Eye in the Sky, 1982 · Ascolto di produzione, precedente al DX7."
+      ],
+      "speaker_notes": "160–180 min, slide 20–21. Aprire entrambi i link prima della lezione; avviare il secondo appena termina Sirius. Le due pagine possono inserire una pausa: per la transizione senza interruzione usare l’album disponibile in aula. Non attribuire questo disco al DX7: è precedente. Premiare le descrizioni di arrangiamento, registro e densità sostenute da un momento preciso dell’ascolto.\nMateriali: https://www.youtube.com/watch?v=OkC_oi0ksuw\nhttps://www.youtube.com/watch?v=56hqrlQxMMI",
+      "links": [
+        {
+          "module": "06",
+          "slide_number": 20,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Sirius · ascolto integrale",
+          "url": "https://www.youtube.com/watch?v=OkC_oi0ksuw"
+        },
+        {
+          "module": "06",
+          "slide_number": 20,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Eye in the Sky · avvio subito dopo Sirius",
+          "url": "https://www.youtube.com/watch?v=56hqrlQxMMI"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 21,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 6",
+        "21",
+        "L’ultima domanda",
+        "Se tolgo la figura iniziale di Sirius,",
+        "l’ingresso della canzone",
+        "ha ancora lo stesso peso?",
+        "Scegliete un passaggio ascoltato oggi.",
+        "Dite chi genera il suono, chi decide le note e che cosa cambia nel brano."
+      ],
+      "speaker_notes": "Negli ultimi minuti ogni gruppo consegna due frasi: una sulla sorgente o sul controllo, una sulla funzione musicale. Risposte possibili: Mellotron/riproduzione di una registrazione; EMS/sequenza; DX7/sintesi FM; MIDI/istruzioni. Tornare al flauto dei Beatles e chiedere se ora si risponderebbe diversamente alla domanda iniziale.",
+      "links": [],
+      "media_refs": []
+    }
+  ]
+}

@@ -1,0 +1,2178 @@
+{
+  "module": "03",
+  "official_title": "La nascita della registrazione sonora",
+  "presentation_title": "LIMEC SSML – Modulo 3 – La nascita della registrazione sonora",
+  "presentationId": "1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo",
+  "modifiedTime": "2026-11-24T19:37:39.961Z",
+  "url": "https://docs.google.com/presentation/d/1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo/edit",
+  "status": "ingested_ok",
+  "pptx_size_bytes": 1220223,
+  "slides_count": 33,
+  "slides_with_notes_count": 33,
+  "total_links": 86,
+  "total_videos": 12,
+  "total_media_files": 13,
+  "media_files": [
+    {
+      "filename": "image1.jpg",
+      "zip_path": "ppt/media/image1.jpg",
+      "size_bytes": 104514,
+      "sha256_12": "a99fb1daee45"
+    },
+    {
+      "filename": "image10.jpg",
+      "zip_path": "ppt/media/image10.jpg",
+      "size_bytes": 211216,
+      "sha256_12": "041b1df884d2"
+    },
+    {
+      "filename": "image11.jpg",
+      "zip_path": "ppt/media/image11.jpg",
+      "size_bytes": 72823,
+      "sha256_12": "3fadc09a4f38"
+    },
+    {
+      "filename": "image12.jpg",
+      "zip_path": "ppt/media/image12.jpg",
+      "size_bytes": 112863,
+      "sha256_12": "08a9c09e54fe"
+    },
+    {
+      "filename": "image13.jpg",
+      "zip_path": "ppt/media/image13.jpg",
+      "size_bytes": 114647,
+      "sha256_12": "26802f8cd607"
+    },
+    {
+      "filename": "image2.jpg",
+      "zip_path": "ppt/media/image2.jpg",
+      "size_bytes": 68360,
+      "sha256_12": "33747911e2b4"
+    },
+    {
+      "filename": "image3.jpg",
+      "zip_path": "ppt/media/image3.jpg",
+      "size_bytes": 37626,
+      "sha256_12": "76da81d3ad20"
+    },
+    {
+      "filename": "image4.jpg",
+      "zip_path": "ppt/media/image4.jpg",
+      "size_bytes": 77551,
+      "sha256_12": "b6fc1e4fe636"
+    },
+    {
+      "filename": "image5.jpg",
+      "zip_path": "ppt/media/image5.jpg",
+      "size_bytes": 61913,
+      "sha256_12": "2f75f2ce8540"
+    },
+    {
+      "filename": "image6.jpg",
+      "zip_path": "ppt/media/image6.jpg",
+      "size_bytes": 33319,
+      "sha256_12": "ecd1fe46db0c"
+    },
+    {
+      "filename": "image7.jpg",
+      "zip_path": "ppt/media/image7.jpg",
+      "size_bytes": 108734,
+      "sha256_12": "dd514db4d30c"
+    },
+    {
+      "filename": "image8.jpg",
+      "zip_path": "ppt/media/image8.jpg",
+      "size_bytes": 32055,
+      "sha256_12": "1bb247c78c2e"
+    },
+    {
+      "filename": "image9.jpg",
+      "zip_path": "ppt/media/image9.jpg",
+      "size_bytes": 68965,
+      "sha256_12": "a06641d7b035"
+    }
+  ],
+  "videos": [
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · First Sounds, il progetto di recupero",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 10,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · apri il video dello Smithsonian",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · Making a Record",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · fonografo, Smithsonian",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · Making a Record, British Pathé",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · Capturing Sound, Mark Katz / LOC",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · progetto First Sounds",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=Pn1r2-t59gA",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    }
+  ],
+  "links": [
+    {
+      "module": "03",
+      "slide_number": 1,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "ASCOLTO INIZIALE · un frammento del 1860",
+      "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 2,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/scott.php",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 6,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AUDIO · ricostruzione First Sounds, edizione maggio 2010",
+      "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · First Sounds, il progetto di recupero",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/scott.php",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 7,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://allthatsinteresting.com/edouard-leon-scott-de-martinville",
+      "url": "https://allthatsinteresting.com/edouard-leon-scott-de-martinville"
+    },
+    {
+      "module": "03",
+      "slide_number": 9,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 9,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "03",
+      "slide_number": 10,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · apri il video dello Smithsonian",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 10,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.si.edu/object/yt_KRnTFiXkNFw",
+      "url": "https://www.si.edu/object/yt_KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 11,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history.php",
+      "url": "https://cylinders.library.ucsb.edu/history.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 11,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://collection.sciencemuseumgroup.org.uk/objects/co10557/blue-amberol-phonograph-recording-cylinder",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co10557/blue-amberol-phonograph-recording-cylinder"
+    },
+    {
+      "module": "03",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history.php",
+      "url": "https://cylinders.library.ucsb.edu/history.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 13,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AUDIO · archivio Thomas Edison National Historical Park",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 13,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 14,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/h",
+      "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/"
+    },
+    {
+      "module": "03",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history.php",
+      "url": "https://cylinders.library.ucsb.edu/history.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 17,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 17,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "03",
+      "slide_number": 18,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AUDIO · il test conservato e commentato da CHARM",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 18,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 19,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "03",
+      "slide_number": 19,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YOUTUBE · Making a Record",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 20,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 21,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/",
+      "url": "https://www.loc.gov/collections/national-jukebox/"
+    },
+    {
+      "module": "03",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://mainspringpress.org/2025/08/01/early-victor-advertisements-1901-1909/",
+      "url": "https://mainspringpress.org/2025/08/01/early-victor-advertisements-1901-1909/"
+    },
+    {
+      "module": "03",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "AUDIO · Caruso, esempio storico CHARM",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 24,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 25,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 27,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 27,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/scott.php",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 31,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    },
+    {
+      "module": "03",
+      "slide_number": 31,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Au clair de la lune · First Sounds",
+      "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cilindro Edison · Sousa’s Band, 1909",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Melba · test della distanza",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Caruso · campione del 1902",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · fonografo, Smithsonian",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · Making a Record, British Pathé",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · Capturing Sound, Mark Katz / LOC",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "YouTube · progetto First Sounds",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/scott.php",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "First Sounds · tracce e ricostruzioni di Scott",
+      "url": "https://firstsounds.org/sounds/scott.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "National Park Service · Edison e archivio audio",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "UCSB · storia e collezioni di cilindri",
+      "url": "https://cylinders.library.ucsb.edu/history.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Science Museum Group · fabbricazione del disco",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "CHARM · storia e ascolti comparati",
+      "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Library of Congress · National Jukebox",
+      "url": "https://www.loc.gov/collections/national-jukebox/"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3",
+      "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://firstsounds.org/sounds/1860-Scott-Torquato-Tassos-Aminta.mp3",
+      "url": "https://firstsounds.org/sounds/1860-Scott-Torquato-Tassos-Aminta.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm",
+      "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+      "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=Pn1r2-t59gA",
+      "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+      "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/redist/audio/History_01.mp3",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_01.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3",
+      "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm",
+      "url": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm"
+    },
+    {
+      "module": "03",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    }
+  ],
+  "slides": [
+    {
+      "slide_number": 1,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "01",
+        "La nascita della",
+        "registrazione sonora",
+        "Una performance può tornare.",
+        "Una copia può viaggiare.",
+        "Laboratorio di innovazione e tecnologia musicale",
+        "Giacomo Zavattoni · A.A. 2026/2027"
+      ],
+      "speaker_notes": "Lezione di tre ore. Obiettivo: collegare il funzionamento delle macchine ai cambiamenti della performance, dell’ascolto e della filiera musicale. Il percorso resta centrato sulla fase meccanico-acustica. Elettricità e microfono compaiono solo come anticipazione.\nPreparazione: uscita audio dell’aula, browser con link aperti e volume iniziale basso. I media si aprono con i collegamenti nelle slide. Non sono incorporati né disponibili offline. Le note contengono una conduzione suggerita per ogni passaggio.\nImmagine: incisione del fonografo, Scientific American, 22 dicembre 1877, riprodotta dal National Park Service.\nFONTI E RISORSE\nhttps://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 1,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+        }
+      ],
+      "media_refs": [
+        "image1.jpg"
+      ]
+    },
+    {
+      "slide_number": 2,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "02",
+        "Un suono senza il suo corpo",
+        "Che cosa riconoscete?",
+        "Che cosa vi manca?",
+        "Prima ascoltiamo. Poi identifichiamo voce, macchina e documento.",
+        "ASCOLTO INIZIALE · un frammento del 1860"
+      ],
+      "speaker_notes": "Conduzione: 7 minuti. Riprodurre il breve frammento senza anticiparne l’identità. Far scrivere due parole: una su ciò che si sente e una su ciò che si immagina. Raccogliere risposte su rumore, distanza e voce. Evitare di chiedere di indovinare una data. Il materiale tornerà alla slide 7 con il suo contesto. Una traccia poco intelligibile può avere enorme valore documentario.\nFONTI E RISORSE\nhttps://firstsounds.org/sounds/scott.php",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 2,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "ASCOLTO INIZIALE · un frammento del 1860",
+          "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 2,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://firstsounds.org/sounds/scott.php",
+          "url": "https://firstsounds.org/sounds/scott.php"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 3,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "03",
+        "Partitura e registrazione",
+        "Partitura",
+        "Prescrive aspetti di una possibile esecuzione. Un interprete li realizza ogni volta.",
+        "Registrazione",
+        "Fissa una traccia sonora di una determinata esecuzione, attraverso un apparato.",
+        "Riproduzione",
+        "Ripropone quella traccia in un altro luogo e momento, con un nuovo sistema di ascolto."
+      ],
+      "speaker_notes": "Conduzione: 6 minuti. Riprendere il modulo 2. Chiedere: due pianisti che leggono lo stesso spartito producono lo stesso evento? Due persone che ascoltano la stessa registrazione vivono la stessa esperienza? Distinguere identità della traccia e variabilità dell’ascolto. La registrazione non cancella il concerto né l’interpretazione. Introduce un nuovo oggetto musicale, legato a una performance specifica. Esempi e domande sono elaborazione didattica.\nFONTI E RISORSE",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 4,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "04",
+        "Il percorso della lezione",
+        "Incidere il suono",
+        "Fonautografo, fonografo e materiali dei primi supporti.",
+        "Registrare una performance",
+        "Tromba, posizione degli esecutori, durata e ascolti comparati.",
+        "Costruire un mercato",
+        "Grammofono, matrici, copie, artisti e cataloghi.",
+        "Conservare e scegliere",
+        "Archivi, riascolto critico e laboratorio di catalogazione."
+      ],
+      "speaker_notes": "Regia per 180 minuti, comprensivi di pausa. Slide 1–7: 35 minuti. Slide 8–16: 40 minuti. Pausa: 10 minuti. Slide 17–24: 40 minuti. Slide 25–30: 35 minuti. Slide 31–33: 20 minuti fra sintesi, verifica e risorse. I tempi sono una guida flessibile per il docente e non compaiono nella mappa proiettata. Le note delle singole slide indicano modalità di conduzione, non un vincolo rigido.\nFONTI E RISORSE",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 5,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "05",
+        "Cinque snodi, più storie parallele",
+        "1857",
+        "Scott brevetta il fonografo.",
+        "1877",
+        "Il fonografo di Edison registra e riproduce.",
+        "Anni 1880",
+        "La ricerca sulla cera rende i supporti più pratici.",
+        "1887",
+        "Berliner brevetta il grammofono.",
+        "Anni 1920",
+        "Il disco si afferma e inizia la registrazione elettrica."
+      ],
+      "speaker_notes": "Conduzione: 6 minuti. Leggere come cronologia orientativa, evitando la favola di un solo inventore. Brevetto, prototipo e diffusione commerciale non coincidono. Cilindri e dischi convivono per decenni. I laboratori di Bell e Tainter contribuiscono allo sviluppo della cera. Non attribuire a Edison l’intera catena di innovazioni. La transizione all’elettrico sarà oggetto del passaggio conclusivo.\nFONTI E RISORSE\nhttps://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm\nhttps://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm\nhttps://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm\nhttps://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records\nhttps://charm.rhul.ac.uk/history/p20_4_1.html",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 5,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 5,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 5,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 5,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+        },
+        {
+          "module": "03",
+          "slide_number": 5,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 6,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "06",
+        "Il fotografo: rendere visibile il suono",
+        "Scott de Martinville studia la voce come traccia grafica.",
+        "Il sistema del 1859 incide il nerofumo su un supporto in movimento.",
+        "La lettura sonora arriverà molto più tardi.",
+        "Disegno del 1859 · Archives INPI, tramite NPS"
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Indicare tromba, membrana e superficie di scrittura. Collegare al modulo sulla notazione: qui il segno deriva direttamente dalla vibrazione. Scott cercava una scrittura del suono da interpretare, non un apparecchio capace di riprodurlo. Chiedere: che differenza c’è fra disegnare una nota e registrare il movimento dell’aria?\nFONTI E RISORSE\nhttps://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 6,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+        }
+      ],
+      "media_refs": [
+        "image2.jpg"
+      ]
+    },
+    {
+      "slide_number": 7,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "07",
+        "Ascolto 1 · Au clair de la lune",
+        "9 aprile 1860. Una traccia storica resa ascoltabile con il recupero digitale.",
+        "AUDIO · ricostruzione First Sounds, edizione maggio 2010",
+        "YOUTUBE · First Sounds, il progetto di recupero"
+      ],
+      "speaker_notes": "Conduzione: 7 minuti. Ripetere il frammento ora identificato. La prima restituzione pubblica del progetto risale al 2008, mentre il link scelto è l’elaborazione del 2010. Distinguere data della traccia, data della ricostruzione e data della copia che ascoltiamo. Il suono dipende anche dalla ricostruzione della velocità. Non presentarlo genericamente come “il primo suono della storia”: esistono tracce precedenti. La fotografia mostra un esempio di traccia vocale e riferimento di diapason, non l’intero foglio del brano. Credito: Académie des sciences–Institut de France, via NPS.\nFONTI E RISORSE\nhttps://firstsounds.org/sounds/scott.php\nhttps://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 7,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "AUDIO · ricostruzione First Sounds, edizione maggio 2010",
+          "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 7,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "YOUTUBE · First Sounds, il progetto di recupero",
+          "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+        },
+        {
+          "module": "03",
+          "slide_number": 7,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://firstsounds.org/sounds/scott.php",
+          "url": "https://firstsounds.org/sounds/scott.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 7,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+        }
+      ],
+      "media_refs": [
+        "image8.jpg"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "08",
+        "Il fonografo di Edison",
+        "Nel 1877 una macchina consente di incidere il suono e ri-ascoltarlo.",
+        "Il modello a stagnola precede i cilindri di cera.",
+        "Il brevetto rende visibile anche un nuovo spazio economico.",
+        "Brevetto USA n. 200.521 · 19 febbraio 1878"
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Leggere l’intestazione del brevetto e osservare il disegno. Separare la dimostrazione del 1877 dalla concessione del brevetto nel 1878. Il foglio metallico riveste un cilindro: non è ancora il cilindro commerciale di cera. La data è documentata anche dal brevetto riprodotto. Chiedere cosa possa essere protetto e venduto: macchina, supporto, servizio o contenuto? Immagine del brevetto riprodotta da All That’s Interesting.\nFONTI E RISORSE\nhttps://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm\nhttps://allthatsinteresting.com/edouard-leon-scott-de-martinville",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 8,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 8,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://allthatsinteresting.com/edouard-leon-scott-de-martinville",
+          "url": "https://allthatsinteresting.com/edouard-leon-scott-de-martinville"
+        }
+      ],
+      "media_refs": [
+        "image11.jpg"
+      ]
+    },
+    {
+      "slide_number": 9,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "09",
+        "La catena meccanica",
+        "Suono nell’aria",
+        "La tromba convoglia l’energia verso una membrana.",
+        "Membrana e stilo",
+        "La vibrazione muove una punta sulla superficie in movimento.",
+        "Traccia nel supporto",
+        "Il solco conserva un andamento fisico legato al suono.",
+        "Riascolto",
+        "Lo stilo segue la traccia e rimette in vibrazione la membrana."
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Mimare il percorso con le mani. Chiedere agli studenti di ripercorrerlo in senso inverso durante la riproduzione. La tromba non è un microfono elettrico e il motore o la manovella servono al movimento del supporto. In questa fase l’energia sonora agisce direttamente sul sistema meccanico. Schema concettuale semplificato: le realizzazioni concrete differiscono.\nFONTI E RISORSE\nhttps://charm.rhul.ac.uk/history/p20_4_1.html\nhttps://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 9,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        },
+        {
+          "module": "03",
+          "slide_number": 9,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+          "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 10,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "10",
+        "Video · la macchina che restituisce la voce",
+        "Meet Edison’s Tinfoil Phonograph from 1877",
+        "National Museum of American History, Smithsonian",
+        "Dimostrazione moderna di una tecnologia storica.",
+        "YOUTUBE · apri il video dello Smithsonian"
+      ],
+      "speaker_notes": "Conduzione: circa 5 minuti, adattando la visione al tempo disponibile. Il video è una spiegazione museale moderna. Non è una ripresa del 1877 né la registrazione originale della prima dimostrazione di Edison. Mostrare il passaggio in cui si vede l’apparecchio. Chiedere alla classe di identificare la funzione di ogni elemento. Pagina di riferimento e video: Smithsonian, Meet Edison’s Tinfoil Phonograph from 1877.\nFONTI E RISORSE\nhttps://www.youtube.com/watch?v=KRnTFiXkNFw\nhttps://www.si.edu/object/yt_KRnTFiXkNFw",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 10,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "YOUTUBE · apri il video dello Smithsonian",
+          "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+        },
+        {
+          "module": "03",
+          "slide_number": 10,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.si.edu/object/yt_KRnTFiXkNFw",
+          "url": "https://www.si.edu/object/yt_KRnTFiXkNFw"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 11,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "11",
+        "Cilindri, cera e altri materiali",
+        "Il cilindro è la forma del supporto.",
+        "Cera e celluloide indicano materiali diversi.",
+        "La tromba è il cono acustico: non contiene la registrazione.",
+        "Edison Blue Amberol, circa 1917 · celluloide · Science Museum Group"
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Correggere l’espressione “coni in cera” senza interrompere la narrazione. La fotografia mostra un Blue Amberol in celluloide, non un cilindro di cera: è utile proprio per distinguere forma e materiale. La scatola protegge e identifica il contenuto. Far leggere marchio e titolo sul bordo. Credito immagine: Science Museum Group, oggetto co10557. Evitare di attribuire la stessa durata e composizione a tutti i cilindri.\nFONTI E RISORSE\nhttps://cylinders.library.ucsb.edu/history.php\nhttps://collection.sciencemuseumgroup.org.uk/objects/co10557/blue-amberol-phonograph-recording-cylinder",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 11,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://cylinders.library.ucsb.edu/history.php",
+          "url": "https://cylinders.library.ucsb.edu/history.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 11,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://collection.sciencemuseumgroup.org.uk/objects/co10557/blue-amberol-phonograph-recording-cylinder",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co10557/blue-amberol-phonograph-recording-cylinder"
+        }
+      ],
+      "media_refs": [
+        "image12.jpg"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "12",
+        "Registrare e fabbricare copie",
+        "Un originale",
+        "Incidere una performance non risolve automaticamente il problema delle copie.",
+        "Prime duplicazioni",
+        "Ripetizione delle esecuzioni e duplicazione meccanica pongono limiti produttivi.",
+        "Cilindri stampati",
+        "Il processo Gold Moulded del 1902 usa uno stampo metallico derivato da un master.",
+        "Anche i cilindri arrivano alla produzione in serie."
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Evitare l’errore “il disco si copia, il cilindro no”. L’evoluzione dei cilindri comprende procedimenti di duplicazione e stampaggio. Il Gold Moulded è un caso concreto documentato da UCSB. Far distinguere la registrazione originaria dall’organizzazione necessaria a venderne molte copie. Collegamento al presente: una sessione può produrre un master, ma per distribuirlo servono ulteriori passaggi.\nFONTI E RISORSE\nhttps://cylinders.library.ucsb.edu/history-goldmoulded.php\nhttps://cylinders.library.ucsb.edu/history.php",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 12,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+          "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 12,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://cylinders.library.ucsb.edu/history.php",
+          "url": "https://cylinders.library.ucsb.edu/history.php"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 13,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "13",
+        "Ascolto 2 · una banda nel cilindro",
+        "Stars and stripes forever march",
+        "Sousa’s Band · cilindro Edison Amberol",
+        "Pubblicazione: novembre 1909",
+        "Quali strumenti emergono?",
+        "Quanto ambiente riuscite a percepire?",
+        "AUDIO · archivio Thomas Edison National Historical Park"
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Ascoltare circa 45–60 secondi, quindi raccogliere osservazioni. Il catalogo NPS indica l’ensemble Sousa’s Band: non dedurre da questa denominazione che Sousa dirigesse la sessione. Data indicata: pubblicazione, non data certa di registrazione. Identificativi: Edison Amberol 4M-285, NPS EDIS 36682. Non trasformare l’ascolto in una graduatoria di qualità. Chiedere quali caratteristiche restano leggibili attraverso il rumore. Il link alla pagina di archivio permette di recuperare l’audio se il collegamento diretto cambia.\nFONTI E RISORSE\nhttps://www.nps.gov/edis/learn/photosmultimedia/recordings.htm\nhttps://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 13,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "AUDIO · archivio Thomas Edison National Historical Park",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 13,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 14,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "14",
+        "Berliner e il disco piatto",
+        "Il grammofono introduce un’altra organizzazione del supporto e della riproduzione.",
+        "Dischi, matrici e copie diventano parte dello stesso sistema industriale.",
+        "Emile Berliner con una macchina sperimentale, circa 1910–1929 · SMG"
+      ],
+      "speaker_notes": "Conduzione: 4 minuti. Il brevetto del grammofono risale al 1887, ma la fotografia è successiva e non mostra una seduta di registrazione del 1887. Non leggere la storia come una sostituzione immediata del cilindro. Domanda: quali vantaggi logistici offre un oggetto piatto? Far emergere confezionamento, etichetta e scaffale come ipotesi degli studenti. Fonte fotografica e contesto: National Science and Media Museum.\nFONTI E RISORSE\nhttps://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 14,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+        }
+      ],
+      "media_refs": [
+        "image3.jpg"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "15",
+        "Due modi di incidere il solco",
+        "Laterale: la traccia oscilla sui lati.     Verticale: varia la profondità.",
+        "Schema moderno del museo. Esistono anche dischi a incisione verticale."
+      ],
+      "speaker_notes": "Conduzione: 4 minuti. Nello schema la parte superiore mostra l’incisione laterale e quella inferiore la verticale. Non identificare in modo assoluto “cilindro = verticale” e “disco = laterale”: i Diamond Disc Edison e i dischi Pathé sono controesempi storici. Qui si confrontano il principio del cilindro Edison e quello del disco Berliner. L’immagine è un diagramma didattico contemporaneo, non un documento ottocentesco.\nFONTI E RISORSE\nhttps://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records\nhttps://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 15,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+        },
+        {
+          "module": "03",
+          "slide_number": 15,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/h",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/"
+        }
+      ],
+      "media_refs": [
+        "image6.jpg"
+      ]
+    },
+    {
+      "slide_number": 16,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "16",
+        "Cilindro e disco: confronto ragionato",
+        "Aspetto",
+        "Cilindri",
+        "Dischi commerciali",
+        "Geometria",
+        "Superficie curva",
+        "Superficie piana",
+        "Materiali",
+        "Cere, poi anche celluloide",
+        "Fra gli altri, miscele di gommalacca",
+        "Duplicazione",
+        "Anche stampaggio industriale",
+        "Matrici per la pressatura",
+        "Durata",
+        "Varia con formato e velocità",
+        "Varia con diametro e velocità",
+        "Uso domestico",
+        "Alcune macchine registrano",
+        "I normali grammofoni riproducono"
+      ],
+      "speaker_notes": "Conduzione: 5 minuti, poi pausa suggerita di 10 minuti. Questa è una sintesi di famiglie di oggetti, non una specifica valida per ogni modello. Non chiamare “vinile” ogni disco antico. Il materiale influenza fragilità, rumore e gestione, ma non basta da solo a spiegare il successo commerciale. Domanda di riepilogo: quale riga descrive un limite fisico e quale una scelta industriale?\nFONTI E RISORSE\nhttps://cylinders.library.ucsb.edu/history.php\nhttps://cylinders.library.ucsb.edu/history-goldmoulded.php\nhttps://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records\nhttps://charm.rhul.ac.uk/history/p20_4_1.html",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 16,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://cylinders.library.ucsb.edu/history.php",
+          "url": "https://cylinders.library.ucsb.edu/history.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 16,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+          "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 16,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+        },
+        {
+          "module": "03",
+          "slide_number": 16,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 17,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "17",
+        "Lo studio acustico",
+        "Il bilanciamento comincia nella stanza.",
+        "Posizioni, distanze e strumenti orientano ciò che raggiunge la tromba.",
+        "Una sola traccia raccoglie l’insieme.",
+        "Jan Kubelík durante una registrazione acustica · riproduzione CHARM"
+      ],
+      "speaker_notes": "Conduzione: 6 minuti. Dopo la pausa, usare la fotografia come esercizio di osservazione. Chiedere di identificare musicista, pianista, tromba e porzione nascosta del sistema. Non aggiungere una data non indicata dalla fonte. Il posizionamento svolge una funzione che oggi attribuiamo anche al mix. Non esiste la normale possibilità di correggere separatamente una parte dopo l’esecuzione. Il gesto deve funzionare insieme al dispositivo.\nFONTI E RISORSE\nhttps://charm.rhul.ac.uk/history/p20_4_1.html\nhttps://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 17,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        },
+        {
+          "module": "03",
+          "slide_number": 17,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+          "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+        }
+      ],
+      "media_refs": [
+        "image5.jpg"
+      ]
+    },
+    {
+      "slide_number": 18,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "18",
+        "Ascolto 3 · il bilanciamento con la distanza",
+        "Nellie Melba · Distance Test",
+        "La cantante ripete una frase a distanze diverse dalla tromba.",
+        "Che cosa cambia nel rapporto fra voce, presenza e rumore?",
+        "Quale distanza scegliereste?",
+        "AUDIO · il test conservato e commentato da CHARM"
+      ],
+      "speaker_notes": "Conduzione: 7 minuti. Riprodurre il test e far confrontare almeno due ripetizioni. Il testo e la didascalia della fonte riportano anni diversi (1911 e 1910): per questo la slide non assegna un anno preciso. Non dedurre un valore in metri. Prima chiedere descrizioni, poi scelte. La distanza modifica il risultato senza cambiare cantante o composizione. Annotare alla lavagna le parole degli studenti. Questo ascolto prepara l’attività di simulazione. Link alternativo: pagina CHARM, Audio example 4.\nFONTI E RISORSE\nhttps://charm.rhul.ac.uk/history/p20_4_1.html\nhttps://charm.rhul.ac.uk/redist/audio/History_04.mp3",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 18,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "AUDIO · il test conservato e commentato da CHARM",
+          "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 18,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 19,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "19",
+        "Il supporto entra nell’arrangiamento",
+        "Durata disponibile",
+        "La facciata o il cilindro impongono un tempo finito.",
+        "Equilibrio sonoro",
+        "L’esecutore adatta gesto e posizione alla risposta della macchina.",
+        "Scelta della take",
+        "Una performance deve reggere come insieme prima di diventare una copia.",
+        "Quale parte del brano cambiereste per farlo stare nel supporto?"
+      ],
+      "speaker_notes": "Conduzione: 4 minuti. Non sostenere che il disco abbia inventato da solo la canzone breve. Si tratta di un vincolo che interagisce con forme già esistenti, mercato e abitudini d’ascolto. Esempio didattico: un brano di sei minuti e una durata disponibile di tre. Le opzioni includono una selezione, un nuovo arrangiamento o più facciate. Non dare una durata universale ai 78 giri: diametro, velocità e densità del solco cambiano la capacità.\nFONTI E RISORSE\nhttps://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/\nhttps://charm.rhul.ac.uk/history/p20_4_1.html",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 19,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+          "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+        },
+        {
+          "module": "03",
+          "slide_number": 19,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 20,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "20",
+        "Repertorio filmato · Making a Record",
+        "British Pathé · circa 1918–1924",
+        "Un film muto sul percorso della registrazione e della fabbricazione del disco.",
+        "L’osservazione: quale passaggio richiede una performance?",
+        "Quale passaggio moltiplica il risultato?",
+        "YOUTUBE · Making a Record"
+      ],
+      "speaker_notes": "Conduzione: 6 minuti. Visionare il film o un estratto che includa registrazione e lavorazione. L’assenza del suono nel documento originale non è un errore della lezione. Il film documenta un processo, non dimostra come suonasse la performance mostrata. La datazione 1918–1924 proviene dal catalogo British Pathé, ripreso dal museo. Chiedere agli studenti di ricostruire verbalmente il percorso prima della slide successiva.\nFONTI E RISORSE\nhttps://www.youtube.com/watch?v=Pn1r2-t59gA\nhttps://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 20,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "YOUTUBE · Making a Record",
+          "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+        },
+        {
+          "module": "03",
+          "slide_number": 20,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 21,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "21",
+        "Il disco fra studio e fabbrica",
+        "Incisione del master",
+        "Pressatura",
+        "Confezionamento",
+        "Daily Herald Archive · fotografie 1925–primi anni 1940 · Science Museum Group"
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Tavola documentaria con fotografie di una fase industriale ormai matura, non delle origini ottocentesche. Prima immagine: incisione, James Jarché. Seconda: pressatura della gommalacca. Terza: confezionamento, © TopFoto/SMG Images. La selezione lascia fra master e pressatura il passaggio delle matrici metalliche, da esplicitare oralmente. Non confondere il master di cera con il materiale della copia commerciale. Fonti e immagini: National Science and Media Museum, Making gramophone records.\nFONTI E RISORSE\nhttps://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 21,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+        }
+      ],
+      "media_refs": [
+        "image9.jpg",
+        "image10.jpg",
+        "image4.jpg"
+      ]
+    },
+    {
+      "slide_number": 22,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "22",
+        "La registrazione entra nel catalogo",
+        "Opera",
+        "Titolo e autore della composizione.",
+        "Performance",
+        "Interprete, organico e versione eseguita.",
+        "Registrazione",
+        "Sessione, take e identificativo del master.",
+        "Pubblicazione",
+        "Etichetta, numero di catalogo, supporto e mercato."
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Ponte esplicito con il lavoro del docente su cataloghi e distribuzione. Usare una canzone immaginaria per mostrare che titolo e artista da soli non distinguono due incisioni diverse. I campi sono uno schema didattico contemporaneo applicabile alla lettura dei cataloghi storici: non attribuire loro standard moderni come ISRC. Chiedere: una ristampa è una nuova opera? È necessariamente una nuova registrazione? Navigare un record del National Jukebox per osservare come l’archivio distingue le informazioni.\nFONTI E RISORSE\nhttps://www.loc.gov/collections/national-jukebox/\nhttps://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 22,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.loc.gov/collections/national-jukebox/",
+          "url": "https://www.loc.gov/collections/national-jukebox/"
+        },
+        {
+          "module": "03",
+          "slide_number": 22,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 23,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "23",
+        "Caruso: vendere una voce riconoscibile",
+        "La pubblicità vende un interprete insieme alla possibilità di ascoltarlo a casa.",
+        "La promessa collega celebrità, apparecchio e catalogo.",
+        "Pubblicità Victor del 1908 · riproduzione Mainspring Press"
+      ],
+      "speaker_notes": "Conduzione: 4 minuti. Analizzare il documento come pubblicità, non come prova della fedeltà del suono. Perché il cantante appare sopra l’apparecchio? Che cosa promette l’immagine riguardo a luogo e disponibilità? Far riconoscere il marchio, la rete di rivenditori e la centralità degli interpreti. Non ripetere la formula del “primo milione di copie” senza discutere quali versioni e quali conteggi comprenda. L’analisi visiva è elaborazione didattica.\nFONTI E RISORSE\nhttps://charm.rhul.ac.uk/history/p20_4_1.html\nhttps://mainspringpress.org/2025/08/01/early-victor-advertisements-1901-1909/",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 23,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        },
+        {
+          "module": "03",
+          "slide_number": 23,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://mainspringpress.org/2025/08/01/early-victor-advertisements-1901-1909/",
+          "url": "https://mainspringpress.org/2025/08/01/early-victor-advertisements-1901-1909/"
+        }
+      ],
+      "media_refs": [
+        "image13.jpg"
+      ]
+    },
+    {
+      "slide_number": 24,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "24",
+        "Ascolto 4 · Caruso, una presenza ripetibile",
+        "Un’incisione del 1902",
+        "Il campione scelto da CHARM permette di osservare il rapporto fra voce e accompagnamento.",
+        "Quali dettagli dell’interprete resistono alla tecnologia?",
+        "Quali caratteristiche non possiamo ricostruire con certezza?",
+        "AUDIO · Caruso, esempio storico CHARM"
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Riprodurre il campione della fonte, presentato come Audio example 3, Caruso 1902. Non attribuire un titolo non indicato nella scheda. Chiedere osservazioni su attacco, fraseggio, rapporto voce-accompagnamento e rumore. Confrontare il tipo di presenza con la banda della slide 13, senza trasformare il confronto in una misura scientifica: cambiano interpreti, repertorio, registrazione e trasferimento. La registrazione permette di tornare sullo stesso gesto vocale e discuterlo.\nFONTI E RISORSE\nhttps://charm.rhul.ac.uk/history/p20_4_1.html\nhttps://charm.rhul.ac.uk/redist/audio/History_03.mp3",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 24,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "AUDIO · Caruso, esempio storico CHARM",
+          "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 24,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 25,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "25",
+        "Ascoltare senza l’esecutore",
+        "Il pubblico può scegliere il momento e ripetere l’ascolto.",
+        "La musica registrata entra negli spazi domestici e negli incontri collettivi.",
+        "Sessione pubblica di ascolto HMV · James Jarché, 1932 · SMG"
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. La fotografia contraddice l’idea che registrazione significhi necessariamente ascolto privato. Domande: che cosa fa il pubblico? Qual è il ruolo di chi presenta il disco? Quale relazione resta con l’interprete assente? Data e autore provengono dal catalogo del museo. Non descrivere questo evento come un concerto dal vivo.\nFONTI E RISORSE\nhttps://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 25,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records",
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+        }
+      ],
+      "media_refs": [
+        "image7.jpg"
+      ]
+    },
+    {
+      "slide_number": 26,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "26",
+        "Nuovi poteri, nuove dipendenze",
+        "L’interprete",
+        "Può raggiungere ascoltatori lontani e ritrovare la propria performance.",
+        "L’impresa",
+        "Sceglie cosa incidere, quali copie produrre e come presentarle.",
+        "L’ascoltatore",
+        "Può confrontare versioni e creare un repertorio personale.",
+        "Chi resta fuori",
+        "Le scelte del catalogo lasciano molte pratiche senza documentazione."
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Slide di interpretazione critica, non ricostruzione di un unico contratto storico. Chiedere chi prende le decisioni in ciascuna fase e chi sostiene i costi. Il supporto moltiplica le opportunità, ma accesso allo studio e distribuzione restano selettivi. Collegare alla tua esperienza con etichette indipendenti senza inventare episodi aziendali. Distinguere diffusione, controllo e remunerazione: non sono sinonimi. Spunto teorico di approfondimento: Mark Katz, conferenza alla Library of Congress.\nFONTI E RISORSE\nhttps://www.youtube.com/watch?v=18Wl6ws9Als",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 26,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+          "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 27,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "27",
+        "Archiviare un suono richiede contesto",
+        "Oggetto",
+        "Conservazione del supporto e delle sue condizioni materiali.",
+        "Trasferimento",
+        "Scelte di lettura, velocità e trattamento del segnale.",
+        "Informazioni",
+        "Provenienza, identificativi, data e versione del trasferimento.",
+        "Accesso",
+        "Una copia consultabile e descrizioni che consentano di trovarla."
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Distinguere il supporto originale dalla copia digitale e dal restauro. Ogni trasformazione andrebbe documentata. Il National Park Service conserva supporti e matrici, e ha ricollocato e catalogato la collezione storica. Non serve proiettare quantità: il punto è il lavoro archivistico. Tornare ad Au clair de la lune: la data del contenuto differisce dalla data in cui il pubblico ha potuto ascoltarlo. Domanda: un file perfetto ma privo di provenienza è un buon archivio?\nFONTI E RISORSE\nhttps://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm\nhttps://firstsounds.org/sounds/scott.php",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 27,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 27,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://firstsounds.org/sounds/scott.php",
+          "url": "https://firstsounds.org/sounds/scott.php"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 28,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "28",
+        "Laboratorio · una piccola etichetta nel 1910",
+        "Un ensemble, un brano di sei minuti,",
+        "un supporto che ne contiene tre.",
+        "Ogni gruppo decide l’arrangiamento, la disposizione degli esecutori e il pubblico a cui proporre la registrazione.",
+        "Consegna: una scheda di catalogo e una scelta tecnica motivata."
+      ],
+      "speaker_notes": "Conduzione: 12 minuti. Caso simulato, non specifica di un particolare apparecchio. 6 minuti in gruppi e 6 di restituzione. Scheda minima: titolo, autore, interprete, organico, durata scelta, versione/take simulata, numero di catalogo inventato, pubblico e descrizione. Richiedere una scelta verificabile: quale sezione tagliare, quale strumento avvicinare, come presentare la registrazione. Valutare la coerenza fra vincolo tecnico e risultato creativo, non il gusto musicale. Chiedere a due gruppi con scelte diverse di confrontarsi.\nFONTI E RISORSE",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 29,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "29",
+        "Riascolto, attenzione e scelta",
+        "Il secondo ascolto cambia ciò che notiamo.",
+        "Prima: descrivere senza giudicare.",
+        "Poi: individuare un dettaglio preciso.",
+        "Infine: motivare una scelta di registrazione.",
+        "Dialogo con Rick Rubin, L’atto creativo. Un modo di essere"
+      ],
+      "speaker_notes": "Conduzione: 3 minuti. Collegamento al testo previsto dal programma. Non è una citazione né una parafrasi di un capitolo specifico: è un esercizio didattico autonomo sul tema dell’attenzione. Riprendere una frase del test Melba e chiedere un’osservazione più precisa rispetto al primo ascolto. Separare “suona male” da “la voce appare meno presente rispetto al rumore”. Il libro non funge da fonte per le affermazioni storiche o tecniche.\nFONTI E RISORSE",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 30,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "30",
+        "La registrazione cambia l’oggetto musicale",
+        "Una determinata performance diventa una traccia che possiamo ripetere, confrontare e distribuire.",
+        "La copia conserva qualcosa dell’evento.",
+        "La macchina, il trasferimento e il contesto di ascolto partecipano al risultato."
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Sintesi concettuale. Chiedere a ciascuno di completare la frase: “La registrazione conserva…, ma non garantisce…”. Risposte possibili: conserva una traccia, non l’intera situazione sociale; permette confronto, non identità dell’esperienza; moltiplica la distribuzione, non accesso uniforme. Evitare di dire che prima della registrazione l’opera non esistesse: la partitura e la nozione di opera precedono il fonografo. Il cambiamento riguarda la riproducibilità della traccia sonora della performance.\nFONTI E RISORSE",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 31,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "31",
+        "Il passaggio all’elettricità",
+        "La nuova catena",
+        "Microfono, amplificazione elettrica e testa di incisione.",
+        "La nuova domanda",
+        "Quali voci e strumenti diventano più facili da registrare?",
+        "Il prossimo incontro",
+        "La relazione fra cattura del suono, radio e nuove abitudini di ascolto.",
+        "L’adozione commerciale della registrazione elettrica accelera dal 1925."
+      ],
+      "speaker_notes": "Conduzione: 5 minuti. Chiusura prospettica: anticipare senza sviluppare qui il modulo seguente. L’introduzione del microfono separa la raccolta del suono dall’energia necessaria a incidere. La transizione non avviene contemporaneamente per tutte le imprese e tutti i paesi. Verifica orale: che cosa scompare dalla funzione di raccolta del suono? Che cosa rimane nel supporto? Risposta attesa: il solco può rimanere anche quando cambia la catena di registrazione.\nFONTI E RISORSE\nhttps://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/\nhttps://charm.rhul.ac.uk/history/p20_4_1.html",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 31,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+          "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+        },
+        {
+          "module": "03",
+          "slide_number": 31,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 32,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "32",
+        "Ascolti e video a portata di mano",
+        "Au clair de la lune · First Sounds",
+        "Cilindro Edison · Sousa’s Band, 1909",
+        "Melba · test della distanza",
+        "Caruso · campione del 1902",
+        "YouTube · fonografo, Smithsonian",
+        "YouTube · Making a Record, British Pathé",
+        "YouTube · Capturing Sound, Mark Katz / LOC",
+        "YouTube · progetto First Sounds"
+      ],
+      "speaker_notes": "Risorse operative, circa 5 minuti di orientamento conclusivo. I titoli sono cliccabili. I primi quattro link aprono file audio o risorse esterne nel browser. I video sono in inglese. La conferenza di Mark Katz è un approfondimento facoltativo, non da vedere per intero nelle tre ore. Volume iniziale basso: i trasferimenti non hanno livelli uniformi. I link richiedono internet. Per eventuali problemi usare le pagine archivistiche indicate nelle note delle rispettive slide. La disponibilità di metadati YouTube non garantisce assenza di pubblicità o blocchi locali.\nFONTI E RISORSE\nhttps://firstsounds.org/sounds/scott.php\nhttps://www.nps.gov/edis/learn/photosmultimedia/recordings.htm\nhttps://charm.rhul.ac.uk/history/p20_4_1.html\nhttps://www.youtube.com/watch?v=KRnTFiXkNFw\nhttps://www.youtube.com/watch?v=Pn1r2-t59gA\nhttps://www.youtube.com/watch?v=18Wl6ws9Als\nhttps://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Au clair de la lune · First Sounds",
+          "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Cilindro Edison · Sousa’s Band, 1909",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Melba · test della distanza",
+          "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Caruso · campione del 1902",
+          "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "YouTube · fonografo, Smithsonian",
+          "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "YouTube · Making a Record, British Pathé",
+          "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "YouTube · Capturing Sound, Mark Katz / LOC",
+          "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "YouTube · progetto First Sounds",
+          "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://firstsounds.org/sounds/scott.php",
+          "url": "https://firstsounds.org/sounds/scott.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 32,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/history/p20_4_1.html",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 33,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 3",
+        "33",
+        "Fonti, archivi e approfondimenti",
+        "First Sounds · tracce e ricostruzioni di Scott",
+        "National Park Service · Edison e archivio audio",
+        "UCSB · storia e collezioni di cilindri",
+        "Science Museum Group · fabbricazione del disco",
+        "CHARM · storia e ascolti comparati",
+        "Library of Congress · National Jukebox",
+        "Crediti puntuali delle immagini e conduzione della lezione nelle note del relatore."
+      ],
+      "speaker_notes": "Conduzione: fino a 10 minuti per domande finali e consultazione libera. Bibliografia di corso: Rick Rubin, L’atto creativo. Un modo di essere. Per un approfondimento specifico: Mark Katz, Capturing Sound, conferenza Library of Congress collegata alla slide 32. Le fonti storiche sono museali, archivistiche e accademiche. Le fotografie della produzione industriale sono successive alle prime invenzioni e le didascalie ne indicano il periodo. Le immagini sono documentarie, con un diagramma moderno chiaramente identificato. Verifica finale: ciascuno spiega una differenza fra notazione, registrazione, riproduzione e distribuzione.\nFONTI E RISORSE\nhttps://firstsounds.org/sounds/scott.php\nhttps://firstsounds.org/sounds/Scott-Feaster-No-36.mp3\nhttps://firstsounds.org/sounds/1860-Scott-Torquato-Tassos-Aminta.mp3\nhttps://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm\nhttps://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm\nhttps://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm\nhttps://www.youtube.com/watch?v=KRnTFiXkNFw\nhttps://www.youtube.com/watch?v=Pn1r2-t59gA\nhttps://www.youtube.com/watch?v=18Wl6ws9Als\nhttps://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records\nhttps://charm.rhul.ac.uk/history/p20_4_1.html\nhttps://charm.rhul.ac.uk/redist/audio/History_04.mp3\nhttps://charm.rhul.ac.uk/redist/audio/History_01.mp3\nhttps://charm.rhul.ac.uk/redist/audio/History_03.mp3\nhttps://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3\nhttps://www.nps.gov/edis/learn/photosmultimedia/recordings.htm\nhttps://cylinders.library.ucsb.edu/history-goldmoulded.php\nhttps://cylinders.library.ucsb.edu/history.php\nhttps://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm\nhttps://www.loc.gov/collections/national-jukebox/\nhttps://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/\nhttps://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm",
+      "links": [
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "First Sounds · tracce e ricostruzioni di Scott",
+          "url": "https://firstsounds.org/sounds/scott.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "National Park Service · Edison e archivio audio",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/the-recording-archives.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "UCSB · storia e collezioni di cilindri",
+          "url": "https://cylinders.library.ucsb.edu/history.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Science Museum Group · fabbricazione del disco",
+          "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/making-gramophone-records"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "CHARM · storia e ascolti comparati",
+          "url": "https://charm.rhul.ac.uk/history/p20_4_1.html"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Library of Congress · National Jukebox",
+          "url": "https://www.loc.gov/collections/national-jukebox/"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3",
+          "url": "https://firstsounds.org/sounds/Scott-Feaster-No-36.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://firstsounds.org/sounds/1860-Scott-Torquato-Tassos-Aminta.mp3",
+          "url": "https://firstsounds.org/sounds/1860-Scott-Torquato-Tassos-Aminta.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm",
+          "url": "https://www.youtube.com/playlist?list=PLy5nynGqE9jNdrKswEjr81obPhGAHgMFm"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edouard-leon-scott-de-martinville.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+          "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.youtube.com/watch?v=Pn1r2-t59gA",
+          "url": "https://www.youtube.com/watch?v=Pn1r2-t59gA"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.youtube.com/watch?v=18Wl6ws9Als",
+          "url": "https://www.youtube.com/watch?v=18Wl6ws9Als"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3",
+          "url": "https://charm.rhul.ac.uk/redist/audio/History_04.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/redist/audio/History_01.mp3",
+          "url": "https://charm.rhul.ac.uk/redist/audio/History_01.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3",
+          "url": "https://charm.rhul.ac.uk/redist/audio/History_03.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/upload/EDIS-SRP-0194-20.mp3"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm",
+          "url": "https://www.nps.gov/edis/learn/photosmultimedia/recordings.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+          "url": "https://cylinders.library.ucsb.edu/history-goldmoulded.php"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm",
+          "url": "https://www.nps.gov/edis/learn/historyculture/recorded-sound-archive.htm"
+        },
+        {
+          "module": "03",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+          "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+        }
+      ],
+      "media_refs": []
+    }
+  ]
+}

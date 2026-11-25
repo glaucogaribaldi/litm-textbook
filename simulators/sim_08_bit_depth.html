@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>LITM Sim 08 — Dimostratore Bit Depth e Teorema di Nyquist</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; background: #0d1117; color: #c9d1d9; padding: 20px; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; max-width: 600px; margin: auto; }
+    .slider { width: 100%; margin: 10px 0; }
+    button { background: #1f6feb; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    .val { color: #58a6ff; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>LITM Sim 08: Quantizzazione Bit Depth e Rapporto Segnale/Rumore</h2>
+    <p>Calcolo teorico del rumore di quantizzazione: SNR ≈ 6.02 · N + 1.76 dB</p>
+    <div>
+      <label>Risoluzione in Bit (N): <span id="bitVal" class="val">16</span> bit</label>
+      <input type="range" id="bits" class="slider" min="4" max="24" step="2" value="16">
+    </div>
+    <div>
+      <p>Livelli discreti di ampiezza: <span id="levelsVal" class="val">65.536</span></p>
+      <p>Gamma Dinamica Teorica (SNR): <span id="snrVal" class="val">98.08</span> dB</p>
+    </div>
+  </div>
+  <script>
+    const bits = document.getElementById("bits");
+    const bitVal = document.getElementById("bitVal");
+    const levelsVal = document.getElementById("levelsVal");
+    const snrVal = document.getElementById("snrVal");
+    function update() {
+      const n = parseInt(bits.value);
+      bitVal.innerText = n;
+      levelsVal.innerText = (2 ** n).toLocaleString("it-IT");
+      snrVal.innerText = (6.02 * n + 1.76).toFixed(2);
+    }
+    bits.oninput = update; update();
+  </script>
+</body>
+</html>

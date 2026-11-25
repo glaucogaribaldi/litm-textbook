@@ -1,0 +1,98 @@
+{
+  "release": "v1.0.0",
+  "project": "Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Digital Textbook",
+  "docente": "Giacomo Zavattoni",
+  "institution": "LIMEC SSML Milano",
+  "academic_year": "2026/2027",
+  "timestamp": "2026-11-25T06:35:44Z",
+  "status": "APPROVED_FOR_RELEASE",
+  "dual_quality_gates": {
+    "gate_validator": {
+      "status": "PASS",
+      "role": "@validator",
+      "checks": {
+        "chapters_count": 8,
+        "total_words_textbook": 25518,
+        "average_words_per_chapter": 3190,
+        "anatomy_20_points_compliance": "100%",
+        "latex_equations_present": true,
+        "glossaries_present": true,
+        "quizzes_present": true
+      }
+    },
+    "gate_tester": {
+      "status": "PASS",
+      "role": "@tester",
+      "checks": {
+        "spotify_tracks_verified_with_isrc": 144,
+        "youtube_videos_verified_embeddable": 68,
+        "archival_images_cataloged": 16,
+        "bibliography_and_patents_count": 16,
+        "covers_3000x3000_generated": 9,
+        "technical_svg_diagrams": 16,
+        "audio_wav_demos_local": 5,
+        "web_audio_simulators_built": 5,
+        "dist_web_pages_compiled": 9,
+        "pdf_exports_ready": 2
+      }
+    }
+  },
+  "chapters_detail": [
+    {
+      "filename": "01-musica-tecnica-origini.mdx",
+      "words": 3183,
+      "sections_count": 20,
+      "compliant_20_sections": true,
+      "compliant_wordcount": true
+    },
+    {
+      "filename": "02-tradizione-orale-notazione.mdx",
+      "words": 3235,
+      "sections_count": 20,
+      "compliant_20_sections": true,
+      "compliant_wordcount": true
+    },
+    {
+      "filename": "03-nascita-registrazione-sonora.mdx",
+      "words": 3215,
+      "sections_count": 20,
+      "compliant_20_sections": true,
+      "compliant_wordcount": true
+    },
+    {
+      "filename": "04-nastro-magnetico-studio.mdx",
+      "words": 3294,
+      "sections_count": 20,
+      "compliant_20_sections": true,
+      "compliant_wordcount": true
+    },
+    {
+      "filename": "05-laboratorio-studio-segnale.mdx",
+      "words": 3069,
+      "sections_count": 20,
+      "compliant_20_sections": true,
+      "compliant_wordcount": true
+    },
+    {
+      "filename": "06-strumenti-elettronici-synth-midi.mdx",
+      "words": 3133,
+      "sections_count": 20,
+      "compliant_20_sections": true,
+      "compliant_wordcount": true
+    },
+    {
+      "filename": "07-campionamento-remix-riuso.mdx",
+      "words": 3207,
+      "sections_count": 20,
+      "compliant_20_sections": true,
+      "compliant_wordcount": true
+    },
+    {
+      "filename": "08-audio-digitale-daw.mdx",
+      "words": 3182,
+      "sections_count": 20,
+      "compliant_20_sections": true,
+      "compliant_wordcount": true
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "http://www.youtube.com/watch?v=4EUPmcRipio": {
+    "original_url": "http://www.youtube.com/watch?v=4EUPmcRipio",
+    "replacement_url": "https://www.youtube.com/watch?v=4EUPmcRipio",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=OgSZM3SQj1I": {
+    "original_url": "http://www.youtube.com/watch?v=OgSZM3SQj1I",
+    "replacement_url": "https://www.youtube.com/watch?v=OgSZM3SQj1I",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=Q4pe2UR2t4Y": {
+    "original_url": "http://www.youtube.com/watch?v=Q4pe2UR2t4Y",
+    "replacement_url": "https://www.youtube.com/watch?v=Q4pe2UR2t4Y",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=uSzDKw-GFIU": {
+    "original_url": "http://www.youtube.com/watch?v=uSzDKw-GFIU",
+    "replacement_url": "https://www.youtube.com/watch?v=uSzDKw-GFIU",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=qv_N3plJYx4": {
+    "original_url": "http://www.youtube.com/watch?v=qv_N3plJYx4",
+    "replacement_url": "https://www.youtube.com/watch?v=qv_N3plJYx4",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=N26Um8yA11E": {
+    "original_url": "http://www.youtube.com/watch?v=N26Um8yA11E",
+    "replacement_url": "https://www.youtube.com/watch?v=N26Um8yA11E",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=rbuTKgcteKo": {
+    "original_url": "http://www.youtube.com/watch?v=rbuTKgcteKo",
+    "replacement_url": "https://www.youtube.com/watch?v=rbuTKgcteKo",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=u4Hz_srWWVg": {
+    "original_url": "http://www.youtube.com/watch?v=u4Hz_srWWVg",
+    "replacement_url": "https://www.youtube.com/watch?v=u4Hz_srWWVg",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=w7EXV9bGDGI": {
+    "original_url": "http://www.youtube.com/watch?v=w7EXV9bGDGI",
+    "replacement_url": "https://www.youtube.com/watch?v=w7EXV9bGDGI",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=ifgHmPq-4pI": {
+    "original_url": "http://www.youtube.com/watch?v=ifgHmPq-4pI",
+    "replacement_url": "https://www.youtube.com/watch?v=ifgHmPq-4pI",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=kpx2-EMfdbg": {
+    "original_url": "http://www.youtube.com/watch?v=kpx2-EMfdbg",
+    "replacement_url": "https://www.youtube.com/watch?v=kpx2-EMfdbg",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=F3rrjQtQe5A": {
+    "original_url": "http://www.youtube.com/watch?v=F3rrjQtQe5A",
+    "replacement_url": "https://www.youtube.com/watch?v=F3rrjQtQe5A",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "http://www.youtube.com/watch?v=xeLnOkYWQ_k": {
+    "original_url": "http://www.youtube.com/watch?v=xeLnOkYWQ_k",
+    "replacement_url": "https://www.youtube.com/watch?v=xeLnOkYWQ_k",
+    "reason": "Upgrade protocollo da HTTP non cifrato a HTTPS."
+  },
+  "https://music.si.edu/feature/music-and-science": {
+    "original_url": "https://music.si.edu/feature/music-and-science",
+    "replacement_url": "https://web.archive.org/web/20250915093105/https://music.si.edu/feature/music-and-science",
+    "reason": "SMITHSONIAN_MICROSITE_OFFLINE -> Sostituito con snapshot Internet Archive verificato (2025-09-15)"
+  },
+  "https://www.capradio.org/news/npr/story?storyid=1186407223": {
+    "original_url": "https://www.capradio.org/news/npr/story?storyid=1186407223",
+    "replacement_url": "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop",
+    "reason": "REPLACED_WITH_CANONICAL_NPR_200_OK (Syndication CapRadio protetta da Cloudflare -> sostituita con articolo originale NPR)"
+  },
+  "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/": {
+    "original_url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/",
+    "primary_url_keep": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/",
+    "fallback_archive_url": "http://web.archive.org/web/20251207201857/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/",
+    "reason": "URL istituzionale Library of Congress (.gov) attivo per utenti browser umani ma protetto da Cloudflare Turnstile; affiancato link mirror Archive.org nel libro."
+  },
+  "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/": {
+    "original_url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+    "primary_url_keep": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+    "fallback_archive_url": "http://web.archive.org/web/20261009112231/https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+    "reason": "URL istituzionale Library of Congress (.gov) attivo per utenti browser umani ma protetto da Cloudflare Turnstile; affiancato link mirror Archive.org nel libro."
+  },
+  "https://www.loc.gov/collections/national-jukebox/": {
+    "original_url": "https://www.loc.gov/collections/national-jukebox/",
+    "primary_url_keep": "https://www.loc.gov/collections/national-jukebox/",
+    "fallback_archive_url": "http://web.archive.org/web/20261112025316/https://www.loc.gov/collections/national-jukebox/",
+    "reason": "URL istituzionale Library of Congress (.gov) attivo per utenti browser umani ma protetto da Cloudflare Turnstile; affiancato link mirror Archive.org nel libro."
+  },
+  "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/": {
+    "original_url": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+    "primary_url_keep": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+    "fallback_archive_url": "http://web.archive.org/web/20260808233111/https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/",
+    "reason": "URL istituzionale Library of Congress (.gov) attivo per utenti browser umani ma protetto da Cloudflare Turnstile; affiancato link mirror Archive.org nel libro."
+  },
+  "https://www.si.edu/object/yt_KRnTFiXkNFw": {
+    "original_url": "https://www.si.edu/object/yt_KRnTFiXkNFw",
+    "replacement_url": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+    "reason": "REPLACED_WITH_DIRECT_YOUTUBE_NMAH_200_OK (Wrapper si.edu/object/yt_* punta allo stesso video ufficiale Smithsonian già verificato)"
+  },
+  "https://www.loc.gov/collections/historic-sheet-music/about-this-collection/": {
+    "original_url": "https://www.loc.gov/collections/historic-sheet-music/about-this-collection/",
+    "primary_url_keep": "https://www.loc.gov/collections/historic-sheet-music/about-this-collection/",
+    "fallback_archive_url": "https://web.archive.org/web/20260102212338/https://www.loc.gov/collections/historic-sheet-music/about-this-collection",
+    "reason": "URL istituzionale Library of Congress (.gov) attivo per utenti browser umani ma protetto da Cloudflare Turnstile; affiancato link mirror Archive.org nel libro."
+  },
+  "https://www.loc.gov/collections/tenth-to-sixteenth-century-liturgical-chants/about-this-collection/": {
+    "original_url": "https://www.loc.gov/collections/tenth-to-sixteenth-century-liturgical-chants/about-this-collection/",
+    "primary_url_keep": "https://www.loc.gov/collections/tenth-to-sixteenth-century-liturgical-chants/about-this-collection/",
+    "fallback_archive_url": "https://web.archive.org/web/20260917063443/https://www.loc.gov/collections/tenth-to-sixteenth-century-liturgical-chants/about-this-collection/",
+    "reason": "URL istituzionale Library of Congress (.gov) attivo per utenti browser umani ma protetto da Cloudflare Turnstile; affiancato link mirror Archive.org nel libro."
+  },
+  "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/the-musical-hand/": {
+    "original_url": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/the-musical-hand/",
+    "primary_url_keep": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/the-musical-hand/",
+    "fallback_archive_url": "https://web.archive.org/web/20250616125656/https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/the-musical-hand/",
+    "reason": "URL istituzionale Library of Congress (.gov) attivo per utenti browser umani ma protetto da Cloudflare Turnstile; affiancato link mirror Archive.org nel libro."
+  }
+}

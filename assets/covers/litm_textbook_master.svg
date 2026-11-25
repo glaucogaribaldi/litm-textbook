@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 3000" width="3000" height="3000">
+  <defs>
+    <linearGradient id="grad_litm_textbook_master" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#161B22" />
+    </linearGradient>
+    <pattern id="grid_litm_textbook_master" width="150" height="150" patternUnits="userSpaceOnUse">
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#58A6FF" stroke-width="1.5" stroke-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Sfondo e Griglia Svizzera Razionalista -->
+  <rect width="3000" height="3000" fill="url(#grad_litm_textbook_master)"/>
+  <rect width="3000" height="3000" fill="url(#grid_litm_textbook_master)"/>
+
+  <!-- Accento Geometrico Minimale -->
+  <circle cx="2400" cy="600" r="380" fill="none" stroke="#58A6FF" stroke-width="6" stroke-opacity="0.35"/>
+  <circle cx="2400" cy="600" r="220" fill="none" stroke="#58A6FF" stroke-width="3" stroke-dasharray="12 12" stroke-opacity="0.5"/>
+  <line x1="200" y1="2300" x2="2800" y2="2300" stroke="#58A6FF" stroke-width="4" stroke-opacity="0.4"/>
+  <line x1="200" y1="520" x2="1400" y2="520" stroke="#58A6FF" stroke-width="6"/>
+
+  <!-- Tipografia Rigorosa Stile Tipografico Internazionale (Helvetica / Grotesk) -->
+  <text x="220" y="450" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="140" font-weight="900" fill="#58A6FF" letter-spacing="12">LITM</text>
+  <text x="220" y="850" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="210" font-weight="900" fill="#FFFFFF" letter-spacing="-2">TECNOLOGIA E CREATIVITÀ</text>
+  <text x="220" y="1050" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="82" font-weight="600" fill="#C9D1D9" letter-spacing="4">LABORATORIO DI INNOVAZIONE E TECNOLOGIA MUSICALE</text>
+
+  <!-- Visual Waveform Abstract Vector -->
+  <g transform="translate(220, 1400)" opacity="0.85">
+    <rect x="0" y="240" width="28" height="320" rx="14" fill="#58A6FF"/>
+    <rect x="60" y="180" width="28" height="440" rx="14" fill="#58A6FF"/>
+    <rect x="120" y="290" width="28" height="220" rx="14" fill="#58A6FF"/>
+    <rect x="180" y="120" width="28" height="560" rx="14" fill="#58A6FF"/>
+    <rect x="240" y="60" width="28" height="680" rx="14" fill="#FFFFFF"/>
+    <rect x="300" y="140" width="28" height="520" rx="14" fill="#58A6FF"/>
+    <rect x="360" y="220" width="28" height="360" rx="14" fill="#58A6FF"/>
+    <rect x="420" y="100" width="28" height="600" rx="14" fill="#58A6FF"/>
+    <rect x="480" y="40" width="28" height="720" rx="14" fill="#FFFFFF"/>
+    <rect x="540" y="190" width="28" height="420" rx="14" fill="#58A6FF"/>
+    <rect x="600" y="260" width="28" height="280" rx="14" fill="#58A6FF"/>
+    <rect x="660" y="150" width="28" height="500" rx="14" fill="#58A6FF"/>
+    <rect x="720" y="90" width="28" height="620" rx="14" fill="#58A6FF"/>
+    <rect x="780" y="210" width="28" height="380" rx="14" fill="#58A6FF"/>
+    <rect x="840" y="280" width="28" height="240" rx="14" fill="#58A6FF"/>
+    <rect x="900" y="110" width="28" height="580" rx="14" fill="#58A6FF"/>
+    <rect x="960" y="50" width="28" height="700" rx="14" fill="#FFFFFF"/>
+    <rect x="1020" y="170" width="28" height="460" rx="14" fill="#58A6FF"/>
+    <rect x="1080" y="230" width="28" height="340" rx="14" fill="#58A6FF"/>
+    <rect x="1140" y="300" width="28" height="200" rx="14" fill="#58A6FF"/>
+  </g>
+
+  <!-- Piede Informativo e Metadati -->
+  <text x="220" y="2500" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="700" fill="#FFFFFF" letter-spacing="6">GIACOMO ZAVATTONI · LIMEC SSML MILANO</text>
+  <text x="220" y="2620" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="500" fill="#8B949E" letter-spacing="4">CORSO UFFICIALE · ANNO ACCADEMICO 2026/2027 · DISCOTECA DI STATO E CANONE LITM</text>
+  <text x="220" y="2740" font-family="Courier, monospace" font-size="38" font-weight="400" fill="#58A6FF" opacity="0.8">SPEC: HIGH-RESOLUTION DIGITAL AUDIO TEXTBOOK EDITION · 3000x3000px</text>
+</svg>

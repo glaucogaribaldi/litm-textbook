@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>LITM Sim 06 — Sintetizzatore Sottrattivo Moog-Style</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; background: #0d1117; color: #c9d1d9; padding: 20px; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; max-width: 600px; margin: auto; }
+    .slider { width: 100%; margin: 10px 0; }
+    button { background: #f778ba; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    .val { color: #f778ba; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>LITM Sim 06: Sintetizzatore Sottrattivo Minimoog Style</h2>
+    <p>Oscillatore a dente di sega (Sawtooth) filtrato da un filtro passa-basso risonante con inviluppo.</p>
+    <button id="btnPlayNote">Suona Nota (Do 130.8 Hz)</button>
+    <div>
+      <label>Frequenza di Taglio Filtro (Cutoff): <span id="cutoffVal" class="val">1200</span> Hz</label>
+      <input type="range" id="cutoff" class="slider" min="100" max="6000" value="1200">
+    </div>
+    <div>
+      <label>Risonanza Filtro (Q Ladder): <span id="qVal" class="val">8.0</span></label>
+      <input type="range" id="q" class="slider" min="0.5" max="20" step="0.5" value="8">
+    </div>
+  </div>
+  <script>
+    let ctx = null;
+    document.getElementById("btnPlayNote").onclick = () => {
+      if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const filter = ctx.createBiquadFilter();
+      const gain = ctx.createGain();
+      osc.type = "sawtooth"; osc.frequency.value = 130.81;
+      filter.type = "lowpass";
+      filter.frequency.setValueAtTime(parseFloat(document.getElementById("cutoff").value), ctx.currentTime);
+      filter.Q.value = parseFloat(document.getElementById("q").value);
+      gain.gain.setValueAtTime(0.6, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 1.2);
+      osc.connect(filter); filter.connect(gain); gain.connect(ctx.destination);
+      osc.start(); osc.stop(ctx.currentTime + 1.3);
+    };
+    document.getElementById("cutoff").oninput = (e) => document.getElementById("cutoffVal").innerText = e.target.value;
+    document.getElementById("q").oninput = (e) => document.getElementById("qVal").innerText = e.target.value;
+  </script>
+</body>
+</html>

@@ -1,0 +1,1894 @@
+{
+  "module": "08",
+  "official_title": "Audio digitale, DAW e home studio",
+  "presentation_title": "LIMEC SSML – Modulo 8 – Audio digitale, DAW e home studio",
+  "presentationId": "1HrJLDGzWLeOgoqvQpn4jiIM_gmcXlfATlj8BXUVzQFM",
+  "modifiedTime": "2026-11-24T20:29:51.606Z",
+  "url": "https://docs.google.com/presentation/d/1HrJLDGzWLeOgoqvQpn4jiIM_gmcXlfATlj8BXUVzQFM/edit",
+  "status": "ingested_ok",
+  "pptx_size_bytes": 818026,
+  "slides_count": 40,
+  "slides_with_notes_count": 40,
+  "total_links": 56,
+  "total_videos": 21,
+  "total_media_files": 12,
+  "media_files": [
+    {
+      "filename": "image1.jpg",
+      "zip_path": "ppt/media/image1.jpg",
+      "size_bytes": 11879,
+      "sha256_12": "f6e8a01e7cc1"
+    },
+    {
+      "filename": "image10.png",
+      "zip_path": "ppt/media/image10.png",
+      "size_bytes": 37690,
+      "sha256_12": "c47144d44656"
+    },
+    {
+      "filename": "image11.png",
+      "zip_path": "ppt/media/image11.png",
+      "size_bytes": 52588,
+      "sha256_12": "b40a01c4c10e"
+    },
+    {
+      "filename": "image12.png",
+      "zip_path": "ppt/media/image12.png",
+      "size_bytes": 68195,
+      "sha256_12": "30c3362d7dad"
+    },
+    {
+      "filename": "image2.jpg",
+      "zip_path": "ppt/media/image2.jpg",
+      "size_bytes": 7690,
+      "sha256_12": "2433bf45e0d3"
+    },
+    {
+      "filename": "image3.png",
+      "zip_path": "ppt/media/image3.png",
+      "size_bytes": 321688,
+      "sha256_12": "867a9d3411de"
+    },
+    {
+      "filename": "image4.jpg",
+      "zip_path": "ppt/media/image4.jpg",
+      "size_bytes": 19468,
+      "sha256_12": "f00216221412"
+    },
+    {
+      "filename": "image5.jpg",
+      "zip_path": "ppt/media/image5.jpg",
+      "size_bytes": 28495,
+      "sha256_12": "afdf8097f913"
+    },
+    {
+      "filename": "image6.jpg",
+      "zip_path": "ppt/media/image6.jpg",
+      "size_bytes": 35451,
+      "sha256_12": "8e617600fa89"
+    },
+    {
+      "filename": "image7.jpg",
+      "zip_path": "ppt/media/image7.jpg",
+      "size_bytes": 11387,
+      "sha256_12": "b0ff2196f7ae"
+    },
+    {
+      "filename": "image8.png",
+      "zip_path": "ppt/media/image8.png",
+      "size_bytes": 56537,
+      "sha256_12": "e392d8e4322f"
+    },
+    {
+      "filename": "image9.png",
+      "zip_path": "ppt/media/image9.png",
+      "size_bytes": 72609,
+      "sha256_12": "ae9760fc8d6d"
+    }
+  ],
+  "videos": [
+    {
+      "module": "08",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Billie Eilish · bad guy",
+      "url": "https://www.youtube.com/watch?v=DyDfgMOUjCI"
+    },
+    {
+      "module": "08",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Billie e Finneas · dentro la produzione",
+      "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cubase su Atari · filmato d’archivio ripubblicato da Ragtime ↗",
+      "url": "https://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Early Pro Tools demo · ripresa indicata come 1993 ↗",
+      "url": "https://www.youtube.com/watch?v=4EUPmcRipio"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=4EUPmcRipio"
+    },
+    {
+      "module": "08",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Fatboy Slim · The Rockafeller Skank",
+      "url": "https://www.youtube.com/watch?v=nmsTwQb1csc"
+    },
+    {
+      "module": "08",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Norman Cook · ricostruzione nel suo studio",
+      "url": "https://www.youtube.com/watch?v=qLjgXPDzeZo"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Comping ↗",
+      "url": "https://www.youtube.com/watch?v=uSzDKw-GFIU"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=uSzDKw-GFIU"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Session View ↗",
+      "url": "https://www.youtube.com/watch?v=qv_N3plJYx4"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=qv_N3plJYx4"
+    },
+    {
+      "module": "08",
+      "slide_number": 27,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Sidechaining audio ↗",
+      "url": "https://www.youtube.com/watch?v=rbuTKgcteKo"
+    },
+    {
+      "module": "08",
+      "slide_number": 27,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=rbuTKgcteKo"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rolling Stone · Billie Eilish e Finneas spiegano bad guy ↗",
+      "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · esportare un file audio",
+      "url": "https://www.youtube.com/watch?v=JTtSihQ8QX0"
+    },
+    {
+      "module": "08",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cher · Believe",
+      "url": "https://www.youtube.com/watch?v=nZXRV4MezEw"
+    },
+    {
+      "module": "08",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Antares · dimostrazione di AutoTune Advanced",
+      "url": "https://www.youtube.com/watch?v=8aTxQgEKRb0"
+    },
+    {
+      "module": "08",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "T-Pain · Buy U A Drank",
+      "url": "https://www.youtube.com/watch?v=dBrRBZy8OTs"
+    },
+    {
+      "module": "08",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "T-Pain · NPR Tiny Desk Concert",
+      "url": "https://www.youtube.com/watch?v=CIjXUg1s5gc"
+    }
+  ],
+  "links": [
+    {
+      "module": "08",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Billie Eilish · bad guy",
+      "url": "https://www.youtube.com/watch?v=DyDfgMOUjCI"
+    },
+    {
+      "module": "08",
+      "slide_number": 2,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Billie e Finneas · dentro la produzione",
+      "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 4,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. DAW = Digital Audio Workstation. Parlare di funzioni, non di marchi. Non tutte queste funzioni nascono col computer: il software le i",
+      "url": "https://www.ableton.com/en/manual/live-concepts/"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cubase su Atari · filmato d’archivio ripubblicato da Ragtime ↗",
+      "url": "https://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+    },
+    {
+      "module": "08",
+      "slide_number": 5,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "5 min. Mostrare 2–3 minuti nei quali il dimostratore manipola le parti e avvia il sequencer. Filmato presentato dall’uploader come archivio ",
+      "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Early Pro Tools demo · ripresa indicata come 1993 ↗",
+      "url": "https://www.youtube.com/watch?v=4EUPmcRipio"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=4EUPmcRipio"
+    },
+    {
+      "module": "08",
+      "slide_number": 7,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "5 min. Video caricato da The Spot Studio con titolo Hi-Tech Recording Studio (1993). Mostrare un breve segmento nel quale si vede l’editing ",
+      "url": "https://www.soundonsound.com/people/digidesign-past-present"
+    },
+    {
+      "module": "08",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Date di uscita dei prodotti, non date di invenzione di tutte le tecniche. È una selezione, non una classifica di primi assoluti: esis",
+      "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+    },
+    {
+      "module": "08",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.soundonsound.com/people/digidesign-past-present",
+      "url": "https://www.soundonsound.com/people/digidesign-past-present"
+    },
+    {
+      "module": "08",
+      "slide_number": 8,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.ableton.com/en/pages/press/releases/2003_03_31/",
+      "url": "https://www.ableton.com/en/pages/press/releases/2003_03_31/"
+    },
+    {
+      "module": "08",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Fatboy Slim · The Rockafeller Skank",
+      "url": "https://www.youtube.com/watch?v=nmsTwQb1csc"
+    },
+    {
+      "module": "08",
+      "slide_number": 9,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Norman Cook · ricostruzione nel suo studio",
+      "url": "https://www.youtube.com/watch?v=qLjgXPDzeZo"
+    },
+    {
+      "module": "08",
+      "slide_number": 10,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "3 min. Il richiamo dipende anche da file, versioni, plug-in e hardware: salvare il progetto non garantisce da solo una sessione autosufficie",
+      "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+    },
+    {
+      "module": "08",
+      "slide_number": 11,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton Live · Arrangement View, manuale ufficiale ↗",
+      "url": "https://www.ableton.com/en/manual/arrangement-view/"
+    },
+    {
+      "module": "08",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Esempio: voce su traccia audio, piano virtuale su MIDI, cori raccolti in un gruppo. Il bus è una destinazione di routing, non una cat",
+      "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+    },
+    {
+      "module": "08",
+      "slide_number": 13,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Lo schema comprime i due percorsi: in ingresso preamplificatore e conversione A/D; in uscita conversione D/A e riproduzione. I diffus",
+      "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+    },
+    {
+      "module": "08",
+      "slide_number": 14,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Formula per un buffer: N / frequenza di campionamento, in secondi. L’andata e ritorno comprende anche altri buffer, conversioni, driv",
+      "url": "https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works"
+    },
+    {
+      "module": "08",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Il direct monitoring può essere analogico o DSP: non promettere zero latenza assoluta. L’effetto inserito nella DAW non è automaticam",
+      "url": "https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works"
+    },
+    {
+      "module": "08",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.ableton.com/en/manual/routing-and-i-o/",
+      "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+    },
+    {
+      "module": "08",
+      "slide_number": 17,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Nell’editing non distruttivo il progetto conserva riferimenti e decisioni; molte operazioni non riscrivono il file sorgente. Esistono",
+      "url": "https://www.ableton.com/en/manual/arrangement-view/"
+    },
+    {
+      "module": "08",
+      "slide_number": 18,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Il diagramma è originale e schematico. Comping non significa sovrapporre tutte le take: si selezionano porzioni per una linea finale.",
+      "url": "https://www.ableton.com/en/manual/comping/"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Comping ↗",
+      "url": "https://www.youtube.com/watch?v=uSzDKw-GFIU"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=uSzDKw-GFIU"
+    },
+    {
+      "module": "08",
+      "slide_number": 19,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "7 min. Video ufficiale Ableton del 2021, dimostrazione moderna. Mostrare circa 3 minuti della selezione nelle take lanes, fermandosi dopo un",
+      "url": "https://www.ableton.com/en/manual/comping/"
+    },
+    {
+      "module": "08",
+      "slide_number": 20,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Correggere una nota MIDI non richiede il time stretching di una registrazione. Nell’audio si può scegliere tra tagli/spostamenti e de",
+      "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+    },
+    {
+      "module": "08",
+      "slide_number": 21,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Altri esempi: volume su una parola, invio al delay sull’ultima sillaba, panorama di un effetto. Non ogni movimento richiede un effett",
+      "url": "https://www.ableton.com/en/manual/automation-and-editing-envelopes/"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Session View ↗",
+      "url": "https://www.youtube.com/watch?v=qv_N3plJYx4"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=qv_N3plJYx4"
+    },
+    {
+      "module": "08",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "6 min. Mostrare 2–3 minuti nei quali si lanciano clip e scene. Chiedere quale combinazione produrrebbe una strofa più vuota. Le clip non dev",
+      "url": "https://www.ableton.com/en/pages/press/releases/2003_03_31/"
+    },
+    {
+      "module": "08",
+      "slide_number": 24,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Distinguere plug-in da preset: il primo è il programma, il secondo una configurazione. Non presentare i formati come generi di suono.",
+      "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+    },
+    {
+      "module": "08",
+      "slide_number": 25,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Non tutte queste tecniche nascono nel computer: il software le rende disponibili, richiamabili e automatizzabili dentro la sessione. ",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/"
+    },
+    {
+      "module": "08",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. La cassa può sia suonare nel mix sia pilotare il rilevatore; non deve necessariamente essere sommata al pad. Threshold, ratio, attack",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/"
+    },
+    {
+      "module": "08",
+      "slide_number": 27,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · Learn Live: Sidechaining audio ↗",
+      "url": "https://www.youtube.com/watch?v=rbuTKgcteKo"
+    },
+    {
+      "module": "08",
+      "slide_number": 27,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=rbuTKgcteKo"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Rolling Stone · Billie Eilish e Finneas spiegano bad guy ↗",
+      "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=kpx2-EMfdbg"
+    },
+    {
+      "module": "08",
+      "slide_number": 28,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom",
+      "url": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom"
+    },
+    {
+      "module": "08",
+      "slide_number": 29,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Finneas descrive un lavoro creativo già definito prima del mix, non una bozza da far salvare ad altri. Kinelski e Greenham aiutano a ",
+      "url": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom"
+    },
+    {
+      "module": "08",
+      "slide_number": 30,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Chiedere: quale consegna permette di alzare soltanto il rullante? Un progetto può richiedere plug-in e file aggiuntivi; gli stem offr",
+      "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+    },
+    {
+      "module": "08",
+      "slide_number": 31,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. WAV è un contenitore: in questa slide si intende WAV con audio PCM. MP3 usa compressione con perdita; FLAC è lossless. Cambiare esten",
+      "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+    },
+    {
+      "module": "08",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · esportare un file audio",
+      "url": "https://www.youtube.com/watch?v=JTtSihQ8QX0"
+    },
+    {
+      "module": "08",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Manuale · raccogliere e gestire i file",
+      "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+    },
+    {
+      "module": "08",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Cher · Believe",
+      "url": "https://www.youtube.com/watch?v=nZXRV4MezEw"
+    },
+    {
+      "module": "08",
+      "slide_number": 33,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Il racconto della produzione · Sound On Sound",
+      "url": "https://www.soundonsound.com/techniques/recording-cher-believe"
+    },
+    {
+      "module": "08",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. In modalità automatica si definisce un insieme di note verso cui correggere. La precisione del rilevamento dipende anche dal segnale.",
+      "url": "https://help.antarestech.com/hc/en-us/articles/41076455881364-How-can-I-get-that-classic-Auto-Tune-effect"
+    },
+    {
+      "module": "08",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "4 min. Una scala sbagliata può portare la voce verso note indesiderate. Una correzione molto rapida è una possibilità espressiva, non un giu",
+      "url": "https://help.antarestech.com/hc/en-us/articles/41076455881364-How-can-I-get-that-classic-Auto-Tune-effect"
+    },
+    {
+      "module": "08",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://help.antarestech.com/hc/en-us/articles/42855736822932-AutoTune-FAQ",
+      "url": "https://help.antarestech.com/hc/en-us/articles/42855736822932-AutoTune-FAQ"
+    },
+    {
+      "module": "08",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1",
+      "url": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1"
+    },
+    {
+      "module": "08",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Antares · dimostrazione di AutoTune Advanced",
+      "url": "https://www.youtube.com/watch?v=8aTxQgEKRb0"
+    },
+    {
+      "module": "08",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Celemony · che cosa fa Melodyne",
+      "url": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1"
+    },
+    {
+      "module": "08",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "T-Pain · Buy U A Drank",
+      "url": "https://www.youtube.com/watch?v=dBrRBZy8OTs"
+    },
+    {
+      "module": "08",
+      "slide_number": 37,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "T-Pain · NPR Tiny Desk Concert",
+      "url": "https://www.youtube.com/watch?v=CIjXUg1s5gc"
+    },
+    {
+      "module": "08",
+      "slide_number": 40,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · video ufficiali Learn Live",
+      "url": "https://www.ableton.com/en/live/learn-live/"
+    },
+    {
+      "module": "08",
+      "slide_number": 40,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Storia della DAW · Yamaha",
+      "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+    }
+  ],
+  "slides": [
+    {
+      "slide_number": 1,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "01",
+        "8 · Audio digitale, DAW e home studio",
+        "Lo studio entra",
+        "nel computer",
+        "Laboratorio di innovazione e tecnologia musicale",
+        "Giacomo Zavattoni · LIMEC SSML"
+      ],
+      "speaker_notes": "2 min. Lezione da 180 minuti, inclusa pausa di 10 minuti dopo slide 23. Proiettore e audio: nessuna DAW richiesta agli studenti. Aprire prima i video; i link richiedono internet. Obiettivo: spiegare le operazioni che separano un’idea da una sessione e da un file ascoltabile. Le immagini di software sono documenti; i grafici sono modelli didattici, non analisi dei dischi.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 2,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "02",
+        "Una hit: che cosa sentiamo davvero?",
+        "Billie Eilish · bad guy",
+        "Billie e Finneas · dentro la produzione",
+        "Seguite tre elementi: voce, basso e ritmo.",
+        "Quale dettaglio vi fa percepire la vicinanza della voce?",
+        "Ascolto iniziale: descrivere il risultato prima di nominare il software."
+      ],
+      "speaker_notes": "6 min. Primo ascolto: circa un minuto del videoclip ufficiale, dall’inizio. Raccogliere parole su vicinanza, peso del basso e spazio vuoto. Non dedurre un plug-in dal solo master. Il breakdown di Rolling Stone sarà ripreso alla slide 28: qui basta mostrarne un breve passaggio introduttivo. Separare produzione domestica da mix e mastering professionali.\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=DyDfgMOUjCI\nhttps://www.youtube.com/watch?v=kpx2-EMfdbg",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 2,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Billie Eilish · bad guy",
+          "url": "https://www.youtube.com/watch?v=DyDfgMOUjCI"
+        },
+        {
+          "module": "08",
+          "slide_number": 2,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Billie e Finneas · dentro la produzione",
+          "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 3,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "03",
+        "La mappa della lezione",
+        "Comandare",
+        "Dal sequencer MIDI alla workstation audio.",
+        "Registrare",
+        "Interfaccia, tracce, buffer e ascolto.",
+        "Costruire",
+        "Editing, comping, automazioni e plug-in.",
+        "Condividere",
+        "Esportazione, home studio e voce trasformata."
+      ],
+      "speaker_notes": "2 min. Chiedere chi ha già visto una timeline video o audio. Riutilizzare quella familiarità: gli oggetti stanno nel tempo, ma ciò che contengono può essere audio, note MIDI o istruzioni. La lezione riprende il sampling senza rifare il modulo precedente.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 4,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "04",
+        "Dallo studio analogico alla DAW",
+        "Registratore",
+        "Le tracce audio organizzano le registrazioni.",
+        "Forbici",
+        "L’editing sposta regioni e punti di montaggio.",
+        "Banco mixer",
+        "Canali e bus regolano livelli, percorsi ed effetti.",
+        "Rack",
+        "I plug-in elaborano o generano il suono."
+      ],
+      "speaker_notes": "4 min. DAW = Digital Audio Workstation. Parlare di funzioni, non di marchi. Non tutte queste funzioni nascono col computer: il software le integra e rende salvabili molte decisioni. Microfoni, conversione, amplificazione e ambiente restano fisici. Fonte: https://www.ableton.com/en/manual/live-concepts/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 4,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. DAW = Digital Audio Workstation. Parlare di funzioni, non di marchi. Non tutte queste funzioni nascono col computer: il software le i",
+          "url": "https://www.ableton.com/en/manual/live-concepts/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 5,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "05",
+        "Vintage: Cubase sullo schermo dell’Atari",
+        "Le parti si vedono come blocchi.",
+        "Si possono copiare e spostare.",
+        "Il sequencer invia note e comandi a strumenti esterni.",
+        "Cubase su Atari · filmato d’archivio ripubblicato da Ragtime ↗"
+      ],
+      "speaker_notes": "5 min. Mostrare 2–3 minuti nei quali il dimostratore manipola le parti e avvia il sequencer. Filmato presentato dall’uploader come archivio BBC; non assegnare una data precisa non documentata. Cubase nasce nel 1989 come sequencer MIDI. Domanda: i suoni stanno nel computer o nelle macchine collegate? Il video documenta un sistema storico, non una DAW moderna con tutti i plug-in. Fonte: https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=Q4pe2UR2t4Y",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 5,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Cubase su Atari · filmato d’archivio ripubblicato da Ragtime ↗",
+          "url": "https://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+        },
+        {
+          "module": "08",
+          "slide_number": 5,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=Q4pe2UR2t4Y"
+        },
+        {
+          "module": "08",
+          "slide_number": 5,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "5 min. Mostrare 2–3 minuti nei quali il dimostratore manipola le parti e avvia il sequencer. Filmato presentato dall’uploader come archivio ",
+          "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+        }
+      ],
+      "media_refs": [
+        "image1.jpg"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "06",
+        "Il computer può dirigere senza registrare",
+        "Un comando MIDI non è una forma d’onda.",
+        "Sequencer",
+        "note e durate",
+        "Synth o sampler",
+        "produce audio",
+        "Mixer e registratore",
+        "ricevono audio",
+        "Cambiare una nota MIDI cambia un’istruzione; modificare l’audio cambia il segnale."
+      ],
+      "speaker_notes": "3 min. Richiamo al modulo 6. Far seguire due percorsi: dati di controllo e audio. Il computer può pilotare un sampler esterno senza contenere tutti i campioni. Mute MIDI e mute audio non sono necessariamente la stessa operazione. Modello funzionale semplificato.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 7,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "07",
+        "Vintage: l’audio si monta sul monitor",
+        "Le forme d’onda diventano oggetti selezionabili.",
+        "Una regione può cambiare posizione senza tagliare il supporto originale.",
+        "Early Pro Tools demo · ripresa indicata come 1993 ↗"
+      ],
+      "speaker_notes": "5 min. Video caricato da The Spot Studio con titolo Hi-Tech Recording Studio (1993). Mostrare un breve segmento nel quale si vede l’editing a schermo. La data è quella dichiarata nella pubblicazione del filmato. Pro Tools esce nel 1991, ma questo non è presentato come il filmato del lancio. Chiedere quale operazione vista ricorda il montaggio su nastro. Fonte storica: intervista a Digidesign, https://www.soundonsound.com/people/digidesign-past-present\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=4EUPmcRipio",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 7,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Early Pro Tools demo · ripresa indicata come 1993 ↗",
+          "url": "https://www.youtube.com/watch?v=4EUPmcRipio"
+        },
+        {
+          "module": "08",
+          "slide_number": 7,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=4EUPmcRipio"
+        },
+        {
+          "module": "08",
+          "slide_number": 7,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "5 min. Video caricato da The Spot Studio con titolo Hi-Tech Recording Studio (1993). Mostrare un breve segmento nel quale si vede l’editing ",
+          "url": "https://www.soundonsound.com/people/digidesign-past-present"
+        }
+      ],
+      "media_refs": [
+        "image2.jpg"
+      ]
+    },
+    {
+      "slide_number": 8,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "08",
+        "Quattro passaggi, funzioni che si incontrano",
+        "1989",
+        "Cubase: organizzare eventi MIDI su Atari.",
+        "1991",
+        "Pro Tools: registrazione e montaggio multitraccia.",
+        "1996",
+        "Cubase VST: elaborazione audio con effetti software.",
+        "2001",
+        "Ableton Live: sequenze audio da suonare dal vivo."
+      ],
+      "speaker_notes": "4 min. Date di uscita dei prodotti, non date di invenzione di tutte le tecniche. È una selezione, non una classifica di primi assoluti: esistono workstation e sistemi digitali precedenti. Evitare di attribuire strumenti VSTi al 1996: qui si parla dell’introduzione degli effetti VST. Fonti: https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/\nhttps://www.soundonsound.com/people/digidesign-past-present\nhttps://www.ableton.com/en/pages/press/releases/2003_03_31/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 8,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Date di uscita dei prodotti, non date di invenzione di tutte le tecniche. È una selezione, non una classifica di primi assoluti: esis",
+          "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+        },
+        {
+          "module": "08",
+          "slide_number": 8,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.soundonsound.com/people/digidesign-past-present",
+          "url": "https://www.soundonsound.com/people/digidesign-past-present"
+        },
+        {
+          "module": "08",
+          "slide_number": 8,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.ableton.com/en/pages/press/releases/2003_03_31/",
+          "url": "https://www.ableton.com/en/pages/press/releases/2003_03_31/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 9,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "09",
+        "Fatboy Slim: il computer organizza le macchine",
+        "Fatboy Slim · The Rockafeller Skank",
+        "Norman Cook · ricostruzione nel suo studio",
+        "Guardate il computer, i sampler e il mixer.",
+        "Quale apparecchio decide quando entra il suono?",
+        "Brano del 1998; il racconto in studio è una testimonianza successiva."
+      ],
+      "speaker_notes": "6 min. Ascoltare il primo minuto del brano. Poi 2–3 minuti del filmato Top 2000 a gogo: cercare il caricamento del floppy e il passaggio al sequencer. Cook lavora con Atari e Creator: non chiamare Cubase il software mostrato. I suoni provengono anche dai sampler esterni. Collegare al modulo 7: campionare e sequenziare sono funzioni differenti.\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=nmsTwQb1csc\nhttps://www.youtube.com/watch?v=qLjgXPDzeZo",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 9,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Fatboy Slim · The Rockafeller Skank",
+          "url": "https://www.youtube.com/watch?v=nmsTwQb1csc"
+        },
+        {
+          "module": "08",
+          "slide_number": 9,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Norman Cook · ricostruzione nel suo studio",
+          "url": "https://www.youtube.com/watch?v=qLjgXPDzeZo"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 10,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "10",
+        "Che cosa rende possibile il progetto digitale?",
+        "Richiamo",
+        "Riaprire struttura e molte impostazioni salvate.",
+        "Versioni",
+        "Confrontare arrangiamenti senza risuonare tutto.",
+        "Precisione",
+        "Intervenire su punti molto piccoli nel tempo.",
+        "Scambio",
+        "Passare sessioni, tracce e mix ad altre persone."
+      ],
+      "speaker_notes": "3 min. Il richiamo dipende anche da file, versioni, plug-in e hardware: salvare il progetto non garantisce da solo una sessione autosufficiente. Il vantaggio creativo è poter provare e confrontare. Domanda: quale decisione diventa più facile rimandare? Fonte: https://www.ableton.com/en/manual/managing-files-and-sets/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 10,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "3 min. Il richiamo dipende anche da file, versioni, plug-in e hardware: salvare il progetto non garantisce da solo una sessione autosufficie",
+          "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 11,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "11",
+        "Orientarsi dentro una sessione",
+        "Orizzontale: il tempo.",
+        "Verticale: le tracce.",
+        "Le regioni contengono audio o note. Mixer e dispositivi definiscono come ascoltarle.",
+        "Ableton Live · Arrangement View, manuale ufficiale ↗"
+      ],
+      "speaker_notes": "5 min. Mostrare lo screenshot reale dal manuale Ableton e aprire il link per ingrandirlo. Far trovare intestazioni delle tracce, regioni e righello. Una traccia non coincide sempre con uno strumento: la stessa voce può occupare molte tracce. Uno screenshot è un esempio di interfaccia, non la sessione di un artista. Fonte e immagine: https://www.ableton.com/en/manual/arrangement-view/\nLINK DELLA SLIDE\nhttps://www.ableton.com/en/manual/arrangement-view/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 11,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton Live · Arrangement View, manuale ufficiale ↗",
+          "url": "https://www.ableton.com/en/manual/arrangement-view/"
+        }
+      ],
+      "media_refs": [
+        "image3.png"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "12",
+        "Audio, MIDI, bus: tre oggetti diversi",
+        "Audio",
+        "Una registrazione o un segnale da elaborare.",
+        "MIDI",
+        "Note e controlli destinati a uno strumento.",
+        "Bus / gruppo",
+        "Un percorso che raccoglie più segnali audio.",
+        "Main / master",
+        "L’uscita generale del mix."
+      ],
+      "speaker_notes": "4 min. Esempio: voce su traccia audio, piano virtuale su MIDI, cori raccolti in un gruppo. Il bus è una destinazione di routing, non una categoria di file. Non dire che una traccia MIDI suona da sola: serve un generatore. Il canale master non equivale al processo di mastering. Fonte: https://www.ableton.com/en/manual/routing-and-i-o/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 12,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Esempio: voce su traccia audio, piano virtuale su MIDI, cori raccolti in un gruppo. Il bus è una destinazione di routing, non una cat",
+          "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 13,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "13",
+        "Registrare e riascoltare: andata e ritorno",
+        "L’interfaccia collega il mondo analogico alla sessione.",
+        "Microfono + preamp",
+        "segnale analogico",
+        "Interfaccia A/D",
+        "→ DAW → D/A",
+        "Monitor o cuffie",
+        "suono nell’aria",
+        "In registrazione scegliamo ingresso, livello, traccia armata e percorso di ascolto."
+      ],
+      "speaker_notes": "4 min. Lo schema comprime i due percorsi: in ingresso preamplificatore e conversione A/D; in uscita conversione D/A e riproduzione. I diffusori attivi includono amplificazione. Non confondere conversione e codifica MP3. Richiamare il percorso già osservato in studio. Fonte: https://www.ableton.com/en/manual/routing-and-i-o/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 13,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Lo schema comprime i due percorsi: in ingresso preamplificatore e conversione A/D; in uscita conversione D/A e riproduzione. I diffus",
+          "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 14,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "14",
+        "Il buffer: lavoro a piccoli blocchi",
+        "A 48 kHz, 128 campioni occupano circa 2,67 ms.",
+        "È la durata di un buffer, non tutta la latenza fra microfono e cuffie.",
+        "Esempio di calcolo · campioni ÷ 48.000 × 1.000"
+      ],
+      "speaker_notes": "4 min. Formula per un buffer: N / frequenza di campionamento, in secondi. L’andata e ritorno comprende anche altri buffer, conversioni, driver ed elaborazioni. Buffer più piccolo: minore attesa per blocco ma meno tempo per completare il calcolo, con possibile instabilità. Nessun valore è una prescrizione universale. Fonte: https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 14,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Formula per un buffer: N / frequenza di campionamento, in secondi. L’andata e ritorno comprende anche altri buffer, conversioni, driv",
+          "url": "https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works"
+        }
+      ],
+      "media_refs": [
+        "image8.png"
+      ]
+    },
+    {
+      "slide_number": 15,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "15",
+        "Perché mi sento in ritardo?",
+        "Attraverso la DAW",
+        "La voce passa per buffer e processori software.",
+        "Direct monitoring",
+        "Un percorso nell’interfaccia evita il giro nella DAW.",
+        "Plug-in pesanti",
+        "Alcuni processi aggiungono ulteriore attesa.",
+        "Due percorsi aperti",
+        "Voce diretta e ritardata possono sovrapporsi."
+      ],
+      "speaker_notes": "4 min. Il direct monitoring può essere analogico o DSP: non promettere zero latenza assoluta. L’effetto inserito nella DAW non è automaticamente nel percorso diretto. Chiedere agli studenti di proporre una soluzione a una voce sdoppiata in cuffia: verificare il routing prima di aggiungere effetti. Fonte: https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works\nhttps://www.ableton.com/en/manual/routing-and-i-o/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 15,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Il direct monitoring può essere analogico o DSP: non promettere zero latenza assoluta. L’effetto inserito nella DAW non è automaticam",
+          "url": "https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works"
+        },
+        {
+          "module": "08",
+          "slide_number": 15,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.ableton.com/en/manual/routing-and-i-o/",
+          "url": "https://www.ableton.com/en/manual/routing-and-i-o/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 16,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "16",
+        "Registrare una voce: quattro controlli",
+        "Ingresso",
+        "La traccia riceve il microfono corretto?",
+        "Gain",
+        "La ripresa ha margine prima del clipping?",
+        "Arm e monitor",
+        "Stiamo registrando e ascoltando il percorso voluto?",
+        "Take",
+        "Ogni passaggio ha un nome e un posto riconoscibile?"
+      ],
+      "speaker_notes": "4 min. Esercizio verbale: il meter dell’interfaccia si muove ma la DAW non registra. Quali controlli fare in ordine? Non compensare un preamplificatore già distorto abbassando il fader del mixer software. Ricordare che anche un file a virgola mobile non ripara il clipping avvenuto prima della conversione.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 17,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "17",
+        "Editing: cambiare le istruzioni di lettura",
+        "Regione / clip",
+        "Una porzione di materiale collocata nel progetto.",
+        "Split e trim",
+        "Dividere e definire quali parti vengono lette.",
+        "Sposta / duplica",
+        "Cambiare struttura o ripetere un passaggio.",
+        "Fade / crossfade",
+        "Rendere più continue entrate e giunzioni."
+      ],
+      "speaker_notes": "4 min. Nell’editing non distruttivo il progetto conserva riferimenti e decisioni; molte operazioni non riscrivono il file sorgente. Esistono però elaborazioni consolidate o distruttive: il comportamento dipende dal comando. Usare il paragone con un montaggio video e richiamare il clic già ascoltato nel modulo 7. Fonte: https://www.ableton.com/en/manual/arrangement-view/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 17,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Nell’editing non distruttivo il progetto conserva riferimenti e decisioni; molte operazioni non riscrivono il file sorgente. Esistono",
+          "url": "https://www.ableton.com/en/manual/arrangement-view/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 18,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "18",
+        "Comping: scegliere dentro più esecuzioni",
+        "Una frase dalla take 1,",
+        "due dalla take 2,",
+        "la chiusura dalla take 3.",
+        "La voce finale è un montaggio di performance reali.",
+        "Schema didattico · i colori indicano la take di provenienza"
+      ],
+      "speaker_notes": "4 min. Il diagramma è originale e schematico. Comping non significa sovrapporre tutte le take: si selezionano porzioni per una linea finale. Valutare continuità di respiro, timbro e intenzione, non solo precisione. La tecnica precede le DAW; take lanes e editing ne cambiano rapidità e flessibilità. Fonte: https://www.ableton.com/en/manual/comping/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 18,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Il diagramma è originale e schematico. Comping non significa sovrapporre tutte le take: si selezionano porzioni per una linea finale.",
+          "url": "https://www.ableton.com/en/manual/comping/"
+        }
+      ],
+      "media_refs": [
+        "image10.png"
+      ]
+    },
+    {
+      "slide_number": 19,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "19",
+        "Vedere il comping, ascoltare la giunzione",
+        "Ascoltate una take.",
+        "Poi osservate la scelta dei frammenti.",
+        "La frase montata conserva un’intenzione continua?",
+        "Ableton · Learn Live: Comping ↗"
+      ],
+      "speaker_notes": "7 min. Video ufficiale Ableton del 2021, dimostrazione moderna. Mostrare circa 3 minuti della selezione nelle take lanes, fermandosi dopo un confronto. Far proporre una scelta alternativa. L’esercizio riguarda il comping: non è la prova di una specifica procedura usata su bad guy. Fonte: https://www.ableton.com/en/manual/comping/\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=uSzDKw-GFIU",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 19,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton · Learn Live: Comping ↗",
+          "url": "https://www.youtube.com/watch?v=uSzDKw-GFIU"
+        },
+        {
+          "module": "08",
+          "slide_number": 19,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=uSzDKw-GFIU"
+        },
+        {
+          "module": "08",
+          "slide_number": 19,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "7 min. Video ufficiale Ableton del 2021, dimostrazione moderna. Mostrare circa 3 minuti della selezione nelle take lanes, fermandosi dopo un",
+          "url": "https://www.ableton.com/en/manual/comping/"
+        }
+      ],
+      "media_refs": [
+        "image6.jpg"
+      ]
+    },
+    {
+      "slide_number": 20,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "20",
+        "Correggere il tempo: che cosa si sposta?",
+        "MIDI",
+        "Si modificano posizione e durata degli eventi.",
+        "Audio",
+        "Si spostano regioni oppure si deforma il tempo.",
+        "Quantizzazione",
+        "Gli eventi si avvicinano a una griglia scelta.",
+        "Ascolto",
+        "Precisione e intenzione ritmica vanno confrontate."
+      ],
+      "speaker_notes": "4 min. Correggere una nota MIDI non richiede il time stretching di una registrazione. Nell’audio si può scegliere tra tagli/spostamenti e deformazione temporale. Non tutti gli attacchi vanno fissati al cento per cento sulla griglia. Richiamo al groove del modulo 7. Fonte: https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 20,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Correggere una nota MIDI non richiede il time stretching di una registrazione. Nell’audio si può scegliere tra tagli/spostamenti e de",
+          "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 21,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "21",
+        "Automazione: una decisione che cambia nel tempo",
+        "Il filtro si apre mentre arriva il ritornello.",
+        "La DAW memorizza il movimento: lo possiamo disegnare, registrare e modificare.",
+        "Curva illustrativa · non misura un brano reale"
+      ],
+      "speaker_notes": "4 min. Altri esempi: volume su una parola, invio al delay sull’ultima sillaba, panorama di un effetto. Non ogni movimento richiede un effetto speciale: spesso basta una scelta nel tempo. Il grafico rappresenta un parametro normalizzato, non una frequenza calibrata. Fonte: https://www.ableton.com/en/manual/automation-and-editing-envelopes/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 21,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Altri esempi: volume su una parola, invio al delay sull’ultima sillaba, panorama di un effetto. Non ogni movimento richiede un effett",
+          "url": "https://www.ableton.com/en/manual/automation-and-editing-envelopes/"
+        }
+      ],
+      "media_refs": [
+        "image11.png"
+      ]
+    },
+    {
+      "slide_number": 22,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "22",
+        "Dalla timeline alla performance con le clip",
+        "Arrangement: scrivere una successione.",
+        "Session: provare combinazioni e lanciarle in tempo reale.",
+        "Ableton · Learn Live: Session View ↗"
+      ],
+      "speaker_notes": "6 min. Mostrare 2–3 minuti nei quali si lanciano clip e scene. Chiedere quale combinazione produrrebbe una strofa più vuota. Le clip non devono contenere tutte loop: possono essere audio o MIDI di diversa natura. La Session View contemporanea non è mostrata come identica a Live 1 del 2001. Fonte: https://www.ableton.com/en/pages/press/releases/2003_03_31/\nhttps://www.youtube.com/watch?v=qv_N3plJYx4\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=qv_N3plJYx4",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 22,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton · Learn Live: Session View ↗",
+          "url": "https://www.youtube.com/watch?v=qv_N3plJYx4"
+        },
+        {
+          "module": "08",
+          "slide_number": 22,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=qv_N3plJYx4"
+        },
+        {
+          "module": "08",
+          "slide_number": 22,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "6 min. Mostrare 2–3 minuti nei quali si lanciano clip e scene. Chiedere quale combinazione produrrebbe una strofa più vuota. Le clip non dev",
+          "url": "https://www.ableton.com/en/pages/press/releases/2003_03_31/"
+        }
+      ],
+      "media_refs": [
+        "image5.jpg"
+      ]
+    },
+    {
+      "slide_number": 23,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "23",
+        "Un ritornello può nascere dal montaggio",
+        "Scegliere",
+        "Quale frase ha l’intenzione più convincente?",
+        "Organizzare",
+        "Dove entrano, escono e ritornano le parti?",
+        "Trasformare",
+        "Che cosa cambia con tempo, effetti e automazioni?",
+        "Confrontare",
+        "La nuova versione comunica meglio l’idea?"
+      ],
+      "speaker_notes": "6 min. Micro-attività senza computer: in coppia progettare un ritornello più intenso usando tre sole mosse fra mute, duplicazione, automazione e cambio timbrico. Ogni coppia deve spiegare un effetto percepito atteso. Non proporre automaticamente più tracce o più volume. Dopo la restituzione: pausa di 10 minuti.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 24,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "24",
+        "Un plug-in: generare o trasformare",
+        "Strumento",
+        "Riceve note e controlli, genera audio.",
+        "Effetto",
+        "Riceve audio e lo elabora.",
+        "Formato",
+        "VST, AU e AAX sono sistemi di integrazione.",
+        "Compatibilità",
+        "Software, versione e sistema devono dialogare."
+      ],
+      "speaker_notes": "4 min. Distinguere plug-in da preset: il primo è il programma, il secondo una configurazione. Non presentare i formati come generi di suono. Una stessa funzione può essere nativa della DAW o fornita da un plug-in esterno. Fonte storica per VST: https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 24,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Distinguere plug-in da preset: il primo è il programma, il secondo una configurazione. Non presentare i formati come generi di suono.",
+          "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 25,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "25",
+        "Quattro controlli, quattro domande d’ascolto",
+        "EQ",
+        "Quali zone dello spettro emergono o si attenuano?",
+        "Compressore",
+        "Come cambia l’andamento della dinamica?",
+        "Riverbero",
+        "Quanto ambiente e quale profondità percepiamo?",
+        "Delay",
+        "Come le ripetizioni dialogano con il ritmo?"
+      ],
+      "speaker_notes": "4 min. Non tutte queste tecniche nascono nel computer: il software le rende disponibili, richiamabili e automatizzabili dentro la sessione. Il confronto bypass deve avere volume percepito simile, altrimenti si confonde forte con migliore. Scegliere una sola funzione alla volta. Fonte: https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 25,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Non tutte queste tecniche nascono nel computer: il software le rende disponibili, richiamabili e automatizzabili dentro la sessione. ",
+          "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 26,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "26",
+        "Sidechain: un segnale controlla un altro",
+        "La cassa entra nel circuito di controllo del compressore.",
+        "Il pad si abbassa al colpo e recupera dopo: il livello diventa ritmo.",
+        "Modello semplificato di ducking, non misura di un master"
+      ],
+      "speaker_notes": "4 min. La cassa può sia suonare nel mix sia pilotare il rilevatore; non deve necessariamente essere sommata al pad. Threshold, ratio, attack e release cambiano il risultato. Il sidechain esiste anche nell’hardware: il computer ne rende flessibile il routing. Il grafico omette dettagli del rilevatore e dell’attacco. Fonte: https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 26,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. La cassa può sia suonare nel mix sia pilotare il rilevatore; non deve necessariamente essere sommata al pad. Threshold, ratio, attack",
+          "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/"
+        }
+      ],
+      "media_refs": [
+        "image9.png"
+      ]
+    },
+    {
+      "slide_number": 27,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "27",
+        "Ascoltare il pumping e il suo controllo",
+        "Prima il segnale continuo.",
+        "Poi il livello che si abbassa a ogni impulso.",
+        "Quando il movimento serve al groove?",
+        "Ableton · Learn Live: Sidechaining audio ↗"
+      ],
+      "speaker_notes": "4 min. Mostrare circa 2 minuti del tutorial ufficiale in cui si sente il ducking. Fermare il video per nominare sorgente di controllo e segnale elaborato. Evitare di chiamare sidechain qualsiasi oscillazione di volume: automazione o tremolo possono produrre effetti simili. Fonte: https://www.youtube.com/watch?v=rbuTKgcteKo\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=rbuTKgcteKo",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 27,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton · Learn Live: Sidechaining audio ↗",
+          "url": "https://www.youtube.com/watch?v=rbuTKgcteKo"
+        },
+        {
+          "module": "08",
+          "slide_number": 27,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=rbuTKgcteKo"
+        }
+      ],
+      "media_refs": [
+        "image7.jpg"
+      ]
+    },
+    {
+      "slide_number": 28,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "28",
+        "bad guy: tornare dentro le scelte",
+        "Un suono quotidiano può diventare materiale musicale.",
+        "Strati vocali, pause e montaggio costruiscono un’identità riconoscibile.",
+        "Rolling Stone · Billie Eilish e Finneas spiegano bad guy ↗"
+      ],
+      "speaker_notes": "4 min. Riprendere il breakdown e scegliere circa 2 minuti di esempi isolati, fra voce e suoni trovati. Chiedere di distinguere sorgente, esecuzione ed elaborazione. Nel racconto di Finneas a Mix il Vocal Transformer di Logic compare fra i trattamenti vocali. Non ricostruire impostazioni che il filmato non mostra. Fonti: https://www.youtube.com/watch?v=kpx2-EMfdbg\nhttps://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=kpx2-EMfdbg",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 28,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Rolling Stone · Billie Eilish e Finneas spiegano bad guy ↗",
+          "url": "https://www.youtube.com/watch?v=kpx2-EMfdbg"
+        },
+        {
+          "module": "08",
+          "slide_number": 28,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=kpx2-EMfdbg"
+        },
+        {
+          "module": "08",
+          "slide_number": 28,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom",
+          "url": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom"
+        }
+      ],
+      "media_refs": [
+        "image4.jpg"
+      ]
+    },
+    {
+      "slide_number": 29,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "29",
+        "Home studio: autonomia e collaborazione",
+        "Una stanza può ospitare la produzione; la filiera continua.",
+        "Artista e producer",
+        "scrittura e riprese",
+        "Mix engineer",
+        "bilanciamento",
+        "Mastering",
+        "resa e consegna",
+        "Nel caso Billie Eilish: Finneas, Rob Kinelski e John Greenham hanno ruoli distinti."
+      ],
+      "speaker_notes": "4 min. Finneas descrive un lavoro creativo già definito prima del mix, non una bozza da far salvare ad altri. Kinelski e Greenham aiutano a rendere il risultato traducibile su sistemi diversi. Non dire che tutta la lavorazione di bad guy è avvenuta da soli in camera. Aprire il discorso su acustica, giudizio e collaborazione. Fonte: https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 29,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Finneas descrive un lavoro creativo già definito prima del mix, non una bozza da far salvare ad altri. Kinelski e Greenham aiutano a ",
+          "url": "https://www.mixonline.com/recording/finneas-on-producing-billie-eilishs-number-one-album-in-his-bedroom"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 30,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "30",
+        "Progetto, multitraccia, stem, mix",
+        "Progetto",
+        "Struttura, riferimenti ai file e impostazioni.",
+        "Multitraccia",
+        "Le singole tracce esportate separatamente.",
+        "Stem",
+        "Un gruppo premiscelato, per esempio tutti i cori.",
+        "Mix stereo",
+        "Un file con due canali che contiene il risultato."
+      ],
+      "speaker_notes": "4 min. Chiedere: quale consegna permette di alzare soltanto il rullante? Un progetto può richiedere plug-in e file aggiuntivi; gli stem offrono meno separazione delle tracce. Allineare le esportazioni allo stesso riferimento temporale aiuta la ricostruzione. Fonte: https://www.ableton.com/en/manual/managing-files-and-sets/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 30,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Chiedere: quale consegna permette di alzare soltanto il rullante? Un progetto può richiedere plug-in e file aggiuntivi; gli stem offr",
+          "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 31,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "31",
+        "Esportare: decidere che cosa consegnare",
+        "Intervallo",
+        "Inizio, fine e code degli effetti.",
+        "Formato",
+        "WAV PCM per una consegna non compressa.",
+        "Risoluzione",
+        "Sample rate e bit depth concordati col destinatario.",
+        "Controllo",
+        "Riascoltare il file esportato, oltre alla sessione."
+      ],
+      "speaker_notes": "4 min. WAV è un contenitore: in questa slide si intende WAV con audio PCM. MP3 usa compressione con perdita; FLAC è lossless. Cambiare estensione non converte un formato. Non confondere compressione dati con compressore di dinamica. Il dither riguarda la riduzione di profondità in bit: trattarlo solo se richiesto, senza trasformarlo in una regola sempre attiva. Fonte: https://www.ableton.com/en/manual/managing-files-and-sets/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 31,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. WAV è un contenitore: in questa slide si intende WAV con audio PCM. MP3 usa compressione con perdita; FLAC è lossless. Cambiare esten",
+          "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 32,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "32",
+        "Il progetto deve poter viaggiare",
+        "Ableton · esportare un file audio",
+        "Manuale · raccogliere e gestire i file",
+        "Un collega apre il progetto e mancano i campioni.",
+        "Che cosa avreste dovuto preparare prima di inviarlo?",
+        "Consegna: file raccolti, versioni chiare e un mix di riferimento."
+      ],
+      "speaker_notes": "3 min. Video opzionale: mostrare il pannello di esportazione per circa un minuto. Risposta attesa: raccogliere i media, documentare dipendenze, includere stampe audio dove utili e mantenere versioni. I preset non incorporano automaticamente i plug-in. Backup e nomi chiari fanno parte della produzione.\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=JTtSihQ8QX0\nhttps://www.ableton.com/en/manual/managing-files-and-sets/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton · esportare un file audio",
+          "url": "https://www.youtube.com/watch?v=JTtSihQ8QX0"
+        },
+        {
+          "module": "08",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Manuale · raccogliere e gestire i file",
+          "url": "https://www.ableton.com/en/manual/managing-files-and-sets/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 33,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "33",
+        "Cher: quando la correzione si fa sentire",
+        "Cher · Believe",
+        "Il racconto della produzione · Sound On Sound",
+        "Ascoltate i passaggi fra le note della voce.",
+        "Dove il movimento sembra diventare più brusco?",
+        "1998 · l’elaborazione vocale come scelta estetica."
+      ],
+      "speaker_notes": "5 min. Ascoltare circa 30–60 secondi dalla prima strofa e ripetere un passaggio vocale. Non chiamare l’effetto vocoder. La pagina SOS include una rettifica: nel racconto iniziale i produttori avevano nascosto il ruolo di Auto-Tune attribuendo il risultato ad altro. Non ripetere quell’attribuzione come dato tecnico. Fonte: https://www.soundonsound.com/techniques/recording-cher-believe\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=nZXRV4MezEw\nhttps://www.soundonsound.com/techniques/recording-cher-believe",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 33,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Cher · Believe",
+          "url": "https://www.youtube.com/watch?v=nZXRV4MezEw"
+        },
+        {
+          "module": "08",
+          "slide_number": 33,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Il racconto della produzione · Sound On Sound",
+          "url": "https://www.soundonsound.com/techniques/recording-cher-believe"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 34,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "34",
+        "Auto-Tune: rilevare, scegliere, correggere",
+        "Il sistema stima l’altezza della voce e la avvicina alle note ammesse.",
+        "Una risposta rapida rende più netti alcuni passaggi fra le note.",
+        "Curve illustrative · non analisi della voce di Cher"
+      ],
+      "speaker_notes": "4 min. In modalità automatica si definisce un insieme di note verso cui correggere. La precisione del rilevamento dipende anche dal segnale. La curva è uno schema qualitativo: non simula un algoritmo commerciale e non rappresenta la scala di Believe. Fonte: https://help.antarestech.com/hc/en-us/articles/41076455881364-How-can-I-get-that-classic-Auto-Tune-effect",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 34,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. In modalità automatica si definisce un insieme di note verso cui correggere. La precisione del rilevamento dipende anche dal segnale.",
+          "url": "https://help.antarestech.com/hc/en-us/articles/41076455881364-How-can-I-get-that-classic-Auto-Tune-effect"
+        }
+      ],
+      "media_refs": [
+        "image12.png"
+      ]
+    },
+    {
+      "slide_number": 35,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "35",
+        "I parametri diventano scelte musicali",
+        "Tonalità / scala",
+        "Quali note sono ammesse come destinazione?",
+        "Retune Speed",
+        "Quanto rapidamente interviene la correzione?",
+        "Humanize",
+        "Come si trattano le porzioni sostenute?",
+        "Formanti",
+        "Come cambia il colore vocale rispetto all’altezza?"
+      ],
+      "speaker_notes": "4 min. Una scala sbagliata può portare la voce verso note indesiderate. Una correzione molto rapida è una possibilità espressiva, non un giudizio sulla bravura del cantante. Formanti e fondamentale descrivono aspetti diversi: evitare di confonderli. Le funzioni disponibili cambiano fra prodotti/versioni. Fonti: https://help.antarestech.com/hc/en-us/articles/41076455881364-How-can-I-get-that-classic-Auto-Tune-effect\nhttps://help.antarestech.com/hc/en-us/articles/42855736822932-AutoTune-FAQ\nhttps://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 35,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "4 min. Una scala sbagliata può portare la voce verso note indesiderate. Una correzione molto rapida è una possibilità espressiva, non un giu",
+          "url": "https://help.antarestech.com/hc/en-us/articles/41076455881364-How-can-I-get-that-classic-Auto-Tune-effect"
+        },
+        {
+          "module": "08",
+          "slide_number": 35,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://help.antarestech.com/hc/en-us/articles/42855736822932-AutoTune-FAQ",
+          "url": "https://help.antarestech.com/hc/en-us/articles/42855736822932-AutoTune-FAQ"
+        },
+        {
+          "module": "08",
+          "slide_number": 35,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1",
+          "url": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 36,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "36",
+        "Due modi di intervenire sulla voce",
+        "Antares · dimostrazione di AutoTune Advanced",
+        "Celemony · che cosa fa Melodyne",
+        "Confrontate correzione automatica ed editing per nota.",
+        "Quali decisioni restano nelle mani del produttore?",
+        "Due approcci di lavoro: le funzioni dei prodotti possono sovrapporsi."
+      ],
+      "speaker_notes": "5 min. Per AutoTune mostrare il segmento su Retune Speed, ascoltando due impostazioni; non riprodurre tutto il tutorial. Aprire poi la presentazione ufficiale di Melodyne: note rappresentate come oggetti modificabili. Non sostenere che Auto-Tune abbia soltanto modalità automatica: alcune edizioni hanno editing grafico. Nessun A/B su esecuzioni diverse è una prova isolata dell’algoritmo.\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=8aTxQgEKRb0\nhttps://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 36,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Antares · dimostrazione di AutoTune Advanced",
+          "url": "https://www.youtube.com/watch?v=8aTxQgEKRb0"
+        },
+        {
+          "module": "08",
+          "slide_number": 36,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Celemony · che cosa fa Melodyne",
+          "url": "https://www.celemony.com/en/melodyne/what-is-melodyne?checkLang=1"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 37,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "37",
+        "T-Pain: la stessa voce, un’altra estetica",
+        "T-Pain · Buy U A Drank",
+        "T-Pain · NPR Tiny Desk Concert",
+        "Confrontate fraseggio, timbro e accompagnamento.",
+        "Che cosa appartiene alla performance e che cosa alla produzione?",
+        "Confronto tra esecuzioni diverse, non un bypass dello stesso file."
+      ],
+      "speaker_notes": "4 min. Estratti brevi dello stesso brano: il Tiny Desk si apre con Buy U A Drank. Ascoltare il ritornello nel disco e il passaggio corrispondente dal vivo. Non presentare il live come una traccia originale a cui è stato tolto Auto-Tune: cambiano interpretazione, arrangiamento e ripresa. La domanda è quale identità espressiva costruiscono le due versioni.\nLINK DELLA SLIDE\nhttps://www.youtube.com/watch?v=dBrRBZy8OTs\nhttps://www.youtube.com/watch?v=CIjXUg1s5gc",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 37,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "T-Pain · Buy U A Drank",
+          "url": "https://www.youtube.com/watch?v=dBrRBZy8OTs"
+        },
+        {
+          "module": "08",
+          "slide_number": 37,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "T-Pain · NPR Tiny Desk Concert",
+          "url": "https://www.youtube.com/watch?v=CIjXUg1s5gc"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 38,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "38",
+        "Che cosa il computer non decide da solo",
+        "Intenzione",
+        "Quale emozione deve portare la performance?",
+        "Selezione",
+        "Quale take conserva il gesto più convincente?",
+        "Misura",
+        "Quanto editing sostiene il brano?",
+        "Responsabilità",
+        "Chi sceglie la versione che ascolteremo?"
+      ],
+      "speaker_notes": "3 min. Riprendere il tema dell’intero corso: tecnologia e creatività si condizionano. Evitare l’opposizione facile fra autentico e artificiale. Chiedere di difendere una scelta con un esempio ascoltato, non con una posizione generale contro o a favore del software.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 39,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "39",
+        "Dall’idea al file: spiegate le scelte",
+        "Che cosa registriamo?",
+        "Che cosa modifichiamo?",
+        "Che cosa consegniamo?",
+        "Progettate in gruppo una piccola produzione.",
+        "Motivate tre scelte tecniche e un limite da controllare."
+      ],
+      "speaker_notes": "10 min. Consegna: una voce, un basso virtuale e un loop devono diventare un ritornello di 30 secondi. Ogni gruppo indica percorso del segnale, una scelta di editing, un’automazione o effetto e il formato di consegna a un mixer. 4 minuti di confronto, 4 di restituzione, 2 di sintesi. Chiusura attesa: progetto, audio e istruzioni MIDI sono oggetti diversi; lo strumento non sostituisce la decisione.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 40,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 8",
+        "40",
+        "Risorse per riprendere la lezione",
+        "Ableton · video ufficiali Learn Live",
+        "Storia della DAW · Yamaha",
+        "Fonti, collegamenti dei brani e indicazioni d’ascolto",
+        "sono riportati anche nelle note delle singole slide.",
+        "Appendice di consultazione · nessun tempo aggiuntivo previsto."
+      ],
+      "speaker_notes": "Appendice. Playlist selettiva: Cubase su Atari (Ragtime); Pro Tools indicato come 1993 (The Spot Studio); Fatboy Slim in studio (Top 2000 a gogo); Bad Guy (Rolling Stone); tutorial Ableton su comping, clip, sidechain ed export; Cher e T-Pain. I link sono stati verificati come risorse pubblicate; disponibilità ed eventuali limitazioni territoriali possono cambiare. Fonti tecniche: manuale Ableton, Antares e Celemony. Foto/anteprime video e screenshot appartengono alle fonti indicate.\nLINK DELLA SLIDE\nhttps://www.ableton.com/en/live/learn-live/\nhttps://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/",
+      "links": [
+        {
+          "module": "08",
+          "slide_number": 40,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton · video ufficiali Learn Live",
+          "url": "https://www.ableton.com/en/live/learn-live/"
+        },
+        {
+          "module": "08",
+          "slide_number": 40,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Storia della DAW · Yamaha",
+          "url": "https://hub.yamaha.com/proaudio/pa-history/the-history-of-the-daw/"
+        }
+      ],
+      "media_refs": []
+    }
+  ]
+}

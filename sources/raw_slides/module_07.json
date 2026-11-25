@@ -1,0 +1,1715 @@
+{
+  "module": "07",
+  "official_title": "Campionamento, remix e cultura del riuso",
+  "presentation_title": "LIMEC SSML – Modulo 7 – Campionamento, remix e cultura del riuso",
+  "presentationId": "1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc",
+  "modifiedTime": "2026-11-24T19:37:46.925Z",
+  "url": "https://docs.google.com/presentation/d/1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc/edit",
+  "status": "ingested_ok",
+  "pptx_size_bytes": 489916,
+  "slides_count": 37,
+  "slides_with_notes_count": 36,
+  "total_links": 47,
+  "total_videos": 31,
+  "total_media_files": 7,
+  "media_files": [
+    {
+      "filename": "image1.jpg",
+      "zip_path": "ppt/media/image1.jpg",
+      "size_bytes": 10179,
+      "sha256_12": "e30671d910cf"
+    },
+    {
+      "filename": "image2.jpg",
+      "zip_path": "ppt/media/image2.jpg",
+      "size_bytes": 13905,
+      "sha256_12": "b56d3158b3a5"
+    },
+    {
+      "filename": "image3.jpg",
+      "zip_path": "ppt/media/image3.jpg",
+      "size_bytes": 8866,
+      "sha256_12": "bcce601e4791"
+    },
+    {
+      "filename": "image4.png",
+      "zip_path": "ppt/media/image4.png",
+      "size_bytes": 91433,
+      "sha256_12": "6fb9a0938030"
+    },
+    {
+      "filename": "image5.png",
+      "zip_path": "ppt/media/image5.png",
+      "size_bytes": 87343,
+      "sha256_12": "790ceb812312"
+    },
+    {
+      "filename": "image6.png",
+      "zip_path": "ppt/media/image6.png",
+      "size_bytes": 57678,
+      "sha256_12": "808af3e62ab3"
+    },
+    {
+      "filename": "image7.png",
+      "zip_path": "ppt/media/image7.png",
+      "size_bytes": 112625,
+      "sha256_12": "ecbc019388ee"
+    }
+  ],
+  "videos": [
+    {
+      "module": "07",
+      "slide_number": 4,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "James Brown · Funky Drummer",
+      "url": "https://www.youtube.com/watch?v=t5C1lqBR8uw"
+    },
+    {
+      "module": "07",
+      "slide_number": 4,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Incredible Bongo Band · Apache",
+      "url": "https://www.youtube.com/watch?v=WY-Z6wm6TMQ"
+    },
+    {
+      "module": "07",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · dimostrazione Quick Mix Theory ↗",
+      "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · The Adventures… on the Wheels of Steel",
+      "url": "https://www.youtube.com/watch?v=JArJLBBEDVk"
+    },
+    {
+      "module": "07",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · dimostrazione delle mani",
+      "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 01 · cinque attacchi netti, poi cinque con fade",
+      "url": "https://drive.google.com/file/d/1lQZvkeVks0mqcjMEEtb5_PVKS8BthikP/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · slicing in Simpler",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 02 · originale → playback lento → time stretch",
+      "url": "https://drive.google.com/file/d/1WXMgupsxVMUiCm0u-XGf3hBvVvzNZP3f/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · slicing e lettura del campione",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 03 · A B C D ripetuto → A C B C D A D B",
+      "url": "https://drive.google.com/file/d/1wAQNfD1QA01jAOCSP8CoO9-il_4VjQcV/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · dimostrazione ufficiale di slicing",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Akai Professional · Sampling & Chops ↗",
+      "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 21,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "TONELAB · tutorial E-mu SP-1200 ↗",
+      "url": "https://www.youtube.com/watch?v=w7EXV9bGDGI"
+    },
+    {
+      "module": "07",
+      "slide_number": 21,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=w7EXV9bGDGI"
+    },
+    {
+      "module": "07",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 04 · griglia → swing → variazioni manuali",
+      "url": "https://drive.google.com/file/d/1-PB3qA8MJ6rDWz-5qhn_f8b4ESzR_Ge0/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Akai Professional · dal campione ai pad",
+      "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 25,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "DJ Premier · So Wassup? | Mass Appeal",
+      "url": "https://www.youtube.com/watch?v=YfmPSZDuNp8"
+    },
+    {
+      "module": "07",
+      "slide_number": 25,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Gang Starr · Mass Appeal | ascolto del brano",
+      "url": "https://www.youtube.com/watch?v=mEgTtsHUnrQ"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Escorts · I Can’t Stand (To See You Cry)",
+      "url": "https://www.youtube.com/watch?v=U9hJZLQr2_E"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "J Dilla · Don’t Cry | Stones Throw",
+      "url": "https://www.youtube.com/watch?v=NHn-G_YpQB0"
+    },
+    {
+      "module": "07",
+      "slide_number": 29,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Public Enemy · Fight the Power",
+      "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+    },
+    {
+      "module": "07",
+      "slide_number": 29,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Fight the Power · remix 2020 con nuovi interpreti",
+      "url": "https://www.youtube.com/watch?v=nNUl8bAKdi4"
+    },
+    {
+      "module": "07",
+      "slide_number": 30,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Danger Mouse · 99 Problems | The Grey Album",
+      "url": "https://www.youtube.com/watch?v=DtfEYuZhDjo"
+    },
+    {
+      "module": "07",
+      "slide_number": 30,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Public Enemy · confronto con il remix",
+      "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "CHIC · Good Times",
+      "url": "https://www.youtube.com/watch?v=c3Hqy88oLIg"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Sugarhill Gang · Rapper’s Delight",
+      "url": "https://www.youtube.com/watch?v=H8yUxDOHlh8"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "DIRITTI: slide 31–34, 15 minuti. Interpolazione: nuova esecuzione di materiale compositivo preesistente; sample: prelievo di audio da una re",
+      "url": "https://www.youtube.com/watch?v=UkjJx6rYrOo"
+    },
+    {
+      "module": "07",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Lou Reed · Walk on the Wild Side",
+      "url": "https://www.youtube.com/watch?v=oG6fayQBm9w"
+    },
+    {
+      "module": "07",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "A Tribe Called Quest · Can I Kick It?",
+      "url": "https://www.youtube.com/watch?v=D-uV8TGjaGU"
+    }
+  ],
+  "links": [
+    {
+      "module": "07",
+      "slide_number": 3,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Fonte: https://www.capradio.org/news/npr/story?storyid=1186407223",
+      "url": "https://www.capradio.org/news/npr/story?storyid=1186407223"
+    },
+    {
+      "module": "07",
+      "slide_number": 4,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "James Brown · Funky Drummer",
+      "url": "https://www.youtube.com/watch?v=t5C1lqBR8uw"
+    },
+    {
+      "module": "07",
+      "slide_number": 4,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Incredible Bongo Band · Apache",
+      "url": "https://www.youtube.com/watch?v=WY-Z6wm6TMQ"
+    },
+    {
+      "module": "07",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · dimostrazione Quick Mix Theory ↗",
+      "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 5,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · The Adventures… on the Wheels of Steel",
+      "url": "https://www.youtube.com/watch?v=JArJLBBEDVk"
+    },
+    {
+      "module": "07",
+      "slide_number": 7,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Grandmaster Flash · dimostrazione delle mani",
+      "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+    },
+    {
+      "module": "07",
+      "slide_number": 12,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Scegliere un transiente netto per la prima spiegazione. Un campione con 50 ms di silenzio davanti risulterà in ritardo anche se l’evento MID",
+      "url": "https://www.ableton.com/en/manual/live-instrument-reference/"
+    },
+    {
+      "module": "07",
+      "slide_number": 13,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Il grafico mostra il caso sintetico usato nella clip: ingresso netto di una cosinusoide contro ingresso con rampa di 5 ms. Il passaggio per ",
+      "url": "https://help.ableton.com/hc/en-us/articles/209072629-Warping-in-Simpler"
+    },
+    {
+      "module": "07",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 01 · cinque attacchi netti, poi cinque con fade",
+      "url": "https://drive.google.com/file/d/1lQZvkeVks0mqcjMEEtb5_PVKS8BthikP/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 14,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · slicing in Simpler",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 15,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Esempio utile per misurare un loop: in 4/4, una battuta a 90 BPM dura 4 × 60 / 90 = circa 2,67 secondi. Un loop tagliato più corto riparte p",
+      "url": "https://www.ableton.com/en/manual/live-instrument-reference/"
+    },
+    {
+      "module": "07",
+      "slide_number": 16,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "TRASFORMAZIONI: slide 16–20, 25 minuti. Non basta cambiare l’etichetta BPM di un file per trasformarne l’audio. Gli algoritmi possono introd",
+      "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+    },
+    {
+      "module": "07",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 02 · originale → playback lento → time stretch",
+      "url": "https://drive.google.com/file/d/1WXMgupsxVMUiCm0u-XGf3hBvVvzNZP3f/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 17,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · slicing e lettura del campione",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 03 · A B C D ripetuto → A C B C D A D B",
+      "url": "https://drive.google.com/file/d/1wAQNfD1QA01jAOCSP8CoO9-il_4VjQcV/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 19,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Ableton · dimostrazione ufficiale di slicing",
+      "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+    },
+    {
+      "module": "07",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Akai Professional · Sampling & Chops ↗",
+      "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 20,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 21,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "TONELAB · tutorial E-mu SP-1200 ↗",
+      "url": "https://www.youtube.com/watch?v=w7EXV9bGDGI"
+    },
+    {
+      "module": "07",
+      "slide_number": 21,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "",
+      "url": "http://www.youtube.com/watch?v=w7EXV9bGDGI"
+    },
+    {
+      "module": "07",
+      "slide_number": 22,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Richiamare il modulo precedente sul MIDI. La MPC60 del 1988 combina campionamento e sequencer; non è un convertitore MIDI→audio indipendente",
+      "url": "https://www.rogerlinndesign.com/about/roger-faq"
+    },
+    {
+      "module": "07",
+      "slide_number": 23,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Il grafico mostra posizioni d’inizio, non forme d’onda. Nell’esempio swing il secondo sedicesimo di ciascuna coppia è ritardato di 25 ms: no",
+      "url": "https://www.akaipro.com/guides/mpc-sample/sequence_mode.htm"
+    },
+    {
+      "module": "07",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Clip 04 · griglia → swing → variazioni manuali",
+      "url": "https://drive.google.com/file/d/1-PB3qA8MJ6rDWz-5qhn_f8b4ESzR_Ge0/view?usp=drivesdk"
+    },
+    {
+      "module": "07",
+      "slide_number": 24,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Akai Professional · dal campione ai pad",
+      "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+    },
+    {
+      "module": "07",
+      "slide_number": 25,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "DJ Premier · So Wassup? | Mass Appeal",
+      "url": "https://www.youtube.com/watch?v=YfmPSZDuNp8"
+    },
+    {
+      "module": "07",
+      "slide_number": 25,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Gang Starr · Mass Appeal | ascolto del brano",
+      "url": "https://www.youtube.com/watch?v=mEgTtsHUnrQ"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Escorts · I Can’t Stand (To See You Cry)",
+      "url": "https://www.youtube.com/watch?v=U9hJZLQr2_E"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "J Dilla · Don’t Cry | Stones Throw",
+      "url": "https://www.youtube.com/watch?v=NHn-G_YpQB0"
+    },
+    {
+      "module": "07",
+      "slide_number": 26,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Ascoltare l’apertura del brano degli Escorts e cercare la porzione vocale riconoscibile; passare a Don’t Cry, prima l’introduzione e poi l’e",
+      "url": "https://flypaper.soundfly.com/produce/common-approaches-to-flipping-vinyl-samples/"
+    },
+    {
+      "module": "07",
+      "slide_number": 28,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Una voce può iniziare prima dell’uno: non far coincidere automaticamente il primo suono con il primo movimento. Ascoltare una frase completa",
+      "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+    },
+    {
+      "module": "07",
+      "slide_number": 29,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Public Enemy · Fight the Power",
+      "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+    },
+    {
+      "module": "07",
+      "slide_number": 29,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Fight the Power · remix 2020 con nuovi interpreti",
+      "url": "https://www.youtube.com/watch?v=nNUl8bAKdi4"
+    },
+    {
+      "module": "07",
+      "slide_number": 30,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Danger Mouse · 99 Problems | The Grey Album",
+      "url": "https://www.youtube.com/watch?v=DtfEYuZhDjo"
+    },
+    {
+      "module": "07",
+      "slide_number": 30,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Public Enemy · confronto con il remix",
+      "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "CHIC · Good Times",
+      "url": "https://www.youtube.com/watch?v=c3Hqy88oLIg"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "The Sugarhill Gang · Rapper’s Delight",
+      "url": "https://www.youtube.com/watch?v=H8yUxDOHlh8"
+    },
+    {
+      "module": "07",
+      "slide_number": 32,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "DIRITTI: slide 31–34, 15 minuti. Interpolazione: nuova esecuzione di materiale compositivo preesistente; sample: prelievo di audio da una re",
+      "url": "https://www.youtube.com/watch?v=UkjJx6rYrOo"
+    },
+    {
+      "module": "07",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Quadro introduttivo italiano/UE, con confronto storico USA senza trasferire automaticamente il fair use. Il sampling può coinvolgere entramb",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633"
+    },
+    {
+      "module": "07",
+      "slide_number": 33,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Quadro introduttivo italiano/UE, con confronto storico USA senza trasferire automaticamente il fair use. Il sampling può coinvolgere entramb",
+      "url": "https://www.copyright.gov/engage/musicians/"
+    },
+    {
+      "module": "07",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A62017CJ0476"
+    },
+    {
+      "module": "07",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+      "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/cp260050fr.pdf"
+    },
+    {
+      "module": "07",
+      "slide_number": 34,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+      "url": "https://www.copyright.gov/engage/musicians/"
+    },
+    {
+      "module": "07",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Mini-caso: quattro secondi di una registrazione soul tagliati in otto porzioni e risuonati sotto un nuovo rap. Cosa scrivere nella richiesta",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633"
+    },
+    {
+      "module": "07",
+      "slide_number": 35,
+      "source_section": "speaker_notes",
+      "rel_type": "inline_url",
+      "anchor": "Mini-caso: quattro secondi di una registrazione soul tagliati in otto porzioni e risuonati sotto un nuovo rap. Cosa scrivere nella richiesta",
+      "url": "https://www.copyright.gov/engage/musicians/"
+    },
+    {
+      "module": "07",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "Lou Reed · Walk on the Wild Side",
+      "url": "https://www.youtube.com/watch?v=oG6fayQBm9w"
+    },
+    {
+      "module": "07",
+      "slide_number": 36,
+      "source_section": "slide",
+      "rel_type": "hyperlink",
+      "anchor": "A Tribe Called Quest · Can I Kick It?",
+      "url": "https://www.youtube.com/watch?v=D-uV8TGjaGU"
+    }
+  ],
+  "slides": [
+    {
+      "slide_number": 1,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "01",
+        "7 · Campionamento, remix e cultura del riuso",
+        "Dal break al beat:",
+        "come si trasforma",
+        "una registrazione",
+        "Laboratorio di innovazione e tecnologia musicale",
+        "Giacomo Zavattoni · LIMEC SSML"
+      ],
+      "speaker_notes": "Lezione di 180 minuti, compresa pausa. Solo proiettore e riproduzione audio. Preparazione: aprire i video e le quattro clip originali da Drive; usare uscita stereo e livelli moderati e confrontabili. Le clip originali sono esempi sintetici e non campioni dei dischi citati. Tempi: introduzione 10; DJ 20; digitale 20; editing 25; pausa 10; trasformazioni 25; beatmaking 25; remix 15; diritti 15; finale 15. Le fonti e i link sono nelle note delle pagine pertinenti.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 2,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "02",
+        "Il percorso tecnico di un campione",
+        "Prelevare",
+        "Scegliere una sorgente e acquisire un frammento.",
+        "Preparare",
+        "Tagliare, ripetere, cambiare durata e altezza.",
+        "Suonare",
+        "Assegnare i frammenti ai pad e registrare una sequenza.",
+        "Riusare",
+        "Combinare materiali, riconoscere i contributi e verificare i diritti."
+      ],
+      "speaker_notes": "Domanda iniziale: quando ascoltiamo un beat, che cosa è stato registrato apposta e che cosa potrebbe provenire da un’altra registrazione? Non chiedere di indovinare una macchina dal timbro. Obiettivo osservabile: descrivere una trasformazione con parole tecniche e con un indizio udibile.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 3,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "03",
+        "Bronx: il problema è far durare il break",
+        "1973",
+        "La festa di Cindy Campbell e Kool Herc è una data simbolica.",
+        "La pista",
+        "I ballerini aspettano i passaggi in cui il ritmo emerge.",
+        "Il DJ",
+        "Seleziona e prolunga quei passaggi usando i dischi.",
+        "1977",
+        "Il blackout entra nei racconti sulla diffusione delle attrezzature."
+      ],
+      "speaker_notes": "INTRODUZIONE: slide 1–3, 10 minuti complessivi. Il party dell’11 agosto 1973 al 1520 Sedgwick Avenue non è l’invenzione isolata di tutte le pratiche hip hop. Comunità afroamericane e portoricane, MC e ballerini contribuiscono alla scena. Nel blackout del 13–14 luglio 1977 vi furono saccheggi; le testimonianze collegano attrezzature divenute disponibili alla crescita dei DJ. Presentare questo nesso come interpretazione di protagonisti e storici, non origine certa dell’hip hop.\nFonte: https://www.capradio.org/news/npr/story?storyid=1186407223",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 3,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Fonte: https://www.capradio.org/news/npr/story?storyid=1186407223",
+          "url": "https://www.capradio.org/news/npr/story?storyid=1186407223"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 4,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "04",
+        "Il break si riconosce dentro il brano",
+        "James Brown · Funky Drummer",
+        "Incredible Bongo Band · Apache",
+        "Seguite il ritmo prima del break e durante il break.",
+        "Quali strumenti si ritirano? Quali rimangono in primo piano?",
+        "Ascolto del disco: il break è una sezione, non necessariamente un file separato."
+      ],
+      "speaker_notes": "DJ: slide 4–7, 20 minuti. Per Funky Drummer usare la versione lunga e individuare il break di batteria nella seconda metà; i tempi cambiano tra edizioni, anticiparlo durante la preparazione. Con Apache cercare il passaggio percussivo e far ripetere la pulsazione. Prima ascoltare il contesto, poi isolare mentalmente il break. Non scaricare o estrarre questi brani per gli esempi originali.\nhttps://www.youtube.com/watch?v=t5C1lqBR8uw\nhttps://www.youtube.com/watch?v=WY-Z6wm6TMQ",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 4,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "James Brown · Funky Drummer",
+          "url": "https://www.youtube.com/watch?v=t5C1lqBR8uw"
+        },
+        {
+          "module": "07",
+          "slide_number": 4,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Incredible Bongo Band · Apache",
+          "url": "https://www.youtube.com/watch?v=WY-Z6wm6TMQ"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 5,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "05",
+        "Due dischi: un loop eseguito a mano",
+        "Mentre il disco A suona, il DJ prepara il punto d’ingresso sul disco B.",
+        "Al momento giusto passa a B e riporta A all’inizio del break.",
+        "Grandmaster Flash · dimostrazione Quick Mix Theory ↗"
+      ],
+      "speaker_notes": "Mostrare 60–90 secondi della dimostrazione: osservare le mani prima di ascoltare soltanto il risultato. Il segno sul disco aiuta a ritrovare il punto. Il preascolto in cuffia non coincide con ciò che sente il pubblico. Tenere il video come fonte diretta della tecnica illustrata da Flash; non attribuire tutte le innovazioni a una singola persona.\nhttps://www.youtube.com/watch?v=OgSZM3SQj1I",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 5,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Grandmaster Flash · dimostrazione Quick Mix Theory ↗",
+          "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+        },
+        {
+          "module": "07",
+          "slide_number": 5,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=OgSZM3SQj1I"
+        }
+      ],
+      "media_refs": [
+        "image1.jpg"
+      ]
+    },
+    {
+      "slide_number": 6,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "06",
+        "Alternare le copie senza perdere il giro",
+        "Un giradischi suona; l’altro si prepara.",
+        "Disco A · break pronto",
+        "Disco B · stesso break",
+        "Uscita mixer · A → B → A → B",
+        "Il pubblico sente la somma scelta dal DJ, non il riavvolgimento del disco in preparazione."
+      ],
+      "speaker_notes": "Schema funzionale nativo: A e B sono due sorgenti dello stesso mixer. Il DJ coordina trasporto e apertura del canale. Non è un crossfade lento obbligatorio: può usare tagli di fader. Domanda: quale errore fa perdere la pulsazione, un ingresso tardi o un punto di cue sbagliato? Entrambi, in modi diversi.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 7,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "07",
+        "Loop, mix e scratch: tre gesti diversi",
+        "Grandmaster Flash · The Adventures… on the Wheels of Steel",
+        "Grandmaster Flash · dimostrazione delle mani",
+        "Loop: prolungo una sezione. Mix: collego o sovrappongo dischi.",
+        "Scratch: il movimento del disco diventa un gesto sonoro.",
+        "Sul vinile, cambiare la velocità modifica insieme altezza e durata."
+      ],
+      "speaker_notes": "Ascoltare un breve segmento del collage e fermare su un cambio evidente di materiale. Far distinguere ripetizione, cambio di sorgente e suono del movimento avanti/indietro. Concludere: un disco può essere sia supporto di una registrazione sia materiale per una nuova performance.\nhttps://www.youtube.com/watch?v=JArJLBBEDVk\nhttps://www.youtube.com/watch?v=OgSZM3SQj1I",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 7,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Grandmaster Flash · The Adventures… on the Wheels of Steel",
+          "url": "https://www.youtube.com/watch?v=JArJLBBEDVk"
+        },
+        {
+          "module": "07",
+          "slide_number": 7,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Grandmaster Flash · dimostrazione delle mani",
+          "url": "https://www.youtube.com/watch?v=OgSZM3SQj1I"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 8,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "08",
+        "Campionare: dal segnale ai valori numerici",
+        "Una parola indica sia una conversione sia una pratica musicale.",
+        "Segnale audio",
+        "analogico",
+        "Conversione A/D",
+        "misure nel tempo",
+        "File o memoria",
+        "valori digitali",
+        "Nel sampling musicale scegliamo e riutilizziamo una parte di una registrazione."
+      ],
+      "speaker_notes": "DIGITALE: slide 8–10, 20 minuti. Ogni suono registrato digitalmente è stato campionato come segnale, anche se non contiene citazioni musicali. Il sampler rilegge valori in memoria e genera audio; il sequencer memorizza gli eventi che lo comandano. Richiamare MIDI: la nota inviata al sampler non è il campione audio.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 9,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "09",
+        "Frequenza di campionamento e profondità in bit",
+        "Sample rate: quante misure vengono prese in un secondo.",
+        "Bit depth: quanti livelli numerici sono disponibili per descrivere ogni misura.",
+        "Grafico illustrativo: punti misurati, non un’onda “a gradini”."
+      ],
+      "speaker_notes": "Spiegare prima gli assi: tempo orizzontale, ampiezza verticale. 44,1 kHz = 44.100 campioni al secondo per canale; 16 bit = 65.536 codici. La banda rappresentabile dipende dal sample rate e dai filtri; precisione di ampiezza e rumore di quantizzazione dipendono anche dalla profondità in bit. Il grafico è illustrativo, non una rappresentazione del segnale ricostruito in uscita.",
+      "links": [],
+      "media_refs": [
+        "image4.png"
+      ]
+    },
+    {
+      "slide_number": 10,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "10",
+        "Quanto spazio occupa un campione?",
+        "PCM non compresso",
+        "Durata × sample rate × bit/8 × canali.",
+        "Esempio",
+        "10 s × 44.100 × 16/8 × 2 = 1.764.000 byte.",
+        "Circa 1,76 MB",
+        "Audio stereo di 10 secondi, esclusi intestazione e metadati.",
+        "Con poca memoria",
+        "Scegliere un frammento corto diventa una decisione musicale."
+      ],
+      "speaker_notes": "Calcolo con MB decimali. Mono dimezza la dimensione rispetto a stereo a parità di condizioni. Non confondere memoria occupata, durata del campione e numero di voci simultanee. L’esempio è PCM 16 bit, non MP3 e non un file compresso. Confrontare con i pochi secondi disponibili su alcuni sampler storici senza generalizzare a tutti i modelli.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 11,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "11",
+        "Leggere una forma d’onda",
+        "L’attacco può rivelare l’inizio di un evento. La coda racconta come quel suono termina.",
+        "Un picco non identifica da solo una cassa, una voce o una nota.",
+        "Esempio originale: quattro note, quattro regioni."
+      ],
+      "speaker_notes": "EDITING: slide 11–15, 25 minuti. I confini A–D dividono la frase dimostrativa in quattro segmenti uguali. Mostrare la differenza tra il confine scelto dal montatore e il transiente del suono. L’ascolto resta necessario per scegliere il punto giusto. Le lettere saranno riutilizzate nell’esercizio di chopping.",
+      "links": [],
+      "media_refs": [
+        "image7.png"
+      ]
+    },
+    {
+      "slide_number": 12,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "12",
+        "Preparare il campione prima di suonarlo",
+        "Start",
+        "Scegliere l’attacco: troppo tardi lo mangia, troppo presto lo ritarda.",
+        "End",
+        "Conservare la coda utile senza trascinare materiale indesiderato.",
+        "Trim",
+        "Escludere le porzioni esterne alla regione scelta.",
+        "Livello",
+        "Regolare il gain senza confondere picco, volume percepito e clipping."
+      ],
+      "speaker_notes": "Scegliere un transiente netto per la prima spiegazione. Un campione con 50 ms di silenzio davanti risulterà in ritardo anche se l’evento MIDI è sulla griglia. Normalizzare il picco non rende automaticamente due campioni uguali come volume percepito. Fonte operativa: https://www.ableton.com/en/manual/live-instrument-reference/",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 12,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Scegliere un transiente netto per la prima spiegazione. Un campione con 50 ms di silenzio davanti risulterà in ritardo anche se l’evento MID",
+          "url": "https://www.ableton.com/en/manual/live-instrument-reference/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 13,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "13",
+        "Perché un taglio può fare clic?",
+        "Un salto improvviso nell’ampiezza può introdurre un clic.",
+        "Un breve fade ai bordi può attenuarlo. Troppo fade può però smussare l’attacco.",
+        "Due tagli dello stesso suono · fade di 5 ms."
+      ],
+      "speaker_notes": "Il grafico mostra il caso sintetico usato nella clip: ingresso netto di una cosinusoide contro ingresso con rampa di 5 ms. Il passaggio per lo zero è utile, ma non garantisce da solo una giunzione perfetta: contano anche pendenza, stereo e continuità tra estremi. Fonte: https://help.ableton.com/hc/en-us/articles/209072629-Warping-in-Simpler",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 13,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Il grafico mostra il caso sintetico usato nella clip: ingresso netto di una cosinusoide contro ingresso con rampa di 5 ms. Il passaggio per ",
+          "url": "https://help.ableton.com/hc/en-us/articles/209072629-Warping-in-Simpler"
+        }
+      ],
+      "media_refs": [
+        "image5.png"
+      ]
+    },
+    {
+      "slide_number": 14,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "14",
+        "Ascolto A/B: il bordo del campione",
+        "Clip 01 · cinque attacchi netti, poi cinque con fade",
+        "Ableton · slicing in Simpler",
+        "Il clic si sente all’inizio o dentro il suono?",
+        "La seconda versione conserva abbastanza attacco?",
+        "Clip originale · due gruppi di suoni, separati da una pausa."
+      ],
+      "speaker_notes": "La clip dura circa 5,4 s: A cinque brevi suoni con bordi netti; B stessi suoni con fade. Ripetere prima senza grafico e poi tornando alla pagina precedente. Volume moderato: si cercano artefatti di taglio, non un effetto di loudness. Il video Ableton documenta il lavoro sulle regioni nel sampler.\nhttps://drive.google.com/file/d/1lQZvkeVks0mqcjMEEtb5_PVKS8BthikP/view?usp=drivesdk\nhttps://www.youtube.com/watch?v=o-mGmyW6-HY",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 14,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Clip 01 · cinque attacchi netti, poi cinque con fade",
+          "url": "https://drive.google.com/file/d/1lQZvkeVks0mqcjMEEtb5_PVKS8BthikP/view?usp=drivesdk"
+        },
+        {
+          "module": "07",
+          "slide_number": 14,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton · slicing in Simpler",
+          "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 15,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "15",
+        "One-shot e loop: che cosa accade dopo il trigger?",
+        "One-shot",
+        "Un comando avvia la porzione scelta, che può suonare fino alla fine.",
+        "Loop",
+        "Una regione viene riletta più volte secondo il modo impostato.",
+        "Inviluppo",
+        "Decide l’andamento del livello: attacco, tenuta e rilascio.",
+        "Giunzione",
+        "Ascoltare la fine e il nuovo inizio, non soltanto il primo colpo."
+      ],
+      "speaker_notes": "Esempio utile per misurare un loop: in 4/4, una battuta a 90 BPM dura 4 × 60 / 90 = circa 2,67 secondi. Un loop tagliato più corto riparte prima dell’uno se viene ripetuto senza compensazioni.La risposta al rilascio del tasto varia con le impostazioni gate/trigger e l’inviluppo: non fare una regola universale. Il loop può essere parte del campione, oppure la ripetizione può essere fatta dal sequencer con trigger ripetuti. Dopo questa slide: pausa di 10 minuti. Fonte: https://www.ableton.com/en/manual/live-instrument-reference/",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 15,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Esempio utile per misurare un loop: in 4/4, una battuta a 90 BPM dura 4 × 60 / 90 = circa 2,67 secondi. Un loop tagliato più corto riparte p",
+          "url": "https://www.ableton.com/en/manual/live-instrument-reference/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 16,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "16",
+        "Velocità, intonazione e durata",
+        "Playback classico",
+        "Più veloce = più acuto e più corto. Più lento = più grave e più lungo.",
+        "Un caso semplice",
+        "Velocità doppia: durata dimezzata e altezza un’ottava sopra.",
+        "Time stretching",
+        "Modifica la durata cercando di conservare l’intonazione.",
+        "Pitch shifting",
+        "Modifica l’intonazione cercando di conservare la durata."
+      ],
+      "speaker_notes": "TRASFORMAZIONI: slide 16–20, 25 minuti. Non basta cambiare l’etichetta BPM di un file per trasformarne l’audio. Gli algoritmi possono introdurre code granulose, attacchi meno definiti o alterazioni timbriche. Fonte: https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 16,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "TRASFORMAZIONI: slide 16–20, 25 minuti. Non basta cambiare l’etichetta BPM di un file per trasformarne l’audio. Gli algoritmi possono introd",
+          "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 17,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "17",
+        "Ascolto A/B/C: rallentare non è una sola operazione",
+        "Clip 02 · originale → playback lento → time stretch",
+        "Ableton · slicing e lettura del campione",
+        "Nelle ultime due versioni la frase dura di più.",
+        "In quale scende anche l’altezza delle note?",
+        "Clip originale · A: 2 s; B e C: circa 2,67 s · pause di 0,8 s."
+      ],
+      "speaker_notes": "A 0–2 s, B circa 2,8–5,47 s, C circa 6,27–8,93 s. B riprodotta al 75% della velocità, altezza circa −4,98 semitoni. C: algoritmo Rubber Band, tempo 0,75, pitch invariato. C non è una nuova esecuzione più lenta. Far cantare la prima nota in ogni versione prima di nominare il procedimento.\nhttps://drive.google.com/file/d/1WXMgupsxVMUiCm0u-XGf3hBvVvzNZP3f/view?usp=drivesdk\nhttps://www.youtube.com/watch?v=o-mGmyW6-HY",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 17,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Clip 02 · originale → playback lento → time stretch",
+          "url": "https://drive.google.com/file/d/1WXMgupsxVMUiCm0u-XGf3hBvVvzNZP3f/view?usp=drivesdk"
+        },
+        {
+          "module": "07",
+          "slide_number": 17,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton · slicing e lettura del campione",
+          "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 18,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "18",
+        "Chopping: le stesse parti, un altro ordine",
+        "Dividere una frase permette di riscriverne il ritmo.",
+        "Originale · A B C D",
+        "Nuovo ordine · A C B C",
+        "Beat · A C B C | D A D B",
+        "Ogni lettera indica un frammento audio assegnabile a un pad; le durate possono essere modificate."
+      ],
+      "speaker_notes": "Qui i due riquadri superiori rappresentano materiale originale e una scelta di montaggio; il riquadro finale esplicita l’intera nuova sequenza. Ritornare alla forma d’onda con i quattro segmenti. Le note sono quelle della clip originale: nessun prelievo da registrazioni commerciali.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 19,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "19",
+        "Loop e chopping: riconoscere la nuova frase",
+        "Clip 03 · A B C D ripetuto → A C B C D A D B",
+        "Ableton · dimostrazione ufficiale di slicing",
+        "Seguite le lettere sulla slide precedente.",
+        "Quali ripetizioni non esistevano nella frase di partenza?",
+        "Clip originale · prima 4 secondi di loop, poi 4 secondi di ricomposizione."
+      ],
+      "speaker_notes": "Clip: loop a 0–4 s, pausa 0,8 s, ricomposizione da 4,8 s. Il materiale timbrico rimane lo stesso, cambia l’ordine degli eventi. Chiedere se una frase nuova richiede necessariamente note mai suonate in precedenza. Il video mostra un’implementazione del procedimento, non il progetto delle clip.\nhttps://drive.google.com/file/d/1wAQNfD1QA01jAOCSP8CoO9-il_4VjQcV/view?usp=drivesdk\nhttps://www.youtube.com/watch?v=o-mGmyW6-HY",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 19,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Clip 03 · A B C D ripetuto → A C B C D A D B",
+          "url": "https://drive.google.com/file/d/1wAQNfD1QA01jAOCSP8CoO9-il_4VjQcV/view?usp=drivesdk"
+        },
+        {
+          "module": "07",
+          "slide_number": 19,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Ableton · dimostrazione ufficiale di slicing",
+          "url": "https://www.youtube.com/watch?v=o-mGmyW6-HY"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 20,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "20",
+        "Dal frammento al pad",
+        "Slicing: crea regioni nel campione.",
+        "Mapping: assegna le regioni ai pad.",
+        "Sequencing: registra quando e come quei pad vengono attivati.",
+        "Akai Professional · Sampling & Chops ↗"
+      ],
+      "speaker_notes": "Scegliere il passaggio del tutorial in cui il campione è diviso e viene suonato. Distinguere l’audio conservato in memoria dagli eventi della sequenza. Cambiare l’ordine MIDI non riscrive necessariamente il file sorgente; dipende dalla modalità e dal salvataggio scelti.\nhttps://www.youtube.com/watch?v=ifgHmPq-4pI",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 20,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Akai Professional · Sampling & Chops ↗",
+          "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+        },
+        {
+          "module": "07",
+          "slide_number": 20,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=ifgHmPq-4pI"
+        }
+      ],
+      "media_refs": [
+        "image2.jpg"
+      ]
+    },
+    {
+      "slide_number": 21,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "21",
+        "SP-1200: scegliere dentro un limite",
+        "Poca memoria incoraggia frammenti brevi e scelte precise.",
+        "Campionare, troncare, accordare e sequenziare diventano un unico modo di lavorare.",
+        "TONELAB · tutorial E-mu SP-1200 ↗"
+      ],
+      "speaker_notes": "BEATMAKING: slide 21–26, 25 minuti. Usare un segmento del tutorial, non l’intero video. Non equiparare la personalità sonora dello strumento al solo numero di bit: contano conversione, filtri e comportamento della riproduzione. Evitare un inventario di specifiche. Confrontare la scarsità di memoria con il calcolo PCM già svolto.\nhttps://www.youtube.com/watch?v=w7EXV9bGDGI",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 21,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "TONELAB · tutorial E-mu SP-1200 ↗",
+          "url": "https://www.youtube.com/watch?v=w7EXV9bGDGI"
+        },
+        {
+          "module": "07",
+          "slide_number": 21,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "",
+          "url": "http://www.youtube.com/watch?v=w7EXV9bGDGI"
+        }
+      ],
+      "media_refs": [
+        "image3.jpg"
+      ]
+    },
+    {
+      "slide_number": 22,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "22",
+        "Il sampler suona; il sequencer decide quando",
+        "Il pad invia un gesto. La traccia audio arriva dopo.",
+        "Pad / nota MIDI",
+        "trigger e velocity",
+        "Sampler",
+        "regione e timbro",
+        "Audio",
+        "mixer e uscita",
+        "La sequenza conserva eventi. Il campione conserva audio. Il mix combina i risultati."
+      ],
+      "speaker_notes": "Richiamare il modulo precedente sul MIDI. La MPC60 del 1988 combina campionamento e sequencer; non è un convertitore MIDI→audio indipendente da ciò che ha in memoria. Prima MPC: 12 bit, non 16. Se serve la storia progettuale, citare Roger Linn direttamente: https://www.rogerlinndesign.com/about/roger-faq",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 22,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Richiamare il modulo precedente sul MIDI. La MPC60 del 1988 combina campionamento e sequencer; non è un convertitore MIDI→audio indipendente",
+          "url": "https://www.rogerlinndesign.com/about/roger-faq"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 23,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "23",
+        "Quantizzazione, swing e spostamenti manuali",
+        "Quantizzare avvicina gli eventi a una griglia.",
+        "Lo swing altera il rapporto tra suddivisioni alternate.",
+        "Gli spostamenti manuali possono essere diversi per ogni colpo.",
+        "Posizione degli hi-hat nella clip originale · primo secondo."
+      ],
+      "speaker_notes": "Il grafico mostra posizioni d’inizio, non forme d’onda. Nell’esempio swing il secondo sedicesimo di ciascuna coppia è ritardato di 25 ms: non presentarlo come percentuale universale, poiché i software possono usare convenzioni diverse. Fonte sul significato dei controlli: https://www.akaipro.com/guides/mpc-sample/sequence_mode.htm",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 23,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Il grafico mostra posizioni d’inizio, non forme d’onda. Nell’esempio swing il secondo sedicesimo di ciascuna coppia è ritardato di 25 ms: no",
+          "url": "https://www.akaipro.com/guides/mpc-sample/sequence_mode.htm"
+        }
+      ],
+      "media_refs": [
+        "image6.png"
+      ]
+    },
+    {
+      "slide_number": 24,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "24",
+        "Ascolto A/B/C: il groove è una scelta",
+        "Clip 04 · griglia → swing → variazioni manuali",
+        "Akai Professional · dal campione ai pad",
+        "Il tempo generale cambia? Oppure cambiano le distanze",
+        "tra alcuni colpi e il peso che diamo loro?",
+        "Clip originale · tre versioni di 4 secondi, separate da pause."
+      ],
+      "speaker_notes": "A 0–4 s: hi-hat regolari. B 4,8–8,8 s: gli hi-hat alterni slittano di 25 ms; cassa e rullante restano invariati. C 9,6–13,6 s: spostamenti selettivi, rullante leggermente ritardato e intensità diverse sugli hi-hat. C cambia sia timing sia livelli: dichiararlo. Non etichettare la clip come una ricostruzione del groove di J Dilla.\nhttps://drive.google.com/file/d/1-PB3qA8MJ6rDWz-5qhn_f8b4ESzR_Ge0/view?usp=drivesdk\nhttps://www.youtube.com/watch?v=ifgHmPq-4pI",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 24,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Clip 04 · griglia → swing → variazioni manuali",
+          "url": "https://drive.google.com/file/d/1-PB3qA8MJ6rDWz-5qhn_f8b4ESzR_Ge0/view?usp=drivesdk"
+        },
+        {
+          "module": "07",
+          "slide_number": 24,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Akai Professional · dal campione ai pad",
+          "url": "https://www.youtube.com/watch?v=ifgHmPq-4pI"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 25,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "25",
+        "DJ Premier: ascoltare le decisioni del produttore",
+        "DJ Premier · So Wassup? | Mass Appeal",
+        "Gang Starr · Mass Appeal | ascolto del brano",
+        "Nel racconto di Premier individuate una scelta concreta:",
+        "quale frammento, quale macchina, quale ruolo nel beat?",
+        "Fonte diretta: DJ Premier · ascoltiamo poi il risultato nel disco."
+      ],
+      "speaker_notes": "Selezionare 2–3 minuti del racconto di DJ Premier, traducendo i passaggi essenziali. Individuare una decisione tecnica e ascoltarne il risultato in Mass Appeal. Poi passare al caso J Dilla della pagina seguente. Fonti: https://www.youtube.com/watch?v=YfmPSZDuNp8 ; https://www.youtube.com/watch?v=mEgTtsHUnrQ",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 25,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "DJ Premier · So Wassup? | Mass Appeal",
+          "url": "https://www.youtube.com/watch?v=YfmPSZDuNp8"
+        },
+        {
+          "module": "07",
+          "slide_number": 25,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Gang Starr · Mass Appeal | ascolto del brano",
+          "url": "https://www.youtube.com/watch?v=mEgTtsHUnrQ"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 26,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "26",
+        "J Dilla: riconoscere una voce dentro i tagli",
+        "The Escorts · I Can’t Stand (To See You Cry)",
+        "J Dilla · Don’t Cry | Stones Throw",
+        "Ascoltate prima la frase nella fonte, poi il beat.",
+        "Dove il taglio crea una ripetizione o un nuovo accento?",
+        "Confronto fonte → riuso · seguire gli attacchi e i frammenti vocali."
+      ],
+      "speaker_notes": "Ascoltare l’apertura del brano degli Escorts e cercare la porzione vocale riconoscibile; passare a Don’t Cry, prima l’introduzione e poi l’entrata del beat. I frammenti brevi cambiano funzione ritmica. Non ridurre la tecnica di Dilla a “quantizzazione spenta”: suono, segmentazione, accenti e scelte di timing lavorano insieme. Fonte sul confronto: https://flypaper.soundfly.com/produce/common-approaches-to-flipping-vinyl-samples/\nhttps://www.youtube.com/watch?v=U9hJZLQr2_E\nhttps://www.youtube.com/watch?v=NHn-G_YpQB0",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 26,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "The Escorts · I Can’t Stand (To See You Cry)",
+          "url": "https://www.youtube.com/watch?v=U9hJZLQr2_E"
+        },
+        {
+          "module": "07",
+          "slide_number": 26,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "J Dilla · Don’t Cry | Stones Throw",
+          "url": "https://www.youtube.com/watch?v=NHn-G_YpQB0"
+        },
+        {
+          "module": "07",
+          "slide_number": 26,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Ascoltare l’apertura del brano degli Escorts e cercare la porzione vocale riconoscibile; passare a Don’t Cry, prima l’introduzione e poi l’e",
+          "url": "https://flypaper.soundfly.com/produce/common-approaches-to-flipping-vinyl-samples/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 27,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "27",
+        "Remix: con quali materiali stiamo lavorando?",
+        "Multitraccia",
+        "Elementi separati della produzione: cassa, basso, voci, strumenti…",
+        "Stem",
+        "Un sottogruppo già sommato: per esempio tutte le batterie.",
+        "Master stereo",
+        "Il mix completo in due canali: le parti sono già combinate.",
+        "Separazione software",
+        "Stima componenti dal mix; può lasciare residui e artefatti."
+      ],
+      "speaker_notes": "REMIX: slide 27–30, 15 minuti. Stems e multitraccia non sono sinonimi rigorosi; nell’uso commerciale i nomi possono essere imprecisi, quindi chiedere cosa contengono davvero i file. Mostrare perché abbassare una voce nel master non equivale a muovere il suo fader sulla multitraccia. L’estrazione tecnica non crea automaticamente un’autorizzazione al riuso.",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 28,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "28",
+        "Far convivere voce e base",
+        "BPM",
+        "Allineare la pulsazione, verificando le variazioni di tempo.",
+        "Battuta",
+        "Trovare l’uno e rispettare le frasi musicali, non solo i singoli colpi.",
+        "Tonalità",
+        "Controllare le note a orecchio; eventuali trasposizioni cambiano il timbro.",
+        "Mix",
+        "Gestire sovrapposizioni, EQ, livelli e automazioni."
+      ],
+      "speaker_notes": "Una voce può iniziare prima dell’uno: non far coincidere automaticamente il primo suono con il primo movimento. Ascoltare una frase completa, non soltanto due transienti allineati. Il time stretching può rendere compatibili le durate; non garantisce la compatibilità armonica. Fonte tecnica: https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 28,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Una voce può iniziare prima dell’uno: non far coincidere automaticamente il primo suono con il primo movimento. Ascoltare una frase completa",
+          "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 29,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "29",
+        "Remix: cambiare anche le voci e la forma",
+        "Public Enemy · Fight the Power",
+        "Fight the Power · remix 2020 con nuovi interpreti",
+        "Confrontate una sezione di ogni versione.",
+        "Che cosa riconoscete? Che cosa è stato aggiunto o riscritto?",
+        "Un remix può includere nuove registrazioni e nuove strofe."
+      ],
+      "speaker_notes": "Usare il primo minuto delle due versioni e individuare almeno un elemento conservato e uno nuovo. Non descrivere il remix 2020 come semplice cambio di equalizzazione o come una dimostrazione di stem separation. Il master non consente di dedurre ogni passaggio del progetto.\nhttps://www.youtube.com/watch?v=mmo3HFa2vjg\nhttps://www.youtube.com/watch?v=nNUl8bAKdi4",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 29,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Public Enemy · Fight the Power",
+          "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+        },
+        {
+          "module": "07",
+          "slide_number": 29,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Fight the Power · remix 2020 con nuovi interpreti",
+          "url": "https://www.youtube.com/watch?v=nNUl8bAKdi4"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 30,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "30",
+        "Mash-up e ricomposizione: The Grey Album",
+        "Danger Mouse · 99 Problems | The Grey Album",
+        "Public Enemy · confronto con il remix",
+        "Riconoscere le fonti è soltanto l’inizio:",
+        "come vengono fatti convivere accenti, frasi e durate?",
+        "The Grey Album combina voce di Jay-Z e materiale dei Beatles."
+      ],
+      "speaker_notes": "Il link a Danger Mouse è un caricamento di repertorio non ufficiale; può diventare indisponibile. The Grey Album è un caso di mash-up basato su campionamento e ricomposizione, non semplicemente due master sovrapposti. Ascoltare la relazione tra sillabe e batteria; non dedurre un’autorizzazione dall’esistenza del video online.\nhttps://www.youtube.com/watch?v=DtfEYuZhDjo\nhttps://www.youtube.com/watch?v=mmo3HFa2vjg",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 30,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Danger Mouse · 99 Problems | The Grey Album",
+          "url": "https://www.youtube.com/watch?v=DtfEYuZhDjo"
+        },
+        {
+          "module": "07",
+          "slide_number": 30,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Public Enemy · confronto con il remix",
+          "url": "https://www.youtube.com/watch?v=mmo3HFa2vjg"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 31,
+      "texts": [],
+      "speaker_notes": "",
+      "links": [],
+      "media_refs": []
+    },
+    {
+      "slide_number": 32,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "31",
+        "Risuonare oppure prelevare una registrazione",
+        "CHIC · Good Times",
+        "The Sugarhill Gang · Rapper’s Delight",
+        "La linea di basso è riconoscibile.",
+        "Riconoscere la composizione significa sentire lo stesso file audio?",
+        "Rapper’s Delight riprende la parte attraverso una nuova esecuzione."
+      ],
+      "speaker_notes": "DIRITTI: slide 31–34, 15 minuti. Interpolazione: nuova esecuzione di materiale compositivo preesistente; sample: prelievo di audio da una registrazione. Rapper’s Delight serve come caso di parte risuonata, non come primo esempio di sampling digitale. Testimonianza di Nile Rodgers: https://www.youtube.com/watch?v=UkjJx6rYrOo . Le autorizzazioni per la composizione possono restare rilevanti anche senza riutilizzare il master.\nhttps://www.youtube.com/watch?v=c3Hqy88oLIg\nhttps://www.youtube.com/watch?v=H8yUxDOHlh8",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "CHIC · Good Times",
+          "url": "https://www.youtube.com/watch?v=c3Hqy88oLIg"
+        },
+        {
+          "module": "07",
+          "slide_number": 32,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "The Sugarhill Gang · Rapper’s Delight",
+          "url": "https://www.youtube.com/watch?v=H8yUxDOHlh8"
+        },
+        {
+          "module": "07",
+          "slide_number": 32,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "DIRITTI: slide 31–34, 15 minuti. Interpolazione: nuova esecuzione di materiale compositivo preesistente; sample: prelievo di audio da una re",
+          "url": "https://www.youtube.com/watch?v=UkjJx6rYrOo"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 33,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "32",
+        "Due livelli di diritti da riconoscere",
+        "Opera",
+        "Musica e testo: individuare autori, editori e titolari delle quote.",
+        "Registrazione",
+        "Quella specifica esecuzione fissata: individuare i titolari del master.",
+        "Nuovo contributo",
+        "Selezione, trasformazione, arrangiamento e nuove parti vanno distinti.",
+        "Autorizzazioni",
+        "Verificare uso concreto, licenze ed eventuali eccezioni applicabili."
+      ],
+      "speaker_notes": "Quadro introduttivo italiano/UE, con confronto storico USA senza trasferire automaticamente il fair use. Il sampling può coinvolgere entrambi i livelli e ulteriori diritti connessi. Risuonare evita il prelievo del master originario ma non cancella i diritti sulla composizione. Fonti: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633 ; https://www.copyright.gov/engage/musicians/",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Quadro introduttivo italiano/UE, con confronto storico USA senza trasferire automaticamente il fair use. Il sampling può coinvolgere entramb",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633"
+        },
+        {
+          "module": "07",
+          "slide_number": 33,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Quadro introduttivo italiano/UE, con confronto storico USA senza trasferire automaticamente il fair use. Il sampling può coinvolgere entramb",
+          "url": "https://www.copyright.gov/engage/musicians/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 34,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "33",
+        "Tre scorciatoie che non bastano",
+        "«Sono pochi secondi»",
+        "Non esiste una soglia generale di secondi sempre libera.",
+        "«Ho scritto il nome»",
+        "Il credito riconosce una fonte; non sostituisce una licenza necessaria.",
+        "«Ho cambiato tutto»",
+        "Il numero di effetti applicati non decide da solo la liceità.",
+        "Eccezioni",
+        "Citazione, parodia e pastiche hanno condizioni: valutare il caso concreto."
+      ],
+      "speaker_notes": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di riproduzione del fonogramma. Non convertirlo nella regola “basta nascondere il sample”: altri diritti e condizioni vanno considerati. Aggiornamento 14 aprile 2026, C-590/23: il pastiche non è una clausola che copre ogni riuso; richiede un dialogo artistico o creativo riconoscibile con l’opera evocata, con differenze percepibili. Fonti: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A62017CJ0476 ; https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/cp260050fr.pdf ; https://www.copyright.gov/engage/musicians/",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 34,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A62017CJ0476"
+        },
+        {
+          "module": "07",
+          "slide_number": 34,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+          "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/cp260050fr.pdf"
+        },
+        {
+          "module": "07",
+          "slide_number": 34,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "UE: Pelham C-476/17, 29 luglio 2019, sul prelievo anche breve e sulla trasformazione non riconoscibile all’orecchio ai fini del diritto di r",
+          "url": "https://www.copyright.gov/engage/musicians/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 35,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "34",
+        "Prima di pubblicare: descrivere il riuso",
+        "Sorgente",
+        "Titolo, versione precisa, porzione utilizzata e provenienza del file.",
+        "Trasformazione",
+        "Tagli, ripetizioni, trasposizioni e nuove parti: preparare un confronto.",
+        "Interlocutori",
+        "Individuare chi controlla composizione e master per gli usi previsti.",
+        "Accordo",
+        "Definire utilizzi, territori, durata, compensi, quote e crediti."
+      ],
+      "speaker_notes": "Mini-caso: quattro secondi di una registrazione soul tagliati in otto porzioni e risuonati sotto un nuovo rap. Cosa scrivere nella richiesta? Includere sorgente e bozza del nuovo uso; non limitarsi a “ho usato quattro secondi”. Una licenza di sample pack va letta per le condizioni effettive. Un deposito presso una collecting non sostituisce il clearance di materiale altrui. Fonti generali: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633 ; https://www.copyright.gov/engage/musicians/",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 35,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Mini-caso: quattro secondi di una registrazione soul tagliati in otto porzioni e risuonati sotto un nuovo rap. Cosa scrivere nella richiesta",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633"
+        },
+        {
+          "module": "07",
+          "slide_number": 35,
+          "source_section": "speaker_notes",
+          "rel_type": "inline_url",
+          "anchor": "Mini-caso: quattro secondi di una registrazione soul tagliati in otto porzioni e risuonati sotto un nuovo rap. Cosa scrivere nella richiesta",
+          "url": "https://www.copyright.gov/engage/musicians/"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 36,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "35",
+        "Ascolto finale: ricostruire il procedimento",
+        "Lou Reed · Walk on the Wild Side",
+        "A Tribe Called Quest · Can I Kick It?",
+        "Quale elemento attraversa i due brani?",
+        "Che cosa cambia quando diventa la base di un rap?",
+        "Confronto fonte → riuso · 15 minuti di ascolto, confronto e restituzione."
+      ],
+      "speaker_notes": "FINALE: slide 35–36, 15 minuti. Fare ascoltare l’inizio dei due brani, poi ripetere solo le porzioni necessarie. Gruppi da 3–4: identificare fonte, regione ripetuta, nuovi strati e funzione del materiale. Non chiedere tempi o trasformazioni impossibili da misurare con certezza all’ascolto. Distinguere osservazione (“il basso ritorna”) e ipotesi (“forse è stato rallentato”).\nhttps://www.youtube.com/watch?v=oG6fayQBm9w\nhttps://www.youtube.com/watch?v=D-uV8TGjaGU",
+      "links": [
+        {
+          "module": "07",
+          "slide_number": 36,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "Lou Reed · Walk on the Wild Side",
+          "url": "https://www.youtube.com/watch?v=oG6fayQBm9w"
+        },
+        {
+          "module": "07",
+          "slide_number": 36,
+          "source_section": "slide",
+          "rel_type": "hyperlink",
+          "anchor": "A Tribe Called Quest · Can I Kick It?",
+          "url": "https://www.youtube.com/watch?v=D-uV8TGjaGU"
+        }
+      ],
+      "media_refs": []
+    },
+    {
+      "slide_number": 37,
+      "texts": [
+        "LIMEC SSML   /   TECNOLOGIA E CREATIVITÀ   /   MODULO 7",
+        "36",
+        "Il disco è diventato uno strumento",
+        "Che cosa è stato preso?",
+        "Che cosa è stato cambiato?",
+        "Che cosa è stato aggiunto?",
+        "Descrivete il procedimento tecnico.",
+        "Poi individuate i contributi creativi e i diritti da verificare."
+      ],
+      "speaker_notes": "Restituzione finale: ogni gruppo usa almeno tre parole tecniche correttamente e indica un indizio sonoro per sostenere la propria ricostruzione. Tornare alla distinzione fra file audio e sequenza di eventi. Output atteso: una breve scheda di riuso, non una diagnosi assoluta del progetto originale.",
+      "links": [],
+      "media_refs": []
+    }
+  ]
+}

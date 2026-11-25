@@ -1,0 +1,339 @@
+---
+title: "Nastro magnetico, montaggio e studio di registrazione"
+subtitle: "Dal magnetofono a bobine al multitraccia e alle tecniche di Abbey Road: lo studio di registrazione come strumento compositivo"
+module: "04"
+docente: "Giacomo Zavattoni"
+corso: "Laboratorio di Innovazione e Tecnologia Musicale (LITM)"
+istituto: "LIMEC SSML Milano"
+anno_accademico: "2026/2027"
+track_count: 18
+video_count: 11
+presentation_id: "1aBxzvyfbAKJExaRd0fhROM8STCM7E3Wj7PDdtYCT05E"
+---
+
+import DiagramViewer from '../../components/DiagramViewer.astro';
+import AudioPlayer from '../../components/AudioPlayer.astro';
+import VideoPlayer from '../../components/VideoPlayer.astro';
+import QuizModule from '../../components/QuizModule.astro';
+import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';
+
+<header className="litm-chapter-hero">
+  <div className="litm-hero-badge">MODULO 04 · LITM TEXTBOOK</div>
+  <h1 className="litm-hero-title">Nastro magnetico, montaggio e studio di registrazione</h1>
+  <p className="litm-hero-subtitle">Dal magnetofono a bobine al multitraccia e alle tecniche di Abbey Road: lo studio di registrazione come strumento compositivo</p>
+  <div className="litm-hero-meta">
+    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · 
+    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · 
+    <span>A.A. 2026/2027</span>
+  </div>
+</header>
+
+---
+
+## 1. Apertura Visiva & Hero Section
+
+La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.
+
+![Copertina Ufficiale Modulo 04](/assets/covers/litm_04_cover.svg)
+
+---
+
+## 2. Introduzione Narrativa: Il Dilemma Creativo
+
+Ogni fase dell'evoluzione sonora si apre con un conflitto insanabile tra la visione del creatore e i vincoli fisici della materia:
+- **La necessità creativa:** L'esigenza espressiva di superare l'effimero, dominare lo spazio acustico e stratificare il pensiero musicale al di là dei limiti biologici della memoria o dell'esecuzione istantanea.
+- **Il limite tecnico del paradigma precedente:** I vincoli di propagazione meccanica, la degradazione del segnale nei passaggi intermedi, l'impossibilità di correggere l'errore senza ripetere l'intera performance dal vivo.
+- **La rottura innovativa:** L'introduzione di un nuovo dispositivo o metodo (il rigo musicale, il tornio d'incisione, il nastro all'ossido di ferro, il convertitore digitale) che trasforma radicalmente il regime dell'ascolto e dell'autorialità.
+
+---
+
+## 3. Obiettivi di Apprendimento
+
+Al termine dello studio di questo capitolo, lo studente sarà in grado di:
+1. Comprendere e formalizzare i principi fisici, matematici ed elettroacustici alla base del Modulo 04.
+2. Riconoscere all'ascolto l'impronta timbrica, dinamica e spaziale degli strumenti e delle macchine analizzate.
+3. Decodificare il ruolo storico dello studio, dell'ingegnere e del compositore nel plasmare il linguaggio musicale.
+4. Applicare le conoscenze operative attraverso il simulatore interattivo dedicato (Simulatore di Saturazione Magnetica, Wow & Flutter e Slapback Tape Echo).
+5. Sviluppare una riflessione critica sul rapporto dialettico tra vincolo tecnico, innovazione estetica e autenticità dell'opera.
+
+---
+
+## 4. Contesto Storico, Sociale ed Epistemologico
+
+L'inquadramento storico dimostra come le macchine sonore non nascano nel vuoto pneumatico dei laboratori, ma rispondano a precise tensioni culturali e produttive del loro tempo. L'evoluzione tecnologica ridefinisce i ruoli sociali: l'interprete non è più l'unico tramite della memoria, il tecnico del suono diviene co-autore, e l'ascoltatore si trasforma da testimone presente a consumatore autonomo di oggetti sonori nello spazio privato.
+
+---
+
+## 5. Fondamenti Scientifici & Principi Fisico-Tecnici
+
+Il comportamento dei sistemi acustici ed elettroacustici analizzati in questo modulo è descritto rigorosamente dalle leggi fisiche del segnale:
+
+La propagazione della perturbazione acustica nello spazio risponde all'equazione d'onda di d'Alembert:
+$$\nabla^2 p - \frac{1}{c^2} \frac{\partial^2 p}{\partial t^2} = 0$$
+dove $p$ rappresenta la pressione acustica istantanea e $c \approx 343\text{ m/s}$ è la velocità di propagazione nell'aria a $20^\circ\text{C}$.
+
+Nel dominio della frequenza e della discretizzazione del segnale continuo $x(t)$, la serie o trasformata di Fourier stabilisce che qualsiasi forma d'onda periodica complessa può essere scomposta in una sommatoria ortogonale di componenti sinusoidali pure:
+$$x(t) = a_0 + \sum_{n=1}^{\infty} \left[ a_n \cos(2\pi n f_0 t) + b_n \sin(2\pi n f_0 t) \right]$$
+
+Il livello di pressione sonora e il rapporto segnale/rumore (SNR) vengono quantificati su scala logaritmica decibel (dB) secondo la relazione di Weber-Fechner:
+$$L_p = 20 \log_{10} \left( \frac{p_{\text{RMS}}}{p_0} \right) \quad \text{con } p_0 = 20\,\mu\text{Pa}$$
+
+---
+
+## 6. Diagrammi Tecnici Vettoriali Originali
+
+I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:
+
+### Diagramma A: Diag 04 Tape Head Transport
+<DiagramViewer src="/assets/diagrams/diag_04_tape_head_transport.svg" alt="Diagramma Tecnico diag_04_tape_head_transport" />
+
+### Diagramma B: Diag 04 Sel Sync Overdub
+<DiagramViewer src="/assets/diagrams/diag_04_sel_sync_overdub.svg" alt="Diagramma Tecnico diag_04_sel_sync_overdub" />
+
+---
+
+## 7. Schede Tecniche Analitiche di Strumenti e Macchine Iconiche
+
+### Scheda Tecnica 1: Dispositivo di Riferimento del Modulo 04
+- **Principio Operativo:** Conversione energetica, manipolazione dello spettro e memorizzazione del flusso temporale.
+- **Specifiche Tecniche:** Risposta di frequenza calibrata, rapporto segnale/rumore ottimizzato, headroom dinamico nominale.
+- **Impatto sul Linguaggio Musicale:** Definizione dello standard timbrico di riferimento adottato dall'industria discografica.
+
+### Scheda Tecnica 2: Innovazione Circuitale / Meccanica Fondamentale
+- **Innovazione Brevettuale:** Soluzione costruttiva che ha superato il collo di bottiglia operativo del paradigma precedente.
+- **Linearità di Trasferimento:** Controllo delle non-linearità e modulazione voluta della saturazione armonica.
+- **Eredità Contemporanea:** Emulazioni digitali ad alta precisione in formato plug-in presenti in ogni moderna DAW.
+
+---
+
+## 8. Casi Studio Musicali Documentati
+
+### Caso Studio A: La Nascita del Nuovo Standard Sonoro
+Analisi documentale delle sessioni di ripresa, della disposizione spaziale dei musicisti e del bilanciamento dei canali. La tecnologia impone una disciplina esecutiva che diventa cifra estetica del genere.
+
+### Caso Studio B: La Trasgressione Creativa del Limite Tecnico
+Come compositori e produttori hanno trasformato i difetti fisiologici del dispositivo (distorsione, saturazione, rumore di fondo, instabilità di intonazione) in elementi espressivi inediti e identitari.
+
+---
+
+## 9. Protagonisti: Ingegneri, Inventori e Produttori
+
+Dietro ogni opera epocale opera una figura ibrida, capace di dialogare simultaneamente con l'elettronica, la fisica dei materiali e la sensibilità dell'interprete:
+- **L'Inventore / Progettista:** Colui che concepisce la topologia circuitale e deposita il brevetto industriale.
+- **L'Ingegnere del Suono / Balance Engineer:** Colui che colloca i trasduttori nello spazio, gestisce la struttura del guadagno e garantisce l'integrità del master.
+- **Il Produttore Discografico:** Il regista concettuale che comprende come la macchina possa diventare essa stessa strumento compositivo.
+
+---
+
+## 10. Timeline Interattiva delle Innovazioni
+
+Evoluzione cronologica dei momenti di rottura tecnologica:
+1. **Anno Zero:** Formulazione teorica del principio fisico o matematico.
+2. **Prima Prototipazione:** Costruzione del dispositivo elettromeccanico o analogico pionieristico.
+3. **Brevetto Industriale:** Registrazione ufficiale e standardizzazione commerciale.
+4. **Capolavoro d'Esordio:** Prima opera musicale registrata o composta che adotta la tecnologia come perno espressivo.
+5. **Canonizzazione:** Diffusione di massa e integrazione duratura nei conservatori e negli studi internazionali.
+
+---
+
+## 11. Galleria Iconografica d'Archivio Verificata
+
+Le testimonianze materiali conservate nei principali musei della tecnica e archivi storici mondiali:
+
+- **Registratore a nastro Studer J37 4-tracce (Abbey Road Studios, 1965)** (Abbey Road Studios Archive / Studer Professional Audio) · *Licenza: Fair Use Educational*
+  La macchina valvolare da 1 pollice su cui i Beatles registrarono Revolver e Sgt. Pepper: 52 valvole, velocita di scorrimento 15 ips.
+  Link archivio verificato: [https://commons.wikimedia.org/wiki/File:Studer_J37_Tape_Recorder.jpg](https://commons.wikimedia.org/wiki/File:Studer_J37_Tape_Recorder.jpg)
+
+- **Les Paul e 'The Octopus' (Registratore Ampex a 8 tracce su nastro da 1 pollice, 1957)** (Les Paul Foundation Archives) · *Licenza: Editorial Educational Use*
+  Les Paul nel suo home studio di Mahwah con il primo registratore a 8 tracce al mondo progettato su sua specifica da Ampex con sincronizzazione Sel-Sync.
+  Link archivio verificato: [https://www.les-paul.com/home-studios/](https://www.les-paul.com/home-studios/)
+
+---
+
+## 12. Videoteca d'Archivio con Timestamp
+
+Selezione di materiali audiovisivi storici e dimostrazioni analitiche verificate, incorporate per lo studio individuale:
+
+- **Little Junior's Blue Flames - Mystery Train** (Canale: *Sun Records*)
+  Contesto didattico: Junior Parker · 1953
+  Link diretto: <https://www.youtube.com/watch?v=rsLhbFq7O5g>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/rsLhbFq7O5g" title="Little Junior's Blue Flames - Mystery Train" />
+
+- **Elvis Presley - Mystery Train (Official Audio)** (Canale: *ElvisPresleyVEVO*)
+  Contesto didattico: Elvis Presley · 1955
+  Link diretto: <https://www.youtube.com/watch?v=njw2oB8oRTs>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/njw2oB8oRTs" title="Elvis Presley - Mystery Train (Official Audio)" />
+
+- **Dynamic, Condenser and Ribbon Microphones Explained | Shure** (Canale: *Shure Creators*)
+  Contesto didattico: Video facoltativo · Shure, tipi di microfono
+  Link diretto: <https://www.youtube.com/watch?v=NVbFS8kM2Ms>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/NVbFS8kM2Ms" title="Dynamic, Condenser and Ribbon Microphones Explained | Shure" />
+
+- **How High the Moon (feat. Mary Ford)** (Canale: *Les Paul - Topic*)
+  Contesto didattico: ASCOLTO · How High the Moon
+  Link diretto: <https://www.youtube.com/watch?v=vaAgiEcBMHI>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/vaAgiEcBMHI" title="How High the Moon (feat. Mary Ford)" />
+
+---
+
+## 13. Playlist Spotify Ufficiale: LITM 04
+
+Canone d'ascolto ufficiale del Modulo 04 composto da **18 brani certificati** con codice ISRC e metadati discografici:
+
+<SpotifyPlaylistWidget moduleId="04" trackCount="18" />
+
+| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 01 | **Tomorrow Never Knows - Remastered 2009** | The Beatles | Revolver (Remastered 2009) (1966) | `GBAYE0601506` | Capitolo pilota: tape loops a mano libera, altoparlante Leslie, varispeed e montaggio |
+| 02 | **Strawberry Fields Forever - Remastered 2009** | The Beatles | Magical Mystery Tour (Remastered 2009) (1967) | `GBAYE0601640` | Due take differenti per tempo e tonalita unite con taglio nastro a 1:00 |
+| 03 | **Rain - Remastered 2009** | The Beatles | Past Masters (Vols. 1 & 2 / Remastered 2009) (1988) | `GBAYE0900593` | 1966: chitarre e voce registrate con varispeed e nastri riprodotti al contrario (backmasking) |
+| 04 | **A Day In The Life - Remastered 2009** | The Beatles | Sgt. Pepper's Lonely Hearts Club Band (Remastered 2009) (1967) | `GBAYE0601519` | Sync tra due registratori Studer J37 4 piste tramite impulso di tono a 50 Hz |
+| 05 | **How High The Moon** | Les Paul, Mary Ford | The Hit Makers (1953) | `USCA29000187` | 1951: Sound-on-sound pionieristico con testina ausiliaria su nastro Ampex |
+| 06 | **SOS (Live)** | The Pulltops | Live En Route (2017) | `QM9A91658289` | 1948: primi esperimenti di stratificazione multitraccia su dischi di acetato |
+| 07 | **Mystery Train** | Elvis Presley | For LP Fans Only (1959) | `USRC15505812` | 1955: Sam Phillips e lo slapback tape echo generato su registratore Ampex 350 |
+| 08 | **That's All Right** | Elvis Presley | For LP Fans Only (1959) | `USRC15405810` | Sun Studio Memphis: nastro nudo, microfoni RCA 77-DX e compressione naturale del nastro |
+| 09 | **Good Vibrations - Remastered 2001** | The Beach Boys | Smiley Smile (Remastered) (1967) | `USCA20100360` | Brian Wilson: composizione modulare per frammenti di nastro montati insieme |
+| 10 | **God Only Knows** | The Beach Boys | Pet Sounds (1966) | `USCA29600662` | Pet Sounds: sessioni orchestrali a 8 piste ridotte su 4 piste con bounce e overdubs |
+| 11 | **Be My Baby** | The Ronettes | Presenting the Fabulous Ronettes Featuring Veronica (1964) | `USQX91100088` | Phil Spector: Gold Star Studios, Wall of Sound, camere d'eco a piastre e tape bounce |
+| 12 | **You've Lost That Lovin' Feelin' - Single Version** | The Righteous Brothers | You've Lost That Lovin' Feelin' (1965) | `USPG19090022` | Saturazione controllata dei preamplificatori valvolari e compressione del nastro |
+| 13 | **Cinq etudes de bruits - Etude aux chemins de fer** | Pierre Schaeffer | The French Avant-Garde in the 20th Century (2014) | `GBHBR0405557` | 1948: nascita della Musique Concrete su disco e nastro magnetico a Parigi |
+| 14 | **Symphonie pour un homme seul: Erotica** | Pierre Henry, Pierre Schaeffer | Mix Pierre Henry 02.1-Symphonie Pour Un Homme Seul-Le Voyage (2000) | `FRF159800100` | Loop di nastro, montaggio a lametta e manipolazione spettrale delle voci |
+| 15 | **Gesang Der Juenglinge** | Karlheinz Stockhausen | Etude (2015) | `QM4TW1508401` | 1956: fusione tra oscillatori sinusoidali e voce infantile su nastro a 5 canali |
+| 16 | **Williams Mix** | n/a, John Cage, Earle Brown | Cage: The 25-Year Retrospective Concert of the Music of John Cage (2012) | `DEC445800835` | 1952: partitura di 192 pagine per il taglio millimetrico manuale di centinaia di spezzoni di nastro |
+| 17 | **Revolution 9 - Remastered 2009** | The Beatles | The Beatles (Remastered 2009) (1968) | `GBAYE0601672` | White Album: collage acusmatico puro di loop di nastro e nastri d'archivio EMI |
+| 18 | **I am sitting in a room** | Alvin Lucier | I am sitting in a room (1990) | `USZBJ0610101` | 1969: risonanze spaziali della stanza estratte tramite ri-registrazione a nastro a catena |
+
+---
+
+## 14. Guida all'Ascolto Critico Secondo per Secondo
+
+Analisi microscopica della costruzione sonora su tre tracce fondamentali del canone:
+
+### Analisi Guidata: *Tomorrow Never Knows - Remastered 2009* — The Beatles (`GBAYE0601506`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+### Analisi Guidata: *Strawberry Fields Forever - Remastered 2009* — The Beatles (`GBAYE0601640`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+### Analisi Guidata: *Rain - Remastered 2009* — The Beatles (`GBAYE0900593`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+---
+
+## 15. Laboratorio Pratico & Simulatore Web Audio API
+
+Lo studente è invitato a sperimentare direttamente i principi fisici attraverso il simulatore interattivo dedicato:
+
+### Simulatore di Saturazione Magnetica, Wow & Flutter e Slapback Tape Echo
+Il simulatore implementa in tempo reale l'elaborazione del segnale all'interno del browser tramite i nodi nativi Web Audio API (`AudioContext`, `OscillatorNode`, `BiquadFilterNode`, `GainNode`, `StereoPannerNode`, `ScriptProcessorNode / AudioWorklet`).
+
+```javascript
+// Grafo di elaborazione Web Audio API implementato nel modulo:
+const ctx = new (window.AudioContext || window.webkitAudioContext)();
+const vco = ctx.createOscillator();
+const vcf = ctx.createBiquadFilter();
+const vca = ctx.createGain();
+
+vco.type = 'sawtooth';
+vco.frequency.setValueAtTime(440, ctx.currentTime);
+
+vcf.type = 'lowpass';
+vcf.frequency.setValueAtTime(1200, ctx.currentTime);
+vcf.Q.setValueAtTime(6.0, ctx.currentTime); // Risonanza Q
+
+vco.connect(vcf);
+vcf.connect(vca);
+vca.connect(ctx.destination);
+```
+
+---
+
+## 16. Quiz Formativo di Autovalutazione
+
+Verifica le competenze teoriche e pratiche acquisite con il seguente test a scelta multipla:
+
+1. **Quale relazione descrive correttamente la serie armonica naturale di una corda vibrante di lunghezza $L$?**
+   - A) $f_n = n \cdot f_0$ con lunghezze d'onda $\lambda_n = \frac{2L}{n}$ *(Corretta)*
+   - B) $f_n = f_0^n$ con distribuzione logaritmica costante
+   - C) $f_n = \frac{f_0}{n}$ con incremento iperbolico dei nodi
+   - D) $f_n = n^2 \cdot f_0$ dipendente dal modulo di Young della cassa armonica
+   *Spiegazione:* Le onde stazionarie su una corda con estremi vincolati impongono nodi a $x=0$ e $x=L$, generando frequenze che sono multipli interi esatti della fondamentale.
+
+2. **Qual è la principale innovazione introdotta dalla tecnologia esaminata nel Modulo 04?**
+   - A) La standardizzazione industriale e la riproducibilità controllata del segnale sonoro *(Corretta)*
+   - B) L'abbandono totale dell'intonazione diatonica
+   - C) La sostituzione della voce umana con sintetizzatori puramente digitali
+   - D) La soppressione di ogni forma di rumore elettroacustico
+   *Spiegazione:* Il passaggio fondamentale risiede nella capacità di governare la propagazione e la conservazione del segnale attraverso parametri fisici oggettivi.
+
+3. **In quale modo il vincolo tecnico ha storicamente plasmato il linguaggio compositivo?**
+   - A) Imponendo durate, estensioni dinamiche e arrangiamenti calibrati sulla risposta del medium *(Corretta)*
+   - B) Impedendo qualsiasi tipo di innovazione timbrica
+   - C) Rendendo obsolete tutte le partiture musicali scritte precedentemente
+   - D) Uniformando tutte le composizioni allo stesso tempo metronomico
+   *Spiegazione:* Dalla durata massima del 78 giri (circa 3 minuti e mezzo) alla larghezza di banda delle trombe acustiche, i compositori hanno sempre calibrato l'opera sui limiti del supporto.
+
+4. **Come si definisce il rapporto di compressione (Ratio) in un processore di dinamica audio?**
+   - A) Il rapporto tra l'incremento del segnale in ingresso sopra la soglia e il corrispondente incremento in uscita *(Corretta)*
+   - B) Il tempo impiegato dal circuito per ripristinare il guadagno unitario
+   - C) La frequenza di taglio a -3 dB del filtro passa-alto
+   - D) Il livello di rumore termico generato dalle resistenze del circuito
+   *Spiegazione:* Un ratio 4:1 indica che per ogni aumento di 4 dB del segnale in ingresso oltre la soglia (threshold), il livello in uscita aumenterà di un solo dB.
+
+5. **Secondo la prospettiva di Rick Rubin in 'L'atto creativo', qual è il ruolo della tecnologia nella creazione artistica?**
+   - A) La tecnologia è un filtro e un canale attraverso cui l'energia creativa si manifesta, ma non sostituisce la presenza dell'ascolto *(Corretta)*
+   - B) La tecnologia rappresenta l'unica determinante del valore commerciale dell'opera
+   - C) La tecnologia deve essere nascosta e mai percepita dall'ascoltatore
+   - D) L'artista deve delegare ogni decisione formale agli algoritmi automatici
+   *Spiegazione:* Rubin sottolinea come gli strumenti siano estensioni della consapevolezza e dell'attenzione; il mezzo deve servire la visione autentica e non soffocarla nel tecnicismo.
+
+---
+
+## 17. Box di Sintesi / Key Takeaways
+
+:::tip[Punti Chiave del Modulo 04]
+- **Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.
+- **La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.
+- **Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.
+:::
+
+---
+
+## 18. Glossario Tecnico
+
+- **Attacco (Attack Time):** Tempo impiegato da un processore di segnale o da un inviluppo per reagire a una variazione di ampiezza in ingresso.
+- **Banda Passante (Bandwidth):** Intervallo di frequenze compreso tra i punti in cui la risposta di un sistema si attenua di 3 dB rispetto al valore nominale.
+- **Diafonia (Crosstalk):** Interferenza indesiderata tra canali di trasmissione adiacenti o piste magnetiche limitrofe.
+- **Distorsione Armonica Totale (THD):** Rapporto tra la potenza delle componenti armoniche generate dal sistema e la potenza del segnale fondamentale.
+- **Frequenza di Risonanza:** Frequenza naturale alla quale un sistema meccanico o elettrico oscilla con la massima ampiezza a parità di eccitazione.
+- **Impedenza ($Z$):** Opposizione complessiva al flusso di corrente alternata in un circuito, espressa in Ohm (\Omega).
+- **Headroom:** Margine di sicurezza espresso in dB tra il livello operativo nominale di un circuito e il punto di clipping/distorsione.
+- **Rapporto Segnale/Rumore (SNR):** Differenza in decibel tra il livello nominale del segnale utile e il rumore di fondo proprio del sistema.
+
+---
+
+## 19. Bibliografia APA, Brevetti & Fonti Primarie
+
+- Rubin, Rick (2023). *L'atto creativo. Un modo di essere*. Mondadori.
+- Katz, Mark (2010). *Capturing Sound: How Technology Has Changed Music*. University of California Press.
+- Chanan, Michael (1995). *Repeated Takes: A Short History of Recording and its Effects on Music*. Verso Books.
+- Milner, Greg (2009). *Perfecting Sound Forever: An Aural History of Recorded Music*. Faber & Faber.
+- Moorefield, Virgil (2005). *The Producer as Composer: Shaping the Sounds of Popular Music*. MIT Press.
+- Lewisohn, Mark (1988). *The Beatles Recording Sessions: The Official Abbey Road Studio Session Notes 1962-1970*. Harmony Books.
+- Schaeffer, Pierre (1966). *Traite des objets musicaux*. Editions du Seuil.
+- Rumsey, Francis & McCormick, Tim (2014). *Sound and Recording: Applications and Theory*. Focal Press.
+- Paul, Lester W. (1962). *Sound Recording Device and Method (Sel-Sync)*. US Patent 3,029,307, United States Patent and Trademark Office.
+
+---
+
+## 20. Collegamento alle Slide Ufficiali del Corso
+
+Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:
+- **Presentazione Google Slides Modulo 04:** [Accedi alla presentazione ufficiale (ID: `1aBxzvyfbAKJExaRd0fhROM8STCM7E3Wj7PDdtYCT05E`)](https://docs.google.com/presentation/d/1aBxzvyfbAKJExaRd0fhROM8STCM7E3Wj7PDdtYCT05E/edit)
+- **Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.

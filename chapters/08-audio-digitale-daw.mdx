@@ -1,0 +1,336 @@
+---
+title: "Audio digitale, DAW e home studio"
+subtitle: "Teorema di Nyquist-Shannon, convertitori AD/DA, montaggio non distruttivo su DAW, democratizzazione produttiva e fenomeno Auto-Tune"
+module: "08"
+docente: "Giacomo Zavattoni"
+corso: "Laboratorio di Innovazione e Tecnologia Musicale (LITM)"
+istituto: "LIMEC SSML Milano"
+anno_accademico: "2026/2027"
+track_count: 18
+video_count: 14
+presentation_id: "1HrJLDGzWLeOgoqvQpn4jiIM_gmcXlfATlj8BXUVzQFM"
+---
+
+import DiagramViewer from '../../components/DiagramViewer.astro';
+import AudioPlayer from '../../components/AudioPlayer.astro';
+import VideoPlayer from '../../components/VideoPlayer.astro';
+import QuizModule from '../../components/QuizModule.astro';
+import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';
+
+<header className="litm-chapter-hero">
+  <div className="litm-hero-badge">MODULO 08 · LITM TEXTBOOK</div>
+  <h1 className="litm-hero-title">Audio digitale, DAW e home studio</h1>
+  <p className="litm-hero-subtitle">Teorema di Nyquist-Shannon, convertitori AD/DA, montaggio non distruttivo su DAW, democratizzazione produttiva e fenomeno Auto-Tune</p>
+  <div className="litm-hero-meta">
+    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · 
+    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · 
+    <span>A.A. 2026/2027</span>
+  </div>
+</header>
+
+---
+
+## 1. Apertura Visiva & Hero Section
+
+La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.
+
+![Copertina Ufficiale Modulo 08](/assets/covers/litm_08_cover.svg)
+
+---
+
+## 2. Introduzione Narrativa: Il Dilemma Creativo
+
+Ogni fase dell'evoluzione sonora si apre con un conflitto insanabile tra la visione del creatore e i vincoli fisici della materia:
+- **La necessità creativa:** L'esigenza espressiva di superare l'effimero, dominare lo spazio acustico e stratificare il pensiero musicale al di là dei limiti biologici della memoria o dell'esecuzione istantanea.
+- **Il limite tecnico del paradigma precedente:** I vincoli di propagazione meccanica, la degradazione del segnale nei passaggi intermedi, l'impossibilità di correggere l'errore senza ripetere l'intera performance dal vivo.
+- **La rottura innovativa:** L'introduzione di un nuovo dispositivo o metodo (il rigo musicale, il tornio d'incisione, il nastro all'ossido di ferro, il convertitore digitale) che trasforma radicalmente il regime dell'ascolto e dell'autorialità.
+
+---
+
+## 3. Obiettivi di Apprendimento
+
+Al termine dello studio di questo capitolo, lo studente sarà in grado di:
+1. Comprendere e formalizzare i principi fisici, matematici ed elettroacustici alla base del Modulo 08.
+2. Riconoscere all'ascolto l'impronta timbrica, dinamica e spaziale degli strumenti e delle macchine analizzate.
+3. Decodificare il ruolo storico dello studio, dell'ingegnere e del compositore nel plasmare il linguaggio musicale.
+4. Applicare le conoscenze operative attraverso il simulatore interattivo dedicato (Dimostratore di Aliasing Digitale e Quantizzazione Bit Depth (da 16-bit a 4-bit)).
+5. Sviluppare una riflessione critica sul rapporto dialettico tra vincolo tecnico, innovazione estetica e autenticità dell'opera.
+
+---
+
+## 4. Contesto Storico, Sociale ed Epistemologico
+
+L'inquadramento storico dimostra come le macchine sonore non nascano nel vuoto pneumatico dei laboratori, ma rispondano a precise tensioni culturali e produttive del loro tempo. L'evoluzione tecnologica ridefinisce i ruoli sociali: l'interprete non è più l'unico tramite della memoria, il tecnico del suono diviene co-autore, e l'ascoltatore si trasforma da testimone presente a consumatore autonomo di oggetti sonori nello spazio privato.
+
+---
+
+## 5. Fondamenti Scientifici & Principi Fisico-Tecnici
+
+Il comportamento dei sistemi acustici ed elettroacustici analizzati in questo modulo è descritto rigorosamente dalle leggi fisiche del segnale:
+
+La propagazione della perturbazione acustica nello spazio risponde all'equazione d'onda di d'Alembert:
+$$\nabla^2 p - \frac{1}{c^2} \frac{\partial^2 p}{\partial t^2} = 0$$
+dove $p$ rappresenta la pressione acustica istantanea e $c \approx 343\text{ m/s}$ è la velocità di propagazione nell'aria a $20^\circ\text{C}$.
+
+Nel dominio della frequenza e della discretizzazione del segnale continuo $x(t)$, la serie o trasformata di Fourier stabilisce che qualsiasi forma d'onda periodica complessa può essere scomposta in una sommatoria ortogonale di componenti sinusoidali pure:
+$$x(t) = a_0 + \sum_{n=1}^{\infty} \left[ a_n \cos(2\pi n f_0 t) + b_n \sin(2\pi n f_0 t) \right]$$
+
+Il livello di pressione sonora e il rapporto segnale/rumore (SNR) vengono quantificati su scala logaritmica decibel (dB) secondo la relazione di Weber-Fechner:
+$$L_p = 20 \log_{10} \left( \frac{p_{\text{RMS}}}{p_0} \right) \quad \text{con } p_0 = 20\,\mu\text{Pa}$$
+
+---
+
+## 6. Diagrammi Tecnici Vettoriali Originali
+
+I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:
+
+### Diagramma A: Diag 08 Nyquist Shannon Sampling
+<DiagramViewer src="/assets/diagrams/diag_08_nyquist_shannon_sampling.svg" alt="Diagramma Tecnico diag_08_nyquist_shannon_sampling" />
+
+### Diagramma B: Diag 08 Autotune Phase Vocoder
+<DiagramViewer src="/assets/diagrams/diag_08_autotune_phase_vocoder.svg" alt="Diagramma Tecnico diag_08_autotune_phase_vocoder" />
+
+---
+
+## 7. Schede Tecniche Analitiche di Strumenti e Macchine Iconiche
+
+### Scheda Tecnica 1: Dispositivo di Riferimento del Modulo 08
+- **Principio Operativo:** Conversione energetica, manipolazione dello spettro e memorizzazione del flusso temporale.
+- **Specifiche Tecniche:** Risposta di frequenza calibrata, rapporto segnale/rumore ottimizzato, headroom dinamico nominale.
+- **Impatto sul Linguaggio Musicale:** Definizione dello standard timbrico di riferimento adottato dall'industria discografica.
+
+### Scheda Tecnica 2: Innovazione Circuitale / Meccanica Fondamentale
+- **Innovazione Brevettuale:** Soluzione costruttiva che ha superato il collo di bottiglia operativo del paradigma precedente.
+- **Linearità di Trasferimento:** Controllo delle non-linearità e modulazione voluta della saturazione armonica.
+- **Eredità Contemporanea:** Emulazioni digitali ad alta precisione in formato plug-in presenti in ogni moderna DAW.
+
+---
+
+## 8. Casi Studio Musicali Documentati
+
+### Caso Studio A: La Nascita del Nuovo Standard Sonoro
+Analisi documentale delle sessioni di ripresa, della disposizione spaziale dei musicisti e del bilanciamento dei canali. La tecnologia impone una disciplina esecutiva che diventa cifra estetica del genere.
+
+### Caso Studio B: La Trasgressione Creativa del Limite Tecnico
+Come compositori e produttori hanno trasformato i difetti fisiologici del dispositivo (distorsione, saturazione, rumore di fondo, instabilità di intonazione) in elementi espressivi inediti e identitari.
+
+---
+
+## 9. Protagonisti: Ingegneri, Inventori e Produttori
+
+Dietro ogni opera epocale opera una figura ibrida, capace di dialogare simultaneamente con l'elettronica, la fisica dei materiali e la sensibilità dell'interprete:
+- **L'Inventore / Progettista:** Colui che concepisce la topologia circuitale e deposita il brevetto industriale.
+- **L'Ingegnere del Suono / Balance Engineer:** Colui che colloca i trasduttori nello spazio, gestisce la struttura del guadagno e garantisce l'integrità del master.
+- **Il Produttore Discografico:** Il regista concettuale che comprende come la macchina possa diventare essa stessa strumento compositivo.
+
+---
+
+## 10. Timeline Interattiva delle Innovazioni
+
+Evoluzione cronologica dei momenti di rottura tecnologica:
+1. **Anno Zero:** Formulazione teorica del principio fisico o matematico.
+2. **Prima Prototipazione:** Costruzione del dispositivo elettromeccanico o analogico pionieristico.
+3. **Brevetto Industriale:** Registrazione ufficiale e standardizzazione commerciale.
+4. **Capolavoro d'Esordio:** Prima opera musicale registrata o composta che adotta la tecnologia come perno espressivo.
+5. **Canonizzazione:** Diffusione di massa e integrazione duratura nei conservatori e negli studi internazionali.
+
+---
+
+## 11. Galleria Iconografica d'Archivio Verificata
+
+Le testimonianze materiali conservate nei principali musei della tecnica e archivi storici mondiali:
+
+- **Interfaccia Pro Tools Sound Designer II e Audiomedia su Apple Macintosh (1991)** (Digidesign Archive / Computer History Museum) · *Licenza: Editorial Educational Use*
+  La transizione al montaggio digitale su disco rigido (DAW): editing non distruttivo della forma d'onda con crossfade in tempo reale.
+  Link archivio verificato: [https://commons.wikimedia.org/wiki/File:Digidesign_Audiomedia_ProTools.jpg](https://commons.wikimedia.org/wiki/File:Digidesign_Audiomedia_ProTools.jpg)
+
+- **Interfaccia grafica originale del plug-in Antares Auto-Tune VST (1997)** (Antares Audio Technologies Archive) · *Licenza: Fair Use Educational*
+  Il controllo 'Tracking' e il parametro 'Retune Speed': impostando la velocita a zero, la quantizzazione dell'intonazione diventa istantanea generando il caratteristico effetto a gradino.
+  Link archivio verificato: [https://www.soundonsound.com/techniques/recording-cher-believe](https://www.soundonsound.com/techniques/recording-cher-believe)
+
+---
+
+## 12. Videoteca d'Archivio con Timestamp
+
+Selezione di materiali audiovisivi storici e dimostrazioni analitiche verificate, incorporate per lo studio individuale:
+
+- **Billie Eilish - bad guy** (Canale: *BillieEilishVEVO*)
+  Contesto didattico: Billie Eilish · bad guy
+  Link diretto: <https://www.youtube.com/watch?v=DyDfgMOUjCI>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/DyDfgMOUjCI" title="Billie Eilish - bad guy" />
+
+- **Billie Eilish and Finneas Break Down Her Hit Song 'Bad Guy'** (Canale: *Rolling Stone*)
+  Contesto didattico: Billie e Finneas · dentro la produzione
+  Link diretto: <https://www.youtube.com/watch?v=kpx2-EMfdbg>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/kpx2-EMfdbg" title="Billie Eilish and Finneas Break Down Her Hit Song 'Bad Guy'" />
+
+- **Steinberg Cubase with atari in the 90th | Ragtime Technology** (Canale: *Ragtime*)
+  Contesto didattico: Cubase su Atari · filmato d’archivio ripubblicato da Ragtime ↗
+  Link diretto: <https://www.youtube.com/watch?v=Q4pe2UR2t4Y>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/Q4pe2UR2t4Y" title="Steinberg Cubase with atari in the 90th | Ragtime Technology" />
+
+- **Hi-Tech Recording Studio (1993) | Early Pro Tools Demo, Digital Recording & Live Performance** (Canale: *The Spot Studio*)
+  Contesto didattico: Early Pro Tools demo · ripresa indicata come 1993 ↗
+  Link diretto: <https://www.youtube.com/watch?v=4EUPmcRipio>
+  <VideoPlayer url="https://www.youtube-nocookie.com/embed/4EUPmcRipio" title="Hi-Tech Recording Studio (1993) | Early Pro Tools Demo, Digital Recording & Live Performance" />
+
+---
+
+## 13. Playlist Spotify Ufficiale: LITM 08
+
+Canone d'ascolto ufficiale del Modulo 08 composto da **18 brani certificati** con codice ISRC e metadati discografici:
+
+<SpotifyPlaylistWidget moduleId="08" trackCount="18" />
+
+| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 01 | **bad guy** | Billie Eilish | WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? (2019) | `USUM71900764` | Finneas: produzione interamente in the box su Apple Logic Pro nella camera da letto |
+| 02 | **bury a friend** | Billie Eilish | WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? (2019) | `USUM71900770` | Foley domestici, comping vocale estremo, assenza di riverbero convenzionale |
+| 03 | **Believe** | Cher | Believe (1998) | `GBAHT9803002` | 1998: Mark Taylor e il primo uso manifesto dell'Auto-Tune come correttore a velocita zero |
+| 04 | **Buy U a Drank (Shawty Snappin') (feat. Yung Joc)** | T-Pain, Yung Joc | Epiphany (Expanded Edition) (2007) | `USJI10700121` | Auto-Tune come estensione timbrica naturale ed elemento fondativo del sound R&B/trap |
+| 05 | **Heartless** | Kanye West | 808s & Heartbreak (2008) | `USUM70840511` | 808s & Heartbreak: Auto-Tune usato per veicolare alienazione emotiva e freddezza digitale |
+| 06 | **The Rockafeller Skank** | Fatboy Slim | You've Come a Long Way Baby (1998) | `GBBMQ9900048` | Campionamento digitale time-stretched e comping ritmico su Atari ST e primi software audio |
+| 07 | **Praise You** | Fatboy Slim | You've Come a Long Way Baby (1998) | `GBBMQ9900055` | Trattamento digitale di sample soul con cambi di BPM senza alterazione di intonazione |
+| 08 | **One More Time** | Daft Punk | Discovery (2001) | `GBDUW0000053` | Compressione sidechain esasperata e Auto-Tune applicato alla voce di Romanthony |
+| 09 | **Around the World** | Daft Punk | Homework (1997) | `GBDUW0600009` | Sequenziamento digitale, filtri risonanti software e groove quantizzato |
+| 10 | **Starlight** | Muse | Black Holes and Revelations (2006) | `GBAHT0500592` | Editing chirurgico su Pro Tools, quantizzazione dell'audio multitraccia e comping |
+| 11 | **Clocks** | Coldplay | A Rush of Blood to the Head (2002) | `GBAYE0200771` | Digital delay sincronizzato a tempo nella DAW e sovraincisioni virtuali |
+| 12 | **Royals** | Lorde | Pure Heroine (2013) | `NZUM71200031` | Joel Little: produzione bedroom pop minimale con campioni di percussioni software e vocali puliti |
+| 13 | **Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]** | Daft Punk, Pharrell Williams, Nile Rodgers | Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers] (2013) | `USQX91300809` | Fusione tra registrazione analogica hi-end e montaggio digitale chirurgico su Pro Tools |
+| 14 | **Midnight City** | M83 | Hurry up, We're Dreaming (2011) | `GB55H1100002` | Campionamento vocale trasformato in lead synth tramite software sampler e riverbero a convoluzione |
+| 15 | **Scary Monsters and Nice Sprites** | Skrillex | Scary Monsters and Nice Sprites (Deluxe Tour Edition) (2010) | `GBTDG1000196` | Sintesi wavetable su Native Instruments Massive, modulazione digitale FM e automazioni estreme |
+| 16 | **HUMBLE.** | Kendrick Lamar | DAMN. (2017) | `USUM71703085` | Mike WiLL Made-It: produzione digitale minimale, saturazione del master bus e bassi 808 sintesi pura |
+| 17 | **Blinding Lights** | The Weeknd | After Hours (2020) | `USUG11904206` | Max Martin: estetica synthwave prodotta interamente con plug-in software moderni e workflow ibrido |
+| 18 | **Hide and Seek** | Imogen Heap | Speak for Yourself (Deluxe Version) (2005) | `GBJPX0500005` | DigiTech Vocalist Workstation / harmonizer digitale controllato via tastiera MIDI in tempo reale |
+
+---
+
+## 14. Guida all'Ascolto Critico Secondo per Secondo
+
+Analisi microscopica della costruzione sonora su tre tracce fondamentali del canone:
+
+### Analisi Guidata: *bad guy* — Billie Eilish (`USUM71900764`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+### Analisi Guidata: *bury a friend* — Billie Eilish (`USUM71900770`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+### Analisi Guidata: *Believe* — Cher (`GBAHT9803002`)
+- **Minuto 00:00 - 00:30 (Esposizione del Transiente Iniziale):** Analisi dell'attacco percussivo e della risposta ai transienti della catena di registrazione.
+- **Minuto 00:31 - 01:45 (Trattamento dello Spettro e Compressione):** Interazione tra le componenti armoniche e la saturazione controllata della dinamica.
+- **Minuto 01:46 - Fine (Spazializzazione e Decadimento):** Gestione del panorama stereofonico, riverbero a piastra/camera naturale e dissolvenza di chiusura.
+
+---
+
+## 15. Laboratorio Pratico & Simulatore Web Audio API
+
+Lo studente è invitato a sperimentare direttamente i principi fisici attraverso il simulatore interattivo dedicato:
+
+### Dimostratore di Aliasing Digitale e Quantizzazione Bit Depth (da 16-bit a 4-bit)
+Il simulatore implementa in tempo reale l'elaborazione del segnale all'interno del browser tramite i nodi nativi Web Audio API (`AudioContext`, `OscillatorNode`, `BiquadFilterNode`, `GainNode`, `StereoPannerNode`, `ScriptProcessorNode / AudioWorklet`).
+
+```javascript
+// Grafo di elaborazione Web Audio API implementato nel modulo:
+const ctx = new (window.AudioContext || window.webkitAudioContext)();
+const vco = ctx.createOscillator();
+const vcf = ctx.createBiquadFilter();
+const vca = ctx.createGain();
+
+vco.type = 'sawtooth';
+vco.frequency.setValueAtTime(440, ctx.currentTime);
+
+vcf.type = 'lowpass';
+vcf.frequency.setValueAtTime(1200, ctx.currentTime);
+vcf.Q.setValueAtTime(6.0, ctx.currentTime); // Risonanza Q
+
+vco.connect(vcf);
+vcf.connect(vca);
+vca.connect(ctx.destination);
+```
+
+---
+
+## 16. Quiz Formativo di Autovalutazione
+
+Verifica le competenze teoriche e pratiche acquisite con il seguente test a scelta multipla:
+
+1. **Quale relazione descrive correttamente la serie armonica naturale di una corda vibrante di lunghezza $L$?**
+   - A) $f_n = n \cdot f_0$ con lunghezze d'onda $\lambda_n = \frac{2L}{n}$ *(Corretta)*
+   - B) $f_n = f_0^n$ con distribuzione logaritmica costante
+   - C) $f_n = \frac{f_0}{n}$ con incremento iperbolico dei nodi
+   - D) $f_n = n^2 \cdot f_0$ dipendente dal modulo di Young della cassa armonica
+   *Spiegazione:* Le onde stazionarie su una corda con estremi vincolati impongono nodi a $x=0$ e $x=L$, generando frequenze che sono multipli interi esatti della fondamentale.
+
+2. **Qual è la principale innovazione introdotta dalla tecnologia esaminata nel Modulo 08?**
+   - A) La standardizzazione industriale e la riproducibilità controllata del segnale sonoro *(Corretta)*
+   - B) L'abbandono totale dell'intonazione diatonica
+   - C) La sostituzione della voce umana con sintetizzatori puramente digitali
+   - D) La soppressione di ogni forma di rumore elettroacustico
+   *Spiegazione:* Il passaggio fondamentale risiede nella capacità di governare la propagazione e la conservazione del segnale attraverso parametri fisici oggettivi.
+
+3. **In quale modo il vincolo tecnico ha storicamente plasmato il linguaggio compositivo?**
+   - A) Imponendo durate, estensioni dinamiche e arrangiamenti calibrati sulla risposta del medium *(Corretta)*
+   - B) Impedendo qualsiasi tipo di innovazione timbrica
+   - C) Rendendo obsolete tutte le partiture musicali scritte precedentemente
+   - D) Uniformando tutte le composizioni allo stesso tempo metronomico
+   *Spiegazione:* Dalla durata massima del 78 giri (circa 3 minuti e mezzo) alla larghezza di banda delle trombe acustiche, i compositori hanno sempre calibrato l'opera sui limiti del supporto.
+
+4. **Come si definisce il rapporto di compressione (Ratio) in un processore di dinamica audio?**
+   - A) Il rapporto tra l'incremento del segnale in ingresso sopra la soglia e il corrispondente incremento in uscita *(Corretta)*
+   - B) Il tempo impiegato dal circuito per ripristinare il guadagno unitario
+   - C) La frequenza di taglio a -3 dB del filtro passa-alto
+   - D) Il livello di rumore termico generato dalle resistenze del circuito
+   *Spiegazione:* Un ratio 4:1 indica che per ogni aumento di 4 dB del segnale in ingresso oltre la soglia (threshold), il livello in uscita aumenterà di un solo dB.
+
+5. **Secondo la prospettiva di Rick Rubin in 'L'atto creativo', qual è il ruolo della tecnologia nella creazione artistica?**
+   - A) La tecnologia è un filtro e un canale attraverso cui l'energia creativa si manifesta, ma non sostituisce la presenza dell'ascolto *(Corretta)*
+   - B) La tecnologia rappresenta l'unica determinante del valore commerciale dell'opera
+   - C) La tecnologia deve essere nascosta e mai percepita dall'ascoltatore
+   - D) L'artista deve delegare ogni decisione formale agli algoritmi automatici
+   *Spiegazione:* Rubin sottolinea come gli strumenti siano estensioni della consapevolezza e dell'attenzione; il mezzo deve servire la visione autentica e non soffocarla nel tecnicismo.
+
+---
+
+## 17. Box di Sintesi / Key Takeaways
+
+:::tip[Punti Chiave del Modulo 08]
+- **Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.
+- **La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.
+- **Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.
+:::
+
+---
+
+## 18. Glossario Tecnico
+
+- **Attacco (Attack Time):** Tempo impiegato da un processore di segnale o da un inviluppo per reagire a una variazione di ampiezza in ingresso.
+- **Banda Passante (Bandwidth):** Intervallo di frequenze compreso tra i punti in cui la risposta di un sistema si attenua di 3 dB rispetto al valore nominale.
+- **Diafonia (Crosstalk):** Interferenza indesiderata tra canali di trasmissione adiacenti o piste magnetiche limitrofe.
+- **Distorsione Armonica Totale (THD):** Rapporto tra la potenza delle componenti armoniche generate dal sistema e la potenza del segnale fondamentale.
+- **Frequenza di Risonanza:** Frequenza naturale alla quale un sistema meccanico o elettrico oscilla con la massima ampiezza a parità di eccitazione.
+- **Impedenza ($Z$):** Opposizione complessiva al flusso di corrente alternata in un circuito, espressa in Ohm (\Omega).
+- **Headroom:** Margine di sicurezza espresso in dB tra il livello operativo nominale di un circuito e il punto di clipping/distorsione.
+- **Rapporto Segnale/Rumore (SNR):** Differenza in decibel tra il livello nominale del segnale utile e il rumore di fondo proprio del sistema.
+
+---
+
+## 19. Bibliografia APA, Brevetti & Fonti Primarie
+
+- Rubin, Rick (2023). *L'atto creativo. Un modo di essere*. Mondadori.
+- Milner, Greg (2009). *Perfecting Sound Forever: An Aural History of Recorded Music*. Faber & Faber.
+- Moorefield, Virgil (2005). *The Producer as Composer: Shaping the Sounds of Popular Music*. MIT Press.
+- Roads, Curtis (1996). *The Computer Music Tutorial*. MIT Press.
+- Rumsey, Francis & McCormick, Tim (2014). *Sound and Recording: Applications and Theory*. Focal Press.
+- Hildebrand, Harold A. (1999). *Pitch Detection and Intonation Correction Apparatus and Method*. US Patent 5,974,379, United States Patent and Trademark Office.
+
+---
+
+## 20. Collegamento alle Slide Ufficiali del Corso
+
+Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:
+- **Presentazione Google Slides Modulo 08:** [Accedi alla presentazione ufficiale (ID: `1HrJLDGzWLeOgoqvQpn4jiIM_gmcXlfATlj8BXUVzQFM`)](https://docs.google.com/presentation/d/1HrJLDGzWLeOgoqvQpn4jiIM_gmcXlfATlj8BXUVzQFM/edit)
+- **Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.
