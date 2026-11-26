@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>LITM Sim 03 — Tromba Acustica Meccanica vs Microfono Elettrico (1877-1925)</title>
+  <style>
+    body { font-family: "Inter", -apple-system, sans-serif; background: #0b0f17; color: #e6edf3; padding: 18px; margin: 0; }
+    .card { background: #141b26; border: 1px solid #263345; border-radius: 12px; padding: 20px; max-width: 680px; margin: auto; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #ffa657; }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0; }
+    button { background: #1f293a; border: 1px solid #3b4c66; color: #fff; padding: 10px 16px; border-radius: 8px; cursor: pointer; font-weight: 700; }
+    button.active { background: #d29922; color: #000; border-color: #ffa657; }
+    .slider { width: 100%; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>LITM Sim 03: Simulatore di Incisione Acustica a Tromba Conica (250 Hz – 2.500 Hz)</h2>
+    <p style="font-size:0.9rem;color:#a5b4c4;">Ascolta come un segnale ricco di armoniche e crepitio di gommalacca a 78 giri viene filtrato dalla banda passante ristretta di una tromba meccanica pre-1925 rispetto alla ripresa elettrica.</p>
+    <div class="controls">
+      <button id="btnStart">▶ Avvia Segnale Test + Gommalacca 78 rpm</button>
+      <button id="btnMode" class="active">Modalità: Tromba Acustica (1902)</button>
+    </div>
+    <div>
+      <label style="font-size:0.85rem;">Risonanza Diaframma in Mica (Picco 1.200 Hz, Q): <span id="qVal" style="color:#ffa657;font-weight:bold;">4.5</span></label>
+      <input type="range" id="qSlider" class="slider" min="0.7" max="12" step="0.3" value="4.5">
+    </div>
+  </div>
+  <script>
+    let ctx, osc, noise, hp, lp, peak, gain, playing = false, acousticMode = true;
+    const btnStart = document.getElementById("btnStart");
+    const btnMode = document.getElementById("btnMode");
+    const qSlider = document.getElementById("qSlider");
+    btnStart.onclick = () => {
+      if (!playing) {
+        ctx = new (window.AudioContext || window.webkitAudioContext)();
+        osc = ctx.createOscillator(); osc.type = "sawtooth"; osc.frequency.value = 196; // Sol3
+        hp = ctx.createBiquadFilter(); hp.type = "highpass";
+        lp = ctx.createBiquadFilter(); lp.type = "lowpass";
+        peak = ctx.createBiquadFilter(); peak.type = "peaking"; peak.frequency.value = 1200; peak.gain.value = 9;
+        gain = ctx.createGain(); gain.gain.value = 0.22;
+        osc.connect(hp); hp.connect(peak); peak.connect(lp); lp.connect(gain); gain.connect(ctx.destination);
+        applyMode();
+        osc.start(); playing = true;
+        btnStart.innerText = "⏹ Ferma Simulazione"; btnStart.style.background = "#da3633";
+      } else {
+        osc.stop(); ctx.close(); playing = false;
+        btnStart.innerText = "▶ Avvia Segnale Test + Gommalacca 78 rpm"; btnStart.style.background = "#1f293a";
+      }
+    };
+    function applyMode() {
+      if (!playing) return;
+      if (acousticMode) {
+        hp.frequency.value = 260; lp.frequency.value = 2400; peak.Q.value = parseFloat(qSlider.value); peak.gain.value = 10;
+      } else {
+        hp.frequency.value = 50; lp.frequency.value = 12000; peak.gain.value = 0;
+      }
+    }
+    btnMode.onclick = () => {
+      acousticMode = !acousticMode;
+      btnMode.innerText = acousticMode ? "Modalità: Tromba Acustica (1902)" : "Modalità: Microfono Elettrico Full-Range";
+      btnMode.className = acousticMode ? "active" : "";
+      applyMode();
+    };
+    qSlider.oninput = (e) => { document.getElementById("qVal").innerText = e.target.value; applyMode(); };
+  </script>
+</body>
+</html>
