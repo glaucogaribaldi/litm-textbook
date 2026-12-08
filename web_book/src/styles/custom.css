@@ -573,3 +573,411 @@ img[src*="/assets/diagrams/"] {
     height: 460px;
   }
 }
+
+/* ==========================================================================
+   FAITHFUL GOOGLE STITCH MODULE LAYOUT (24f24fbcf7964c8a90bf4e3cfffd025c)
+   Harmonized with Ableton & Tactile DAW Matrix Home Style
+   ========================================================================== */
+
+/* Open Architectural Editorial Header (matching Stitch Chapter screens) */
+.litm-chapter-banner.litm-stitch-hero {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid var(--daw-outline-variant) !important;
+  border-radius: 0 !important;
+  padding: 0.75rem 0 2.1rem 0 !important;
+  margin: 0 0 2.75rem 0 !important;
+  box-shadow: none !important;
+}
+
+.litm-hero-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.35rem;
+}
+
+.litm-meta-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.35rem 0.78rem;
+  border-radius: 8px;
+  background: var(--daw-surface);
+  border: 1px solid var(--daw-outline-variant);
+  font-family: var(--sl-font);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--daw-on-surface-variant);
+}
+
+.litm-meta-chip .material-symbols-outlined {
+  font-size: 16px;
+}
+
+.litm-meta-chip .is-primary { color: var(--daw-primary); }
+.litm-meta-chip .is-secondary { color: var(--daw-secondary); }
+.litm-meta-chip .is-tertiary { color: var(--daw-tertiary); }
+.litm-meta-chip .is-spotify { color: #2fd668; }
+
+/* Section Eyebrow Kickers above every H2 (SEZIONE 01 .. SEZIONE 08) */
+.litm-sec-kicker {
+  font-family: var(--sl-font);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--daw-primary);
+  margin-top: 3.4rem;
+  margin-bottom: 0.35rem;
+}
+
+.litm-sec-kicker + h2,
+.litm-sec-kicker + .sl-heading-wrapper h2,
+.sl-markdown-content .litm-sec-kicker + .sl-heading-wrapper {
+  margin-top: 0.15rem !important;
+}
+
+.sl-markdown-content .litm-sec-kicker + h2,
+.sl-markdown-content .litm-sec-kicker + .sl-heading-wrapper h2 {
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 1.15rem !important;
+}
+
+/* Stitch Archival Figure Caption with Material Icon */
+figure.litm-figure {
+  background: var(--daw-surface);
+  border: 1px solid var(--daw-outline-variant);
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+  margin: 2rem auto;
+}
+
+figure.litm-figure img {
+  border-radius: 10px;
+  border: 1px solid var(--daw-outline-variant);
+  padding: 0.65rem;
+  background: var(--daw-surface-lowest);
+}
+
+figure.litm-figure figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.55rem;
+  background: transparent;
+  border-top: none;
+  padding: 0.85rem 0.25rem 0.1rem;
+  text-align: left;
+  font-size: 12.5px;
+  color: var(--daw-on-surface-variant);
+}
+
+figure.litm-figure .litm-cap-icon {
+  font-size: 17px;
+  color: var(--daw-tertiary);
+  flex-shrink: 0;
+}
+
+/* Stitch Technical SVG Diagram Card (Diagramma X.Y + SVG 1040x480 badge) */
+.litm-diagram-card {
+  background: var(--daw-surface);
+  border: 1px solid var(--daw-outline-variant);
+  border-radius: 14px;
+  padding: 1.15rem 1.25rem;
+  margin: 1.85rem 0;
+}
+
+.litm-diagram-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+
+.litm-diagram-title {
+  font-family: var(--sl-font);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--daw-secondary);
+}
+
+.litm-diagram-badge {
+  font-family: var(--sl-font);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--daw-secondary);
+  background: rgba(150, 204, 255, 0.14);
+  padding: 0.22rem 0.55rem;
+  border-radius: 6px;
+}
+
+.litm-diagram-viewport {
+  background: var(--daw-surface-lowest);
+  border: 1px solid var(--daw-outline-variant);
+  border-radius: 10px;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+
+.litm-diagram-viewport img {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  background: transparent !important;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Stitch 3-Column Hardware / Machine Cards Grid (Section 3) */
+.litm-hardware-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+  margin: 1.85rem 0;
+}
+
+@media (min-width: 780px) {
+  .litm-hardware-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.litm-hw-card {
+  background: var(--daw-surface);
+  border: 1px solid var(--daw-outline-variant);
+  border-left-width: 3px;
+  border-radius: 14px;
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.litm-hw-card:hover {
+  background: #22272f;
+}
+
+.litm-hw-card.is-gold { border-left-color: var(--daw-tertiary); }
+.litm-hw-card.is-cyan { border-left-color: var(--daw-secondary); }
+.litm-hw-card.is-blue { border-left-color: var(--daw-primary); }
+
+.litm-hw-badge {
+  align-self: flex-start;
+  font-family: var(--sl-font);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.22rem 0.55rem;
+  border-radius: 6px;
+}
+
+.litm-hw-badge.is-gold { background: rgba(240, 192, 77, 0.15); color: var(--daw-tertiary); }
+.litm-hw-badge.is-cyan { background: rgba(150, 204, 255, 0.15); color: var(--daw-secondary); }
+.litm-hw-badge.is-blue { background: rgba(170, 199, 255, 0.15); color: var(--daw-primary); }
+
+.litm-hw-card h4 {
+  font-family: var(--sl-font-heading) !important;
+  font-size: 1.05rem !important;
+  line-height: 1.35 !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  margin: 0.15rem 0 0 0 !important;
+}
+
+.litm-hw-card p {
+  font-family: var(--sl-font);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--daw-on-surface-variant) !important;
+  margin: 0 !important;
+}
+
+/* Stitch Guided Listening Cards with Tabular Timestamp Badges (Section 5) */
+.litm-listening-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin: 1.5rem 0;
+}
+
+.litm-listen-card {
+  background: var(--daw-surface);
+  border: 1px solid var(--daw-outline-variant);
+  border-radius: 14px;
+  padding: 1.35rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.litm-listen-head {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.litm-listen-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.litm-listen-icon.is-gold { color: var(--daw-tertiary); }
+.litm-listen-icon.is-cyan { color: var(--daw-secondary); }
+.litm-listen-icon.is-blue { color: var(--daw-primary); }
+
+.litm-listen-card h3 {
+  font-family: var(--sl-font-heading) !important;
+  font-size: 1.15rem !important;
+  line-height: 1.35 !important;
+  color: #ffffff !important;
+  margin: 0 !important;
+}
+
+.litm-listen-intro {
+  font-family: var(--sl-font);
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--daw-on-surface-variant) !important;
+  margin: 0 !important;
+}
+
+.litm-cue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.litm-cue-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 0.7rem 0.85rem;
+  background: var(--daw-surface-low);
+  border: 1px solid rgba(65, 71, 83, 0.55);
+  border-radius: 10px;
+}
+
+.litm-cue-time {
+  flex-shrink: 0;
+  font-family: var(--sl-font);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 0.22rem 0.58rem;
+  border-radius: 6px;
+  min-width: 78px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.litm-cue-time.is-gold { background: rgba(240, 192, 77, 0.16); color: var(--daw-tertiary); }
+.litm-cue-time.is-cyan { background: rgba(150, 204, 255, 0.16); color: var(--daw-secondary); }
+.litm-cue-time.is-blue { background: rgba(170, 199, 255, 0.16); color: var(--daw-primary); }
+
+.litm-cue-desc {
+  font-family: var(--sl-font);
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--daw-on-surface-variant);
+}
+
+.litm-cue-desc strong {
+  color: #ffffff;
+}
+
+/* Stitch Spotify Official #121212 Console override */
+.litm-spotify-console {
+  background: #121212 !important;
+}
+
+/* Stitch 3-Column DSP Experimentation Steps (PASSO 01 / PASSO 02 / PASSO 03) */
+.litm-steps-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.25rem 0 1.75rem 0;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--daw-outline-variant);
+}
+
+@media (min-width: 780px) {
+  .litm-steps-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.litm-step-card {
+  background: var(--daw-surface);
+  border: 1px solid var(--daw-outline-variant);
+  border-radius: 12px;
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.litm-step-kicker {
+  font-family: var(--sl-font);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--daw-secondary);
+}
+
+.litm-step-card p {
+  font-family: var(--sl-font);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--daw-on-surface-variant) !important;
+  margin: 0 !important;
+}
+
+/* Stitch 2-Column Glossary Definition Cards Grid (Section 8) */
+.litm-glossary-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.95rem;
+  margin: 1.25rem 0 2rem 0;
+}
+
+@media (min-width: 720px) {
+  .litm-glossary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.litm-gloss-card {
+  background: var(--daw-surface);
+  border: 1px solid var(--daw-outline-variant);
+  border-radius: 12px;
+  padding: 1.15rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.litm-gloss-card h4 {
+  font-family: var(--sl-font-heading) !important;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  color: var(--daw-primary) !important;
+  margin: 0 !important;
+}
+
+.litm-gloss-card p {
+  font-family: var(--sl-font);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--daw-on-surface-variant) !important;
+  margin: 0 !important;
+}

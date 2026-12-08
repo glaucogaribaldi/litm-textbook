@@ -6,7 +6,7 @@ WEB_BOOK = BASE / "web_book"
 DIST_DIR = WEB_BOOK / "dist"
 
 # Update VERSION to 4.0.0
-(BASE / "VERSION").write_text("4.0.0\n", encoding="utf-8")
+(BASE / "VERSION").write_text("4.1.0\n", encoding="utf-8")
 
 print("[1/3] Running astro build...")
 r1 = subprocess.run(["npm", "run", "build"], cwd=str(WEB_BOOK), capture_output=True, text=True, encoding="utf-8", errors="replace")
