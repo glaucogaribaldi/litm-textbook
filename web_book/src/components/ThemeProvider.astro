@@ -1,0 +1,10 @@
+{/* Enforce Ableton & Tactile DAW Matrix Dark Studio Theme without FOUC */}
+<script is:inline>
+	(() => {
+		document.documentElement.dataset.theme = 'dark';
+		document.documentElement.classList.add('dark');
+		try {
+			localStorage.setItem('starlight-theme', 'dark');
+		} catch {}
+	})();
+</script>

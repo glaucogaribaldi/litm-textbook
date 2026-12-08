@@ -1,0 +1,993 @@
+---
+const modules = [
+	{
+		num: '01',
+		icon: 'waves',
+		title: 'Origini e Acustica',
+		desc: 'Flauti paleolitici, monocordo pitagorico, serie armonica naturale, fortepiano di Cristofori e temperamento equabile.',
+		dsp: 'DSP: Battimenti & Armonici',
+		href: '/audiocorso/capitoli/01-musica-tecnica-origini/',
+	},
+	{
+		num: '02',
+		icon: 'music_note',
+		title: 'Notazione e Stampa',
+		desc: "Dai neumi in campo aperto al tetragramma e alla Mano di Guido d'Arezzo, fino alla stampa di Petrucci (1501) e Cardew.",
+		dsp: 'DSP: Mano Guidoniana',
+		href: '/audiocorso/capitoli/02-tradizione-orale-notazione/',
+	},
+	{
+		num: '03',
+		icon: 'mic',
+		title: 'Registrazione Acustica ed Elettrica',
+		desc: 'Fonautografo (1857), fonografo Edison, grammofono Berliner a 78 giri, Violino Stroh, Enrico Caruso e svolta elettrica del 1925.',
+		dsp: 'DSP: Tromba Acustica',
+		href: '/audiocorso/capitoli/03-nascita-registrazione-sonora/',
+	},
+	{
+		num: '04',
+		icon: 'album',
+		title: 'Nastro Magnetico e Abbey Road',
+		desc: "Magnetophon e AC Bias, Ampex, Musique Concrète, eco slapback al Sun Studio, Sel-Sync di Les Paul e Beatles su Studer J37.",
+		dsp: 'DSP: Tape Slapback Echo',
+		href: '/audiocorso/capitoli/04-nastro-magnetico-studio/',
+	},
+	{
+		num: '05',
+		icon: 'tune',
+		title: 'Signal Flow e Mix',
+		desc: 'Flusso del segnale, Gain vs Fader, diagrammi polari, spazio stereo XY/ORTF, EQ, compressione, Kind of Blue, Aja e Thriller.',
+		dsp: 'DSP: Pan-Pot Stereo',
+		href: '/audiocorso/capitoli/05-laboratorio-studio-segnale/',
+	},
+	{
+		num: '06',
+		icon: 'piano',
+		title: 'Sintetizzatori e MIDI',
+		desc: 'Theremin, Hammond, Mellotron, sintesi sottrattiva Moog vs Buchla, Minimoog, Giorgio Moroder, Yamaha DX7 FM e MIDI 1.0.',
+		dsp: 'DSP: Synth Minimoog',
+		href: '/audiocorso/capitoli/06-strumenti-elettronici-synth-midi/',
+	},
+	{
+		num: '07',
+		icon: 'grid_view',
+		title: 'Campionamento e Riuso',
+		desc: 'Sound System e Dub giamaicano, Bronx 1973 (Kool Herc), Fairlight CMI, E-mu SP-1200 a 12-bit, Akai MPC, DJ Premier e J Dilla.',
+		dsp: 'DSP: SP-1200 Chopper',
+		href: '/audiocorso/capitoli/07-campionamento-remix-riuso/',
+	},
+	{
+		num: '08',
+		icon: 'memory',
+		title: 'Audio Digitale, DAW e Auto-Tune',
+		desc: 'Teorema di Nyquist-Shannon (44,1 kHz), Bit Depth, Pro Tools, VST, Ableton Live, Auto-Tune (Cher, Kanye West) e Bedroom Pop.',
+		dsp: 'DSP: Bit Depth & Nyquist',
+		href: '/audiocorso/capitoli/08-audio-digitale-daw/',
+	},
+];
+
+const barHeights = [38, 68, 86, 56, 94, 76, 48, 88, 66, 96, 58, 40, 78, 86, 50, 68, 92, 58, 76, 42];
+---
+
+<div class="daw-home">
+	<!-- 1. SPLIT HERO -->
+	<section class="daw-hero">
+		<div class="daw-hero-left">
+			<div class="daw-eyebrow-pill">
+				<span class="daw-dot"></span>
+				<span>CORSO UNIVERSITARIO INTERATTIVO · A.A. 2026/2027</span>
+			</div>
+
+			<h1 class="daw-hero-h1">
+				LITM — Laboratorio di Innovazione e Tecnologia Musicale: Tecnologia e Creatività
+			</h1>
+
+			<p class="daw-hero-lead">
+				Prof. Giacomo Zavattoni · LIMEC SSML Milano — Come strumenti, macchine, nastri e software hanno trasformato il modo di creare, registrare e ascoltare la musica.
+			</p>
+
+			<div class="daw-hero-actions">
+				<a href="/audiocorso/capitoli/01-musica-tecnica-origini/" class="daw-btn daw-btn-primary">
+					<span class="material-symbols-outlined">play_arrow</span>
+					<span>Inizia dal Capitolo 01</span>
+				</a>
+				<a href="/audiocorso/test-esame/" class="daw-btn daw-btn-secondary">
+					<span class="material-symbols-outlined">quiz</span>
+					<span>Simulazione d'Esame 16 Domande · 25 min</span>
+				</a>
+			</div>
+		</div>
+
+		<!-- Interactive Live Web Audio Oscilloscope Panel -->
+		<div class="daw-hero-right">
+			<div class="daw-osc-card wave-playing" id="daw-waveform-panel">
+				<div class="daw-osc-header">
+					<div class="daw-osc-title">
+						<span class="daw-dot"></span>
+						<span>DSP OSCILLOSCOPE · LIVE</span>
+					</div>
+					<div class="daw-osc-readout tabular-nums">
+						<span id="daw-freq-readout">440.0 Hz</span>
+						<span class="daw-sep">|</span>
+						<span id="daw-audio-state">VISUAL</span>
+					</div>
+				</div>
+
+				<div class="daw-osc-viewport" id="daw-waveform-bars" aria-hidden="true">
+					{barHeights.map((h, i) => (
+						<div
+							class:list={['daw-wave-bar', i % 2 === 0 ? 'is-cyan' : 'is-blue']}
+							style={`height: ${h}%; animation-delay: ${((i % 7) * 0.08).toFixed(2)}s;`}
+						></div>
+					))}
+				</div>
+
+				<div class="daw-osc-controls">
+					<div class="daw-osc-btns">
+						<button type="button" class="daw-ctrl-btn" id="daw-toggle-audio-btn">
+							<span class="material-symbols-outlined" id="daw-audio-icon">volume_up</span>
+							<span id="daw-audio-label">Ascolta Tono</span>
+						</button>
+						<button type="button" class="daw-ctrl-btn daw-ctrl-muted" id="daw-cycle-freq-btn">
+							<span class="material-symbols-outlined">tune</span>
+							<span id="daw-cycle-label">A4 / 440 Hz</span>
+						</button>
+					</div>
+					<span class="daw-osc-meta tabular-nums">WEB AUDIO API · 48 kHz</span>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- 2. 2x4 INTERACTIVE MPC / ABLETON-STYLE MODULE MATRIX -->
+	<section class="daw-section" id="moduli">
+		<div class="daw-section-head">
+			<div>
+				<span class="daw-kicker">MATRICE DEI MODULI · 8 CAPITOLI</span>
+				<h2 class="daw-h2">Percorso Storico e Tecnologico</h2>
+			</div>
+			<p class="daw-section-sub">
+				Seleziona un pad per accedere al capitolo completo, al simulatore DSP e alla playlist ufficiale Spotify.
+			</p>
+		</div>
+
+		<div class="daw-pad-grid">
+			{modules.map((mod) => (
+				<a href={mod.href} class="daw-pad">
+					<div class="daw-pad-top">
+						<div class="daw-pad-meta">
+							<span class="daw-pad-num tabular-nums">{mod.num}</span>
+							<span class="material-symbols-outlined daw-pad-icon">{mod.icon}</span>
+						</div>
+						<h3 class="daw-pad-title">{mod.title}</h3>
+						<p class="daw-pad-desc">{mod.desc}</p>
+					</div>
+					<div class="daw-pad-tags">
+						<span class="daw-tag daw-tag-dsp">{mod.dsp}</span>
+						<span class="daw-tag daw-tag-spotify">● Spotify · 18 brani</span>
+					</div>
+				</a>
+			))}
+		</div>
+	</section>
+
+	<!-- 3. FULL-WIDTH EXAM SIMULATOR LAUNCH CONSOLE -->
+	<section class="daw-exam-console" id="simulatore">
+		<div class="daw-exam-left">
+			<div class="daw-exam-badge">
+				<span class="material-symbols-outlined">verified</span>
+				<span>VALUTAZIONE ACCADEMICA</span>
+			</div>
+			<h2 class="daw-h2">Simulatore d'Esame Ufficiale</h2>
+			<p class="daw-section-sub">
+				Verifica la tua preparazione sugli 8 moduli del corso con estrazione casuale di 2 quesiti per capitolo dal database ufficiale certificato.
+			</p>
+		</div>
+
+		<div class="daw-exam-kpis">
+			<div class="daw-kpi">
+				<span class="daw-kpi-lbl">Database</span>
+				<strong class="daw-kpi-val tabular-nums">120 Domande</strong>
+			</div>
+			<div class="daw-kpi">
+				<span class="daw-kpi-lbl">Estrazione</span>
+				<strong class="daw-kpi-val is-cyan tabular-nums">16 Random</strong>
+			</div>
+			<div class="daw-kpi">
+				<span class="daw-kpi-lbl">Timer</span>
+				<strong class="daw-kpi-val is-blue tabular-nums">25:00</strong>
+			</div>
+			<div class="daw-kpi">
+				<span class="daw-kpi-lbl">Soglia</span>
+				<strong class="daw-kpi-val is-gold tabular-nums">60 / 100</strong>
+			</div>
+		</div>
+
+		<div class="daw-exam-cta-wrap">
+			<a href="/audiocorso/test-esame/" class="daw-btn daw-btn-primary daw-btn-wide">
+				<span class="material-symbols-outlined">play_circle</span>
+				<span>Avvia Simulazione</span>
+			</a>
+		</div>
+	</section>
+
+	<!-- 4. STUDIO RACK CARDS (4 COMPLETE ITALIAN RESOURCE RACKS) -->
+	<section class="daw-rack-grid" id="rack">
+		<a href="/audiocorso/discografia/" class="daw-rack-card is-spotify">
+			<div class="daw-rack-top">
+				<span class="daw-rack-icon is-spotify">
+					<span class="material-symbols-outlined">queue_music</span>
+				</span>
+				<span class="daw-rack-badge is-spotify tabular-nums">144 TRACCE ISRC</span>
+			</div>
+			<h3 class="daw-rack-title">8 Playlist Ufficiali Spotify</h3>
+			<p class="daw-rack-desc">
+				Discografia commentata e brani di riferimento storici selezionati e incorporati per ciascuno degli otto capitoli.
+			</p>
+		</a>
+
+		<a href="/audiocorso/simulatori/" class="daw-rack-card is-cyan">
+			<div class="daw-rack-top">
+				<span class="daw-rack-icon is-cyan">
+					<span class="material-symbols-outlined">equalizer</span>
+				</span>
+				<span class="daw-rack-badge is-cyan tabular-nums">REAL-TIME DSP</span>
+			</div>
+			<h3 class="daw-rack-title">8 Simulatori Web Audio API</h3>
+			<p class="daw-rack-desc">
+				Laboratori interattivi nel browser per sperimentare battimenti, sintesi Minimoog, eco a nastro, chopping 12-bit e quantizzazione.
+			</p>
+		</a>
+
+		<a href="/audiocorso/videoteca/" class="daw-rack-card is-blue">
+			<div class="daw-rack-top">
+				<span class="daw-rack-icon is-blue">
+					<span class="material-symbols-outlined">smart_display</span>
+				</span>
+				<span class="daw-rack-badge is-blue tabular-nums">68 VIDEO VERIFICATI</span>
+			</div>
+			<h3 class="daw-rack-title">Videoteca d'Archivio</h3>
+			<p class="daw-rack-desc">
+				Restauri organologici, dimostrazioni storiche del Met Museum, Smithsonian e dietro le quinte delle grandi sessioni in studio.
+			</p>
+		</a>
+
+		<a href="/audiocorso/bibliografia/" class="daw-rack-card is-gold">
+			<div class="daw-rack-top">
+				<span class="daw-rack-icon is-gold">
+					<span class="material-symbols-outlined">history_edu</span>
+				</span>
+				<span class="daw-rack-badge is-gold tabular-nums">32 FONTI &amp; BREVETTI</span>
+			</div>
+			<h3 class="daw-rack-title">Bibliografia e Brevetti Storici</h3>
+			<p class="daw-rack-desc">
+				Il testo di Rick Rubin, 18 monografie universitarie, 10 brevetti originali depositati (Edison, Moog, Sel-Sync, Auto-Tune) e archivi.
+			</p>
+		</a>
+	</section>
+</div>
+
+<script is:inline>
+	(() => {
+		const panel = document.getElementById('daw-waveform-panel');
+		const audioBtn = document.getElementById('daw-toggle-audio-btn');
+		const audioIcon = document.getElementById('daw-audio-icon');
+		const audioLabel = document.getElementById('daw-audio-label');
+		const audioState = document.getElementById('daw-audio-state');
+		const cycleBtn = document.getElementById('daw-cycle-freq-btn');
+		const cycleLabel = document.getElementById('daw-cycle-label');
+		const freqReadout = document.getElementById('daw-freq-readout');
+
+		const notes = [
+			{ name: 'A4', hz: 440.0 },
+			{ name: 'C5', hz: 523.25 },
+			{ name: 'A5', hz: 880.0 },
+			{ name: 'A3', hz: 220.0 },
+		];
+		let noteIdx = 0;
+		let audioCtx = null;
+		let osc = null;
+		let gainNode = null;
+		let soundOn = false;
+
+		function stopTone() {
+			if (osc) {
+				try {
+					osc.stop();
+					osc.disconnect();
+				} catch {}
+				osc = null;
+			}
+			soundOn = false;
+			if (audioIcon) audioIcon.textContent = 'volume_up';
+			if (audioLabel) audioLabel.textContent = 'Ascolta Tono';
+			if (audioState) audioState.textContent = 'VISUAL';
+			if (panel) panel.classList.remove('is-audible');
+		}
+
+		function startTone() {
+			const AC = window.AudioContext || window.webkitAudioContext;
+			if (!AC) return;
+			if (!audioCtx) audioCtx = new AC();
+			if (audioCtx.state === 'suspended') audioCtx.resume();
+			osc = audioCtx.createOscillator();
+			gainNode = audioCtx.createGain();
+			osc.type = 'sine';
+			osc.frequency.setValueAtTime(notes[noteIdx].hz, audioCtx.currentTime);
+			gainNode.gain.setValueAtTime(0.001, audioCtx.currentTime);
+			gainNode.gain.exponentialRampToValueAtTime(0.08, audioCtx.currentTime + 0.08);
+			osc.connect(gainNode);
+			gainNode.connect(audioCtx.destination);
+			osc.start();
+			soundOn = true;
+			if (audioIcon) audioIcon.textContent = 'stop';
+			if (audioLabel) audioLabel.textContent = 'Stop Tono';
+			if (audioState) audioState.textContent = 'AUDIO ON';
+			if (panel) panel.classList.add('is-audible');
+		}
+
+		if (audioBtn) {
+			audioBtn.addEventListener('click', () => {
+				if (soundOn) stopTone();
+				else startTone();
+			});
+		}
+
+		if (cycleBtn) {
+			cycleBtn.addEventListener('click', () => {
+				noteIdx = (noteIdx + 1) % notes.length;
+				const n = notes[noteIdx];
+				if (freqReadout) freqReadout.textContent = n.hz.toFixed(1) + ' Hz';
+				if (cycleLabel) cycleLabel.textContent = n.name + ' / ' + Math.round(n.hz) + ' Hz';
+				if (soundOn && osc && audioCtx) {
+					osc.frequency.exponentialRampToValueAtTime(n.hz, audioCtx.currentTime + 0.05);
+				}
+			});
+		}
+	})();
+</script>
+
+<style>
+	.daw-home {
+		max-width: 1240px;
+		margin: 0 auto;
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+		padding-top: 0.75rem;
+	}
+
+	.tabular-nums {
+		font-variant-numeric: tabular-nums;
+	}
+
+	/* 1. Split Hero */
+	.daw-hero {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 2.25rem;
+		align-items: center;
+	}
+
+	@media (min-width: 1024px) {
+		.daw-hero {
+			grid-template-columns: 7fr 5fr;
+			gap: 2.5rem;
+		}
+	}
+
+	.daw-hero-left {
+		display: flex;
+		flex-direction: column;
+		gap: 1.15rem;
+	}
+
+	.daw-eyebrow-pill {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		align-self: flex-start;
+		padding: 0.32rem 0.75rem;
+		border-radius: 6px;
+		background: rgba(150, 204, 255, 0.14);
+		border: 1px solid rgba(150, 204, 255, 0.32);
+		font-family: 'Inter', sans-serif;
+		font-size: 12px;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		color: #96ccff;
+	}
+
+	.daw-dot {
+		width: 8px;
+		height: 8px;
+		border-radius: 50%;
+		background: #96ccff;
+		display: inline-block;
+		flex-shrink: 0;
+	}
+
+	.daw-hero-h1 {
+		font-family: 'Plus Jakarta Sans', 'Inter', sans-serif !important;
+		font-size: clamp(2rem, 3.6vw, 2.75rem) !important;
+		line-height: 1.16 !important;
+		font-weight: 800 !important;
+		letter-spacing: -0.02em !important;
+		color: #ffffff !important;
+		margin: 0 !important;
+	}
+
+	.daw-hero-lead {
+		font-family: 'Newsreader', Georgia, serif !important;
+		font-size: 1.25rem !important;
+		line-height: 1.6 !important;
+		color: #c1c6d6 !important;
+		margin: 0 !important;
+	}
+
+	.daw-hero-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.85rem;
+		padding-top: 0.45rem;
+	}
+
+	.daw-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.5rem;
+		padding: 0.85rem 1.35rem;
+		border-radius: 10px;
+		font-family: 'Inter', sans-serif;
+		font-size: 0.92rem;
+		font-weight: 700;
+		text-decoration: none !important;
+		transition: all 0.15s ease;
+		cursor: pointer;
+	}
+
+	.daw-btn .material-symbols-outlined {
+		font-size: 20px;
+	}
+
+	.daw-btn-primary {
+		background: #418fff;
+		color: #001b3e !important;
+		border: 1px solid #418fff;
+	}
+
+	.daw-btn-primary:hover {
+		background: #aac7ff;
+		border-color: #aac7ff;
+		color: #001b3e !important;
+	}
+
+	.daw-btn-secondary {
+		background: #262a31;
+		color: #dfe2eb !important;
+		border: 1px solid #414753;
+	}
+
+	.daw-btn-secondary:hover {
+		background: #31353c;
+		border-color: #aac7ff;
+		color: #ffffff !important;
+	}
+
+	.daw-btn-secondary .material-symbols-outlined {
+		color: #96ccff;
+	}
+
+	/* Live Oscilloscope Card */
+	.daw-osc-card {
+		background: #1c2026;
+		border: 1px solid #414753;
+		border-radius: 14px;
+		padding: 1.35rem;
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+	}
+
+	.daw-osc-card.is-audible {
+		border-color: #96ccff;
+		box-shadow: 0 0 0 3px rgba(150, 204, 255, 0.18);
+	}
+
+	.daw-osc-header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding-bottom: 0.65rem;
+		border-bottom: 1px solid #414753;
+		gap: 0.5rem;
+	}
+
+	.daw-osc-title {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-family: 'Inter', sans-serif;
+		font-size: 11.5px;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		color: #c1c6d6;
+	}
+
+	.daw-osc-readout {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-family: 'Inter', sans-serif;
+		font-size: 12px;
+		font-weight: 600;
+		color: #96ccff;
+	}
+
+	.daw-sep {
+		color: #8b919f;
+	}
+
+	.daw-osc-viewport {
+		background: #0a0e14;
+		border: 1px solid #414753;
+		border-radius: 10px;
+		padding: 1rem;
+		height: 184px;
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+		gap: 5px;
+		overflow: hidden;
+	}
+
+	.daw-wave-bar {
+		flex: 1;
+		border-radius: 3px 3px 0 0;
+		transform-origin: bottom;
+		animation: dawPulseBar 1.25s ease-in-out infinite;
+	}
+
+	.daw-wave-bar.is-cyan {
+		background: #96ccff;
+	}
+
+	.daw-wave-bar.is-blue {
+		background: #418fff;
+	}
+
+	.daw-osc-card.is-audible .daw-wave-bar {
+		animation-duration: 0.55s;
+	}
+
+	@keyframes dawPulseBar {
+		0%, 100% {
+			transform: scaleY(0.32);
+		}
+		50% {
+			transform: scaleY(1);
+		}
+	}
+
+	.daw-osc-controls {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.65rem;
+	}
+
+	.daw-osc-btns {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+	}
+
+	.daw-ctrl-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+		padding: 0.45rem 0.8rem;
+		border-radius: 8px;
+		background: #262a31;
+		border: 1px solid #414753;
+		color: #dfe2eb;
+		font-family: 'Inter', sans-serif;
+		font-size: 12.5px;
+		font-weight: 600;
+		cursor: pointer;
+		transition: all 0.15s ease;
+	}
+
+	.daw-ctrl-btn:hover {
+		border-color: #96ccff;
+		color: #ffffff;
+	}
+
+	.daw-ctrl-btn .material-symbols-outlined {
+		font-size: 16px;
+		color: #96ccff;
+	}
+
+	.daw-ctrl-muted {
+		color: #c1c6d6;
+	}
+
+	.daw-osc-meta {
+		font-family: 'Inter', sans-serif;
+		font-size: 11.5px;
+		font-weight: 500;
+		color: #8b919f;
+	}
+
+	/* 2. Module Matrix Section */
+	.daw-section {
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+
+	.daw-section-head {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		justify-content: space-between;
+	}
+
+	@media (min-width: 900px) {
+		.daw-section-head {
+			flex-direction: row;
+			align-items: flex-end;
+		}
+	}
+
+	.daw-kicker {
+		display: block;
+		font-family: 'Inter', sans-serif;
+		font-size: 12px;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		color: #96ccff;
+		margin-bottom: 0.25rem;
+	}
+
+	.daw-h2 {
+		font-family: 'Plus Jakarta Sans', 'Inter', sans-serif !important;
+		font-size: 1.85rem !important;
+		line-height: 1.25 !important;
+		font-weight: 700 !important;
+		letter-spacing: -0.015em !important;
+		color: #ffffff !important;
+		margin: 0 !important;
+		padding: 0 !important;
+		border: none !important;
+	}
+
+	.daw-section-sub {
+		font-family: 'Inter', sans-serif !important;
+		font-size: 0.94rem !important;
+		line-height: 1.5 !important;
+		color: #c1c6d6 !important;
+		margin: 0 !important;
+	}
+
+	.daw-pad-grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1rem;
+	}
+
+	@media (min-width: 640px) {
+		.daw-pad-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (min-width: 1080px) {
+		.daw-pad-grid {
+			grid-template-columns: repeat(4, 1fr);
+		}
+	}
+
+	.daw-pad {
+		background: #1c2026;
+		border: 1px solid #414753;
+		border-radius: 14px;
+		padding: 1.35rem;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 1.15rem;
+		text-decoration: none !important;
+		transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+	}
+
+	.daw-pad:hover {
+		border-color: #96ccff;
+		background: #22272f;
+		transform: translateY(-2px);
+	}
+
+	.daw-pad-top {
+		display: flex;
+		flex-direction: column;
+		gap: 0.55rem;
+	}
+
+	.daw-pad-meta {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	.daw-pad-num {
+		font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+		font-size: 1.45rem;
+		font-weight: 800;
+		color: #96ccff;
+		line-height: 1;
+	}
+
+	.daw-pad-icon {
+		color: #8b919f;
+		font-size: 22px;
+		transition: color 0.15s ease;
+	}
+
+	.daw-pad:hover .daw-pad-icon {
+		color: #96ccff;
+	}
+
+	.daw-pad-title {
+		font-family: 'Plus Jakarta Sans', 'Inter', sans-serif !important;
+		font-size: 1.12rem !important;
+		line-height: 1.35 !important;
+		font-weight: 700 !important;
+		color: #ffffff !important;
+		margin: 0.2rem 0 0 0 !important;
+	}
+
+	.daw-pad-desc {
+		font-family: 'Inter', sans-serif !important;
+		font-size: 0.875rem !important;
+		line-height: 1.5 !important;
+		color: #c1c6d6 !important;
+		margin: 0 !important;
+	}
+
+	.daw-pad-tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.45rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid #31353c;
+	}
+
+	.daw-tag {
+		font-family: 'Inter', sans-serif;
+		font-size: 11.5px;
+		font-weight: 600;
+		padding: 0.25rem 0.55rem;
+		border-radius: 6px;
+		white-space: nowrap;
+	}
+
+	.daw-tag-dsp {
+		background: rgba(150, 204, 255, 0.14);
+		color: #96ccff;
+	}
+
+	.daw-tag-spotify {
+		background: rgba(29, 185, 84, 0.15);
+		color: #2fd668;
+	}
+
+	/* 3. Official Exam Simulator Launch Console */
+	.daw-exam-console {
+		background: #1c2026;
+		border: 1px solid #414753;
+		border-left: 4px solid #418fff;
+		border-radius: 14px;
+		padding: 1.85rem;
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1.5rem;
+		align-items: center;
+	}
+
+	@media (min-width: 1080px) {
+		.daw-exam-console {
+			grid-template-columns: 5fr 5fr auto;
+		}
+	}
+
+	.daw-exam-left {
+		display: flex;
+		flex-direction: column;
+		gap: 0.55rem;
+	}
+
+	.daw-exam-badge {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		align-self: flex-start;
+		padding: 0.28rem 0.65rem;
+		border-radius: 6px;
+		background: rgba(65, 143, 255, 0.16);
+		border: 1px solid rgba(170, 199, 255, 0.3);
+		font-family: 'Inter', sans-serif;
+		font-size: 11.5px;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		color: #aac7ff;
+	}
+
+	.daw-exam-badge .material-symbols-outlined {
+		font-size: 16px;
+	}
+
+	.daw-exam-kpis {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 0.75rem;
+	}
+
+	@media (min-width: 640px) {
+		.daw-exam-kpis {
+			grid-template-columns: repeat(4, 1fr);
+		}
+	}
+
+	.daw-kpi {
+		background: #14181e;
+		border: 1px solid #414753;
+		border-radius: 10px;
+		padding: 0.85rem 0.9rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+	}
+
+	.daw-kpi-lbl {
+		font-family: 'Inter', sans-serif;
+		font-size: 11.5px;
+		color: #8b919f;
+	}
+
+	.daw-kpi-val {
+		font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+		font-size: 1.05rem;
+		font-weight: 700;
+		color: #ffffff;
+	}
+
+	.daw-kpi-val.is-cyan {
+		color: #96ccff;
+	}
+
+	.daw-kpi-val.is-blue {
+		color: #aac7ff;
+	}
+
+	.daw-kpi-val.is-gold {
+		color: #f0c04d;
+	}
+
+	.daw-btn-wide {
+		width: 100%;
+		white-space: nowrap;
+	}
+
+	/* 4. Studio Rack Cards */
+	.daw-rack-grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1.1rem;
+	}
+
+	@media (min-width: 640px) {
+		.daw-rack-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (min-width: 1080px) {
+		.daw-rack-grid {
+			grid-template-columns: repeat(4, 1fr);
+		}
+	}
+
+	.daw-rack-card {
+		background: #1c2026;
+		border: 1px solid #414753;
+		border-radius: 14px;
+		padding: 1.35rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+		text-decoration: none !important;
+		transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+	}
+
+	.daw-rack-card:hover {
+		background: #22272f;
+		transform: translateY(-2px);
+	}
+
+	.daw-rack-card.is-spotify:hover { border-color: #1db954; }
+	.daw-rack-card.is-cyan:hover { border-color: #96ccff; }
+	.daw-rack-card.is-blue:hover { border-color: #aac7ff; }
+	.daw-rack-card.is-gold:hover { border-color: #f0c04d; }
+
+	.daw-rack-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.5rem;
+	}
+
+	.daw-rack-icon {
+		width: 40px;
+		height: 40px;
+		border-radius: 10px;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.daw-rack-icon.is-spotify {
+		background: rgba(29, 185, 84, 0.15);
+		border: 1px solid rgba(29, 185, 84, 0.35);
+		color: #2fd668;
+	}
+
+	.daw-rack-icon.is-cyan {
+		background: rgba(150, 204, 255, 0.15);
+		border: 1px solid rgba(150, 204, 255, 0.35);
+		color: #96ccff;
+	}
+
+	.daw-rack-icon.is-blue {
+		background: rgba(65, 143, 255, 0.15);
+		border: 1px solid rgba(170, 199, 255, 0.35);
+		color: #aac7ff;
+	}
+
+	.daw-rack-icon.is-gold {
+		background: rgba(240, 192, 77, 0.15);
+		border: 1px solid rgba(240, 192, 77, 0.35);
+		color: #f0c04d;
+	}
+
+	.daw-rack-badge {
+		font-family: 'Inter', sans-serif;
+		font-size: 11px;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+	}
+
+	.daw-rack-badge.is-spotify { color: #2fd668; }
+	.daw-rack-badge.is-cyan { color: #96ccff; }
+	.daw-rack-badge.is-blue { color: #aac7ff; }
+	.daw-rack-badge.is-gold { color: #f0c04d; }
+
+	.daw-rack-title {
+		font-family: 'Plus Jakarta Sans', 'Inter', sans-serif !important;
+		font-size: 1.08rem !important;
+		line-height: 1.35 !important;
+		font-weight: 700 !important;
+		color: #ffffff !important;
+		margin: 0 !important;
+	}
+
+	.daw-rack-desc {
+		font-family: 'Inter', sans-serif !important;
+		font-size: 0.87rem !important;
+		line-height: 1.5 !important;
+		color: #c1c6d6 !important;
+		margin: 0 !important;
+	}
+</style>

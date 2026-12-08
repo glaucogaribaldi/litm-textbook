@@ -1,0 +1,18 @@
+{
+  "deviceType": "DESKTOP",
+  "height": "3662",
+  "htmlCode": {
+    "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/77e5bc5138c6426984a4b30da4c596d5:download",
+    "mimeType": "text/html",
+    "name": "projects/1080704410587946573/files/77e5bc5138c6426984a4b30da4c596d5"
+  },
+  "name": "projects/1080704410587946573/screens/0288206e029f4b9fbdeb798e6237db59",
+  "screenType": "DESIGN",
+  "screenshot": {
+    "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/0a7e0c62c3e04eab9bf06424fef2aa87:download",
+    "mimeType": "png",
+    "name": "projects/1080704410587946573/files/0a7e0c62c3e04eab9bf06424fef2aa87"
+  },
+  "title": "HOME VARIANTE 1 — Ableton & Tactile DAW Matrix",
+  "width": "2560"
+}

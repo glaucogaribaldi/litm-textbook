@@ -1,0 +1,96 @@
+---
+import Pagination from 'virtual:starlight/components/Pagination';
+const pathname = Astro.url.pathname.replace(/\/+$/, '') || '/audiocorso';
+const isHome = pathname === '/audiocorso' || pathname === '/audiocorso/index.html' || pathname === '';
+---
+
+<div class="litm-footer-wrapper">
+	{!isHome && (
+		<div class="litm-pagination-box">
+			<Pagination />
+		</div>
+	)}
+
+	<footer class="litm-studio-footer">
+		<div class="litm-studio-footer-inner">
+			<p class="litm-footer-copy">
+				© A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano · <span>LITM — Tecnologia e Creatività</span>
+			</p>
+			<nav class="litm-footer-nav" aria-label="Link piè di pagina">
+				<a href="/audiocorso/#moduli">Moduli del Corso</a>
+				<a href="/audiocorso/test-esame/">Simulatore Esame</a>
+				<a href="/audiocorso/discografia/">Playlist Spotify</a>
+				<a href="/audiocorso/simulatori/">Simulatori DSP</a>
+				<a href="/audiocorso/videoteca/">Videoteca</a>
+				<a href="/audiocorso/bibliografia/">Bibliografia Accademica</a>
+				<a href="/audiocorso/programma/">Programma</a>
+			</nav>
+		</div>
+	</footer>
+</div>
+
+<style>
+	.litm-footer-wrapper {
+		margin-top: 2.5rem;
+		width: 100%;
+	}
+
+	.litm-pagination-box {
+		margin-bottom: 2.25rem;
+	}
+
+	.litm-studio-footer {
+		border-top: 1px solid #414753;
+		background: #0a0e14;
+		border-radius: 12px;
+		padding: 1.35rem 1.5rem;
+	}
+
+	.litm-studio-footer-inner {
+		display: flex;
+		flex-direction: column;
+		gap: 0.85rem;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	@media (min-width: 900px) {
+		.litm-studio-footer-inner {
+			flex-direction: row;
+		}
+	}
+
+	.litm-footer-copy {
+		margin: 0 !important;
+		font-family: 'Inter', sans-serif;
+		font-size: 12.5px;
+		font-weight: 500;
+		letter-spacing: 0.015em;
+		color: #c1c6d6;
+		text-align: center;
+	}
+
+	.litm-footer-copy span {
+		color: #96ccff;
+	}
+
+	.litm-footer-nav {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.9rem 1.2rem;
+	}
+
+	.litm-footer-nav a {
+		font-family: 'Inter', sans-serif;
+		font-size: 12.5px;
+		font-weight: 500;
+		color: #c1c6d6 !important;
+		text-decoration: none !important;
+		transition: color 0.15s ease;
+	}
+
+	.litm-footer-nav a:hover {
+		color: #aac7ff !important;
+	}
+</style>

@@ -1,0 +1,274 @@
+{
+  "screens": [
+    {
+      "deviceType": "DESKTOP",
+      "height": "3754",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/ad3f74afd4d343b8b6e526cab5331bbf:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/ad3f74afd4d343b8b6e526cab5331bbf/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/ad3f74afd4d343b8b6e526cab5331bbf",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621f3fab077e05fd8add051936c7:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/ad3f74afd4d343b8b6e526cab5331bbf/fileEntries/screenshot"
+      },
+      "title": "Home Splash & 8 Course Modules Grid",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "10876",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/c0deaf6f0cb94a38bd467f78d47cedaf:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/c0deaf6f0cb94a38bd467f78d47cedaf/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/c0deaf6f0cb94a38bd467f78d47cedaf",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621f40e986ca023beeb89616ea3f:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/c0deaf6f0cb94a38bd467f78d47cedaf/fileEntries/screenshot"
+      },
+      "title": "Official Exam Simulator & Academic Bibliography",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "15060",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/e420ae81399249f7b3919c95f5e374fb:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/e420ae81399249f7b3919c95f5e374fb/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/e420ae81399249f7b3919c95f5e374fb",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621f420675e1044f7041f10ac81f:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/e420ae81399249f7b3919c95f5e374fb/fileEntries/screenshot"
+      },
+      "title": "Full-Width Interactive Chapter View",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "14200",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/4fd8440c516b494daac8ab54c3ad5354:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/4fd8440c516b494daac8ab54c3ad5354/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/4fd8440c516b494daac8ab54c3ad5354",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621f693e2c18044f7041f10ac81f:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/4fd8440c516b494daac8ab54c3ad5354/fileEntries/screenshot"
+      },
+      "title": "Capitolo 01 — Origini e Acustica",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "14680",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/24f24fbcf7964c8a90bf4e3cfffd025c:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/24f24fbcf7964c8a90bf4e3cfffd025c/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/24f24fbcf7964c8a90bf4e3cfffd025c",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621faaebd788045ad5252f2f379a:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/24f24fbcf7964c8a90bf4e3cfffd025c/fileEntries/screenshot"
+      },
+      "title": "Capitolo 06 — Sintetizzatori e Protocollo MIDI",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "13384",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/ebaafd8da083417fa1bb5a7b852d6f72:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/ebaafd8da083417fa1bb5a7b852d6f72/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/ebaafd8da083417fa1bb5a7b852d6f72",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621faab36622023bde5749110c79:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/ebaafd8da083417fa1bb5a7b852d6f72/fileEntries/screenshot"
+      },
+      "title": "Capitolo 03 — Registrazione Acustica ed Elettrica",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "15386",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/c8c2344ce785466ea5713f1f0450c9a9:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/c8c2344ce785466ea5713f1f0450c9a9/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/c8c2344ce785466ea5713f1f0450c9a9",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621fab8cc4c105fd8add051936c7:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/c8c2344ce785466ea5713f1f0450c9a9/fileEntries/screenshot"
+      },
+      "title": "Capitolo 07 — Campionamento, Hip-Hop e Riuso Dub",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "15292",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/1b055b8417264723b52bde71cab5d90e:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/1b055b8417264723b52bde71cab5d90e/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/1b055b8417264723b52bde71cab5d90e",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621fab4f8a18023be90cde2663f0:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/1b055b8417264723b52bde71cab5d90e/fileEntries/screenshot"
+      },
+      "title": "Capitolo 05 — Signal Flow e Missaggio in Studio",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "13456",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/933801c410184919a3ec56c9372037a8:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/933801c410184919a3ec56c9372037a8/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/933801c410184919a3ec56c9372037a8",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621faa8df2bc044f453e191575fb:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/933801c410184919a3ec56c9372037a8/fileEntries/screenshot"
+      },
+      "title": "Capitolo 02 — Notazione e Stampa Musicale",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "15686",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/6eb984d13843460cb782ae599e070f2c:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/screens/6eb984d13843460cb782ae599e070f2c/fileEntries/html"
+      },
+      "name": "projects/1080704410587946573/screens/6eb984d13843460cb782ae599e070f2c",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/screenshot_0006621fab2167e00479c92bfe17a439:download",
+        "mimeType": "image/png",
+        "name": "projects/1080704410587946573/screens/6eb984d13843460cb782ae599e070f2c/fileEntries/screenshot"
+      },
+      "title": "Capitolo 08 — Audio Digitale, DAW e Auto-Tune",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "3038",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/933a0adcbe104bf2a95be097dcc529ab:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/files/933a0adcbe104bf2a95be097dcc529ab"
+      },
+      "name": "projects/1080704410587946573/screens/ad1f063a81cf47868f9dea084c065f48",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/8c9187bb021b44f9bd4ffef32fd594fe:download",
+        "mimeType": "png",
+        "name": "projects/1080704410587946573/files/8c9187bb021b44f9bd4ffef32fd594fe"
+      },
+      "title": "LITM Home — 03 Teenage Engineering Bauhaus Grid",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "7184",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/c8eba9d809fa471187e820e8bb23c326:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/files/c8eba9d809fa471187e820e8bb23c326"
+      },
+      "name": "projects/1080704410587946573/screens/238b1d45b2c04fa88d630cba06361265",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/071dd8c2ecca4b90afa8972c23e43888:download",
+        "mimeType": "png",
+        "name": "projects/1080704410587946573/files/071dd8c2ecca4b90afa8972c23e43888"
+      },
+      "title": "LITM Home — 02 MIT Press Academic Monograph",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "2922",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/1215d740cb5d4997b6f6dd9d2bda06e1:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/files/1215d740cb5d4997b6f6dd9d2bda06e1"
+      },
+      "name": "projects/1080704410587946573/screens/29194a229e6a4880bb1a93729292852d",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/a27aa3180a3140f28ff8f9b54081bdaa:download",
+        "mimeType": "png",
+        "name": "projects/1080704410587946573/files/a27aa3180a3140f28ff8f9b54081bdaa"
+      },
+      "title": "LITM Home — 01 Ableton Studio Matrix",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "4152",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/98b121f33288435fb70314e7d5183af3:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/files/98b121f33288435fb70314e7d5183af3"
+      },
+      "name": "projects/1080704410587946573/screens/df21b3910eab480d81e9e776f305c623",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/280684a53bb0443a8e045d32e0994b0d:download",
+        "mimeType": "png",
+        "name": "projects/1080704410587946573/files/280684a53bb0443a8e045d32e0994b0d"
+      },
+      "title": "LITM Home — 04 Conservatory Listening Room",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "3662",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/77e5bc5138c6426984a4b30da4c596d5:download",
+        "mimeType": "text/html",
+        "name": "projects/1080704410587946573/files/77e5bc5138c6426984a4b30da4c596d5"
+      },
+      "name": "projects/1080704410587946573/screens/0288206e029f4b9fbdeb798e6237db59",
+      "screenType": "DESIGN",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/1080704410587946573/files/0a7e0c62c3e04eab9bf06424fef2aa87:download",
+        "mimeType": "png",
+        "name": "projects/1080704410587946573/files/0a7e0c62c3e04eab9bf06424fef2aa87"
+      },
+      "title": "HOME VARIANTE 1 — Ableton & Tactile DAW Matrix",
+      "width": "2560"
+    }
+  ]
+}

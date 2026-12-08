@@ -10,6 +10,85 @@
     button { background: #238636; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
     .val { color: #58a6ff; font-weight: bold; }
   </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* DAW_MATRIX_OVERRIDES */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #10141a;
+      color: #dfe2eb;
+      line-height: 1.55;
+    }
+    .card, .panel, .container {
+      background: #1c2026 !important;
+      border: 1px solid #414753 !important;
+      border-top: 3px solid #418fff !important;
+      border-radius: 14px !important;
+      padding: 22px 24px !important;
+      max-width: 760px !important;
+      margin: 0 auto !important;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    h1, h2, h3 {
+      font-family: "Plus Jakarta Sans", "Inter", sans-serif !important;
+      color: #ffffff !important;
+      margin-top: 0 !important;
+      letter-spacing: -0.015em;
+    }
+    p, label {
+      color: #c1c6d6 !important;
+      font-size: 14.5px;
+    }
+    .val, .value, span[id*="Val"], span[id*="val"], output {
+      color: #96ccff !important;
+      font-weight: 700 !important;
+      font-variant-numeric: tabular-nums;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: #418fff;
+      cursor: pointer;
+      margin: 8px 0 14px 0;
+    }
+    button {
+      font-family: "Inter", sans-serif !important;
+      background: #418fff !important;
+      color: #001b3e !important;
+      border: 1px solid #418fff !important;
+      padding: 10px 18px !important;
+      border-radius: 10px !important;
+      cursor: pointer !important;
+      font-weight: 700 !important;
+      font-size: 14px !important;
+      transition: all 0.15s ease;
+    }
+    button:hover {
+      background: #aac7ff !important;
+      border-color: #aac7ff !important;
+    }
+    button.pad, .pad-btn, .note-btn, .key-btn {
+      background: #262a31 !important;
+      color: #dfe2eb !important;
+      border: 1px solid #414753 !important;
+    }
+    button.pad:hover, .pad-btn:hover, .note-btn:hover, .key-btn:hover,
+    button.pad.active, .pad-btn.active {
+      background: rgba(65, 143, 255, 0.24) !important;
+      border-color: #96ccff !important;
+      color: #ffffff !important;
+    }
+    canvas {
+      background: #0a0e14 !important;
+      border: 1px solid #414753 !important;
+      border-radius: 10px !important;
+      max-width: 100%;
+    }
+  </style>
 </head>
 <body>
   <div class="card">

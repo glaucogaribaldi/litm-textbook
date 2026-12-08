@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Simulatore d'Esame Ufficiale LITM — 120 Quesiti Randomizzati</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg-dark: #10141a;
@@ -24,7 +27,7 @@
     body {
       margin: 0;
       padding: 18px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg-dark);
       color: var(--text);
       line-height: 1.55;
@@ -77,11 +80,11 @@
       transition: all 0.15s ease;
     }
     button.btn-primary {
-      background: var(--accent);
-      color: #ffffff;
+      background: #418fff;
+      color: #001b3e;
     }
     button.btn-primary:hover {
-      background: #58a6ff;
+      background: #aac7ff;
     }
     button.btn-submit {
       background: var(--green);
@@ -553,7 +556,7 @@
       const panel = document.getElementById("scorePanel");
       document.getElementById("scoreValue").textContent = roundedScore + " / 100";
       document.getElementById("scoreDetails").innerHTML =
-         (autoTimeout ? "<span style="color:#ff7b72;font-weight:700;">[TEMPO SCADUTO: 25:00]</span> · " : "") + "Risposte esatte: <strong>" + correctCount + " su " + total + "</strong> (6,25 pt/quesito) · Tempo impiegato: <strong>" + formatMMSS(elapsedSeconds) + " / 25:00</strong> · Esito: <strong>" + band + "</strong>";
+         (autoTimeout ? "<span style='color:#ff7b72;font-weight:700;'>[TEMPO SCADUTO: 25:00]</span> · " : "") + "Risposte esatte: <strong>" + correctCount + " su " + total + "</strong> (6,25 pt/quesito) · Tempo impiegato: <strong>" + formatMMSS(elapsedSeconds) + " / 25:00</strong> · Esito: <strong>" + band + "</strong>";
       panel.style.display = "block";
       document.getElementById("submitBtn").disabled = true;
       document.getElementById("submitBtn").style.opacity = "0.5";

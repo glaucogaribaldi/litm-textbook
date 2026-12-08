@@ -1,0 +1,130 @@
+{
+  "timestamp": 1796741204,
+  "pages_checked": 15,
+  "desktop_overflows": [],
+  "mobile_overflows": [],
+  "broken_images": [
+    {
+      "route": "/audiocorso/capitoli/01-musica-tecnica-origini/",
+      "src": "/audiocorso/assets/slide-media/module_01/image4.png",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/02-tradizione-orale-notazione/",
+      "src": "/audiocorso/assets/slide-media/module_02/image3.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/03-nascita-registrazione-sonora/",
+      "src": "/audiocorso/assets/slide-media/module_03/image3.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/03-nascita-registrazione-sonora/",
+      "src": "/audiocorso/assets/slide-media/module_03/image10.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/03-nascita-registrazione-sonora/",
+      "src": "/audiocorso/assets/slide-media/module_03/image5.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/04-nastro-magnetico-studio/",
+      "src": "/audiocorso/assets/slide-media/module_04/image2.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/04-nastro-magnetico-studio/",
+      "src": "/audiocorso/assets/slide-media/module_04/image18.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/04-nastro-magnetico-studio/",
+      "src": "/audiocorso/assets/slide-media/module_04/image12.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/04-nastro-magnetico-studio/",
+      "src": "/audiocorso/assets/slide-media/module_04/image1.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/04-nastro-magnetico-studio/",
+      "src": "/audiocorso/assets/slide-media/module_04/image16.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/06-strumenti-elettronici-synth-midi/",
+      "src": "/audiocorso/assets/slide-media/module_06/image3.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/06-strumenti-elettronici-synth-midi/",
+      "src": "/audiocorso/assets/slide-media/module_06/image4.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/07-campionamento-remix-riuso/",
+      "src": "/audiocorso/assets/slide-media/module_07/image3.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/07-campionamento-remix-riuso/",
+      "src": "/audiocorso/assets/slide-media/module_07/image2.jpg",
+      "complete": false,
+      "nw": 0
+    },
+    {
+      "route": "/audiocorso/capitoli/08-audio-digitale-daw/",
+      "src": "/audiocorso/assets/slide-media/module_08/image5.jpg",
+      "complete": false,
+      "nw": 0
+    }
+  ],
+  "dead_hash_links": [],
+  "console_errors": [
+    {
+      "route": "/audiocorso/videoteca/",
+      "text": "Permissions policy violation: compute-pressure is not allowed in this document."
+    }
+  ],
+  "page_errors": [],
+  "failed_requests": [],
+  "text_issues": [],
+  "interactive_checks": {
+    "home_oscilloscope": {
+      "freq_before": "440.0 Hz",
+      "freq_after": "523.3 Hz",
+      "btn_after": "C5 / 523 Hz",
+      "passed": true
+    },
+    "exam_simulator": {
+      "timer_t1": "⏱ Tempo residuo: 24:57",
+      "timer_t2": "⏱ Tempo residuo: 24:56",
+      "timer_ticking": true,
+      "question_count": 16,
+      "options_per_question": 5,
+      "option_e_text": "E)\nNessuna delle risposte precedenti",
+      "score_after_submit": "0 / 100",
+      "passed": true
+    },
+    "mobile_drawer_opens": true
+  },
+  "connectors": {},
+  "internal_links_checked": 15,
+  "broken_internal_links": []
+}

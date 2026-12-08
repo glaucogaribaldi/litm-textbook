@@ -1,0 +1,404 @@
+---
+import config from 'virtual:starlight/user-config';
+import Search from 'virtual:starlight/components/Search';
+
+const shouldRenderSearch =
+	config.pagefind || config.components.Search !== '@astrojs/starlight/components/Search.astro';
+
+const pathname = Astro.url.pathname.replace(/\/+$/, '') || '/audiocorso';
+const isHome = pathname === '/audiocorso' || pathname === '/audiocorso/index.html' || pathname === '';
+const isModuli = pathname.startsWith('/audiocorso/capitoli');
+const isSim = pathname === '/audiocorso/simulatori';
+const isDisc = pathname === '/audiocorso/discografia';
+const isVideo = pathname === '/audiocorso/videoteca';
+const isBib = pathname === '/audiocorso/bibliografia';
+const isExam = pathname === '/audiocorso/test-esame';
+const isProg = pathname === '/audiocorso/programma';
+
+const navLinks = [
+	{ label: 'Home', href: '/audiocorso/', active: isHome },
+	{ label: 'Moduli', href: '/audiocorso/#moduli', active: isModuli },
+	{ label: 'Simulatori', href: '/audiocorso/simulatori/', active: isSim },
+	{ label: 'Playlist', href: '/audiocorso/discografia/', active: isDisc },
+	{ label: 'Videoteca', href: '/audiocorso/videoteca/', active: isVideo },
+	{ label: 'Bibliografia', href: '/audiocorso/bibliografia/', active: isBib },
+];
+---
+
+<div class="litm-nav-bar">
+	<div class="litm-nav-inner">
+		<a class="litm-brand" href="/audiocorso/">
+			<span class="litm-brand-icon" aria-hidden="true">
+				<span class="material-symbols-outlined">graphic_eq</span>
+			</span>
+			<span class="litm-brand-text">
+				<span class="litm-brand-main">LITM</span>
+				<span class="litm-brand-sub">Tecnologia e Creatività</span>
+			</span>
+		</a>
+
+		<nav class="litm-desktop-nav" aria-label="Navigazione principale">
+			{navLinks.map((item) => (
+				<a
+					href={item.href}
+					class:list={['litm-nav-link', { 'is-active': item.active }]}
+					aria-current={item.active ? 'page' : undefined}
+				>
+					{item.label}
+				</a>
+			))}
+		</nav>
+
+		<div class="litm-nav-actions">
+			<div class="litm-search-wrap">{shouldRenderSearch && <Search />}</div>
+			<a
+				href="/audiocorso/programma/"
+				class:list={['litm-icon-btn', { 'is-active': isProg }]}
+				title="Programma Ufficiale LIMEC 2026/2027"
+				aria-label="Programma Ufficiale LIMEC 2026/2027"
+			>
+				<span class="material-symbols-outlined">menu_book</span>
+			</a>
+			<a
+				href="/audiocorso/test-esame/"
+				class:list={['litm-exam-cta', { 'is-active': isExam }]}
+			>
+				<span class="material-symbols-outlined" aria-hidden="true">timer</span>
+				<span class="litm-exam-cta-full">Inizia Esame (25:00)</span>
+				<span class="litm-exam-cta-short">Esame</span>
+			</a>
+			<button
+				type="button"
+				id="litm-mobile-toggle"
+				class="litm-mobile-toggle"
+				aria-label="Apri menu di navigazione"
+				aria-expanded="false"
+				aria-controls="litm-mobile-drawer"
+			>
+				<span class="material-symbols-outlined" id="litm-mobile-icon">menu</span>
+			</button>
+		</div>
+	</div>
+
+	<div id="litm-mobile-drawer" class="litm-mobile-drawer" hidden>
+		<nav class="litm-mobile-nav-list" aria-label="Menu mobile">
+			{navLinks.map((item) => (
+				<a href={item.href} class:list={['litm-mobile-link', { 'is-active': item.active }]}>
+					{item.label}
+				</a>
+			))}
+			<a href="/audiocorso/programma/" class:list={['litm-mobile-link', { 'is-active': isProg }]}>
+				Programma Ufficiale LIMEC
+			</a>
+			<a href="/audiocorso/test-esame/" class="litm-mobile-link litm-mobile-exam">
+				⏱ Simulatore Esame (16 Domande · 25:00)
+			</a>
+		</nav>
+	</div>
+</div>
+
+<script is:inline>
+	(() => {
+		const btn = document.getElementById('litm-mobile-toggle');
+		const drawer = document.getElementById('litm-mobile-drawer');
+		const icon = document.getElementById('litm-mobile-icon');
+		if (!btn || !drawer) return;
+		btn.addEventListener('click', () => {
+			const open = !drawer.hasAttribute('hidden');
+			if (open) {
+				drawer.setAttribute('hidden', '');
+				btn.setAttribute('aria-expanded', 'false');
+				if (icon) icon.textContent = 'menu';
+			} else {
+				drawer.removeAttribute('hidden');
+				btn.setAttribute('aria-expanded', 'true');
+				if (icon) icon.textContent = 'close';
+			}
+		});
+		drawer.querySelectorAll('a').forEach((a) => {
+			a.addEventListener('click', () => {
+				drawer.setAttribute('hidden', '');
+				btn.setAttribute('aria-expanded', 'false');
+				if (icon) icon.textContent = 'menu';
+			});
+		});
+	})();
+</script>
+
+<style>
+	.litm-nav-bar {
+		width: 100%;
+		height: 100%;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+	}
+
+	.litm-nav-inner {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		width: 100%;
+		max-width: 1280px;
+		margin: 0 auto;
+	}
+
+	.litm-brand {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.7rem;
+		text-decoration: none !important;
+		min-width: 0;
+		flex-shrink: 0;
+	}
+
+	.litm-brand-icon {
+		width: 36px;
+		height: 36px;
+		border-radius: 10px;
+		background: #262a31;
+		border: 1px solid #414753;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		color: #96ccff;
+		flex-shrink: 0;
+		transition: border-color 0.15s ease, background-color 0.15s ease;
+	}
+
+	.litm-brand:hover .litm-brand-icon {
+		border-color: #96ccff;
+		background: #31353c;
+	}
+
+	.litm-brand-icon .material-symbols-outlined {
+		font-size: 20px;
+	}
+
+	.litm-brand-text {
+		display: flex;
+		align-items: baseline;
+		gap: 0.45rem;
+		min-width: 0;
+	}
+
+	.litm-brand-main {
+		font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+		font-size: 1.08rem;
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		color: #dfe2eb;
+	}
+
+	.litm-brand-sub {
+		font-family: 'Inter', sans-serif;
+		font-size: 0.85rem;
+		font-weight: 500;
+		color: #c1c6d6;
+		display: none;
+		white-space: nowrap;
+	}
+
+	@media (min-width: 1180px) {
+		.litm-brand-sub {
+			display: inline;
+		}
+	}
+
+	.litm-desktop-nav {
+		display: none;
+		align-items: center;
+		gap: 0.25rem;
+	}
+
+	@media (min-width: 960px) {
+		.litm-desktop-nav {
+			display: flex;
+		}
+	}
+
+	.litm-nav-link {
+		font-family: 'Inter', sans-serif;
+		font-size: 0.875rem;
+		font-weight: 600;
+		color: #c1c6d6;
+		text-decoration: none !important;
+		padding: 0.42rem 0.72rem;
+		border-radius: 8px;
+		border-bottom: 2px solid transparent;
+		transition: all 0.15s ease;
+		white-space: nowrap;
+	}
+
+	.litm-nav-link:hover {
+		color: #ffffff;
+		background: #262a31;
+	}
+
+	.litm-nav-link.is-active {
+		color: #aac7ff;
+		border-bottom-color: #aac7ff;
+		border-radius: 8px 8px 0 0;
+		background: rgba(170, 199, 255, 0.08);
+	}
+
+	.litm-nav-actions {
+		display: flex;
+		align-items: center;
+		gap: 0.55rem;
+		flex-shrink: 0;
+	}
+
+	.litm-search-wrap :global(button[data-open-modal]) {
+		background: #262a31 !important;
+		border: 1px solid #414753 !important;
+		border-radius: 10px !important;
+		color: #c1c6d6 !important;
+		height: 38px !important;
+		min-width: 38px !important;
+		padding: 0 0.65rem !important;
+	}
+
+	.litm-search-wrap :global(button[data-open-modal]:hover) {
+		border-color: #96ccff !important;
+		color: #ffffff !important;
+	}
+
+	.litm-icon-btn {
+		display: none;
+		align-items: center;
+		justify-content: center;
+		width: 38px;
+		height: 38px;
+		border-radius: 10px;
+		background: #262a31;
+		border: 1px solid #414753;
+		color: #c1c6d6;
+		text-decoration: none !important;
+		transition: all 0.15s ease;
+	}
+
+	@media (min-width: 640px) {
+		.litm-icon-btn {
+			display: inline-flex;
+		}
+	}
+
+	.litm-icon-btn:hover,
+	.litm-icon-btn.is-active {
+		color: #ffffff;
+		border-color: #aac7ff;
+		background: #31353c;
+	}
+
+	.litm-icon-btn .material-symbols-outlined {
+		font-size: 20px;
+	}
+
+	.litm-exam-cta {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		padding: 0.48rem 0.9rem;
+		border-radius: 10px;
+		background: #418fff;
+		color: #001b3e !important;
+		font-family: 'Inter', sans-serif;
+		font-size: 0.85rem;
+		font-weight: 700;
+		font-variant-numeric: tabular-nums;
+		text-decoration: none !important;
+		white-space: nowrap;
+		transition: all 0.15s ease;
+	}
+
+	.litm-exam-cta:hover,
+	.litm-exam-cta.is-active {
+		background: #aac7ff;
+		color: #001b3e !important;
+	}
+
+	.litm-exam-cta .material-symbols-outlined {
+		font-size: 18px;
+	}
+
+	.litm-exam-cta-full {
+		display: none;
+	}
+
+	.litm-exam-cta-short {
+		display: inline;
+	}
+
+	@media (min-width: 540px) {
+		.litm-exam-cta-full {
+			display: inline;
+		}
+		.litm-exam-cta-short {
+			display: none;
+		}
+	}
+
+	.litm-mobile-toggle {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 38px;
+		height: 38px;
+		border-radius: 10px;
+		background: #262a31;
+		border: 1px solid #414753;
+		color: #dfe2eb;
+		cursor: pointer;
+	}
+
+	@media (min-width: 960px) {
+		.litm-mobile-toggle {
+			display: none;
+		}
+	}
+
+	.litm-mobile-drawer {
+		position: fixed;
+		top: var(--sl-nav-height, 4.25rem);
+		left: 0;
+		right: 0;
+		background: #181c22;
+		border-bottom: 1px solid #414753;
+		padding: 0.85rem 1.25rem 1.25rem;
+		z-index: 60;
+		box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+	}
+
+	.litm-mobile-nav-list {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		max-width: 520px;
+		margin: 0 auto;
+	}
+
+	.litm-mobile-link {
+		padding: 0.65rem 0.9rem;
+		border-radius: 8px;
+		font-family: 'Inter', sans-serif;
+		font-size: 0.94rem;
+		font-weight: 600;
+		color: #dfe2eb;
+		text-decoration: none !important;
+		background: #1c2026;
+		border: 1px solid transparent;
+	}
+
+	.litm-mobile-link.is-active {
+		border-color: #aac7ff;
+		color: #aac7ff;
+	}
+
+	.litm-mobile-exam {
+		background: rgba(65, 143, 255, 0.16);
+		border-color: rgba(170, 199, 255, 0.38);
+		color: #aac7ff;
+	}
+</style>
