@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capitolo 08 — Audio Digitale, DAW e Auto-Tune | LITM</title>
+<!-- Google Fonts: Plus Jakarta Sans, Newsreader, Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#414753",
+            "on-surface": "#dfe2eb",
+            "surface-variant": "#31353c",
+            "outline": "#8b919f",
+            "on-error": "#690005",
+            "secondary": "#96ccff",
+            "inverse-primary": "#005cba",
+            "on-secondary": "#003353",
+            "primary-container": "#418fff",
+            "inverse-surface": "#dfe2eb",
+            "surface-container": "#1c2026",
+            "on-primary-fixed": "#001b3e",
+            "secondary-fixed": "#cee5ff",
+            "surface": "#10141a",
+            "inverse-on-surface": "#2d3137",
+            "tertiary-fixed": "#ffdf9c",
+            "error": "#ffb4ab",
+            "on-secondary-fixed-variant": "#004a76",
+            "on-primary": "#002f65",
+            "on-secondary-fixed": "#001d32",
+            "surface-tint": "#aac7ff",
+            "on-surface-variant": "#c1c6d6",
+            "surface-container-low": "#181c22",
+            "on-tertiary-fixed": "#251a00",
+            "on-tertiary": "#3f2e00",
+            "primary-fixed-dim": "#aac7ff",
+            "on-background": "#dfe2eb",
+            "error-container": "#93000a",
+            "on-primary-container": "#002959",
+            "surface-container-lowest": "#0a0e14",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "secondary-container": "#0168a2",
+            "on-primary-fixed-variant": "#00458e",
+            "surface-dim": "#10141a",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#f0c04d",
+            "surface-container-high": "#262a31",
+            "background": "#10141a",
+            "surface-bright": "#353940",
+            "tertiary": "#f0c04d",
+            "tertiary-container": "#b58a17",
+            "surface-container-highest": "#31353c",
+            "on-secondary-container": "#c9e3ff",
+            "primary-fixed": "#d7e3ff",
+            "primary": "#aac7ff",
+            "secondary-fixed-dim": "#96ccff",
+            "on-tertiary-container": "#372700"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-eyebrow": ["Inter"],
+            "body-ui": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "caption-tech": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "chapter-lead": ["Newsreader"],
+            "body-editorial": ["Newsreader"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "body-ui": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "display-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "caption-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "chapter-lead": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+            "body-editorial": ["18.5px", { "lineHeight": "32px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    /* Custom range slider styling for studio hardware feel */
+    input[type="range"].studio-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: #262a31;
+      height: 6px;
+      border-radius: 0.25rem;
+      outline: none;
+    }
+    input[type="range"].studio-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 0.25rem;
+      background: #aac7ff;
+      border: 2px solid #0a0e14;
+      cursor: pointer;
+      box-shadow: 0 0 0 2px rgba(170, 199, 255, 0.25);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-ui text-body-ui antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TOP NAVIGATION BAR (Shared Component: TopNavBar) -->
+<header class="bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant sticky top-0 z-50 w-full">
+<div class="flex justify-between items-center w-full px-space-xl py-space-md max-w-7xl mx-auto">
+<!-- Brand Logo -->
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight flex items-center gap-space-sm" href="#">
+<span class="w-2.5 h-2.5 rounded-DEFAULT bg-primary inline-block"></span>
+<span>LITM — Laboratorio di Innovazione e Tecnologia Musicale</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav aria-label="Navigazione principale" class="hidden md:flex items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Home</a>
+<a class="text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 font-label-lg text-label-lg" href="#">Moduli</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#simulatore-esame">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#bibliografia">Bibliografia</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-space-sm">
+<button aria-label="Apri indice del corso" class="p-space-sm rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" type="button">
+<span class="material-symbols-outlined">menu_book</span>
+</button>
+<a class="bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 active:scale-98 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" href="#simulatore-esame">
+          Inizia Esame
+        </a>
+</div>
+</div>
+</header>
+<!-- MAIN CENTERED READING COLUMN (760px - 960px, No Sidebars) -->
+<main class="max-w-[880px] mx-auto px-space-md md:px-space-xl py-space-xl space-y-16">
+<!-- EDITORIAL BANNER -->
+<section aria-labelledby="chapter-title" class="border-b border-outline-variant pb-space-xl">
+<div class="inline-flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-label-eyebrow text-label-eyebrow mb-space-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        CAPITOLO 08 · LABORATORIO LITM
+      </div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-space-md" id="chapter-title">
+        Audio Digitale, DAW e Auto-Tune
+      </h1>
+<p class="font-chapter-lead text-chapter-lead italic text-on-surface-variant mb-space-lg">
+        Campionamento PCM, teorema di Nyquist-Shannon, Digital Audio Workstation e correzione dell'intonazione nell'era contemporanea.
+      </p>
+<!-- Metadata Bar -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-md border-t border-outline-variant/60 text-on-surface-variant font-caption-tech text-caption-tech tabular-nums">
+<span class="inline-flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+          Tempo di lettura: 18 min
+        </span>
+<span class="text-outline-variant">•</span>
+<span class="inline-flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">tune</span>
+          1 Laboratorio DSP Interattivo
+        </span>
+<span class="text-outline-variant">•</span>
+<span class="inline-flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px]">headphones</span>
+          3 Analisi d'ascolto
+        </span>
+</div>
+</section>
+<!-- SEZIONE 01: IL PROBLEMA CREATIVO -->
+<section class="space-y-space-md" id="sezione-01">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 01 · IL PROBLEMA CREATIVO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Tradurre il continuo in discreto: l'infinita precisione del bit
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface/90">
+<p>
+          Nel mondo fisico, il suono è un fenomeno squisitamente analogico: una variazione continua di pressione atmosferica che si propaga nel tempo senza soluzione di continuità. Quando un microfono trasduce questa energia acustica in tensione elettrica, il segnale rimane continuo sia sull'asse temporale sia su quello dell'ampiezza. L'informatica musicale nasce dalla sfida di rappresentare questa fluidità attraverso una sequenza finita di numeri binari.
+        </p>
+<p>
+          Tradurre il continuo in discreto significa accettare un compromesso matematico rigoroso. Occorre fotografare l'onda sonora a intervalli regolari (<em>campionamento</em>) e arrotondare ciascuna lettura al gradino numerico più vicino (<em>quantizzazione</em>). Lungi dall'essere una semplice perdita di fedeltà, questa discretizzazione ha aperto le porte alla manipolazione non distruttiva del tempo, all'editing chirurgico delle forme d'onda e, infine, alla riscrittura dell'intonazione vocale in tempo reale.
+        </p>
+</div>
+</section>
+<!-- SEZIONE 02: LA STORIA E I PROTAGONISTI -->
+<section class="space-y-space-lg" id="sezione-02">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 02 · LA STORIA E I PROTAGONISTI</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Da Harry Nyquist e Claude Shannon a Pro Tools, Ableton Live e Antares
+        </h2>
+</div>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface/90">
+<p>
+          Le fondamenta teoriche dell'audio digitale precedono di decenni i primi computer musicali. Tra il 1928 e il 1949, gli ingegneri dei Bell Labs <strong>Harry Nyquist</strong> e <strong>Claude Shannon</strong> formularono il teorema del campionamento, dimostrando che un segnale a banda limitata può essere ricostruito esattamente se campionato a una frequenza superiore al doppio della sua componente armonica massima.
+        </p>
+<p>
+          Negli anni Novanta, questa matematica entrò negli studi di registrazione grazie alle prime <strong>Digital Audio Workstation (DAW)</strong> come Digidesign <em>Pro Tools</em> (1991), che sostituirono il nastro magnetico con tracce visive su schermo. Nel 1997, il geofisico <strong>Andy Hildebrand</strong> fondò Antares Audio Technologies e applicò gli algoritmi di autocorrelazione usati nella prospezione sismica alla voce umana, creando <em>Auto-Tune</em>. Pochi anni dopo, <em>Ableton Live</em> (2001) trasformò la DAW da registratore lineare a strumento performativo dal vivo.
+        </p>
+</div>
+<!-- Framed Historical Figure Placeholder -->
+<figure class="bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+<img class="w-full h-72 md:h-96 object-cover" data-alt="A high-precision dark-mode Digital Audio Workstation interface displayed on an ultra-wide studio monitor in a dimly lit mastering room. Multiple color-coded audio tracks, automation curves, and a glowing cyan real-time spectrogram are visible. The aesthetic blends tactile studio hardware with modern editorial minimalism, using deep obsidian backgrounds, subtle hairline borders, electric blue active states, and warm tube gold peak indicators." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJc-f8gb3Fcyy_DI-CtxKprn9PaBxJfuQTnrWUNXx1YslN5Mq2UWgU9w-q3l9TFIn8g0ctjGmOd_F98HditxSFXrVGwRPsi93C8ligW93cQRHQLfG-JUIrfjwmrrMsqY18CgJbflvD_4Du_B-bkETOPtt5yrmDF9wylRZDU1RsYrBetU65giyj8MM6nuhJlX7pWvjgQ8GZpCMdiinyUrIPs_pPVkSFYM4L89Gy0Kc"/>
+<figcaption class="px-space-lg py-space-md border-t border-outline-variant bg-surface-container-low font-caption-tech text-caption-tech text-on-surface-variant flex items-center justify-between gap-space-md">
+<span>Figura 8.1 — Interfaccia DAW moderna con tracce audio, automazioni e spettrogramma</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-tertiary/15 text-tertiary font-label-eyebrow text-label-eyebrow">ARCHIVIO STUDIO</span>
+</figcaption>
+</figure>
+</section>
+<!-- SEZIONE 03: PRINCIPI E STRUMENTI -->
+<section class="space-y-space-xl" id="sezione-03">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 03 · PRINCIPI E STRUMENTI</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Architettura del segnale digitale: PCM, Nyquist e Pitch Correction
+        </h2>
+</div>
+<!-- Diagramma 8.1 (1040x480) -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Diagramma 8.1 — Campionamento PCM: Frequenza di Campionamento e Quantizzazione</h3>
+<span class="px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-label-eyebrow text-label-eyebrow">PCM 16/24-BIT</span>
+</div>
+<div class="w-full overflow-hidden rounded-xl bg-surface-container-lowest border border-outline-variant/60">
+<svg aria-label="Diagramma 8.1 Campionamento PCM" class="w-full h-auto block" role="img" viewbox="0 0 1040 480">
+<!-- Grid lines -->
+<g opacity="0.45" stroke="#414753" stroke-dasharray="4 4" stroke-width="1">
+<line x1="80" x2="980" y1="80" y2="80"></line>
+<line x1="80" x2="980" y1="160" y2="160"></line>
+<line opacity="0.8" stroke-dasharray="0" x1="80" x2="980" y1="240" y2="240"></line>
+<line x1="80" x2="980" y1="320" y2="320"></line>
+<line x1="80" x2="980" y1="400" y2="400"></line>
+<line x1="200" x2="200" y1="60" y2="420"></line>
+<line x1="350" x2="350" y1="60" y2="420"></line>
+<line x1="500" x2="500" y1="60" y2="420"></line>
+<line x1="650" x2="650" y1="60" y2="420"></line>
+<line x1="800" x2="800" y1="60" y2="420"></line>
+<line x1="950" x2="950" y1="60" y2="420"></line>
+</g>
+<!-- Axes -->
+<line stroke="#8b919f" stroke-width="2" x1="80" x2="80" y1="60" y2="420"></line>
+<line stroke="#8b919f" stroke-width="2" x1="80" x2="980" y1="420" y2="420"></line>
+<!-- Continuous Analog Wave -->
+<path d="M 80 240 C 180 80, 280 80, 380 240 C 480 400, 580 400, 680 240 C 780 80, 880 80, 980 240" fill="none" opacity="0.85" stroke="#96ccff" stroke-width="3"></path>
+<!-- Quantized Staircase -->
+<path d="M 80 240 H 140 V 160 H 200 V 120 H 260 V 120 H 320 V 160 H 380 V 240 H 440 V 320 H 500 V 360 H 560 V 360 H 620 V 320 H 680 V 240 H 740 V 160 H 800 V 120 H 860 V 120 H 920 V 160 H 980" fill="none" stroke="#f0c04d" stroke-width="2.5"></path>
+<!-- Sample Points -->
+<g fill="#aac7ff" stroke="#0a0e14" stroke-width="2">
+<circle cx="80" cy="240" r="6"></circle>
+<circle cx="140" cy="160" r="6"></circle>
+<circle cx="200" cy="120" r="6"></circle>
+<circle cx="260" cy="120" r="6"></circle>
+<circle cx="320" cy="160" r="6"></circle>
+<circle cx="380" cy="240" r="6"></circle>
+<circle cx="440" cy="320" r="6"></circle>
+<circle cx="500" cy="360" r="6"></circle>
+<circle cx="560" cy="360" r="6"></circle>
+<circle cx="620" cy="320" r="6"></circle>
+<circle cx="680" cy="240" r="6"></circle>
+<circle cx="740" cy="160" r="6"></circle>
+<circle cx="800" cy="120" r="6"></circle>
+<circle cx="860" cy="120" r="6"></circle>
+<circle cx="920" cy="160" r="6"></circle>
+</g>
+<!-- Labels -->
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="14" font-weight="600" x="95" y="45">Ampiezza (Bit Depth)</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="14" font-weight="600" x="850" y="455">Tempo (Sample Rate)</text>
+<rect fill="#181c22" height="58" rx="8" stroke="#414753" width="280" x="690" y="34"></rect>
+<circle cx="712" cy="53" fill="#96ccff" r="5"></circle>
+<text fill="#dfe2eb" font-family="Inter, sans-serif" font-size="13" x="726" y="58">Segnale Analogico Continuo</text>
+<line stroke="#f0c04d" stroke-width="3" x1="705" x2="720" y1="76" y2="76"></line>
+<text fill="#dfe2eb" font-family="Inter, sans-serif" font-size="13" x="726" y="80">Gradini di Quantizzazione PCM</text>
+</svg>
+</div>
+</div>
+<!-- Diagramma 8.2 (1040x480) -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Diagramma 8.2 — Teorema di Nyquist-Shannon e Fenomeno dell'Aliasing</h3>
+<span class="px-space-sm py-space-xs rounded-lg bg-tertiary/15 text-tertiary font-label-eyebrow text-label-eyebrow">fs ≥ 2 · fmax</span>
+</div>
+<div class="w-full overflow-hidden rounded-xl bg-surface-container-lowest border border-outline-variant/60">
+<svg aria-label="Diagramma 8.2 Teorema di Nyquist-Shannon e Aliasing" class="w-full h-auto block" role="img" viewbox="0 0 1040 480">
+<g opacity="0.45" stroke="#414753" stroke-dasharray="4 4" stroke-width="1">
+<line opacity="0.8" stroke-dasharray="0" x1="80" x2="980" y1="240" y2="240"></line>
+<line x1="80" x2="980" y1="120" y2="120"></line>
+<line x1="80" x2="980" y1="360" y2="360"></line>
+</g>
+<!-- High frequency original signal -->
+<path d="M 80 240 Q 115 80, 150 240 T 220 240 T 290 240 T 360 240 T 430 240 T 500 240 T 570 240 T 640 240 T 710 240 T 780 240 T 850 240 T 920 240 T 980 240" fill="none" opacity="0.45" stroke="#96ccff" stroke-width="2"></path>
+<!-- Aliased reconstructed low-frequency wave -->
+<path d="M 80 240 C 230 90, 380 90, 530 240 C 680 390, 830 390, 980 240" fill="none" stroke="#ffb4ab" stroke-width="3.5"></path>
+<!-- Sparse sample points causing aliasing -->
+<g fill="#f0c04d" stroke="#0a0e14" stroke-width="2">
+<circle cx="80" cy="240" r="7"></circle>
+<circle cx="230" cy="128" r="7"></circle>
+<circle cx="380" cy="128" r="7"></circle>
+<circle cx="530" cy="240" r="7"></circle>
+<circle cx="680" cy="352" r="7"></circle>
+<circle cx="830" cy="352" r="7"></circle>
+<circle cx="980" cy="240" r="7"></circle>
+</g>
+<rect fill="#181c22" height="58" rx="8" stroke="#414753" width="350" x="620" y="34"></rect>
+<line opacity="0.7" stroke="#96ccff" stroke-width="2.5" x1="635" x2="655" y1="53" y2="53"></line>
+<text fill="#dfe2eb" font-family="Inter, sans-serif" font-size="13" x="665" y="58">Frequenza Reale (&gt; Nyquist)</text>
+<line stroke="#ffb4ab" stroke-width="3.5" x1="635" x2="655" y1="76" y2="76"></line>
+<text fill="#dfe2eb" font-family="Inter, sans-serif" font-size="13" x="665" y="80">Frequenza Fantasma (Aliasing)</text>
+</svg>
+</div>
+</div>
+<!-- 3 Hardware/Software Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<article class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined">memory</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Convertitore ADC/DAC PCM</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Trasforma la tensione analogica in parole binarie (ADC) e viceversa (DAC), integrando filtri anti-aliasing passa-basso prima del campionamento.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary/15 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">graphic_eq</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Digital Audio Workstation DAW</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Ambiente software integrato per registrazione multitraccia, editing non distruttivo, missaggio, automazione e hosting di plug-in DSP.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant border-l-[3px] border-l-tertiary rounded-full p-space-lg space-y-space-sm">
+<div class="w-10 h-10 rounded-xl bg-tertiary/15 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined">mic_external_on</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Antares Auto-Tune 1997</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Algoritmo di pitch-shifting basato su autocorrelazione. Con <em>Retune Speed = 0 ms</em> genera il celebre effetto timbrico a gradini.
+          </p>
+</article>
+</div>
+</section>
+<!-- SEZIONE 04: CASI STUDIO: DALLA TECNICA ALLO STILE -->
+<section class="space-y-space-lg" id="sezione-04">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 04 · CASI STUDIO: DALLA TECNICA ALLO STILE</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Dall'errore di quantizzazione all'estetica vocale contemporanea
+        </h2>
+</div>
+<!-- 16:9 YouTube nocookie embed placeholder -->
+<div class="bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+<div class="aspect-video w-full bg-surface-container-lowest flex flex-col items-center justify-center p-space-lg text-center relative">
+<span class="material-symbols-outlined text-primary text-5xl mb-space-sm">play_circle</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Video Analisi — YouTube Nocookie Embed</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant mt-space-xs">
+            https://www.youtube-nocookie.com/embed/litm-cap08-autotune-case-study
+          </p>
+</div>
+</div>
+<!-- Custom HTML5 WAV Lab Audio Player -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">LABORATORIO WAV · CONFRONTO A/B</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">
+              Confronto: 44.1 kHz / 24-bit vs. Downsampling &amp; Bitcrushing 8-bit
+            </h3>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-high p-space-xs rounded-xl border border-outline-variant">
+<button class="px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg transition-all" id="btn-mode-hires" type="button">44.1 kHz / 24-bit</button>
+<button class="px-space-md py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all" id="btn-mode-lofi" type="button">8-bit / 11 kHz</button>
+</div>
+</div>
+<div class="flex items-center gap-space-md bg-surface-container-low p-space-md rounded-xl border border-outline-variant/60">
+<button aria-label="Riproduci confronto WAV" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:opacity-90 transition-all" id="wav-play-btn" type="button">
+<span class="material-symbols-outlined" id="wav-play-icon">play_arrow</span>
+</button>
+<div class="flex-1 space-y-space-xs">
+<div class="h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full w-1/3 bg-secondary rounded-full transition-all duration-300" id="wav-progress"></div>
+</div>
+<div class="flex justify-between font-caption-tech text-caption-tech text-on-surface-variant tabular-nums">
+<span id="wav-status-label">Modalità attiva: Studio Master (44.1 kHz / 24-bit)</span>
+<span>00:12 / 00:36</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SEZIONE 05: GUIDA ALL'ASCOLTO -->
+<section class="space-y-space-lg" id="sezione-05">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 05 · GUIDA ALL'ASCOLTO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Tre brani chiave nella storia del pitch-shifting e della DAW
+        </h2>
+</div>
+<div class="space-y-space-md">
+<!-- Track 1 -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-lg bg-primary/15 text-primary font-caption-tech text-caption-tech tabular-nums">0:00</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cher — Believe (1998)</h3>
+</div>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Primo successo commerciale globale a usare Auto-Tune con <em>Retune Speed</em> azzerato come effetto timbrico esplicito ("Cher effect").
+            </p>
+</div>
+</div>
+<!-- Track 2 -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-lg bg-primary/15 text-primary font-caption-tech text-caption-tech tabular-nums">1:15</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Radiohead — Kid A (2000)</h3>
+</div>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Decostruzione della forma canzone rock tramite editing non lineare su Pro Tools, campionamento granulare e manipolazione vocale digitale.
+            </p>
+</div>
+</div>
+<!-- Track 3 -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-lg bg-primary/15 text-primary font-caption-tech text-caption-tech tabular-nums">2:30</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">T-Pain / Kanye West — 808s &amp; Heartbreak (2008)</h3>
+</div>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              L'Auto-Tune diventa strumento espressivo malinconico nell'hip-hop e nell'R&amp;B contemporaneo, fondendosi con la drum machine TR-808.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SEZIONE 06: LA PLAYLIST DEL CAPITOLO -->
+<section class="space-y-space-lg" id="sezione-06">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 06 · LA PLAYLIST DEL CAPITOLO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Ascolto guidato su piattaforma streaming
+        </h2>
+</div>
+<!-- Dark Spotify Master Console -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-full p-space-lg space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-sm">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-primary/15 text-primary font-label-eyebrow text-label-eyebrow">
+              18 BRANI CERTIFICATI ISRC
+            </span>
+<h3 class="font-headline-md text-headline-md text-on-surface">
+              Audio Digitale, DAW &amp; Era Auto-Tune
+            </h3>
+</div>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-90 transition-all" href="https://open.spotify.com" rel="noopener noreferrer" target="_blank">
+            APRI IN SPOTIFY ↗
+          </a>
+</div>
+<!-- 352px Embedded Player Area -->
+<div class="h-[352px] w-full rounded-xl bg-surface-container border border-outline-variant/60 flex flex-col items-center justify-center p-space-lg text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-space-sm">queue_music</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Spotify Embedded Master Console (352px)</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant mt-space-xs">
+            18 tracce selezionate · Riproduzione integrata per analisi comparativa in aula
+          </p>
+</div>
+</div>
+</section>
+<!-- SEZIONE 07: LABORATORIO INTERATTIVO (DSP SIMULATOR) -->
+<section class="space-y-space-lg" id="sezione-07">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-secondary">SEZIONE 07 · LABORATORIO INTERATTIVO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Simulatore DSP: Quantizzatore Bit-Depth &amp; Sample Rate (Aliasing)
+        </h2>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-lg">
+<!-- Real-time Waveform Canvas -->
+<div class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-space-md">
+<div class="flex items-center justify-between mb-space-sm font-caption-tech text-caption-tech text-on-surface-variant tabular-nums">
+<span>OSCILLOSCOPIO IN TEMPO REALE (ONDA SINUSOIDALE 440 Hz)</span>
+<span class="text-secondary" id="dsp-readout">44.1 kHz · 16-bit</span>
+</div>
+<canvas class="w-full h-48 rounded-lg block" height="220" id="dsp-canvas" width="800"></canvas>
+</div>
+<!-- Tactile Sliders & Audio Trigger -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="bg-surface-container-low border border-outline-variant/60 rounded-xl p-space-md space-y-space-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-lg text-label-lg text-on-surface" for="slider-sr">Sample Rate (kHz)</label>
+<span class="font-caption-tech text-caption-tech text-primary tabular-nums" id="val-sr">44.1 kHz</span>
+</div>
+<input class="w-full studio-slider" id="slider-sr" max="44" min="4" step="1" type="range" value="44"/>
+</div>
+<div class="bg-surface-container-low border border-outline-variant/60 rounded-xl p-space-md space-y-space-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-lg text-label-lg text-on-surface" for="slider-bd">Bit Depth (bit)</label>
+<span class="font-caption-tech text-caption-tech text-tertiary tabular-nums" id="val-bd">16-bit</span>
+</div>
+<input class="w-full studio-slider" id="slider-bd" max="16" min="2" step="1" type="range" value="16"/>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<button class="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-90 active:scale-98 transition-all" id="btn-dsp-audio" type="button">
+<span class="material-symbols-outlined" id="dsp-audio-icon">volume_up</span>
+<span id="dsp-audio-label">Avvia Audio</span>
+</button>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">
+            Sintesi Web Audio API attiva · Modifica i cursori per ascoltare quantizzazione e aliasing
+          </span>
+</div>
+<!-- 3-Step Experimentation Guide -->
+<div class="border-t border-outline-variant pt-space-md grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">STEP 01</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Avvia l'audio a 44.1 kHz / 16-bit per ascoltare una sinusoide pura a 440 Hz.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">STEP 02</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Abbassa la Bit Depth a 4-bit o 2-bit per osservare i gradini di quantizzazione e il rumore digitale.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">STEP 03</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Riduci il Sample Rate sotto i 10 kHz per udire le armoniche fantasma generate dall'aliasing.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SEZIONE 08: SINTESI E GLOSSARIO -->
+<section class="space-y-space-xl" id="sezione-08">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 08 · SINTESI E GLOSSARIO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Concetti chiave e terminologia tecnica
+        </h2>
+</div>
+<!-- 5 Key Takeaways Card -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">5 Punti Chiave del Capitolo</h3>
+<ul class="space-y-space-sm font-body-editorial text-body-editorial text-on-surface/90 list-disc pl-space-lg">
+<li>La conversione analogico-digitale (PCM) discretizza il tempo tramite il <strong>Sample Rate</strong> e l'ampiezza tramite la <strong>Bit Depth</strong>.</li>
+<li>Per il <strong>teorema di Nyquist-Shannon</strong>, la frequenza di campionamento deve essere almeno doppia rispetto alla frequenza massima del segnale.</li>
+<li>La violazione del limite di Nyquist produce <strong>aliasing</strong>, ovvero frequenze fantasma non presenti nel segnale originale.</li>
+<li>Le <strong>DAW</strong> hanno trasformato la produzione musicale in un processo non distruttivo, visivo e integrato.</li>
+<li>L'<strong>Auto-Tune</strong> nasce come strumento correttivo basato su autocorrelazione ma diventa cifra stilistica della musica pop e urban.</li>
+</ul>
+</div>
+<!-- 6-Term Glossary -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">PCM</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Pulse Code Modulation: standard di codifica digitale non compressa basato su campionamento e quantizzazione lineare.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Teorema di Nyquist</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Principio matematico secondo cui fs ≥ 2·fmax garantisce la ricostruzione fedele di un segnale campionato.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Aliasing</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Distorsione digitale causata dal campionamento di frequenze superiori alla metà della frequenza di campionamento.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Bit Depth</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Risoluzione in bit di ciascun campione audio; determina la gamma dinamica e il rapporto segnale/rumore di quantizzazione.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">DAW</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Digital Audio Workstation: piattaforma software per registrazione, editing, sintesi, missaggio e mastering.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Pitch Correction</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Elaborazione DSP che rileva l'altezza fondamentale di una voce o strumento e la riallinea alla scala temperata.</p>
+</div>
+</div>
+<!-- 2-Column Bottom Navigation Footer -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-lg border-t border-outline-variant">
+<a class="bg-surface-container border border-outline-variant hover:border-primary rounded-full p-space-lg flex items-center justify-between transition-all group" href="#" id="simulatore-esame">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-primary">VERIFICA DELLE COMPETENZE</span>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">Simulatore d'Esame Finale</p>
+</div>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="bg-surface-container border border-outline-variant hover:border-primary rounded-full p-space-lg flex items-center justify-between transition-all group" href="#" id="bibliografia">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">APPROFONDIMENTI</span>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">Bibliografia Accademica</p>
+</div>
+<span class="material-symbols-outlined text-secondary group-hover:translate-x-1 transition-transform">menu_book</span>
+</a>
+</div>
+</section>
+</main>
+<!-- FOOTER (Shared Component: Footer) -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline-variant w-full mt-space-xl">
+<div class="w-full px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-space-md">
+<p class="font-caption-tech text-caption-tech text-on-surface-variant dark:text-on-surface-variant">
+        © A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano
+      </p>
+<nav aria-label="Link del footer" class="flex flex-wrap items-center gap-space-lg">
+<a class="text-primary dark:text-primary font-label-lg text-label-lg hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Moduli del Corso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#simulatore-esame">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#bibliografia">Bibliografia Accademica</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Note Legali</a>
+</nav>
+</div>
+</footer>
+<!-- Interactive DSP Simulator & WAV Lab Scripts -->
+<script>
+    (function () {
+      // WAV Lab A/B Mode Toggle
+      const btnHiRes = document.getElementById('btn-mode-hires');
+      const btnLoFi = document.getElementById('btn-mode-lofi');
+      const statusLabel = document.getElementById('wav-status-label');
+      const wavPlayBtn = document.getElementById('wav-play-btn');
+      const wavPlayIcon = document.getElementById('wav-play-icon');
+      let wavPlaying = false;
+
+      btnHiRes.addEventListener('click', () => {
+        btnHiRes.className = 'px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg transition-all';
+        btnLoFi.className = 'px-space-md py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all';
+        statusLabel.textContent = 'Modalità attiva: Studio Master (44.1 kHz / 24-bit)';
+      });
+
+      btnLoFi.addEventListener('click', () => {
+        btnLoFi.className = 'px-space-md py-space-xs rounded-lg bg-tertiary text-on-tertiary font-label-lg text-label-lg transition-all';
+        btnHiRes.className = 'px-space-md py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all';
+        statusLabel.textContent = 'Modalità attiva: Downsampling & Bitcrushing (8-bit / 11 kHz)';
+      });
+
+      wavPlayBtn.addEventListener('click', () => {
+        wavPlaying = !wavPlaying;
+        wavPlayIcon.textContent = wavPlaying ? 'pause' : 'play_arrow';
+      });
+
+      // DSP Simulator Canvas & Web Audio API
+      const canvas = document.getElementById('dsp-canvas');
+      const ctx = canvas.getContext('2d');
+      const sliderSR = document.getElementById('slider-sr');
+      const sliderBD = document.getElementById('slider-bd');
+      const valSR = document.getElementById('val-sr');
+      const valBD = document.getElementById('val-bd');
+      const dspReadout = document.getElementById('dsp-readout');
+      const btnAudio = document.getElementById('btn-dsp-audio');
+      const audioIcon = document.getElementById('dsp-audio-icon');
+      const audioLabel = document.getElementById('dsp-audio-label');
+
+      let audioCtx = null;
+      let oscNode = null;
+      let scriptNode = null;
+      let isAudioRunning = false;
+      let phase = 0;
+
+      function drawWaveform() {
+        const sr = parseInt(sliderSR.value, 10);
+        const bd = parseInt(sliderBD.value, 10);
+        valSR.textContent = sr + '.0 kHz';
+        valBD.textContent = bd + '-bit';
+        dspReadout.textContent = sr + '.0 kHz · ' + bd + '-bit';
+
+        const w = canvas.width;
+        const h = canvas.height;
+        ctx.clearRect(0, 0, w, h);
+
+        // Center axis
+        ctx.strokeStyle = '#414753';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(0, h / 2);
+        ctx.lineTo(w, h / 2);
+        ctx.stroke();
+
+        // Analog reference wave
+        ctx.strokeStyle = 'rgba(150, 204, 255, 0.3)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        for (let x = 0; x < w; x++) {
+          const t = (x / w) * Math.PI * 6 + phase;
+          const y = h / 2 - Math.sin(t) * (h * 0.36);
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+
+        // Quantized & Sampled wave
+        const levels = Math.pow(2, Math.min(bd, 8));
+        const stepX = Math.max(2, Math.round((46 - sr) * 0.9));
+        ctx.strokeStyle = '#aac7ff';
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        let lastY = h / 2;
+        for (let x = 0; x < w; x += stepX) {
+          const t = (x / w) * Math.PI * 6 + phase;
+          const raw = Math.sin(t);
+          const quant = Math.round(raw * (levels / 2)) / (levels / 2);
+          const y = h / 2 - quant * (h * 0.36);
+          if (x === 0) {
+            ctx.moveTo(x, y);
+          } else {
+            ctx.lineTo(x, lastY);
+            ctx.lineTo(x, y);
+          }
+          lastY = y;
+        }
+        ctx.stroke();
+
+        phase += 0.03;
+        requestAnimationFrame(drawWaveform);
+      }
+      drawWaveform();
+
+      btnAudio.addEventListener('click', () => {
+        if (!isAudioRunning) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          oscNode = audioCtx.createOscillator();
+          oscNode.type = 'sine';
+          oscNode.frequency.value = 440;
+
+          scriptNode = audioCtx.createScriptProcessor(1024, 1, 1);
+          let holdSample = 0;
+          let sampleCounter = 0;
+
+          scriptNode.onaudioprocess = (e) => {
+            const input = e.inputBuffer.getChannelData(0);
+            const output = e.outputBuffer.getChannelData(0);
+            const sr = parseInt(sliderSR.value, 10);
+            const bd = parseInt(sliderBD.value, 10);
+            const downsampleFactor = Math.max(1, Math.round(44 / sr));
+            const levels = Math.pow(2, bd);
+
+            for (let i = 0; i < input.length; i++) {
+              if (sampleCounter % downsampleFactor === 0) {
+                holdSample = Math.round(input[i] * (levels / 2)) / (levels / 2);
+              }
+              output[i] = holdSample * 0.2;
+              sampleCounter++;
+            }
+          };
+
+          oscNode.connect(scriptNode);
+          scriptNode.connect(audioCtx.destination);
+          oscNode.start();
+
+          isAudioRunning = true;
+          audioIcon.textContent = 'stop';
+          audioLabel.textContent = 'Ferma Audio';
+        } else {
+          if (oscNode) oscNode.stop();
+          if (audioCtx) audioCtx.close();
+          isAudioRunning = false;
+          audioIcon.textContent = 'volume_up';
+          audioLabel.textContent = 'Avvia Audio';
+        }
+      });
+    })();
+  </script>
+</body></html>

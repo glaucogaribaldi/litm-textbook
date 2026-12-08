@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capitolo 04: Nastro Magnetico e Studio Abbey Road — LITM</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed-dim": "#aac7ff",
+            "secondary": "#96ccff",
+            "tertiary-fixed": "#ffdf9c",
+            "outline": "#8b919f",
+            "on-secondary-fixed-variant": "#004a76",
+            "error": "#ffb4ab",
+            "secondary-container": "#0168a2",
+            "inverse-surface": "#dfe2eb",
+            "on-tertiary": "#3f2e00",
+            "tertiary-fixed-dim": "#f0c04d",
+            "on-primary-fixed": "#001b3e",
+            "on-background": "#dfe2eb",
+            "primary-fixed": "#d7e3ff",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "on-secondary": "#003353",
+            "on-error": "#690005",
+            "surface-container-highest": "#31353c",
+            "surface-tint": "#aac7ff",
+            "on-error-container": "#ffdad6",
+            "secondary-fixed-dim": "#96ccff",
+            "tertiary-container": "#b58a17",
+            "outline-variant": "#414753",
+            "primary": "#aac7ff",
+            "on-surface-variant": "#c1c6d6",
+            "surface": "#10141a",
+            "on-primary": "#002f65",
+            "background": "#10141a",
+            "on-tertiary-fixed": "#251a00",
+            "inverse-primary": "#005cba",
+            "secondary-fixed": "#cee5ff",
+            "on-tertiary-container": "#372700",
+            "on-surface": "#dfe2eb",
+            "on-primary-fixed-variant": "#00458e",
+            "error-container": "#93000a",
+            "tertiary": "#f0c04d",
+            "surface-container-lowest": "#0a0e14",
+            "on-secondary-container": "#c9e3ff",
+            "surface-container": "#1c2026",
+            "primary-container": "#418fff",
+            "surface-variant": "#31353c",
+            "on-primary-container": "#002959",
+            "surface-container-high": "#262a31",
+            "surface-container-low": "#181c22",
+            "surface-dim": "#10141a",
+            "surface-bright": "#353940",
+            "inverse-on-surface": "#2d3137",
+            "on-secondary-fixed": "#001d32"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem"
+          },
+          "fontFamily": {
+            "body-ui": ["Inter"],
+            "label-lg": ["Inter"],
+            "body-editorial": ["Newsreader"],
+            "caption-tech": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-eyebrow": ["Inter"],
+            "chapter-lead": ["Newsreader"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-ui": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "body-editorial": ["18.5px", { "lineHeight": "32px", "fontWeight": "400" }],
+            "caption-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "chapter-lead": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "display-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    input[type="range"] {
+      accent-color: #aac7ff;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant sticky top-0 z-50 w-full">
+<div class="flex justify-between items-center w-full px-space-xl py-space-md max-w-7xl mx-auto">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight truncate max-w-md lg:max-w-xl" href="#">
+        LITM — Laboratorio di Innovazione e Tecnologia Musicale
+      </a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Home</a>
+<a class="text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 font-label-lg text-label-lg" href="#">Moduli</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Bibliografia</a>
+</nav>
+<div class="flex items-center gap-space-md">
+<button aria-label="Bibliografia" class="p-space-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary">
+<span class="material-symbols-outlined">menu_book</span>
+</button>
+<a class="bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 active:scale-95 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" href="#">
+          Inizia Esame
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Centered Reading Column (760px–960px) -->
+<main class="w-full max-w-4xl mx-auto px-space-md md:px-space-xl py-space-xl space-y-16">
+<!-- Top Horizontal Chapter Editorial Banner -->
+<section class="border-b border-outline-variant pb-space-xl">
+<div class="inline-flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg bg-secondary-container/20 border border-secondary/30 mb-space-md">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">CAPITOLO 04 · LABORATORIO LITM</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-space-lg">
+        Nastro Magnetico e Studio Abbey Road
+      </h1>
+<p class="font-chapter-lead text-chapter-lead italic text-on-surface-variant">
+        Dalla cattura passiva dell'esecuzione dal vivo alla costruzione architettonica del suono: come il nastro magnetico a bobina aperta, la saturazione armonica e le tecniche di montaggio negli studi EMI trasformarono lo studio di registrazione nel principale strumento compositivo del Novecento.
+      </p>
+<div class="flex flex-wrap items-center gap-space-md mt-space-lg pt-space-md border-t border-outline-variant/50 font-caption-tech text-caption-tech text-on-surface-variant">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base text-primary">schedule</span> Tempo di lettura: 18 min</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base text-tertiary">science</span> 1 Laboratorio DSP interattivo</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base text-secondary">headphones</span> 3 Analisi d'ascolto</span>
+</div>
+</section>
+<!-- Section 1: Il Problema Creativo -->
+<section class="space-y-space-lg" id="problema-creativo">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">01 · IL PROBLEMA CREATIVO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Superare il limite dell'istante acustico
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface/90">
+<p>
+          Fino alla fine degli anni Quaranta, la registrazione sonora era vincolata alla tirannia del tempo reale. L'incisione diretta su disco di cera o lacca imponeva che l'intera esecuzione avvenisse senza interruzioni, senza errori e senza possibilità di correzione selettiva. Se un musicista commetteva un'imprecisione al terzo minuto, l'intero brano doveva essere ripetuto dall'inizio.
+        </p>
+<p>
+          Il problema creativo fondamentale che il nastro magnetico risolse non fu soltanto tecnico, ma ontologico: separare la <em>performance</em> dalla sua fissazione definitiva. Con l'introduzione del nastro in acetato di cellulosa (e successivamente in poliestere) rivestito di ossido ferrico, il suono divenne un oggetto fisico manipolabile nello spazio: tagliabile con una lametta, giuntabile, accelerabile, invertibile e sovrapponibile.
+        </p>
+</div>
+</section>
+<!-- Section 2: La Storia e i Protagonisti -->
+<section class="space-y-space-lg" id="storia-protagonisti">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">02 · LA STORIA E I PROTAGONISTI</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Da Fritz Pfleumer alla console di Abbey Road
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface/90">
+<p>
+          Nel 1928 l'ingegnere tedesco Fritz Pfleumer brevettò il primo nastro magnetico su supporto cartaceo, perfezionato poi da AEG e BASF nel celebre <em>Magnetophon K1</em> presentato a Berlino nel 1935. Dopo la Seconda Guerra Mondiale, la tecnologia approdò negli Stati Uniti grazie a Jack Mullin e alla Ampex, rivoluzionando l'industria discografica e radiofonica.
+        </p>
+</div>
+<!-- Framed Historical Figure Card -->
+<figure class="bg-surface-container border border-outline-variant rounded-xl overflow-hidden my-space-lg">
+<div class="w-full max-h-[400px] overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full max-h-[400px] object-cover" data-alt="A high-contrast, moody black-and-white archival photograph of a 1960s British recording studio control room at Abbey Road, featuring a vintage Studer J37 four-track reel-to-reel tape machine with large glowing VU meters, aluminum tape reels, and a sound engineer adjusting rotary knobs on a dark console. The lighting is low-key and atmospheric, matching a dark obsidian and studio blue aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpu8lU2BCbBIcLQJ7xnfTrCzMSXVAB_U3lqa_OJDogoQUZT-C3kJDdaYv82iWouwTX3jrSQpzwoYIpTusCpscxN-cXgth16I3xKkTpOHiX4SaxKxCIR2nWH_mANCJc6tNV4IVtfFSaK_RJjD4vtHXhda9Q-yx_ShUQXec4Jd1YDAGqTEI3alcax6CX-qGkMXBzGFbHQxfyrUKKjV-tY7McODM2MlsiSyKzKJV13y8"/>
+</div>
+<figcaption class="px-space-lg py-space-md text-center font-caption-tech text-caption-tech text-on-surface-variant border-t border-outline-variant bg-surface-container-low">
+          Figura 4.1 — Sala di controllo dello Studio Two di Abbey Road, Londra (ca. 1967). In primo piano il registratore a 4 piste Studer J37 e il banco di missaggio valvolare REDD.51.
+        </figcaption>
+</figure>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface/90">
+<p>
+          Negli studi EMI di Abbey Road a Londra, figure come <strong>George Martin</strong>, <strong>Geoff Emerick</strong> e <strong>Ken Townsend</strong> trasformarono queste macchine da semplici strumenti di archiviazione in laboratori di sintesi. L'introduzione del registratore a 4 piste Studer J37 permise ai Beatles di registrare basi ritmiche su una traccia, ridurle tramite <em>bouncing</em> (riversamento) e liberare spazio per orchestrazioni, cori e nastri riprodotti al contrario.
+        </p>
+</div>
+</section>
+<!-- Section 3: Principi e Strumenti -->
+<section class="space-y-space-lg" id="principi-strumenti">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">03 · PRINCIPI E STRUMENTI</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Fisica del nastro e architettura delle macchine
+      </h2>
+<!-- 2 Widescreen Vector SVG Technical Diagram Containers (16:9 / 1040x480 style) -->
+<div class="space-y-space-lg">
+<!-- Diagram 1: Percorso del nastro e testine -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">DIAGRAMMA 4.1 · PERCORSO DEL NASTRO E TESTINE</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">15 IPS · 38,1 cm/s</span>
+</div>
+<div class="w-full aspect-[16/9] bg-surface-container-lowest rounded-lg border border-outline-variant/60 flex items-center justify-center p-space-md overflow-hidden">
+<svg class="w-full h-full" fill="none" viewbox="0 0 1040 480" xmlns="http://www.w3.org/2000/svg">
+<!-- Grid lines -->
+<line stroke="#414753" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="1040" y1="120" y2="120"></line>
+<line stroke="#414753" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="1040" y1="240" y2="240"></line>
+<line stroke="#414753" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="1040" y1="360" y2="360"></line>
+<!-- Supply & Take-up Reels -->
+<circle cx="220" cy="170" fill="#181c22" r="110" stroke="#96ccff" stroke-width="2.5"></circle>
+<circle cx="220" cy="170" fill="#0a0e14" r="32" stroke="#96ccff" stroke-width="2"></circle>
+<text fill="#dfe2eb" font-family="Inter" font-size="14" font-weight="600" text-anchor="middle" x="220" y="310">BOBINA DEBITRICE</text>
+<circle cx="820" cy="170" fill="#181c22" r="110" stroke="#96ccff" stroke-width="2.5"></circle>
+<circle cx="820" cy="170" fill="#0a0e14" r="32" stroke="#96ccff" stroke-width="2"></circle>
+<text fill="#dfe2eb" font-family="Inter" font-size="14" font-weight="600" text-anchor="middle" x="820" y="310">BOBINA RECEVENTE</text>
+<!-- Tape Path -->
+<path d="M 110 170 L 110 380 L 930 380 L 930 170" fill="none" stroke="#96ccff" stroke-width="3"></path>
+<!-- Heads -->
+<rect fill="#1c2026" height="40" rx="4" stroke="#f0c04d" stroke-width="2" width="70" x="360" y="340"></rect>
+<text fill="#f0c04d" font-family="Inter" font-size="13" font-weight="600" text-anchor="middle" x="395" y="405">ERASE</text>
+<rect fill="#1c2026" height="40" rx="4" stroke="#96ccff" stroke-width="2" width="70" x="485" y="340"></rect>
+<text fill="#96ccff" font-family="Inter" font-size="13" font-weight="600" text-anchor="middle" x="520" y="405">RECORD</text>
+<rect fill="#1c2026" height="40" rx="4" stroke="#aac7ff" stroke-width="2" width="70" x="610" y="340"></rect>
+<text fill="#aac7ff" font-family="Inter" font-size="13" font-weight="600" text-anchor="middle" x="645" y="405">REPRO</text>
+<!-- Capstan & Pinch Roller -->
+<circle cx="750" cy="362" fill="#31353c" r="18" stroke="#96ccff" stroke-width="2"></circle>
+<circle cx="750" cy="400" fill="#aac7ff" r="12"></circle>
+<text fill="#c1c6d6" font-family="Inter" font-size="12" text-anchor="middle" x="750" y="435">CAPSTAN</text>
+</svg>
+</div>
+</div>
+<!-- Diagram 2: Curva di Isteresi e Saturazione -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">DIAGRAMMA 4.2 · SATURAZIONE MAGNETICA E BIAS</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">COMPRESIONE NATURALE</span>
+</div>
+<div class="w-full aspect-[16/9] bg-surface-container-lowest rounded-lg border border-outline-variant/60 flex items-center justify-center p-space-md overflow-hidden">
+<svg class="w-full h-full" fill="none" viewbox="0 0 1040 480" xmlns="http://www.w3.org/2000/svg">
+<!-- Axes -->
+<line stroke="#414753" stroke-width="1.5" x1="520" x2="520" y1="40" y2="440"></line>
+<line stroke="#414753" stroke-width="1.5" x1="120" x2="920" y1="240" y2="240"></line>
+<!-- Linear Ideal -->
+<line stroke="#8b919f" stroke-dasharray="6 6" stroke-width="1.5" x1="200" x2="840" y1="400" y2="80"></line>
+<!-- Saturation S-Curve -->
+<path d="M 160 390 C 320 390, 420 320, 520 240 C 620 160, 720 90, 880 90" fill="none" stroke="#96ccff" stroke-width="3.5"></path>
+<!-- Labels -->
+<text fill="#96ccff" font-family="Inter" font-size="14" font-weight="600" x="860" y="75">+3 dB SATURAZIONE</text>
+<text fill="#c1c6d6" font-family="Inter" font-size="13" x="540" y="60">FLUSSO MAGNETICO (nWb/m)</text>
+<text fill="#c1c6d6" font-family="Inter" font-size="13" x="840" y="265">CORRENTE INGRESSO</text>
+</svg>
+</div>
+</div>
+</div>
+<!-- 3 Machine Specification Cards ("Architettura & Impatto musicale") -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg pt-space-md">
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">1964 · SVIZZERA</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs mb-space-sm">Studer J37</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant mb-space-md">
+              Registratore a 4 piste su nastro da 1 pollice, dotato di 52 valvole termoioniche.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/60">
+<span class="font-caption-tech text-caption-tech text-secondary block">Architettura &amp; Impatto musicale</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">Rese possibile <em>Sgt. Pepper's</em> tramite bouncing preciso senza perdita di fase.</span>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">1958 · REGNO UNITO</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs mb-space-sm">EMI BTR2 / BTR3</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant mb-space-md">
+              Macchine mono e stereo progettate internamente da EMI per il mastering e il tape delay.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/60">
+<span class="font-caption-tech text-caption-tech text-secondary block">Architettura &amp; Impatto musicale</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">Cuore del sistema <em>ADT (Artificial Double Tracking)</em> ideato da Ken Townsend.</span>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg flex flex-col justify-between">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">1962 · REGNO UNITO</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs mb-space-sm">Console REDD.51</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant mb-space-md">
+              Banco valvolare a 8 canali con amplificatori modulari V72 e equalizzatori passivi.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/60">
+<span class="font-caption-tech text-caption-tech text-secondary block">Architettura &amp; Impatto musicale</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">Calore armonico in ingresso e routing flessibile verso le camere d'eco.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Casi Studio: Dalla Tecnica allo Stile -->
+<section class="space-y-space-lg" id="casi-studio">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">04 · CASI STUDIO: DALLA TECNICA ALLO STILE</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        ADT, Varispeed e Tape Loops in azione
+      </h2>
+<!-- 16:9 YouTube nocookie embed card -->
+<div class="bg-surface-container border border-outline-variant rounded-xl overflow-hidden">
+<div class="aspect-video w-full bg-surface-container-lowest">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" class="w-full h-full" frameborder="0" src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0" title="Abbey Road Tape Techniques">
+</iframe>
+</div>
+<div class="p-space-md flex items-center justify-between border-t border-outline-variant">
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">Documentario tecnico · Dimostrazione ADT e Varispeed su Studer J37</span>
+<span class="font-caption-tech text-caption-tech text-secondary">16:9 HD</span>
+</div>
+</div>
+<!-- Custom HTML5 WAV Lab Audio Player -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">CAMPIONE WAV · LABORATORIO LITM</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Confronto: Segnale Pulito vs. Saturazione Nastro +3 dB</h3>
+</div>
+<span class="font-caption-tech text-caption-tech text-primary tabular-nums bg-surface-container-high px-space-sm py-space-xs rounded-lg" id="wav-timecode">00:00 / 00:32</span>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:opacity-90 active:scale-95 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" id="wav-play-btn">
+<span class="material-symbols-outlined" id="wav-play-icon">play_arrow</span>
+</button>
+<div class="flex-1 space-y-space-xs">
+<div class="w-full h-10 bg-surface-container-lowest rounded-lg border border-outline-variant/60 relative overflow-hidden cursor-pointer flex items-center px-space-sm gap-1" id="wav-scrubber-track">
+<div class="absolute inset-y-0 left-0 bg-secondary/20 border-r-2 border-secondary w-0 pointer-events-none transition-all duration-75" id="wav-progress-bar"></div>
+<!-- Visual waveform bars -->
+<div class="w-full flex items-center justify-between gap-0.5 h-6 z-10 pointer-events-none">
+<span class="w-1 bg-secondary/60 h-3 rounded-full"></span>
+<span class="w-1 bg-secondary/80 h-5 rounded-full"></span>
+<span class="w-1 bg-secondary h-6 rounded-full"></span>
+<span class="w-1 bg-secondary/70 h-4 rounded-full"></span>
+<span class="w-1 bg-secondary/90 h-5 rounded-full"></span>
+<span class="w-1 bg-secondary/50 h-2 rounded-full"></span>
+<span class="w-1 bg-secondary h-6 rounded-full"></span>
+<span class="w-1 bg-secondary/80 h-4 rounded-full"></span>
+<span class="w-1 bg-secondary/60 h-3 rounded-full"></span>
+<span class="w-1 bg-secondary h-5 rounded-full"></span>
+<span class="w-1 bg-secondary/70 h-4 rounded-full"></span>
+<span class="w-1 bg-secondary/90 h-6 rounded-full"></span>
+<span class="w-1 bg-secondary/50 h-3 rounded-full"></span>
+<span class="w-1 bg-secondary/80 h-5 rounded-full"></span>
+<span class="w-1 bg-secondary h-4 rounded-full"></span>
+<span class="w-1 bg-secondary/60 h-2 rounded-full"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Guida all'Ascolto -->
+<section class="space-y-space-lg" id="guida-ascolto">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">05 · GUIDA ALL'ASCOLTO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Tre brani chiave da analizzare
+      </h2>
+<div class="space-y-space-md">
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg flex flex-col md:flex-row md:items-start gap-space-md">
+<span class="font-caption-tech text-caption-tech tabular-nums bg-secondary-container/30 text-secondary border border-secondary/40 px-space-sm py-space-xs rounded-lg shrink-0 w-fit">0:00</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Beatles — Tomorrow Never Knows (1966)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">
+              Ingresso immediato dei cinque <em>tape loops</em> preparati da Paul McCartney e riprodotti simultaneamente su macchine BTR3 collegate in rete tra le sale di controllo di Abbey Road.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg flex flex-col md:flex-row md:items-start gap-space-md">
+<span class="font-caption-tech text-caption-tech tabular-nums bg-secondary-container/30 text-secondary border border-secondary/40 px-space-sm py-space-xs rounded-lg shrink-0 w-fit">1:15</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Beatles — Strawberry Fields Forever (1967)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">
+              Punto di giunzione (<em>edit</em>) tra la Take 7 in tonalità di La maggiore e la Take 26 in Si bemolle, rallentata tramite Varispeed per far coincidere intonazione e tempo.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg flex flex-col md:flex-row md:items-start gap-space-md">
+<span class="font-caption-tech text-caption-tech tabular-nums bg-secondary-container/30 text-secondary border border-secondary/40 px-space-sm py-space-xs rounded-lg shrink-0 w-fit">2:40</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Pink Floyd — Money (1973)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">
+              Ritorno del loop ritmico in 7/4 costruito da Roger Waters tagliando e incollando manualmente segmenti di nastro magnetico registrati con suoni di monete e registratori di cassa.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: La Playlist del Capitolo -->
+<section class="space-y-space-lg" id="playlist-capitolo">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">06 · LA PLAYLIST DEL CAPITOLO</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-tertiary-container/20 text-tertiary border border-tertiary/40 font-label-eyebrow text-label-eyebrow">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+              18 BRANI CERTIFICATI ISRC
+            </span>
+<h2 class="font-headline-md text-headline-md text-on-surface pt-space-xs">
+              Abbey Road &amp; L'Era del Nastro Magnetico
+            </h2>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">
+              A cura di Prof. Giacomo Zavattoni · Selezione accademica LIMEC SSML Milano
+            </p>
+</div>
+<a class="inline-flex items-center justify-center gap-space-xs bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-full hover:opacity-90 transition-all duration-150 shrink-0" href="https://open.spotify.com" rel="noopener noreferrer" target="_blank">
+            APRI IN SPOTIFY ↗
+          </a>
+</div>
+<!-- Locked 352px-tall embedded Spotify playlist player -->
+<div class="w-full h-[352px] rounded-xl overflow-hidden border border-outline-variant bg-surface-container">
+<iframe allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" frameborder="0" height="352" loading="lazy" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4o1oenSJRJd?utm_source=generator&amp;theme=0" style="border-radius:12px" width="100%">
+</iframe>
+</div>
+</div>
+</section>
+<!-- Section 7: Laboratorio Interattivo (Web Audio API DSP Simulator) -->
+<section class="space-y-space-lg" id="laboratorio-interattivo">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">07 · LABORATORIO INTERATTIVO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Simulatore DSP: Saturazione Nastro &amp; Wow/Flutter
+      </h2>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg space-y-space-lg">
+<!-- Real-time Waveform Canvas -->
+<div class="w-full h-44 bg-surface-container-lowest rounded-lg border border-outline-variant relative overflow-hidden">
+<canvas class="w-full h-full block" id="dsp-canvas"></canvas>
+<span class="absolute top-2 left-3 font-caption-tech text-caption-tech text-secondary">OSCILLOSCOPIO REAL-TIME · WEB AUDIO API</span>
+</div>
+<!-- Tactile Controls -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-high border border-outline-variant rounded-lg p-space-md space-y-space-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-lg text-label-lg text-on-surface" for="ctrl-drive">Saturazione (Drive)</label>
+<span class="font-caption-tech text-caption-tech text-secondary tabular-nums" id="val-drive">35%</span>
+</div>
+<input class="w-full cursor-pointer" id="ctrl-drive" max="100" min="0" type="range" value="35"/>
+</div>
+<div class="bg-surface-container-high border border-outline-variant rounded-lg p-space-md space-y-space-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-lg text-label-lg text-on-surface" for="ctrl-flutter">Wow &amp; Flutter</label>
+<span class="font-caption-tech text-caption-tech text-secondary tabular-nums" id="val-flutter">15%</span>
+</div>
+<input class="w-full cursor-pointer" id="ctrl-flutter" max="100" min="0" type="range" value="15"/>
+</div>
+<div class="bg-surface-container-high border border-outline-variant rounded-lg p-space-md flex items-center justify-between">
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block">Generatore Test</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">Onda sinusoidale 220 Hz</span>
+</div>
+<button class="bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 active:scale-95 transition-all duration-150" id="dsp-toggle-btn">
+              Avvia Audio
+            </button>
+</div>
+</div>
+<!-- 3-step experimentation guide -->
+<div class="border-t border-outline-variant pt-space-md grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">PASSO 01</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Premi <strong>Avvia Audio</strong> per attivare l'oscillatore di riferimento a 220 Hz.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">PASSO 02</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Aumenta la <strong>Saturazione</strong> oltre il 70% per osservare l'arrotondamento dei picchi sull'oscilloscopio.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">PASSO 03</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Alza <strong>Wow &amp; Flutter</strong> per simulare l'instabilità meccanica del capstan.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 8: Sintesi e Glossario -->
+<section class="space-y-space-xl" id="sintesi-glossario">
+<div class="space-y-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">08 · SINTESI E GLOSSARIO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Concetti chiave del capitolo
+        </h2>
+<!-- 5 Key Takeaways Card -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">5 Punti Fondamentali</h3>
+<ul class="space-y-space-sm font-body-ui text-body-ui text-on-surface-variant list-disc list-inside">
+<li>Il nastro magnetico ha trasformato il suono da evento effimero a materia fisica editabile nello spazio.</li>
+<li>La saturazione magnetica introduce armoniche pari e dispari che agiscono come compressione musicale naturale.</li>
+<li>Il registratore a 4 piste Studer J37 ha permesso il <em>bouncing</em> e la stratificazione orchestrale complessa.</li>
+<li>L'<em>ADT (Artificial Double Tracking)</em> ha sostituito il raddoppio vocale manuale tramite ritardo a nastro.</li>
+<li>Il <em>Varispeed</em> ha consentito di alterare simultaneamente intonazione, timbro e durata temporale.</li>
+</ul>
+</div>
+<!-- 6-Term Essential Glossary -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md">
+<h4 class="font-label-lg text-label-lg text-secondary">Bias (Corrente di polarizzazione)</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">Segnale ultrasonico sommato all'audio per linearizzare la risposta magnetica del nastro.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md">
+<h4 class="font-label-lg text-label-lg text-secondary">Bouncing (Riversamento)</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">Tecnica di missaggio di più tracce su una sola pista libera per ottenere nuove tracce disponibili.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md">
+<h4 class="font-label-lg text-label-lg text-secondary">ADT (Artificial Double Tracking)</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">Raddoppio artificiale ottenuto inviando il segnale alla testina di riproduzione di un secondo registratore.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md">
+<h4 class="font-label-lg text-label-lg text-secondary">Tape Loop</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">Anello chiuso di nastro magnetico che riproduce ciclicamente un frammento sonoro.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md">
+<h4 class="font-label-lg text-label-lg text-secondary">Varispeed</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">Variazione controllata della velocità di scorrimento del nastro per modificare altezza e tempo.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md">
+<h4 class="font-label-lg text-label-lg text-secondary">Wow &amp; Flutter</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">Fluttuazioni lente (Wow) o rapide (Flutter) dell'intonazione dovute a irregolarità meccaniche.</p>
+</div>
+</div>
+</div>
+<!-- 2-Column Bibliography-style Bottom Navigation -->
+<div class="border-t border-outline-variant pt-space-xl grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">SOMMARIO DEL CAPITOLO</span>
+<ul class="space-y-space-xs font-body-ui text-body-ui text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#problema-creativo">01 · Il Problema Creativo</a></li>
+<li><a class="hover:text-primary transition-colors" href="#storia-protagonisti">02 · La Storia e i Protagonisti</a></li>
+<li><a class="hover:text-primary transition-colors" href="#principi-strumenti">03 · Principi e Strumenti</a></li>
+<li><a class="hover:text-primary transition-colors" href="#casi-studio">04 · Casi Studio</a></li>
+<li><a class="hover:text-primary transition-colors" href="#laboratorio-interattivo">07 · Laboratorio Interattivo</a></li>
+</ul>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">INDICE DEL VOLUME &amp; RISORSE</span>
+<ul class="space-y-space-xs font-body-ui text-body-ui text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">← Capitolo 03: Microfoni e Preamplificatori</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">→ Capitolo 05: Sintesi Analogica e Modulare</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Bibliografia Accademica Completa</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Simulatore Esame Finale</a></li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline-variant w-full mt-space-xl">
+<div class="w-full px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-space-md">
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">
+        © A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano
+      </p>
+<div class="flex flex-wrap items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Moduli del Corso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Bibliografia Accademica</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Note Legali</a>
+</div>
+</div>
+</footer>
+<script>
+    // WAV Lab Audio Player Simulation
+    const wavPlayBtn = document.getElementById('wav-play-btn');
+    const wavPlayIcon = document.getElementById('wav-play-icon');
+    const wavProgressBar = document.getElementById('wav-progress-bar');
+    const wavTimecode = document.getElementById('wav-timecode');
+    const wavTrack = document.getElementById('wav-scrubber-track');
+    let wavPlaying = false;
+    let wavSeconds = 0;
+    let wavInterval = null;
+
+    function updateWavUI() {
+      const pct = (wavSeconds / 32) * 100;
+      wavProgressBar.style.width = `${pct}%`;
+      const secStr = String(Math.floor(wavSeconds)).padStart(2, '0');
+      wavTimecode.textContent = `00:${secStr} / 00:32`;
+    }
+
+    wavPlayBtn.addEventListener('click', () => {
+      wavPlaying = !wavPlaying;
+      wavPlayIcon.textContent = wavPlaying ? 'pause' : 'play_arrow';
+      if (wavPlaying) {
+        wavInterval = setInterval(() => {
+          wavSeconds += 0.25;
+          if (wavSeconds >= 32) {
+            wavSeconds = 0;
+            wavPlaying = false;
+            wavPlayIcon.textContent = 'play_arrow';
+            clearInterval(wavInterval);
+          }
+          updateWavUI();
+        }, 250);
+      } else {
+        clearInterval(wavInterval);
+      }
+    });
+
+    wavTrack.addEventListener('click', (e) => {
+      const rect = wavTrack.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      wavSeconds = ratio * 32;
+      updateWavUI();
+    });
+
+    // Web Audio API DSP Simulator
+    const dspToggleBtn = document.getElementById('dsp-toggle-btn');
+    const ctrlDrive = document.getElementById('ctrl-drive');
+    const ctrlFlutter = document.getElementById('ctrl-flutter');
+    const valDrive = document.getElementById('val-drive');
+    const valFlutter = document.getElementById('val-flutter');
+    const canvas = document.getElementById('dsp-canvas');
+    const ctx = canvas.getContext('2d');
+
+    let audioCtx = null;
+    let osc = null;
+    let lfo = null;
+    let lfoGain = null;
+    let shaper = null;
+    let analyser = null;
+    let isDspRunning = false;
+    let animId = null;
+
+    function makeDistortionCurve(amount) {
+      const k = amount * 2;
+      const n_samples = 44100;
+      const curve = new Float32Array(n_samples);
+      const deg = Math.PI / 180;
+      for (let i = 0; i < n_samples; ++i) {
+        const x = (i * 2) / n_samples - 1;
+        curve[i] = ((3 + k) * x * 20 * deg) / (Math.PI + k * Math.abs(x));
+      }
+      return curve;
+    }
+
+    function drawWaveform() {
+      canvas.width = canvas.clientWidth;
+      canvas.height = canvas.clientHeight;
+      ctx.fillStyle = '#0a0e14';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = '#96ccff';
+      ctx.beginPath();
+
+      if (isDspRunning && analyser) {
+        const bufferLength = analyser.frequencyBinCount;
+        const dataArray = new Uint8Array(bufferLength);
+        analyser.getByteTimeDomainData(dataArray);
+        const sliceWidth = canvas.width / bufferLength;
+        let x = 0;
+        for (let i = 0; i < bufferLength; i++) {
+          const v = dataArray[i] / 128.0;
+          const y = (v * canvas.height) / 2;
+          if (i === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+          x += sliceWidth;
+        }
+      } else {
+        ctx.moveTo(0, canvas.height / 2);
+        ctx.lineTo(canvas.width, canvas.height / 2);
+      }
+      ctx.stroke();
+      animId = requestAnimationFrame(drawWaveform);
+    }
+
+    drawWaveform();
+
+    dspToggleBtn.addEventListener('click', () => {
+      if (!isDspRunning) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        osc = audioCtx.createOscillator();
+        osc.type = 'sine';
+        osc.frequency.value = 220;
+
+        lfo = audioCtx.createOscillator();
+        lfo.frequency.value = 4.5;
+        lfoGain = audioCtx.createGain();
+        lfoGain.gain.value = (ctrlFlutter.value / 100) * 8;
+        lfo.connect(lfoGain);
+        lfoGain.connect(osc.frequency);
+
+        shaper = audioCtx.createWaveShaper();
+        shaper.curve = makeDistortionCurve(Number(ctrlDrive.value));
+
+        const masterGain = audioCtx.createGain();
+        masterGain.gain.value = 0.25;
+
+        analyser = audioCtx.createAnalyser();
+        analyser.fftSize = 1024;
+
+        osc.connect(shaper);
+        shaper.connect(masterGain);
+        masterGain.connect(analyser);
+        analyser.connect(audioCtx.destination);
+
+        osc.start();
+        lfo.start();
+        isDspRunning = true;
+        dspToggleBtn.textContent = 'Ferma Audio';
+      } else {
+        osc.stop();
+        lfo.stop();
+        audioCtx.close();
+        isDspRunning = false;
+        dspToggleBtn.textContent = 'Avvia Audio';
+      }
+    });
+
+    ctrlDrive.addEventListener('input', (e) => {
+      valDrive.textContent = `${e.target.value}%`;
+      if (shaper) shaper.curve = makeDistortionCurve(Number(e.target.value));
+    });
+
+    ctrlFlutter.addEventListener('input', (e) => {
+      valFlutter.textContent = `${e.target.value}%`;
+      if (lfoGain) lfoGain.gain.value = (e.target.value / 100) * 8;
+    });
+  </script>
+</body></html>

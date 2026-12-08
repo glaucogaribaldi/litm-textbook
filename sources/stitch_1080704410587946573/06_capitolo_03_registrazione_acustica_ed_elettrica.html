@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capitolo 03 — Registrazione Acustica ed Elettrica | LITM</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#414753",
+            "on-surface": "#dfe2eb",
+            "surface-variant": "#31353c",
+            "outline": "#8b919f",
+            "on-error": "#690005",
+            "secondary": "#96ccff",
+            "inverse-primary": "#005cba",
+            "on-secondary": "#003353",
+            "primary-container": "#418fff",
+            "inverse-surface": "#dfe2eb",
+            "surface-container": "#1c2026",
+            "on-primary-fixed": "#001b3e",
+            "secondary-fixed": "#cee5ff",
+            "surface": "#10141a",
+            "inverse-on-surface": "#2d3137",
+            "tertiary-fixed": "#ffdf9c",
+            "error": "#ffb4ab",
+            "on-secondary-fixed-variant": "#004a76",
+            "on-primary": "#002f65",
+            "on-secondary-fixed": "#001d32",
+            "surface-tint": "#aac7ff",
+            "on-surface-variant": "#c1c6d6",
+            "surface-container-low": "#181c22",
+            "on-tertiary-fixed": "#251a00",
+            "on-tertiary": "#3f2e00",
+            "primary-fixed-dim": "#aac7ff",
+            "on-background": "#dfe2eb",
+            "error-container": "#93000a",
+            "on-primary-container": "#002959",
+            "surface-container-lowest": "#0a0e14",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "secondary-container": "#0168a2",
+            "on-primary-fixed-variant": "#00458e",
+            "surface-dim": "#10141a",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#f0c04d",
+            "surface-container-high": "#262a31",
+            "background": "#10141a",
+            "surface-bright": "#353940",
+            "tertiary": "#f0c04d",
+            "tertiary-container": "#b58a17",
+            "surface-container-highest": "#31353c",
+            "on-secondary-container": "#c9e3ff",
+            "primary-fixed": "#d7e3ff",
+            "primary": "#aac7ff",
+            "secondary-fixed-dim": "#96ccff",
+            "on-tertiary-container": "#372700"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-eyebrow": ["Inter"],
+            "body-ui": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "caption-tech": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "chapter-lead": ["Newsreader"],
+            "body-editorial": ["Newsreader"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "body-ui": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "display-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "caption-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "chapter-lead": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+            "body-editorial": ["18.5px", { "lineHeight": "32px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    input[type="range"].studio-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"].studio-slider::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: #31353c;
+    }
+    input[type="range"].studio-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #aac7ff;
+      border: 2px solid #0a0e14;
+      margin-top: -6px;
+      box-shadow: 0 0 0 2px rgba(170, 199, 255, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-ui text-body-ui antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant">
+<div class="flex justify-between items-center w-full px-space-md md:px-space-xl py-space-md max-w-7xl mx-auto gap-space-md">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight truncate" href="#">
+        LITM — Laboratorio di Innovazione e Tecnologia Musicale
+      </a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Home</a>
+<a class="text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 font-label-lg text-label-lg" href="#">Moduli</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Bibliografia</a>
+</nav>
+<div class="flex items-center gap-space-sm shrink-0">
+<button aria-label="Bibliografia" class="p-space-sm rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" type="button">
+<span class="material-symbols-outlined">menu_book</span>
+</button>
+<a class="bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 active:scale-98 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" href="#">
+          Inizia Esame
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Centered Reading Column (760-960px) -->
+<main class="max-w-[880px] mx-auto px-space-md md:px-space-xl py-space-xl space-y-space-xl">
+<!-- Editorial Banner -->
+<section class="space-y-space-md pb-space-lg border-b border-outline-variant">
+<div class="inline-flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg bg-surface-container-high border border-outline-variant">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-eyebrow text-label-eyebrow text-primary">CAPITOLO 03 · LABORATORIO LITM</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+        Registrazione Acustica ed Elettrica
+      </h1>
+<p class="font-chapter-lead text-chapter-lead italic text-on-surface-variant">
+        Dal fonografo a cilindri di Edison al microfono a condensatore e alle valvole termoioniche: la nascita della fonografia moderna.
+      </p>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant font-caption-tech text-caption-tech text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-base">schedule</span>
+          Tempo di lettura: 17 min
+        </span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant font-caption-tech text-caption-tech text-secondary">
+<span class="material-symbols-outlined text-secondary text-base">tune</span>
+          1 Laboratorio DSP Interattivo
+        </span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant font-caption-tech text-caption-tech text-tertiary">
+<span class="material-symbols-outlined text-tertiary text-base">headphones</span>
+          3 Analisi d'ascolto
+        </span>
+</div>
+</section>
+<!-- Sezione 01: Il Problema Creativo -->
+<section class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 01 · IL PROBLEMA CREATIVO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Catturare la voce senza elettricità
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface-variant">
+<p>
+          Prima del 1925, l'intera industria discografica si fondava su un paradosso fisico: imprimere l'energia meccanica di un'intera orchestra o di una voce lirica su un supporto solido sfruttando esclusivamente la pressione dell'aria. Senza amplificazione elettronica, ogni decibel inciso sul cilindro di cera o sul disco di gommalacca doveva provenire direttamente dai polmoni del cantante o dalle casse armoniche degli strumenti.
+        </p>
+<p>
+          Questo limite impose un'estetica forzata. I cantanti dovevano letteralmente sporgersi dentro enormi trombe coniche di ottone, mentre gli arrangiamenti orchestrali venivano riscritti sostituendo i contrabbassi con i più penetranti sousafoni. La banda passante era severamente ristretta tra i 168 Hz e i 2.000 Hz, tagliando fuori sia il calore delle basse frequenze sia la brillantezza delle consonanti e degli armonici superiori.
+        </p>
+</div>
+</section>
+<!-- Sezione 02: La Storia e i Protagonisti -->
+<section class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 02 · LA STORIA E I PROTAGONISTI</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Da Thomas Edison ed Emile Berliner alla Western Electric
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface-variant">
+<p>
+          Nel 1877, Thomas Alva Edison presentò il fonografo a cilindri con incisione verticale (a profondità variabile), concepito inizialmente come macchina per dettatura d'ufficio. Dieci anni più tardi, Emile Berliner brevettò il grammofono, sostituendo il cilindro con il disco piatto e introducendo l'incisione laterale: una scelta meccanica che rese possibile la duplicazione industriale tramite stampaggio.
+        </p>
+<p>
+          La svolta definitiva arrivò nei laboratori della Western Electric tra il 1917 e il 1925. L'invenzione del microfono a condensatore di Edward Wente, unita all'amplificatore a valvole termoioniche (triodo) di Lee De Forest, permise di convertire le variazioni di pressione sonora in segnali elettrici modulabili, inaugurando l'era della registrazione elettrica ortofonica.
+        </p>
+</div>
+<!-- Framed Historical Figure Placeholder -->
+<figure class="bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+<div class="aspect-[16/9] w-full bg-surface-container-low relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A high-detail historical archival photograph in dark studio tones showing an authentic 1877 Edison tinfoil cylinder phonograph beside an 1887 Emile Berliner flat-disc gramophone with a brass acoustic horn on a dark mahogany workbench. Dramatic, focused museum spotlighting against a deep obsidian background, warm tube-gold metallic reflections on the brass and steel mechanisms, evoking editorial minimalism and tactile studio hardware." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2MaACLhJ0FwAXW2G5Y5A0i-xpkS2gkJWw0R6mmeEfaphFXQNihTGfCrOlVORz_37qL2958L_SSwNoRdrq4rPXCkKqHOxN-CLMUl2VzL0LsJG1tkr9_NzRPr_wdxEmWniczoeQtog1HVYUCInII8M7aCM0qOiCmBQiSyWSRQVEQLZMHGpo3evJI4-aghHpxyYfsINeul016u3Kldc5031Ipb2P57duFXG57sdaiW4"/>
+</div>
+<figcaption class="px-space-lg py-space-md border-t border-outline-variant flex items-center justify-between gap-space-md">
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">
+            Figura 3.1 — Fonografo a cilindri di Edison e Grammofono a dischi di Berliner, fine XIX secolo.
+          </span>
+<span class="px-space-sm py-space-xs rounded-lg bg-tertiary-container/20 text-tertiary font-caption-tech text-caption-tech shrink-0">
+            ARCHIVIO STORICO
+          </span>
+</figcaption>
+</figure>
+</section>
+<!-- Sezione 03: Principi e Strumenti -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 03 · PRINCIPI E STRUMENTI</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Catene di trasduzione a confronto
+        </h2>
+</div>
+<!-- Diagramma 3.1 -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">Diagramma 3.1 — Catena di Registrazione Acustica a Tromba</span>
+<span class="font-caption-tech text-caption-tech text-tertiary">1877 – 1924</span>
+</div>
+<svg class="w-full h-auto rounded-xl bg-surface-container-lowest border border-outline-variant" viewbox="0 0 1040 480" xmlns="http://www.w3.org/2000/svg">
+<!-- Acoustic Wave -->
+<path d="M 70 240 Q 95 180 120 240 T 170 240" fill="none" stroke="#96ccff" stroke-width="3"></path>
+<text fill="#c1c6d6" font-family="Inter" font-size="16" text-anchor="middle" x="120" y="310">Onda Sonora</text>
+<text fill="#8b919f" font-family="Inter" font-size="13" text-anchor="middle" x="120" y="332">(Energia Acustica)</text>
+<!-- Horn -->
+<polygon fill="#1c2026" points="210,130 430,220 430,260 210,350" stroke="#f0c04d" stroke-width="2.5"></polygon>
+<text fill="#dfe2eb" font-family="Inter" font-size="16" font-weight="600" text-anchor="middle" x="320" y="245">Tromba Conica</text>
+<text fill="#8b919f" font-family="Inter" font-size="13" text-anchor="middle" x="320" y="390">Concentrazione Pressione</text>
+<!-- Diaphragm -->
+<rect fill="#262a31" height="140" rx="4" stroke="#aac7ff" stroke-width="2.5" width="24" x="460" y="170"></rect>
+<text fill="#aac7ff" font-family="Inter" font-size="15" font-weight="600" text-anchor="middle" x="472" y="145">Diaframma</text>
+<text fill="#8b919f" font-family="Inter" font-size="13" text-anchor="middle" x="472" y="345">Mica / Vetro</text>
+<!-- Stylus Linkage -->
+<line stroke="#dfe2eb" stroke-width="3" x1="484" x2="640" y1="240" y2="240"></line>
+<polygon fill="#f0c04d" points="640,240 660,290 620,290"></polygon>
+<text fill="#dfe2eb" font-family="Inter" font-size="15" font-weight="600" text-anchor="middle" x="640" y="205">Puntina Incisore</text>
+<!-- Wax Disc / Cylinder -->
+<rect fill="#181c22" height="55" rx="8" stroke="#414753" stroke-width="2" width="340" x="600" y="295"></rect>
+<path d="M 620 315 Q 640 305 660 315 T 700 315 T 740 315 T 780 315 T 820 315 T 860 315 T 900 315" fill="none" stroke="#96ccff" stroke-width="2"></path>
+<text fill="#c1c6d6" font-family="Inter" font-size="16" text-anchor="middle" x="770" y="385">Matrice in Cera (168 Hz – 2 kHz)</text>
+</svg>
+</div>
+<!-- Diagramma 3.2 -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">Diagramma 3.2 — Trasduzione Elettromagnetica e Amplificazione Valvolare</span>
+<span class="font-caption-tech text-caption-tech text-primary">1925 – OGGI</span>
+</div>
+<svg class="w-full h-auto rounded-xl bg-surface-container-lowest border border-outline-variant" viewbox="0 0 1040 480" xmlns="http://www.w3.org/2000/svg">
+<!-- Condenser Mic -->
+<rect fill="#1c2026" height="130" rx="12" stroke="#96ccff" stroke-width="2.5" width="160" x="70" y="175"></rect>
+<text fill="#dfe2eb" font-family="Inter" font-size="16" font-weight="600" text-anchor="middle" x="150" y="235">Microfono</text>
+<text fill="#96ccff" font-family="Inter" font-size="13" text-anchor="middle" x="150" y="258">Condensatore Wente</text>
+<!-- Arrow 1 -->
+<line stroke="#aac7ff" stroke-dasharray="6,4" stroke-width="2.5" x1="230" x2="320" y1="240" y2="240"></line>
+<!-- Tube Amp -->
+<rect fill="#1c2026" height="170" rx="12" stroke="#f0c04d" stroke-width="2.5" width="210" x="320" y="155"></rect>
+<circle cx="425" cy="215" fill="none" r="24" stroke="#f0c04d" stroke-width="2"></circle>
+<text fill="#dfe2eb" font-family="Inter" font-size="16" font-weight="600" text-anchor="middle" x="425" y="275">Amplificatore</text>
+<text fill="#f0c04d" font-family="Inter" font-size="13" text-anchor="middle" x="425" y="298">Valvole Termoioniche</text>
+<!-- Arrow 2 -->
+<line stroke="#aac7ff" stroke-width="2.5" x1="530" x2="620" y1="240" y2="240"></line>
+<!-- Electromagnetic Cutterhead -->
+<rect fill="#1c2026" height="130" rx="12" stroke="#aac7ff" stroke-width="2.5" width="190" x="620" y="175"></rect>
+<text fill="#dfe2eb" font-family="Inter" font-size="16" font-weight="600" text-anchor="middle" x="715" y="235">Testina Incisione</text>
+<text fill="#aac7ff" font-family="Inter" font-size="13" text-anchor="middle" x="715" y="258">Elettromagnetica</text>
+<!-- Output -->
+<rect fill="#181c22" height="90" rx="8" stroke="#414753" stroke-width="2" width="130" x="850" y="195"></rect>
+<text fill="#dfe2eb" font-family="Inter" font-size="15" font-weight="600" text-anchor="middle" x="915" y="235">Disco Master</text>
+<text fill="#8b919f" font-family="Inter" font-size="12" text-anchor="middle" x="915" y="256">50 Hz – 10 kHz</text>
+<line stroke="#aac7ff" stroke-width="2.5" x1="810" x2="850" y1="240" y2="240"></line>
+</svg>
+</div>
+<!-- 3 Hardware Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<article class="bg-surface-container border border-outline-variant border-l-4 border-l-tertiary rounded-full p-space-lg space-y-space-sm">
+<span class="font-caption-tech text-caption-tech text-tertiary">1877 · BREVETTO US 200,521</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Fonografo di Edison</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Incisione verticale su cilindro ricoperto di stagnola o cera. Primo dispositivo capace di registrare e riprodurre la voce umana.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant border-l-4 border-l-tertiary rounded-full p-space-lg space-y-space-sm">
+<span class="font-caption-tech text-caption-tech text-tertiary">1887 · BREVETTO US 372,786</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Grammofono di Berliner</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Introduce il disco piatto in gommalacca e l'incisione laterale, rendendo possibile la produzione in serie tramite stampaggio.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant border-l-4 border-l-primary rounded-full p-space-lg space-y-space-sm">
+<span class="font-caption-tech text-caption-tech text-primary">1917 · WESTERN ELECTRIC</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Microfono a Condensatore Wente</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Trasduttore elettrostatico ad alta fedeltà che, abbinato alle valvole termoioniche, rese obsoleta la tromba acustica.
+          </p>
+</article>
+</div>
+</section>
+<!-- Sezione 04: Casi Studio: Dalla Tecnica allo Stile -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 04 · CASI STUDIO: DALLA TECNICA ALLO STILE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          L'impatto estetico della rivoluzione elettrica
+        </h2>
+</div>
+<!-- 16:9 YouTube nocookie embed placeholder -->
+<div class="bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+<div class="aspect-video w-full bg-surface-container-lowest flex flex-col items-center justify-center p-space-lg text-center space-y-space-sm">
+<span class="material-symbols-outlined text-primary text-4xl">smart_display</span>
+<p class="font-label-lg text-label-lg text-on-surface">Video Documentario: La Transizione dal 1924 al 1925</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">Embed YouTube-nocookie (16:9) · Dimostrazione comparativa in studio</p>
+</div>
+</div>
+<!-- Custom HTML5 WAV Lab Audio Player -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<span class="font-caption-tech text-caption-tech text-secondary">LABORATORIO AUDIO WAV · A/B TEST</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              Confronto: Incisione Acustica a Tromba vs. Incisione Elettrica 1925
+            </h3>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-high p-space-xs rounded-xl border border-outline-variant shrink-0">
+<button class="px-space-sm py-space-xs rounded-lg font-caption-tech text-caption-tech bg-primary-container text-on-primary-container transition-all" id="ab-btn-a" type="button">
+              A: Acustica (1918)
+            </button>
+<button class="px-space-sm py-space-xs rounded-lg font-caption-tech text-caption-tech text-on-surface-variant hover:text-on-surface transition-all" id="ab-btn-b" type="button">
+              B: Elettrica (1925)
+            </button>
+</div>
+</div>
+<div class="flex items-center gap-space-md bg-surface-container-low p-space-md rounded-xl border border-outline-variant">
+<button class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0 hover:opacity-90 transition-all" id="lab-play-btn" type="button">
+<span class="material-symbols-outlined" id="lab-play-icon">play_arrow</span>
+</button>
+<div class="flex-1 space-y-space-xs">
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-1/3 transition-all duration-150" id="lab-progress"></div>
+</div>
+<div class="flex justify-between font-caption-tech text-caption-tech text-on-surface-variant tabular-nums">
+<span id="lab-time">00:14</span>
+<span>00:45</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 05: Guida all'Ascolto -->
+<section class="space-y-space-md">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 05 · GUIDA ALL'ASCOLTO</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Tre brani chiave dell'evoluzione fonografica
+        </h2>
+</div>
+<div class="space-y-space-sm">
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md flex items-start gap-space-md">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-high font-caption-tech text-caption-tech text-tertiary tabular-nums shrink-0">0:00</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Enrico Caruso — Vesti la giubba (1907)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Esempio apicale di registrazione acustica a tromba: proiezione vocale estrema per sovrastare il fruscio meccanico della cera.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md flex items-start gap-space-md">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-high font-caption-tech text-caption-tech text-secondary tabular-nums shrink-0">1:15</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Bessie Smith — St. Louis Blues (1925)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Transizione verso la ripresa elettrica: maggiore definizione delle basse frequenze dell'armonium e della dinamica blues.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md flex items-start gap-space-md">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-high font-caption-tech text-caption-tech text-primary tabular-nums shrink-0">2:30</span>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Bing Crosby — Crooning &amp; Microfono</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              La nascita dello stile confidenziale: il microfono a condensatore permette di sussurrare e sfruttare l'effetto prossimità.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 06: La Playlist del Capitolo -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<span class="inline-block px-space-sm py-space-xs rounded-lg bg-secondary-container text-on-secondary-container font-label-eyebrow text-label-eyebrow">
+            18 BRANI CERTIFICATI ISRC
+          </span>
+<h2 class="font-headline-md text-headline-md text-on-surface">
+            Era Acustica &amp; Rivoluzione Elettrica
+          </h2>
+</div>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-90 transition-all shrink-0" href="#">
+          APRI IN SPOTIFY ↗
+        </a>
+</div>
+<!-- 352px embedded player area -->
+<div class="h-[352px] w-full rounded-xl bg-surface-container border border-outline-variant flex flex-col items-center justify-center p-space-lg text-center space-y-space-sm">
+<span class="material-symbols-outlined text-secondary text-4xl">library_music</span>
+<p class="font-label-lg text-label-lg text-on-surface">Spotify Master Console — Capitolo 03</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">Area player integrato (352px) · Selezione storica 1902–1934</p>
+</div>
+</section>
+<!-- Sezione 07: Laboratorio Interattivo -->
+<section class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">SEZIONE 07 · LABORATORIO INTERATTIVO</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">
+            Simulatore DSP: Filtro Banda Stretta Acustica &amp; Saturazione Valvolare
+          </h2>
+</div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-90 transition-all shrink-0" id="dsp-toggle-btn" type="button">
+<span class="material-symbols-outlined text-lg" id="dsp-btn-icon">play_arrow</span>
+<span id="dsp-btn-label">Avvia Audio</span>
+</button>
+</div>
+<!-- Real-time Waveform Canvas -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md">
+<canvas class="w-full h-40 block" height="160" id="dsp-canvas" width="800"></canvas>
+</div>
+<!-- Tactile Sliders -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="space-y-space-sm bg-surface-container-low p-space-md rounded-xl border border-outline-variant">
+<div class="flex justify-between items-center">
+<label class="font-label-lg text-label-lg text-on-surface" for="slider-bw">Banda Passante (Hz)</label>
+<span class="font-caption-tech text-caption-tech text-secondary tabular-nums" id="val-bw">1200 Hz</span>
+</div>
+<input class="w-full studio-slider" id="slider-bw" max="5000" min="300" type="range" value="1200"/>
+</div>
+<div class="space-y-space-sm bg-surface-container-low p-space-md rounded-xl border border-outline-variant">
+<div class="flex justify-between items-center">
+<label class="font-label-lg text-label-lg text-on-surface" for="slider-tube">Calore Valvolare (%)</label>
+<span class="font-caption-tech text-caption-tech text-tertiary tabular-nums" id="val-tube">35 %</span>
+</div>
+<input class="w-full studio-slider" id="slider-tube" max="100" min="0" type="range" value="35"/>
+</div>
+</div>
+<!-- 3-step experimentation guide -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-sm border-t border-outline-variant">
+<div class="space-y-space-xs">
+<span class="font-caption-tech text-caption-tech text-primary">STEP 01</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Avvia l'oscillatore e imposta la banda passante a 1200 Hz per simulare la tromba acustica.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-caption-tech text-caption-tech text-primary">STEP 02</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Aumenta gradualmente il Calore Valvolare oltre il 60% per osservare le armoniche pari.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-caption-tech text-caption-tech text-primary">STEP 03</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Estendi la banda a 5000 Hz per percepire la chiarezza dell'incisione elettrica.</p>
+</div>
+</div>
+</section>
+<!-- Sezione 08: Sintesi e Glossario -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 08 · SINTESI E GLOSSARIO</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Punti chiave e terminologia tecnica
+        </h2>
+</div>
+<!-- 5 Key Takeaways Card -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">5 Concetti Fondamentali</h3>
+<ul class="space-y-space-sm font-body-ui text-body-ui text-on-surface-variant list-disc pl-space-lg">
+<li>La registrazione acustica (1877–1924) dipendeva interamente dalla pressione sonora diretta senza amplificazione.</li>
+<li>Il grammofono di Berliner introdusse il disco piatto e l'incisione laterale, abilitando la duplicazione industriale.</li>
+<li>Il microfono a condensatore di Wente (1917) e il triodo valvolare resero possibile la trasduzione elettrica.</li>
+<li>La banda passante si estese da 168–2000 Hz fino a oltre 50–10000 Hz con l'incisione ortofonica del 1925.</li>
+<li>Il microfono trasformò lo stile vocale, sostituendo la proiezione operistica con l'intimità del crooning.</li>
+</ul>
+</div>
+<!-- 6-term Glossary -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Fonografo</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Apparecchio inventato da Edison nel 1877 basato su cilindri rotanti e incisione verticale.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Grammofono</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Sistema brevettato da Berliner nel 1887 che utilizza dischi piatti e puntina a movimento laterale.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Incisione Laterale</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Modulazione del solco sul piano orizzontale, più resistente all'usura e facile da stampare in serie.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Trasduttore</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Dispositivo che converte una grandezza fisica (pressione acustica) in un segnale elettrico.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Valvola Termoionica</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Componente elettronico attivo capace di amplificare segnali audio deboli tramite flusso di elettroni nel vuoto.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Crooning</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Tecnica vocale intima e ravvicinata resa possibile dall'alta sensibilità del microfono elettrico.</p>
+</div>
+</div>
+<!-- 2-column Bottom Chapter Navigation -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-md border-t border-outline-variant">
+<a class="bg-surface-container border border-outline-variant rounded-xl p-space-md hover:bg-surface-container-high transition-all flex items-center gap-space-md" href="#">
+<span class="material-symbols-outlined text-on-surface-variant">arrow_back</span>
+<div>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">PRECEDENTE</span>
+<p class="font-label-lg text-label-lg text-on-surface">Capitolo 02 — Acustica e Psicoacustica</p>
+</div>
+</a>
+<a class="bg-surface-container border border-outline-variant rounded-xl p-space-md hover:bg-surface-container-high transition-all flex items-center justify-end gap-space-md text-right" href="#">
+<div>
+<span class="font-caption-tech text-caption-tech text-primary">PROSSIMO CAPITOLO</span>
+<p class="font-label-lg text-label-lg text-on-surface">Capitolo 04 — Il Nastro Magnetico e il Multitraccia</p>
+</div>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Shared Footer -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline-variant mt-space-xl">
+<div class="w-full px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-space-md">
+<p class="font-caption-tech text-caption-tech text-on-surface-variant dark:text-on-surface-variant">
+        © A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano
+      </p>
+<div class="flex flex-wrap items-center gap-space-lg">
+<a class="text-primary dark:text-primary font-label-lg text-label-lg hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Moduli del Corso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Bibliografia Accademica</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Note Legali</a>
+</div>
+</div>
+</footer>
+<script>
+    // A/B Lab Player Toggle
+    const abBtnA = document.getElementById('ab-btn-a');
+    const abBtnB = document.getElementById('ab-btn-b');
+    const labPlayBtn = document.getElementById('lab-play-btn');
+    const labPlayIcon = document.getElementById('lab-play-icon');
+    let isLabPlaying = false;
+
+    abBtnA.addEventListener('click', () => {
+      abBtnA.className = 'px-space-sm py-space-xs rounded-lg font-caption-tech text-caption-tech bg-primary-container text-on-primary-container transition-all';
+      abBtnB.className = 'px-space-sm py-space-xs rounded-lg font-caption-tech text-caption-tech text-on-surface-variant hover:text-on-surface transition-all';
+    });
+
+    abBtnB.addEventListener('click', () => {
+      abBtnB.className = 'px-space-sm py-space-xs rounded-lg font-caption-tech text-caption-tech bg-primary-container text-on-primary-container transition-all';
+      abBtnA.className = 'px-space-sm py-space-xs rounded-lg font-caption-tech text-caption-tech text-on-surface-variant hover:text-on-surface transition-all';
+    });
+
+    labPlayBtn.addEventListener('click', () => {
+      isLabPlaying = !isLabPlaying;
+      labPlayIcon.textContent = isLabPlaying ? 'pause' : 'play_arrow';
+    });
+
+    // DSP Simulator Canvas & Web Audio API
+    const canvas = document.getElementById('dsp-canvas');
+    const ctx = canvas.getContext('2d');
+    const sliderBw = document.getElementById('slider-bw');
+    const sliderTube = document.getElementById('slider-tube');
+    const valBw = document.getElementById('val-bw');
+    const valTube = document.getElementById('val-tube');
+    const dspToggleBtn = document.getElementById('dsp-toggle-btn');
+    const dspBtnIcon = document.getElementById('dsp-btn-icon');
+    const dspBtnLabel = document.getElementById('dsp-btn-label');
+
+    let audioCtx = null;
+    let osc = null;
+    let filter = null;
+    let isDspActive = false;
+    let phase = 0;
+
+    function drawWaveform() {
+      const w = canvas.width;
+      const h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+
+      const bw = parseFloat(sliderBw.value);
+      const tube = parseFloat(sliderTube.value) / 100;
+
+      ctx.strokeStyle = '#96ccff';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+
+      for (let x = 0; x < w; x++) {
+        const t = (x / w) * Math.PI * 6 + phase;
+        let yVal = Math.sin(t) * (bw / 5000) * 0.6 + Math.sin(t * 2) * tube * 0.35;
+        yVal = Math.tanh(yVal * (1 + tube * 2));
+        const y = h / 2 + yVal * (h * 0.38);
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+
+      if (isDspActive) {
+        phase += 0.08;
+      }
+      requestAnimationFrame(drawWaveform);
+    }
+    drawWaveform();
+
+    sliderBw.addEventListener('input', () => {
+      valBw.textContent = sliderBw.value + ' Hz';
+      if (filter) filter.frequency.value = parseFloat(sliderBw.value);
+    });
+
+    sliderTube.addEventListener('input', () => {
+      valTube.textContent = sliderTube.value + ' %';
+    });
+
+    dspToggleBtn.addEventListener('click', () => {
+      if (!isDspActive) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        osc = audioCtx.createOscillator();
+        filter = audioCtx.createBiquadFilter();
+        const gain = audioCtx.createGain();
+
+        osc.type = 'sawtooth';
+        osc.frequency.value = 110;
+        filter.type = 'lowpass';
+        filter.frequency.value = parseFloat(sliderBw.value);
+        gain.gain.value = 0.08;
+
+        osc.connect(filter);
+        filter.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+
+        isDspActive = true;
+        dspBtnIcon.textContent = 'stop';
+        dspBtnLabel.textContent = 'Ferma Audio';
+      } else {
+        if (osc) osc.stop();
+        if (audioCtx) audioCtx.close();
+        isDspActive = false;
+        dspBtnIcon.textContent = 'play_arrow';
+        dspBtnLabel.textContent = 'Avvia Audio';
+      }
+    });
+  </script>
+</body></html>

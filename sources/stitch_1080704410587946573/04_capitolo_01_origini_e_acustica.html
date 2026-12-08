@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capitolo 01: Origini e Acustica — LITM</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#10141a",
+            "secondary-fixed-dim": "#96ccff",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "on-error": "#690005",
+            "secondary-fixed": "#cee5ff",
+            "on-tertiary-fixed": "#251a00",
+            "surface-variant": "#31353c",
+            "surface-container-low": "#181c22",
+            "primary-fixed-dim": "#aac7ff",
+            "on-tertiary": "#3f2e00",
+            "on-primary-container": "#002959",
+            "primary-fixed": "#d7e3ff",
+            "surface-tint": "#aac7ff",
+            "tertiary-fixed-dim": "#f0c04d",
+            "inverse-primary": "#005cba",
+            "on-tertiary-container": "#372700",
+            "inverse-on-surface": "#2d3137",
+            "on-secondary-fixed-variant": "#004a76",
+            "on-primary-fixed-variant": "#00458e",
+            "tertiary-container": "#b58a17",
+            "on-secondary-fixed": "#001d32",
+            "surface-container-high": "#262a31",
+            "on-error-container": "#ffdad6",
+            "background": "#10141a",
+            "tertiary-fixed": "#ffdf9c",
+            "inverse-surface": "#dfe2eb",
+            "secondary-container": "#0168a2",
+            "surface-bright": "#353940",
+            "on-primary-fixed": "#001b3e",
+            "on-primary": "#002f65",
+            "primary-container": "#418fff",
+            "error-container": "#93000a",
+            "on-secondary-container": "#c9e3ff",
+            "surface-container-lowest": "#0a0e14",
+            "surface-container-highest": "#31353c",
+            "tertiary": "#f0c04d",
+            "on-surface": "#dfe2eb",
+            "on-surface-variant": "#c1c6d6",
+            "outline-variant": "#414753",
+            "primary": "#aac7ff",
+            "secondary": "#96ccff",
+            "on-secondary": "#003353",
+            "surface-container": "#1c2026",
+            "outline": "#8b919f",
+            "surface": "#10141a",
+            "on-background": "#dfe2eb",
+            "error": "#ffb4ab"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "margin": "1.5rem"
+          },
+          "fontFamily": {
+            "caption-tech": ["Inter"],
+            "body-ui": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-eyebrow": ["Inter"],
+            "body-editorial": ["Newsreader"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "chapter-lead": ["Newsreader"],
+            "label-lg": ["Inter"]
+          },
+          "fontSize": {
+            "caption-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-ui": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "body-editorial": ["18.5px", { "lineHeight": "32px", "fontWeight": "400" }],
+            "display-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "chapter-lead": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 9999px;
+      background: #31353c;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -5px;
+      background-color: #aac7ff;
+      height: 16px;
+      width: 16px;
+      border-radius: 9999px;
+      border: 2px solid #002959;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-ui text-body-ui antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- 1. TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant">
+<div class="flex justify-between items-center w-full px-space-xl py-space-md max-w-7xl mx-auto">
+<div class="flex items-center gap-space-lg">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight" href="#">
+          LITM — Laboratorio di Innovazione e Tecnologia Musicale
+        </a>
+</div>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Home</a>
+<a class="text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 font-label-lg text-label-lg" href="#">Moduli</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Bibliografia</a>
+</nav>
+<div class="flex items-center gap-space-md">
+<button aria-label="menu_book" class="p-space-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-150" type="button">
+<span class="material-symbols-outlined">menu_book</span>
+</button>
+<a class="bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 active:scale-98 transition-all duration-150" href="#">
+          Inizia Esame
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Centered Reading Column (760–960px) -->
+<main class="max-w-[920px] mx-auto px-space-md md:px-space-xl py-space-xl space-y-16">
+<!-- 2. Banner Editoriale di Capitolo -->
+<section class="pt-space-md pb-space-lg border-b border-outline-variant">
+<div class="inline-flex items-center px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-label-eyebrow text-label-eyebrow mb-space-md">
+        CAPITOLO 01 · LABORATORIO LITM
+      </div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-space-md">
+        Origini e Acustica
+      </h1>
+<p class="font-chapter-lead text-chapter-lead italic text-on-surface-variant mb-space-lg">
+        Dalla fisica delle onde meccaniche alla psicoacustica fondamentale: come la vibrazione, la risonanza e la percezione uditiva definiscono il suono musicale.
+      </p>
+<div class="flex flex-wrap items-center gap-space-md font-caption-tech text-caption-tech text-outline tabular-nums">
+<span class="inline-flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+          Tempo di lettura: 16 min
+        </span>
+<span>·</span>
+<span class="inline-flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+          1 Laboratorio DSP interattivo
+        </span>
+<span>·</span>
+<span class="inline-flex items-center gap-space-xs text-tertiary">
+<span class="material-symbols-outlined text-[16px]">headphones</span>
+          3 Analisi d'ascolto
+        </span>
+</div>
+</section>
+<!-- 3. Sezione 01 — IL PROBLEMA CREATIVO -->
+<section class="space-y-space-md">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 01 · IL PROBLEMA CREATIVO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Comprendere l'invisibile: dalla vibrazione alla percezione
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface/90">
+<p>
+          Prima che esistessero i sintetizzatori, i microfoni o le workstation digitali, la musica era già un fenomeno fisico governato dalle leggi della meccanica. Ogni suono nasce da una perturbazione: una corda pizzicata, una colonna d'aria messa in movimento o una membrana percossa generano variazioni periodiche di pressione che si propagano attraverso un mezzo elastico come l'aria.
+        </p>
+<p>
+          Il paradosso fondamentale dell'acustica risiede però nel passaggio tra l'evento fisico oggettivo e l'esperienza soggettiva dell'ascoltatore. Ciò che chiamiamo altezza, intensità o timbro non esiste in quanto tale nello spazio esterno: sono traduzioni neurali che l'apparato uditivo e la corteccia cerebrale elaborano a partire da oscillazioni molecolari invisibili. Comprendere questo ponte tra fisica e psicoacustica è il primo passo indispensabile per padroneggiare qualsiasi tecnologia musicale moderna.
+        </p>
+</div>
+</section>
+<!-- 4. Sezione 02 — LA STORIA E I PROTAGONISTI -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 02 · LA STORIA E I PROTAGONISTI</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Da Pitagora e Helmholtz alla psicoacustica moderna
+        </h2>
+</div>
+<p class="font-body-editorial text-body-editorial text-on-surface/90">
+        Nel VI secolo a.C., la scuola pitagorica intuì per la prima volta che gli intervalli musicali consonanti corrispondevano a rapporti matematici semplici tra lunghezze di corde vibranti. Ma fu solo nell'Ottocento, con l'opera monumentale di Hermann von Helmholtz <em>Sulle sensazioni di tono</em> (1863), che l'acustica divenne una scienza sperimentale capace di scomporre il timbro nelle sue componenti armoniche elementari, gettando le basi per la sintesi additiva e l'analisi spettrale contemporanea.
+      </p>
+<figure class="bg-surface-container border border-outline-variant rounded-full p-space-md md:p-space-lg overflow-hidden">
+<img class="w-full h-72 md:h-96 object-cover rounded-xl mb-space-md" data-alt="A detailed historical scientific photograph of brass spherical Helmholtz resonators arranged on a dark wooden laboratory table in a dimly lit 19th-century acoustics workshop. Warm tungsten rim lighting highlights the metallic patina and precision openings of the brass spheres against a deep studio obsidian background, evoking an academic monograph and tactile studio hardware aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDABk3DIN-h3ExxsLw2_7-7WJa1ROntZWykZ1eNAs-MxDs0qZELpRfFu2Q6r9MK7NE3RyZ65yrqswYQdSR2SyE6Q1CLh78cVIYgNb-A4OTdIftyjygsqb6tTyppieW4RzHM0Vj5FQ1nuogaRAQMi7FcCmOKX_340pMORLMSDOQcH4Y6dpRlzq0BRpQk7PN2O1T9WGm-QtLSN5HNb2Ed4ZC3WdoJYYbl0BbaFQlTy6w"/>
+<figcaption class="text-center font-caption-tech text-caption-tech text-on-surface-variant">
+          Figura 1.1 — Risuonatori sferici di Helmholtz (1863) per l'analisi spettrale delle armoniche
+        </figcaption>
+</figure>
+</section>
+<!-- 5. Sezione 03 — PRINCIPI E STRUMENTI -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 03 · PRINCIPI E STRUMENTI</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Fisica del suono e propagazione delle onde
+        </h2>
+</div>
+<!-- Diagramma 1.1 -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md md:p-space-lg space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">DIAGRAMMA 1.1</span>
+<span class="font-caption-tech text-caption-tech text-outline">1040 × 480 · ONDA LONGITUDINALE</span>
+</div>
+<svg class="w-full h-auto rounded-xl bg-surface-container-lowest border border-outline-variant/60" viewbox="0 0 1040 480">
+<defs>
+<lineargradient id="waveGrad1" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#96ccff" stop-opacity="0.2"></stop>
+<stop offset="50%" stop-color="#aac7ff" stop-opacity="1"></stop>
+<stop offset="100%" stop-color="#96ccff" stop-opacity="0.2"></stop>
+</lineargradient>
+</defs>
+<!-- Grid lines -->
+<line stroke="#414753" stroke-dasharray="6 6" stroke-width="1.5" x1="60" x2="980" y1="240" y2="240"></line>
+<line stroke="#414753" stroke-width="1.5" x1="60" x2="60" y1="100" y2="380"></line>
+<!-- Sine Wave -->
+<path d="M 60 240 C 135 110, 215 110, 290 240 C 365 370, 445 370, 520 240 C 595 110, 675 110, 750 240 C 825 370, 905 370, 980 240" fill="none" stroke="url(#waveGrad1)" stroke-width="4"></path>
+<!-- Wavelength bracket -->
+<line stroke="#f0c04d" stroke-width="2" x1="175" x2="635" y1="90" y2="90"></line>
+<line stroke="#f0c04d" stroke-width="2" x1="175" x2="175" y1="82" y2="98"></line>
+<line stroke="#f0c04d" stroke-width="2" x1="635" x2="635" y1="82" y2="98"></line>
+<text fill="#f0c04d" font-family="Inter" font-size="15" font-weight="600" text-anchor="middle" x="405" y="75">Lunghezza d'onda (λ)</text>
+<!-- Amplitude arrow -->
+<line stroke="#96ccff" stroke-width="2" x1="175" x2="175" y1="240" y2="142"></line>
+<polygon fill="#96ccff" points="175,135 170,147 180,147"></polygon>
+<text fill="#96ccff" font-family="Inter" font-size="14" font-weight="600" x="190" y="195">Ampiezza (A)</text>
+<!-- Labels -->
+<text fill="#dfe2eb" font-family="Inter" font-size="14" font-weight="600" text-anchor="middle" x="175" y="420">Compressione (+P)</text>
+<text fill="#c1c6d6" font-family="Inter" font-size="14" font-weight="600" text-anchor="middle" x="405" y="420">Rarefazione (-P)</text>
+<text fill="#dfe2eb" font-family="Inter" font-size="14" font-weight="600" text-anchor="middle" x="635" y="420">Compressione (+P)</text>
+</svg>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">
+          Propagazione dell'onda longitudinale: alternanza di zone di compressione e rarefazione, lunghezza d'onda λ e ampiezza.
+        </p>
+</div>
+<!-- Diagramma 1.2 -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md md:p-space-lg space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">DIAGRAMMA 1.2</span>
+<span class="font-caption-tech text-caption-tech text-outline">1040 × 480 · SPETTRO ARMONICO</span>
+</div>
+<svg class="w-full h-auto rounded-xl bg-surface-container-lowest border border-outline-variant/60" viewbox="0 0 1040 480">
+<!-- Axes -->
+<line stroke="#414753" stroke-width="2" x1="80" x2="960" y1="390" y2="390"></line>
+<line stroke="#414753" stroke-width="2" x1="80" x2="80" y1="70" y2="390"></line>
+<!-- Bars -->
+<rect fill="#aac7ff" height="290" rx="6" width="64" x="170" y="100"></rect>
+<rect fill="#96ccff" height="200" rx="6" width="64" x="370" y="190"></rect>
+<rect fill="#96ccff" fill-opacity="0.75" height="140" rx="6" width="64" x="570" y="250"></rect>
+<rect fill="#96ccff" fill-opacity="0.55" height="95" rx="6" width="64" x="770" y="295"></rect>
+<!-- Labels -->
+<text fill="#dfe2eb" font-family="Inter" font-size="15" font-weight="700" text-anchor="middle" x="202" y="425">f₀ (Fondamentale)</text>
+<text fill="#c1c6d6" font-family="Inter" font-size="15" font-weight="600" text-anchor="middle" x="402" y="425">2f₀ (Ottava)</text>
+<text fill="#c1c6d6" font-family="Inter" font-size="15" font-weight="600" text-anchor="middle" x="602" y="425">3f₀ (Quinta)</text>
+<text fill="#c1c6d6" font-family="Inter" font-size="15" font-weight="600" text-anchor="middle" x="802" y="425">4f₀ (Doppia Ottava)</text>
+<text fill="#aac7ff" font-family="Inter" font-size="14" font-weight="700" text-anchor="middle" x="202" y="88">100%</text>
+<text fill="#96ccff" font-family="Inter" font-size="14" font-weight="600" text-anchor="middle" x="402" y="178">50%</text>
+<text fill="#96ccff" font-family="Inter" font-size="14" font-weight="600" text-anchor="middle" x="602" y="238">33%</text>
+<text fill="#96ccff" font-family="Inter" font-size="14" font-weight="600" text-anchor="middle" x="802" y="283">25%</text>
+</svg>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">
+          Serie armonica e spettro di frequenza: relazione tra frequenza fondamentale f₀ e armoniche superiori (2f₀, 3f₀, 4f₀).
+        </p>
+</div>
+<!-- 3 Card Hardware / Strumenti Storici -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<article class="bg-surface-container border border-outline-variant border-l-[3px] border-l-tertiary rounded-full p-space-lg space-y-space-sm">
+<div class="inline-block px-space-sm py-space-xs rounded bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech">VI SEC. A.C.</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Monocordo Pitagorico</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Corda tesa su cassa armonica con ponticello mobile. Dimostrò la relazione matematica tra lunghezza della corda e altezza percepita.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant border-l-[3px] border-l-tertiary rounded-full p-space-lg space-y-space-sm">
+<div class="inline-block px-space-sm py-space-xs rounded bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech">1863</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Risuonatore di Helmholtz</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Sfera cava in ottone tarata su una singola frequenza di risonanza, capace di isolare acusticamente le singole armoniche di un suono complesso.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant border-l-[3px] border-l-tertiary rounded-full p-space-lg space-y-space-sm">
+<div class="inline-block px-space-sm py-space-xs rounded bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech">1867</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Diapason di Koenig</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Set di diapason elettromagnetici di precisione usati per la sintesi additiva meccanica e la verifica sperimentale dei battimenti.
+          </p>
+</article>
+</div>
+</section>
+<!-- 6. Sezione 04 — CASI STUDIO: DALLA TECNICA ALLO STILE -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 04 · CASI STUDIO: DALLA TECNICA ALLO STILE</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Risonanza, inviluppo e timbro in azione
+        </h2>
+</div>
+<!-- Box Video 16:9 -->
+<div class="bg-surface-container border border-outline-variant rounded-full overflow-hidden">
+<div class="aspect-video bg-surface-container-lowest flex flex-col items-center justify-center p-space-lg text-center relative">
+<span class="material-symbols-outlined text-primary text-[56px] mb-space-sm">play_circle</span>
+<p class="font-label-lg text-label-lg text-on-surface max-w-md">
+            Documentario tecnico — Dimostrazione di risonanza acustica e serie armonica
+          </p>
+<span class="font-caption-tech text-caption-tech text-outline mt-space-xs">16:9 HD · ARCHIVIO DIDATTICO LITM</span>
+</div>
+</div>
+<!-- Player Audio WAV Custom -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div>
+<div class="font-label-eyebrow text-label-eyebrow text-secondary">CAMPIONE WAV · LABORATORIO LITM</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-space-xs">
+              Confronto: Onda Sinusoidale Pura vs. Suono Complesso con Armoniche
+            </div>
+</div>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant tabular-nums" id="wav-timecode">00:00 / 00:28</span>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:opacity-90 transition-all" id="wav-play-btn" type="button">
+<span class="material-symbols-outlined" id="wav-play-icon">play_arrow</span>
+</button>
+<div class="flex-1 h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-0 transition-all duration-150" id="wav-progress"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Sezione 05 — GUIDA ALL'ASCOLTO -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 05 · GUIDA ALL'ASCOLTO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Tre brani chiave da analizzare
+        </h2>
+</div>
+<div class="space-y-space-md">
+<article class="bg-surface-container border border-outline-variant rounded-full p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-secondary/15 text-secondary font-caption-tech text-caption-tech tabular-nums">0:00</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Gérard Grisey — Partiels (1975)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Orchestrazione spettrale basata sull'analisi acustica di un singolo Mi grave di trombone: le armoniche diventano strumenti reali.
+            </p>
+</div>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-full p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-secondary/15 text-secondary font-caption-tech text-caption-tech tabular-nums">1:15</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Alvin Lucier — I Am Sitting in a Room (1969)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Dimostrazione radicale della risonanza ambientale: la voce registrata e riprodotta ciclicamente si trasforma nelle frequenze risonanti della stanza.
+            </p>
+</div>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-full p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-secondary/15 text-secondary font-caption-tech text-caption-tech tabular-nums">2:30</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Éliane Radigue — Adnos I (1974)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Esplorazione psicoacustica dei battimenti e delle onde stazionarie su sintetizzatore modulare ARP 2500.
+            </p>
+</div>
+</article>
+</div>
+</section>
+<!-- 8. Sezione 06 — LA PLAYLIST DEL CAPITOLO -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 06 · LA PLAYLIST DEL CAPITOLO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Ascolti selezionati su Spotify
+        </h2>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<span class="inline-block px-space-sm py-space-xs rounded bg-secondary-container text-on-secondary-container font-label-eyebrow text-label-eyebrow">
+              18 BRANI CERTIFICATI ISRC
+            </span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Origini, Acustica &amp; Timbro</h3>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">
+              A cura di Prof. Giacomo Zavattoni · Selezione accademica LIMEC SSML Milano
+            </p>
+</div>
+<a class="inline-flex items-center justify-center px-space-md py-space-sm rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-90 transition-all" href="https://open.spotify.com" rel="noopener noreferrer" target="_blank">
+            APRI IN SPOTIFY ↗
+          </a>
+</div>
+<iframe allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" class="w-full rounded-xl border border-outline-variant" height="352" loading="lazy" src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator&amp;theme=0" title="Playlist Spotify Origini, Acustica &amp; Timbro">
+</iframe>
+</div>
+</section>
+<!-- 9. Sezione 07 — LABORATORIO INTERATTIVO -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 07 · LABORATORIO INTERATTIVO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Simulatore DSP: Generatore di Armoniche &amp; Legge di Weber-Fechner
+        </h2>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-lg">
+<!-- Oscilloscopio Real-Time -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-sm">
+<canvas class="w-full h-44 rounded-lg" height="200" id="oscilloscope" width="840"></canvas>
+</div>
+<!-- Controlli Tattili -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="bg-surface-container-high border border-outline-variant rounded-xl p-space-md space-y-space-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-lg text-label-lg text-on-surface" for="freq-slider">Frequenza Fondamentale (Hz)</label>
+<span class="font-caption-tech text-caption-tech text-secondary tabular-nums" id="freq-val">220 Hz</span>
+</div>
+<input class="w-full" id="freq-slider" max="880" min="110" type="range" value="220"/>
+</div>
+<div class="bg-surface-container-high border border-outline-variant rounded-xl p-space-md space-y-space-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-lg text-label-lg text-on-surface" for="harm-slider">Contenuto Armonico (%)</label>
+<span class="font-caption-tech text-caption-tech text-secondary tabular-nums" id="harm-val">35 %</span>
+</div>
+<input class="w-full" id="harm-slider" max="100" min="0" type="range" value="35"/>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface-container-high border border-outline-variant rounded-xl p-space-md">
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">Generatore Test Web Audio API</div>
+<div class="font-caption-tech text-caption-tech text-on-surface-variant">Sintesi additiva in tempo reale (f₀ + 2f₀ + 3f₀)</div>
+</div>
+<button class="px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-90 transition-all" id="dsp-toggle-btn" type="button">
+            Avvia Audio
+          </button>
+</div>
+<!-- Guida in 3 step -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-sm border-t border-outline-variant">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">PASSO 01</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Imposta il contenuto armonico a 0% e avvia l'audio per osservare un'onda sinusoidale pura.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">PASSO 02</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Aumenta gradualmente le armoniche al 60% e nota come cambia la forma d'onda e il timbro.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">PASSO 03</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Raddoppia la frequenza (es. da 220 Hz a 440 Hz) per verificare la percezione logaritmica d'ottava.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Sezione 08 — SINTESI E GLOSSARIO -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 08 · SINTESI E GLOSSARIO</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Concetti chiave del capitolo
+        </h2>
+</div>
+<!-- Card 5 Punti Fondamentali -->
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-lg space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">5 Punti Fondamentali</h3>
+<ul class="space-y-space-sm font-body-editorial text-body-editorial text-on-surface/90 list-disc pl-space-lg">
+<li>Il suono è un'onda meccanica longitudinale che necessita di un mezzo elastico per propagarsi.</li>
+<li>La frequenza (Hz) determina l'altezza percepita; l'ampiezza (dB) determina l'intensità sonora.</li>
+<li>I suoni musicali reali sono complessi: contengono una fondamentale e una serie di armoniche superiori.</li>
+<li>La risonanza amplifica selettivamente specifiche frequenze in base alla geometria del corpo vibrante.</li>
+<li>La percezione umana segue leggi logaritmiche (Weber-Fechner) sia per l'altezza che per l'intensità.</li>
+</ul>
+</div>
+<!-- Griglia 6 Termini Essenziali -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Frequenza (Hz)</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Numero di cicli completi di oscillazione al secondo; definisce l'altezza del suono.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Ampiezza (dB)</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Entità dello spostamento di pressione dell'onda; correlata al volume percepito.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Timbro</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Qualità sonora che distingue due strumenti a parità di altezza e intensità.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Serie Armonica</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Successione di frequenze multiple intere della frequenza fondamentale f₀.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Risonanza</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Amplificazione naturale di un sistema quando eccitato alla sua frequenza propria.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-full p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Legge di Weber-Fechner</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">La sensazione percepita cresce in proporzione al logaritmo dello stimolo fisico.</p>
+</div>
+</div>
+<!-- Footer di navigazione a 2 colonne -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg pt-space-lg border-t border-outline-variant">
+<div class="bg-surface-container-low border border-outline-variant rounded-full p-space-lg space-y-space-sm">
+<div class="font-label-eyebrow text-label-eyebrow text-outline">SOMMARIO DEL CAPITOLO</div>
+<ul class="space-y-space-xs font-body-ui text-body-ui text-on-surface-variant">
+<li>01. Il Problema Creativo</li>
+<li>02. La Storia e i Protagonisti</li>
+<li>03. Principi e Strumenti</li>
+<li>07. Laboratorio DSP Interattivo</li>
+</ul>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-full p-space-lg space-y-space-sm flex flex-col justify-between">
+<div>
+<div class="font-label-eyebrow text-label-eyebrow text-outline">INDICE DEL VOLUME &amp; RISORSE</div>
+<p class="font-body-ui text-body-ui text-on-surface-variant mt-space-xs">
+              Prosegui il percorso accademico con il modulo successivo del corso LITM.
+            </p>
+</div>
+<a class="inline-flex items-center justify-between px-space-md py-space-sm rounded-xl bg-surface-container-high border border-outline-variant text-primary font-label-lg text-label-lg hover:bg-surface-variant transition-all" href="#">
+<span>Capitolo 02: Notazione e Stampa Musicale</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- 11. Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline-variant">
+<div class="w-full px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-space-md">
+<div class="font-caption-tech text-caption-tech text-on-surface-variant dark:text-on-surface-variant">
+        © A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano
+      </div>
+<div class="flex flex-wrap items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Moduli del Corso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Bibliografia Accademica</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Note Legali</a>
+</div>
+</div>
+</footer>
+<script>
+    // Custom WAV Player simulation
+    const wavBtn = document.getElementById('wav-play-btn');
+    const wavIcon = document.getElementById('wav-play-icon');
+    const wavProgress = document.getElementById('wav-progress');
+    const wavTime = document.getElementById('wav-timecode');
+    let wavPlaying = false;
+    let wavSec = 0;
+    let wavInterval = null;
+
+    wavBtn.addEventListener('click', () => {
+      wavPlaying = !wavPlaying;
+      wavIcon.textContent = wavPlaying ? 'pause' : 'play_arrow';
+      if (wavPlaying) {
+        wavInterval = setInterval(() => {
+          wavSec = (wavSec + 1) % 29;
+          wavProgress.style.width = ((wavSec / 28) * 100) + '%';
+          wavTime.textContent = `00:${String(wavSec).padStart(2, '0')} / 00:28`;
+          if (wavSec === 0) {
+            wavPlaying = false;
+            wavIcon.textContent = 'play_arrow';
+            clearInterval(wavInterval);
+          }
+        }, 1000);
+      } else {
+        clearInterval(wavInterval);
+      }
+    });
+
+    // Web Audio API DSP Simulator & Oscilloscope
+    const freqSlider = document.getElementById('freq-slider');
+    const harmSlider = document.getElementById('harm-slider');
+    const freqVal = document.getElementById('freq-val');
+    const harmVal = document.getElementById('harm-val');
+    const dspBtn = document.getElementById('dsp-toggle-btn');
+    const canvas = document.getElementById('oscilloscope');
+    const ctx = canvas.getContext('2d');
+
+    let audioCtx = null;
+    let osc1 = null, osc2 = null, osc3 = null;
+    let gain1 = null, gain2 = null, gain3 = null;
+    let isAudioRunning = false;
+    let phase = 0;
+
+    function drawWave() {
+      const w = canvas.width;
+      const h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+
+      ctx.strokeStyle = '#31353c';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(0, h / 2);
+      ctx.lineTo(w, h / 2);
+      ctx.stroke();
+
+      const freq = Number(freqSlider.value);
+      const harm = Number(harmSlider.value) / 100;
+
+      ctx.strokeStyle = '#96ccff';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      for (let x = 0; x < w; x++) {
+        const t = (x / w) * Math.PI * 2 * (freq / 110) + phase;
+        const yVal = Math.sin(t) + harm * 0.5 * Math.sin(2 * t) + harm * 0.33 * Math.sin(3 * t);
+        const y = h / 2 - (yVal / (1 + harm * 0.83)) * (h * 0.36);
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+
+      if (isAudioRunning) phase += 0.08;
+      requestAnimationFrame(drawWave);
+    }
+    drawWave();
+
+    function updateAudioParams() {
+      const f = Number(freqSlider.value);
+      const h = Number(harmSlider.value) / 100;
+      freqVal.textContent = `${f} Hz`;
+      harmVal.textContent = `${Math.round(h * 100)} %`;
+      if (isAudioRunning && audioCtx) {
+        osc1.frequency.setValueAtTime(f, audioCtx.currentTime);
+        osc2.frequency.setValueAtTime(f * 2, audioCtx.currentTime);
+        osc3.frequency.setValueAtTime(f * 3, audioCtx.currentTime);
+        gain2.gain.setValueAtTime(h * 0.15, audioCtx.currentTime);
+        gain3.gain.setValueAtTime(h * 0.1, audioCtx.currentTime);
+      }
+    }
+
+    freqSlider.addEventListener('input', updateAudioParams);
+    harmSlider.addEventListener('input', updateAudioParams);
+
+    dspBtn.addEventListener('click', () => {
+      if (!isAudioRunning) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const f = Number(freqSlider.value);
+        const h = Number(harmSlider.value) / 100;
+
+        osc1 = audioCtx.createOscillator();
+        osc2 = audioCtx.createOscillator();
+        osc3 = audioCtx.createOscillator();
+        gain1 = audioCtx.createGain();
+        gain2 = audioCtx.createGain();
+        gain3 = audioCtx.createGain();
+
+        osc1.frequency.value = f;
+        osc2.frequency.value = f * 2;
+        osc3.frequency.value = f * 3;
+        gain1.gain.value = 0.25;
+        gain2.gain.value = h * 0.15;
+        gain3.gain.value = h * 0.1;
+
+        osc1.connect(gain1).connect(audioCtx.destination);
+        osc2.connect(gain2).connect(audioCtx.destination);
+        osc3.connect(gain3).connect(audioCtx.destination);
+
+        osc1.start();
+        osc2.start();
+        osc3.start();
+        isAudioRunning = true;
+        dspBtn.textContent = 'Ferma Audio';
+      } else {
+        osc1.stop();
+        osc2.stop();
+        osc3.stop();
+        audioCtx.close();
+        isAudioRunning = false;
+        dspBtn.textContent = 'Avvia Audio';
+      }
+    });
+  </script>
+</body></html>

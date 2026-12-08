@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capitolo 05 — Signal Flow e Missaggio in Studio | LITM</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#414753",
+            "on-surface": "#dfe2eb",
+            "surface-variant": "#31353c",
+            "outline": "#8b919f",
+            "on-error": "#690005",
+            "secondary": "#96ccff",
+            "inverse-primary": "#005cba",
+            "on-secondary": "#003353",
+            "primary-container": "#418fff",
+            "inverse-surface": "#dfe2eb",
+            "surface-container": "#1c2026",
+            "on-primary-fixed": "#001b3e",
+            "secondary-fixed": "#cee5ff",
+            "surface": "#10141a",
+            "inverse-on-surface": "#2d3137",
+            "tertiary-fixed": "#ffdf9c",
+            "error": "#ffb4ab",
+            "on-secondary-fixed-variant": "#004a76",
+            "on-primary": "#002f65",
+            "on-secondary-fixed": "#001d32",
+            "surface-tint": "#aac7ff",
+            "on-surface-variant": "#c1c6d6",
+            "surface-container-low": "#181c22",
+            "on-tertiary-fixed": "#251a00",
+            "on-tertiary": "#3f2e00",
+            "primary-fixed-dim": "#aac7ff",
+            "on-background": "#dfe2eb",
+            "error-container": "#93000a",
+            "on-primary-container": "#002959",
+            "surface-container-lowest": "#0a0e14",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "secondary-container": "#0168a2",
+            "on-primary-fixed-variant": "#00458e",
+            "surface-dim": "#10141a",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#f0c04d",
+            "surface-container-high": "#262a31",
+            "background": "#10141a",
+            "surface-bright": "#353940",
+            "tertiary": "#f0c04d",
+            "tertiary-container": "#b58a17",
+            "surface-container-highest": "#31353c",
+            "on-secondary-container": "#c9e3ff",
+            "primary-fixed": "#d7e3ff",
+            "primary": "#aac7ff",
+            "secondary-fixed-dim": "#96ccff",
+            "on-tertiary-container": "#372700"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-eyebrow": ["Inter"],
+            "body-ui": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "caption-tech": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "chapter-lead": ["Newsreader"],
+            "body-editorial": ["Newsreader"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "body-ui": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "display-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "caption-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "chapter-lead": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+            "body-editorial": ["18.5px", { "lineHeight": "32px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 9999px;
+      background: #31353c;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 18px;
+      width: 18px;
+      border-radius: 9999px;
+      background: #aac7ff;
+      border: 2px solid #002f65;
+      margin-top: -6px;
+      box-shadow: 0 0 0 3px rgba(65, 143, 255, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-ui text-body-ui antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Shared Component) -->
+<header class="w-full bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-space-xl py-space-md max-w-7xl mx-auto">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight truncate max-w-[260px] sm:max-w-md lg:max-w-none" href="#">
+        LITM — Laboratorio di Innovazione e Tecnologia Musicale
+      </a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Home</a>
+<a class="text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 font-label-lg text-label-lg" href="#">Moduli</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Bibliografia</a>
+</nav>
+<div class="flex items-center gap-space-sm">
+<button aria-label="Indice del corso" class="p-space-sm rounded-xl bg-surface-container-high text-on-surface-variant hover:text-on-surface border border-outline-variant/40 transition-all duration-150 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[20px] block">menu_book</span>
+</button>
+<a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary transition-all duration-150 active:scale-95 focus:outline-none focus:ring-2 focus:ring-primary" href="#">
+          Inizia Esame
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Centered Reading Column (760px - 960px, no sidebars) -->
+<main class="max-w-[900px] mx-auto px-space-md md:px-space-xl py-space-xl space-y-16">
+<!-- Editorial Banner -->
+<section class="pt-space-md pb-space-lg border-b border-outline-variant/50">
+<div class="inline-flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-label-eyebrow text-label-eyebrow mb-space-md">
+        CAPITOLO 05 · LABORATORIO LITM
+      </div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-space-md">
+        Signal Flow e Missaggio in Studio
+      </h1>
+<p class="font-chapter-lead text-chapter-lead italic text-on-surface-variant mb-space-lg">
+        Console di missaggio, bus, equalizzazione, compressione e riverbero: l'architettura del percorso del segnale nella produzione musicale.
+      </p>
+<div class="flex flex-wrap items-center gap-space-md text-on-surface-variant font-caption-tech text-caption-tech">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant/40">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+          Tempo di lettura: 18 min
+        </span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant/40">
+<span class="material-symbols-outlined text-[16px] text-secondary">tune</span>
+          1 Laboratorio DSP Interattivo
+        </span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant/40">
+<span class="material-symbols-outlined text-[16px] text-tertiary">headphones</span>
+          3 Analisi d'ascolto
+        </span>
+</div>
+</section>
+<!-- Sezione 01: Il Problema Creativo -->
+<section class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 01 · IL PROBLEMA CREATIVO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Scolpire lo spazio sonoro: dal bilanciamento alla profondità
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface/90">
+<p>
+          Quando decine di tracce registrate convergono verso un'unica uscita stereo, il compito dell'ingegnere del suono non si riduce a una semplice somma algebrica di volumi. Ogni strumento occupa una regione specifica dello spettro di frequenze, una posizione nel campo stereofonico e una distanza percepita rispetto all'ascoltatore. Senza una strategia di instradamento coerente, le sorgenti competono per lo stesso spazio acustico, generando mascheramento e fatica d'ascolto.
+        </p>
+<p>
+          Il missaggio moderno nasce proprio per risolvere questa tensione: trasformare una raccolta di riprese isolate in un organismo tridimensionale. Attraverso il controllo del <em>gain staging</em>, l'uso mirato di equalizzatori e compressori in inserto e la creazione di ambienti condivisi tramite mandate ausiliarie, il tecnico scolpisce altezza, larghezza e profondità, guidando l'attenzione emotiva dell'ascoltatore lungo l'intera durata del brano.
+        </p>
+</div>
+</section>
+<!-- Sezione 02: La Storia e i Protagonisti -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">SEZIONE 02 · LA STORIA E I PROTAGONISTI</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Da Rupert Neve e Bill Putnam alle console SSL
+        </h2>
+</div>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface/90">
+<p>
+          Negli anni Cinquanta, pionieri come Bill Putnam introdussero le prime console modulari dotate di mandate riverbero dedicate e controlli di equalizzazione per singolo canale, trasformando lo studio di registrazione in uno strumento compositivo. Negli anni Sessanta e Settanta, Rupert Neve definì lo standard timbrico britannico con circuitazioni a trasformatori discreti in Classe A, conferendo calore armonico e headroom generoso alle produzioni rock e sinfoniche.
+        </p>
+<p>
+          L'arrivo delle console Solid State Logic (SSL serie 4000) alla fine degli anni Settanta rivoluzionò il flusso di lavoro: ogni channel strip integrava equalizzatore parametrico, compressore/gate e routing computerizzato verso i bus di gruppo, inaugurando l'era del missaggio ad alta precisione e della memorizzazione totale delle impostazioni.
+        </p>
+</div>
+<!-- Framed Historical Figure Placeholder -->
+<figure class="bg-surface-container border border-outline-variant/60 border-l-4 border-l-tertiary rounded-full p-space-md md:p-space-lg space-y-space-md">
+<div class="relative overflow-hidden rounded-xl border border-outline-variant/40 bg-surface-container-lowest">
+<img class="w-full h-64 md:h-80 object-cover" data-alt="A high-contrast, atmospheric photograph of a vintage 1970s modular analog mixing console inside a dimly lit recording studio. Warm tungsten VU meters glow softly in amber and gold against brushed dark anodized aluminum faceplates, rows of rotary potentiometers, and long-throw faders. Subtle studio obsidian shadows and cool cyan indicator LEDs evoke tactile hardware precision and academic archival authenticity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwqGjvHTC93E2yU4TjFeb9sc6FyiqymvKp3dyBXTiPYbsaEmRzZZBzGgPt5UpInUd_tzicFq7uPu637kwAG7_a091F7oqsRgg_DI0oYf2doZI1L6JqvrNJ7cDyPFX43uUWsbOjybZ3ttv-cuectVgJSmeyz-fgJ0ihLylkauGZnK_JjuROSBR8RunuaRAP5IOS02O5mHqs_yxEk6G5WjGuNKvk3-_Y2HEcvRYUmtw"/>
+</div>
+<figcaption class="flex items-start gap-space-sm font-caption-tech text-caption-tech text-on-surface-variant">
+<span class="px-space-sm py-space-xs rounded-lg bg-tertiary/15 text-tertiary font-label-eyebrow text-label-eyebrow shrink-0">ARCHIVIO</span>
+<span>Figura 5.1 — Console analogica a banchi modulari e routing su bus di missaggio.</span>
+</figcaption>
+</figure>
+</section>
+<!-- Sezione 03: Principi e Strumenti -->
+<section class="space-y-space-xl">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">SEZIONE 03 · PRINCIPI E STRUMENTI</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Architettura del percorso del segnale e processori fondamentali
+        </h2>
+</div>
+<!-- Diagramma 5.1 (1040x480) -->
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-md md:p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">DIAGRAMMA 5.1</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">1040 × 480 · Signal Flow</span>
+</div>
+<div class="w-full overflow-x-auto rounded-xl bg-surface-container-lowest border border-outline-variant/40 p-space-sm">
+<svg class="w-full h-auto min-w-[640px]" viewbox="0 0 1040 480" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#0a0e14" height="480" rx="8" width="1040"></rect>
+<!-- Grid lines -->
+<g stroke="#1c2026" stroke-width="1">
+<line x1="0" x2="1040" y1="120" y2="120"></line>
+<line x1="0" x2="1040" y1="240" y2="240"></line>
+<line x1="0" x2="1040" y1="360" y2="360"></line>
+</g>
+<!-- Main Signal Path -->
+<g fill="none" stroke="#418fff" stroke-width="3">
+<line x1="120" x2="170" y1="150" y2="150"></line>
+<line x1="310" x2="360" y1="150" y2="150"></line>
+<line x1="500" x2="550" y1="150" y2="150"></line>
+<line x1="690" x2="740" y1="150" y2="150"></line>
+<line x1="880" x2="930" y1="150" y2="150"></line>
+</g>
+<!-- Aux Send Path -->
+<g fill="none" stroke="#f0c04d" stroke-dasharray="6 4" stroke-width="2.5">
+<path d="M 620 190 L 620 330 L 680 330"></path>
+<path d="M 850 330 L 955 330 L 955 195"></path>
+</g>
+<!-- Channel Strip Nodes -->
+<g font-family="Inter, sans-serif" text-anchor="middle">
+<!-- Input -->
+<rect fill="#1c2026" height="80" rx="8" stroke="#414753" width="90" x="30" y="110"></rect>
+<text fill="#dfe2eb" font-size="14" font-weight="700" x="75" y="145">INPUT</text>
+<text fill="#96ccff" font-size="11" x="75" y="168">Preamp / Trim</text>
+<!-- Insert EQ/Comp -->
+<rect fill="#1c2026" height="80" rx="8" stroke="#418fff" width="140" x="170" y="110"></rect>
+<text fill="#dfe2eb" font-size="14" font-weight="700" x="240" y="145">INSERT FX</text>
+<text fill="#aac7ff" font-size="11" x="240" y="168">EQ + Compressore</text>
+<!-- Fader -->
+<rect fill="#1c2026" height="80" rx="8" stroke="#414753" width="140" x="360" y="110"></rect>
+<text fill="#dfe2eb" font-size="14" font-weight="700" x="430" y="145">FADER</text>
+<text fill="#c1c6d6" font-size="11" x="430" y="168">Livello &amp; Pan</text>
+<!-- Aux Send Split -->
+<rect fill="#1c2026" height="80" rx="8" stroke="#f0c04d" width="140" x="550" y="110"></rect>
+<text fill="#dfe2eb" font-size="14" font-weight="700" x="620" y="145">AUX SEND</text>
+<text fill="#f0c04d" font-size="11" x="620" y="168">Post-Fader Split</text>
+<!-- Bus / Group -->
+<rect fill="#1c2026" height="80" rx="8" stroke="#414753" width="140" x="740" y="110"></rect>
+<text fill="#dfe2eb" font-size="14" font-weight="700" x="810" y="145">GROUP BUS</text>
+<text fill="#c1c6d6" font-size="11" x="810" y="168">Somma Sotto-gruppi</text>
+<!-- Master Bus -->
+<rect fill="#262a31" height="80" rx="8" stroke="#96ccff" stroke-width="2" width="90" x="930" y="110"></rect>
+<text fill="#dfe2eb" font-size="14" font-weight="700" x="975" y="145">MASTER</text>
+<text fill="#96ccff" font-size="11" x="975" y="168">Stereo Out</text>
+<!-- Aux Return / Reverb -->
+<rect fill="#181c22" height="80" rx="8" stroke="#f0c04d" width="170" x="680" y="290"></rect>
+<text fill="#f0c04d" font-size="14" font-weight="700" x="765" y="325">AUX RETURN</text>
+<text fill="#c1c6d6" font-size="11" x="765" y="348">Riverbero Plate 100% Wet</text>
+</g>
+</svg>
+</div>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">
+          Diagramma 5.1 — Signal Flow: Channel Strip, Aux Send e Master Bus.
+        </p>
+</div>
+<!-- Diagramma 5.2 (1040x480) -->
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-md md:p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">DIAGRAMMA 5.2</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">1040 × 480 · Transfer Curve</span>
+</div>
+<div class="w-full overflow-x-auto rounded-xl bg-surface-container-lowest border border-outline-variant/40 p-space-sm">
+<svg class="w-full h-auto min-w-[640px]" viewbox="0 0 1040 480" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#0a0e14" height="480" rx="8" width="1040"></rect>
+<!-- Axes -->
+<g stroke="#414753" stroke-width="1.5">
+<line x1="140" x2="620" y1="400" y2="400"></line>
+<line x1="140" x2="140" y1="400" y2="60"></line>
+</g>
+<!-- 1:1 Reference Line -->
+<line stroke="#414753" stroke-dasharray="6 6" stroke-width="2" x1="140" x2="540" y1="400" y2="80"></line>
+<!-- Compression Curve (Threshold at -20dB -> x=340, y=240) -->
+<polyline fill="none" points="140,400 340,240 540,180" stroke="#96ccff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></polyline>
+<circle cx="340" cy="240" fill="#f0c04d" r="7"></circle>
+<g fill="#dfe2eb" font-family="Inter, sans-serif">
+<text fill="#c1c6d6" font-size="13" text-anchor="middle" x="380" y="435">Input Level (dBFS)</text>
+<text fill="#c1c6d6" font-size="13" text-anchor="middle" transform="rotate(-90 95 230)" x="95" y="230">Output Level (dBFS)</text>
+<text fill="#f0c04d" font-size="13" font-weight="700" x="355" y="265">Threshold (-20 dB)</text>
+<text fill="#96ccff" font-size="13" font-weight="700" x="555" y="185">Ratio 4:1</text>
+<text fill="#8b919f" font-size="12" x="555" y="85">1:1 (No Compression)</text>
+</g>
+<!-- Parameter Legend Box -->
+<rect fill="#181c22" height="290" rx="10" stroke="#414753" width="330" x="660" y="90"></rect>
+<g font-family="Inter, sans-serif">
+<text fill="#aac7ff" font-size="14" font-weight="700" x="690" y="130">PARAMETRI DINAMICI</text>
+<text fill="#dfe2eb" font-size="13" font-weight="600" x="690" y="170">Threshold:</text>
+<text fill="#c1c6d6" font-size="12" x="690" y="190">Soglia oltre cui il compressore interviene.</text>
+<text fill="#dfe2eb" font-size="13" font-weight="600" x="690" y="225">Ratio:</text>
+<text fill="#c1c6d6" font-size="12" x="690" y="245">Rapporto di attenuazione (es. 4:1, 8:1).</text>
+<text fill="#dfe2eb" font-size="13" font-weight="600" x="690" y="280">Attack:</text>
+<text fill="#c1c6d6" font-size="12" x="690" y="300">Tempo di risposta ai transienti iniziali.</text>
+<text fill="#dfe2eb" font-size="13" font-weight="600" x="690" y="335">Release:</text>
+<text fill="#c1c6d6" font-size="12" x="690" y="355">Tempo di ritorno al guadagno unitario.</text>
+</g>
+</svg>
+</div>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">
+          Diagramma 5.2 — Curva di Compressione Dinamica (Threshold, Ratio, Attack, Release).
+        </p>
+</div>
+<!-- 3 Hardware Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<article class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg space-y-space-sm">
+<span class="inline-block px-space-sm py-space-xs rounded-lg bg-tertiary/15 text-tertiary font-label-eyebrow text-label-eyebrow">CONSOLE</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Console Neve 8028</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Architettura a 24 canali con preamplificatori 1073 a trasformatori Marinair. Celebre per la saturazione armonica musicale sulle basse e medie frequenze.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg space-y-space-sm">
+<span class="inline-block px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-label-eyebrow text-label-eyebrow">DINAMICA</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Compressore UREI 1176</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Compressore FET ultra-veloce (attacco fino a 20 microsecondi) con rapporto fisso selezionabile e modalità "All-Buttons-In" per batterie e voci aggressive.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg space-y-space-sm">
+<span class="inline-block px-space-sm py-space-xs rounded-lg bg-primary/15 text-primary font-label-eyebrow text-label-eyebrow">AMBIENTE</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Riverbero a Piastra EMT 140</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Lastra d'acciaio sospesa di 2×1 metri eccitata da un trasduttore elettromagnetico. Offre una coda densa, brillante e priva di risonanze metalliche.
+          </p>
+</article>
+</div>
+</section>
+<!-- Sezione 04: Casi Studio: Dalla Tecnica allo Stile -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 04 · CASI STUDIO: DALLA TECNICA ALLO STILE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Analisi comparativa in studio: segnale diretto e processato
+        </h2>
+</div>
+<!-- 16:9 YouTube nocookie embed placeholder -->
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-md md:p-space-lg space-y-space-sm">
+<div class="aspect-video w-full rounded-xl overflow-hidden bg-surface-container-lowest border border-outline-variant/40 flex flex-col items-center justify-center text-center p-space-lg">
+<span class="material-symbols-outlined text-[48px] text-primary mb-space-sm">smart_display</span>
+<p class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Video Dimostrativo: Routing su Console Ibrida</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant max-w-md">
+            Embed 16:9 YouTube No-Cookie (<code class="text-secondary">youtube-nocookie.com/embed</code>) — Dimostrazione pratica di Gain Staging, Aux Send e Bus Compression.
+          </p>
+</div>
+</div>
+<!-- Custom HTML5 WAV Lab Audio Player -->
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">LABORATORIO WAV · CONFRONTO A/B</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              Confronto: Mix Dry vs. Compressione Parallela e Riverbero Plate
+            </h3>
+</div>
+<div class="inline-flex rounded-xl bg-surface-container-high p-space-xs border border-outline-variant/40">
+<button class="px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-primary-container text-on-primary-container transition-all" id="ab-dry-btn" type="button">
+              A: Mix Dry
+            </button>
+<button class="px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" id="ab-wet-btn" type="button">
+              B: Parallela + Plate
+            </button>
+</div>
+</div>
+<div class="flex items-center gap-space-md bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-md">
+<button class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:bg-primary transition-all shrink-0" id="ab-play-btn" type="button">
+<span class="material-symbols-outlined" id="ab-play-icon">play_arrow</span>
+</button>
+<div class="flex-1 space-y-space-xs">
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full w-0 bg-secondary transition-all duration-150" id="ab-progress"></div>
+</div>
+<div class="flex justify-between font-caption-tech text-caption-tech text-on-surface-variant tabular-nums">
+<span id="ab-mode-label">Modalità attiva: Segnale Dry (non processato)</span>
+<span id="ab-time">00:00 / 00:16</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 05: Guida all'Ascolto -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">SEZIONE 05 · GUIDA ALL'ASCOLTO</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Tre pietre miliari del missaggio moderno
+        </h2>
+</div>
+<div class="space-y-space-md">
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg flex flex-col sm:flex-row sm:items-center gap-space-md">
+<span class="px-space-md py-space-xs rounded-lg bg-surface-container-high text-secondary font-caption-tech text-caption-tech tabular-nums shrink-0 self-start sm:self-center">0:00</span>
+<div class="space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Fleetwood Mac — Dreams (1977)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Separazione cristallina tra cassa, basso elettrico e chitarre acustiche, con uso misurato di riverbero naturale per preservare l'intimità vocale.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg flex flex-col sm:flex-row sm:items-center gap-space-md">
+<span class="px-space-md py-space-xs rounded-lg bg-surface-container-high text-secondary font-caption-tech text-caption-tech tabular-nums shrink-0 self-start sm:self-center">1:15</span>
+<div class="space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Michael Jackson — Billie Jean (1982)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Bruce Swedien costruisce una ritmica asciutta e incisiva: rullante con EMT 140 corto, basso sintetico centrato e archi ampi sul panorama stereo.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg flex flex-col sm:flex-row sm:items-center gap-space-md">
+<span class="px-space-md py-space-xs rounded-lg bg-surface-container-high text-secondary font-caption-tech text-caption-tech tabular-nums shrink-0 self-start sm:self-center">2:30</span>
+<div class="space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Daft Punk — Random Access Memories (2013)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+              Missaggio ibrido ad altissimo headroom su console analogica: compressione parallela trasparente e profondità tridimensionale delle percussioni.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 06: La Playlist del Capitolo -->
+<section class="space-y-space-md">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 06 · LA PLAYLIST DEL CAPITOLO</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/60 rounded-full p-space-lg space-y-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-primary/15 text-primary font-label-eyebrow text-label-eyebrow">
+              18 BRANI CERTIFICATI ISRC
+            </span>
+<h2 class="font-headline-md text-headline-md text-on-surface">
+              L'Arte del Missaggio &amp; Signal Flow
+            </h2>
+</div>
+<a class="inline-flex items-center justify-center px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary transition-all shrink-0" href="https://open.spotify.com" rel="noopener noreferrer" target="_blank">
+            APRI IN SPOTIFY ↗
+          </a>
+</div>
+<!-- 352px Embedded Player Area -->
+<div class="h-[352px] w-full rounded-xl bg-surface-container border border-outline-variant/40 flex flex-col items-center justify-center text-center p-space-lg">
+<span class="material-symbols-outlined text-[44px] text-primary mb-space-sm">queue_music</span>
+<p class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Spotify Master Console (352px)</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant max-w-md">
+            Area player integrato per l'ascolto dei 18 brani di riferimento selezionati dal Prof. Giacomo Zavattoni per l'analisi del missaggio.
+          </p>
+</div>
+</div>
+</section>
+<!-- Sezione 07: Laboratorio Interattivo -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">SEZIONE 07 · LABORATORIO INTERATTIVO</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Simulatore DSP: Channel Strip EQ &amp; Compressore Dinamico
+        </h2>
+</div>
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg space-y-space-lg">
+<!-- Real-time Waveform & Gain Reduction Canvas -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-space-md space-y-space-sm">
+<div class="flex items-center justify-between font-caption-tech text-caption-tech text-on-surface-variant">
+<span>OSCILLOSCOPIO &amp; GAIN REDUCTION (REAL-TIME)</span>
+<span class="text-tertiary tabular-nums" id="dsp-gr-readout">GR: 0.0 dB</span>
+</div>
+<canvas class="w-full h-44 rounded-lg bg-surface-container-lowest" height="180" id="dsp-canvas" width="800"></canvas>
+</div>
+<!-- Tactile Sliders -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-high border border-outline-variant/40 rounded-xl p-space-md space-y-space-sm">
+<div class="flex justify-between font-label-lg text-label-lg">
+<label class="text-on-surface" for="slider-threshold">Threshold (dB)</label>
+<span class="text-primary tabular-nums" id="val-threshold">-18 dB</span>
+</div>
+<input class="w-full" id="slider-threshold" max="0" min="-40" type="range" value="-18"/>
+</div>
+<div class="bg-surface-container-high border border-outline-variant/40 rounded-xl p-space-md space-y-space-sm">
+<div class="flex justify-between font-label-lg text-label-lg">
+<label class="text-on-surface" for="slider-ratio">Ratio</label>
+<span class="text-primary tabular-nums" id="val-ratio">4.0 : 1</span>
+</div>
+<input class="w-full" id="slider-ratio" max="12" min="1" step="0.5" type="range" value="4"/>
+</div>
+<div class="bg-surface-container-high border border-outline-variant/40 rounded-xl p-space-md space-y-space-sm">
+<div class="flex justify-between font-label-lg text-label-lg">
+<label class="text-on-surface" for="slider-eq">EQ Gain (1.2 kHz)</label>
+<span class="text-primary tabular-nums" id="val-eq">+2.0 dB</span>
+</div>
+<input class="w-full" id="slider-eq" max="12" min="-12" step="0.5" type="range" value="2"/>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md pt-space-sm border-t border-outline-variant/40">
+<button class="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary transition-all active:scale-95" id="dsp-start-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" id="dsp-start-icon">play_arrow</span>
+<span id="dsp-start-text">Avvia Audio</span>
+</button>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">
+            Sintesi Web Audio API a 48 kHz · Nessun file esterno richiesto
+          </span>
+</div>
+<!-- 3-Step Experimentation Guide -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-sm">
+<div class="bg-surface-container-low border border-outline-variant/40 rounded-xl p-space-md space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">STEP 01</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Avvia il generatore audio e osserva i picchi di ampiezza sulla forma d'onda.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant/40 rounded-xl p-space-md space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">STEP 02</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Abbassa la <strong>Threshold</strong> sotto -24 dB e alza la <strong>Ratio</strong> per verificare la riduzione di guadagno.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant/40 rounded-xl p-space-md space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">STEP 03</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Modifica l'<strong>EQ Gain</strong> a 1.2 kHz per percepire l'enfasi o l'attenuazione delle medie frequenze.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 08: Sintesi e Glossario -->
+<section class="space-y-space-xl">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-tertiary">SEZIONE 08 · SINTESI E GLOSSARIO</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Concetti chiave e terminologia tecnica
+        </h2>
+</div>
+<!-- 5 Key Takeaways Card -->
+<div class="bg-surface-container border border-outline-variant/60 rounded-full p-space-lg space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">5 Punti Chiave del Capitolo</h3>
+<ul class="space-y-space-sm font-body-editorial text-body-editorial text-on-surface/90 list-disc pl-space-lg">
+<li>Il <strong>Gain Staging</strong> corretto previene il clipping digitale e massimizza il rapporto segnale/rumore lungo tutta la catena.</li>
+<li>Gli effetti in <strong>Insert</strong> (EQ, compressore) processano il 100% del segnale; le mandate <strong>Aux</strong> sommano ambienti in parallelo.</li>
+<li>L'equalizzazione sottrattiva elimina il mascheramento tra strumenti prima di qualsiasi intervento di boost creativo.</li>
+<li>La compressione controlla la gamma dinamica e modella i transienti attraverso Threshold, Ratio, Attack e Release.</li>
+<li>Il riverbero a piastra (Plate) fornisce densità e profondità senza introdurre le risonanze tipiche di una stanza reale.</li>
+</ul>
+</div>
+<!-- 6-Term Glossary -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container border border-outline-variant/60 rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Signal Flow</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Percorso fisico o virtuale compiuto dal segnale audio dall'ingresso fino al bus di uscita master.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/60 rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Gain Staging</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Gestione ottimale dei livelli di ampiezza tra uno stadio di elaborazione e il successivo.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/60 rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Aux Send</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Mandata ausiliaria che invia una copia del segnale verso un bus effetti condiviso (es. riverbero o delay).</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/60 rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Compressore</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Processore dinamico che riduce automaticamente il guadagno quando il segnale supera la soglia impostata.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/60 rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Equalizzatore Parametrico</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Filtro che consente di regolare indipendentemente frequenza centrale, guadagno (dB) e fattore di merito (Q).</p>
+</div>
+<div class="bg-surface-container border border-outline-variant/60 rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Riverbero a Piastra</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Sistema elettromeccanico (o sua emulazione DSP) basato sulla vibrazione di una lastra metallica.</p>
+</div>
+</div>
+<!-- 2-Column Bottom Navigation Footer linking to Capitolo 06 -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-lg border-t border-outline-variant/50">
+<a class="bg-surface-container hover:bg-surface-container-high border border-outline-variant/60 rounded-full p-space-lg flex items-center gap-space-md transition-all" href="#">
+<span class="material-symbols-outlined text-on-surface-variant">arrow_back</span>
+<div>
+<span class="block font-label-eyebrow text-label-eyebrow text-on-surface-variant">CAPITOLO PRECEDENTE</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Capitolo 04 — Microfoni e Ripresa</span>
+</div>
+</a>
+<a class="bg-surface-container hover:bg-surface-container-high border border-primary/50 rounded-full p-space-lg flex items-center justify-end text-right gap-space-md transition-all" href="#">
+<div>
+<span class="block font-label-eyebrow text-label-eyebrow text-primary">PROSSIMO CAPITOLO</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Capitolo 06 — Mastering e Loudness</span>
+</div>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline-variant mt-space-xl">
+<div class="w-full px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-space-md">
+<p class="font-caption-tech text-caption-tech text-on-surface-variant dark:text-on-surface-variant">
+        © A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano
+      </p>
+<div class="flex flex-wrap items-center justify-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Moduli del Corso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Bibliografia Accademica</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Note Legali</a>
+</div>
+</div>
+</footer>
+<!-- Interactive DSP & A/B Audio Script -->
+<script>
+    (() => {
+      // A/B Comparison Player
+      const dryBtn = document.getElementById("ab-dry-btn");
+      const wetBtn = document.getElementById("ab-wet-btn");
+      const abPlayBtn = document.getElementById("ab-play-btn");
+      const abPlayIcon = document.getElementById("ab-play-icon");
+      const abModeLabel = document.getElementById("ab-mode-label");
+      const abProgress = document.getElementById("ab-progress");
+      const abTime = document.getElementById("ab-time");
+
+      let abPlaying = false;
+      let abWet = false;
+      let abSec = 0;
+      let abTimer = null;
+
+      function updateABStyles() {
+        if (abWet) {
+          wetBtn.className = "px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-primary-container text-on-primary-container transition-all";
+          dryBtn.className = "px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all";
+          abModeLabel.textContent = "Modalità attiva: Compressione Parallela + Riverbero Plate";
+        } else {
+          dryBtn.className = "px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-primary-container text-on-primary-container transition-all";
+          wetBtn.className = "px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all";
+          abModeLabel.textContent = "Modalità attiva: Segnale Dry (non processato)";
+        }
+      }
+
+      dryBtn.addEventListener("click", () => { abWet = false; updateABStyles(); });
+      wetBtn.addEventListener("click", () => { abWet = true; updateABStyles(); });
+
+      abPlayBtn.addEventListener("click", () => {
+        abPlaying = !abPlaying;
+        abPlayIcon.textContent = abPlaying ? "pause" : "play_arrow";
+        if (abPlaying) {
+          abTimer = setInterval(() => {
+            abSec = (abSec + 1) % 17;
+            abProgress.style.width = `${(abSec / 16) * 100}%`;
+            abTime.textContent = `00:${String(abSec).padStart(2, "0")} / 00:16`;
+          }, 1000);
+        } else {
+          clearInterval(abTimer);
+        }
+      });
+
+      // DSP Simulator (Web Audio API + Canvas)
+      const canvas = document.getElementById("dsp-canvas");
+      const ctx = canvas.getContext("2d");
+      const sliderThresh = document.getElementById("slider-threshold");
+      const sliderRatio = document.getElementById("slider-ratio");
+      const sliderEq = document.getElementById("slider-eq");
+      const valThresh = document.getElementById("val-threshold");
+      const valRatio = document.getElementById("val-ratio");
+      const valEq = document.getElementById("val-eq");
+      const grReadout = document.getElementById("dsp-gr-readout");
+      const startBtn = document.getElementById("dsp-start-btn");
+      const startIcon = document.getElementById("dsp-start-icon");
+      const startText = document.getElementById("dsp-start-text");
+
+      let audioCtx = null;
+      let osc = null;
+      let eqFilter = null;
+      let comp = null;
+      let analyser = null;
+      let isRunning = false;
+      let animId = null;
+
+      function updateReadouts() {
+        valThresh.textContent = `${sliderThresh.value} dB`;
+        valRatio.textContent = `${parseFloat(sliderRatio.value).toFixed(1)} : 1`;
+        const eqVal = parseFloat(sliderEq.value);
+        valEq.textContent = `${eqVal > 0 ? "+" : ""}${eqVal.toFixed(1)} dB`;
+
+        if (comp && audioCtx) {
+          comp.threshold.setValueAtTime(parseFloat(sliderThresh.value), audioCtx.currentTime);
+          comp.ratio.setValueAtTime(parseFloat(sliderRatio.value), audioCtx.currentTime);
+        }
+        if (eqFilter && audioCtx) {
+          eqFilter.gain.setValueAtTime(eqVal, audioCtx.currentTime);
+        }
+      }
+
+      sliderThresh.addEventListener("input", updateReadouts);
+      sliderRatio.addEventListener("input", updateReadouts);
+      sliderEq.addEventListener("input", updateReadouts);
+
+      function drawIdle() {
+        ctx.fillStyle = "#0a0e14";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.strokeStyle = "#414753";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(0, canvas.height / 2);
+        ctx.lineTo(canvas.width, canvas.height / 2);
+        ctx.stroke();
+      }
+
+      function drawLoop() {
+        if (!isRunning || !analyser) return;
+        const bufferLength = analyser.frequencyBinCount;
+        const dataArray = new Uint8Array(bufferLength);
+        analyser.getByteTimeDomainData(dataArray);
+
+        ctx.fillStyle = "#0a0e14";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = "#96ccff";
+        ctx.beginPath();
+
+        const sliceWidth = canvas.width / bufferLength;
+        let x = 0;
+        for (let i = 0; i < bufferLength; i++) {
+          const v = dataArray[i] / 128.0;
+          const y = (v * canvas.height) / 2;
+          if (i === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+          x += sliceWidth;
+        }
+        ctx.lineTo(canvas.width, canvas.height / 2);
+        ctx.stroke();
+
+        if (comp) {
+          grReadout.textContent = `GR: ${comp.reduction.toFixed(1)} dB`;
+        }
+        animId = requestAnimationFrame(drawLoop);
+      }
+
+      startBtn.addEventListener("click", async () => {
+        if (!isRunning) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          osc = audioCtx.createOscillator();
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(110, audioCtx.currentTime);
+
+          eqFilter = audioCtx.createBiquadFilter();
+          eqFilter.type = "peaking";
+          eqFilter.frequency.setValueAtTime(1200, audioCtx.currentTime);
+          eqFilter.Q.setValueAtTime(1.4, audioCtx.currentTime);
+
+          comp = audioCtx.createDynamicsCompressor();
+          analyser = audioCtx.createAnalyser();
+          analyser.fftSize = 1024;
+
+          const masterGain = audioCtx.createGain();
+          masterGain.gain.setValueAtTime(0.12, audioCtx.currentTime);
+
+          osc.connect(eqFilter);
+          eqFilter.connect(comp);
+          comp.connect(masterGain);
+          masterGain.connect(analyser);
+          analyser.connect(audioCtx.destination);
+
+          updateReadouts();
+          osc.start();
+          isRunning = true;
+          startIcon.textContent = "stop";
+          startText.textContent = "Ferma Audio";
+          drawLoop();
+        } else {
+          isRunning = false;
+          cancelAnimationFrame(animId);
+          if (osc) osc.stop();
+          if (audioCtx) await audioCtx.close();
+          startIcon.textContent = "play_arrow";
+          startText.textContent = "Avvia Audio";
+          grReadout.textContent = "GR: 0.0 dB";
+          drawIdle();
+        }
+      });
+
+      drawIdle();
+    })();
+  </script>
+</body></html>

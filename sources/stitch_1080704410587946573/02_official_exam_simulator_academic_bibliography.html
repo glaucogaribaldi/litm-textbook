@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Simulatore Esame &amp; Bibliografia Accademica — LITM</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed-dim": "#aac7ff",
+            "secondary": "#96ccff",
+            "tertiary-fixed": "#ffdf9c",
+            "outline": "#8b919f",
+            "on-secondary-fixed-variant": "#004a76",
+            "error": "#ffb4ab",
+            "secondary-container": "#0168a2",
+            "inverse-surface": "#dfe2eb",
+            "on-tertiary": "#3f2e00",
+            "tertiary-fixed-dim": "#f0c04d",
+            "on-primary-fixed": "#001b3e",
+            "on-background": "#dfe2eb",
+            "primary-fixed": "#d7e3ff",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "on-secondary": "#003353",
+            "on-error": "#690005",
+            "surface-container-highest": "#31353c",
+            "surface-tint": "#aac7ff",
+            "on-error-container": "#ffdad6",
+            "secondary-fixed-dim": "#96ccff",
+            "tertiary-container": "#b58a17",
+            "outline-variant": "#414753",
+            "primary": "#aac7ff",
+            "on-surface-variant": "#c1c6d6",
+            "surface": "#10141a",
+            "on-primary": "#002f65",
+            "background": "#10141a",
+            "on-tertiary-fixed": "#251a00",
+            "inverse-primary": "#005cba",
+            "secondary-fixed": "#cee5ff",
+            "on-tertiary-container": "#372700",
+            "on-surface": "#dfe2eb",
+            "on-primary-fixed-variant": "#00458e",
+            "error-container": "#93000a",
+            "tertiary": "#f0c04d",
+            "surface-container-lowest": "#0a0e14",
+            "on-secondary-container": "#c9e3ff",
+            "surface-container": "#1c2026",
+            "primary-container": "#418fff",
+            "surface-variant": "#31353c",
+            "on-primary-container": "#002959",
+            "surface-container-high": "#262a31",
+            "surface-container-low": "#181c22",
+            "surface-dim": "#10141a",
+            "surface-bright": "#353940",
+            "inverse-on-surface": "#2d3137",
+            "on-secondary-fixed": "#001d32"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem"
+          },
+          "fontFamily": {
+            "body-ui": ["Inter"],
+            "label-lg": ["Inter"],
+            "body-editorial": ["Newsreader"],
+            "caption-tech": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-eyebrow": ["Inter"],
+            "chapter-lead": ["Newsreader"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-ui": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "body-editorial": ["18.5px", { "lineHeight": "32px", "fontWeight": "400" }],
+            "caption-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "chapter-lead": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "display-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-ui text-body-ui min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant sticky top-0 z-50 w-full">
+<div class="flex justify-between items-center w-full px-space-xl py-space-md max-w-7xl mx-auto">
+<div class="flex items-center gap-space-md">
+<span class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight">LITM — Laboratorio di Innovazione e Tecnologia Musicale</span>
+</div>
+<nav aria-label="Navigazione principale" class="hidden md:flex items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#moduli">Moduli</a>
+<a class="text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 font-label-lg text-label-lg px-space-sm py-space-xs transition-all duration-150" href="#simulatore">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#bibliografia">Bibliografia</a>
+</nav>
+<div class="flex items-center gap-space-sm">
+<a class="p-space-sm rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" href="#bibliografia" title="Bibliografia Accademica">
+<span class="material-symbols-outlined">menu_book</span>
+</a>
+<button class="bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 active:scale-98 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" id="headerStartExamBtn" type="button">
+          Inizia Esame
+        </button>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-space-md md:px-space-xl py-space-xl space-y-space-xl">
+<!-- Interactive Exam Header -->
+<section class="bg-surface-container border border-outline-variant/40 rounded-xl p-space-lg md:p-space-xl space-y-space-lg" id="simulatore">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg border-b border-outline-variant/40 pb-space-lg">
+<div class="space-y-space-sm max-w-2xl">
+<div class="inline-flex items-center gap-space-sm bg-secondary-container/30 text-secondary px-space-sm py-space-xs rounded-lg font-label-eyebrow text-label-eyebrow uppercase">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Simulatore d'Esame Ufficiale • A.A. 2026/2027</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface">
+            Verifica delle Competenze LITM
+          </h1>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Prof. Giacomo Zavattoni — LIMEC SSML Milano. Seleziona la modalità di verifica, monitora il tempo residuo e consulta le spiegazioni pedagogiche istantanee.
+          </p>
+</div>
+<!-- Live 25:00 Countdown Timer & Grading Pill -->
+<div class="flex flex-wrap items-center gap-space-md">
+<div class="flex items-center gap-space-sm bg-surface-container-high border border-secondary/40 px-space-md py-space-sm rounded-xl transition-colors duration-300" id="timerPill">
+<span class="material-symbols-outlined text-secondary" id="timerIcon">timer</span>
+<div class="flex flex-col">
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">Tempo Residuo</span>
+<span class="font-headline-md text-headline-md text-secondary tabular-nums" id="timerDisplay">25:00</span>
+</div>
+<div class="flex items-center gap-space-xs ml-space-sm pl-space-sm border-l border-outline-variant/40">
+<button class="p-space-xs rounded-lg hover:bg-surface-container-highest text-on-surface transition-colors" id="toggleTimerBtn" title="Avvia / Pausa Timer" type="button">
+<span class="material-symbols-outlined text-[20px]" id="toggleTimerIcon">play_arrow</span>
+</button>
+<button class="p-space-xs rounded-lg hover:bg-surface-container-highest text-on-surface-variant hover:text-on-surface transition-colors" id="resetTimerBtn" title="Reimposta 25:00" type="button">
+<span class="material-symbols-outlined text-[20px]">replay</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-high border border-outline-variant/40 px-space-md py-space-sm rounded-xl">
+<span class="material-symbols-outlined text-primary">analytics</span>
+<div class="flex flex-col">
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">Punteggio Attuale (Soglia 60/100)</span>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface tabular-nums" id="liveScore">0.00</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">/ 100 pt</span>
+<span class="ml-space-xs px-space-sm py-0.5 rounded-lg font-caption-tech text-caption-tech bg-surface-container-highest text-on-surface-variant" id="passBadge">In corso</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mode Selector & Timer Threshold Indicators -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+<div class="lg:col-span-8 flex flex-col sm:flex-row gap-space-sm">
+<button class="flex-1 text-left p-space-md rounded-xl border border-primary bg-primary/10 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" id="modeOfficialBtn" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary">Esame Ufficiale</span>
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+</div>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant mt-space-xs">
+              16 domande randomizzate, 2 per capitolo • 6.25 pt/domanda
+            </p>
+</button>
+<button class="flex-1 text-left p-space-md rounded-xl border border-outline-variant/40 bg-surface-container-high hover:border-outline transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" id="modeTrainingBtn" type="button">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">Allenamento Singolo Capitolo</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">school</span>
+</div>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant mt-space-xs">
+              15 domande mirate per modulo • Feedback immediato
+            </p>
+</button>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-space-xs bg-surface-container-low border border-outline-variant/40 rounded-xl p-space-md">
+<span class="font-label-eyebrow text-label-eyebrow text-on-surface-variant uppercase">Soglie Timer</span>
+<div class="flex items-center justify-between font-caption-tech text-caption-tech">
+<span class="flex items-center gap-1.5 text-secondary"><span class="w-2 h-2 rounded-full bg-secondary"></span> &gt; 5:00 Normale</span>
+<span class="flex items-center gap-1.5 text-tertiary"><span class="w-2 h-2 rounded-full bg-tertiary"></span> 5:00 Avviso</span>
+<span class="flex items-center gap-1.5 text-error"><span class="w-2 h-2 rounded-full bg-error"></span> 3:00 Auto-invio</span>
+</div>
+<div class="flex gap-space-xs mt-space-xs">
+<button class="text-caption-tech font-caption-tech px-space-sm py-0.5 rounded-lg bg-tertiary/15 text-tertiary hover:bg-tertiary/25 transition-colors" onclick="setTimerSeconds(300)" type="button">Simula 5:00</button>
+<button class="text-caption-tech font-caption-tech px-space-sm py-0.5 rounded-lg bg-error/15 text-error hover:bg-error/25 transition-colors" onclick="setTimerSeconds(180)" type="button">Simula 3:00</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Question Cards Grid -->
+<section aria-label="Domande d'esame" class="space-y-space-lg">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-on-surface">Schede di Valutazione</h2>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant bg-surface-container px-space-md py-space-xs rounded-lg border border-outline-variant/40" id="answeredCounter">0 / 4 risposte fornite (Anteprima interattiva)</span>
+</div>
+<div class="space-y-space-lg" id="questionsContainer">
+<!-- Questions injected by JS -->
+</div>
+</section>
+<!-- Academic Bibliography Section -->
+<section class="pt-space-xl border-t border-outline-variant/40 space-y-space-xl" id="bibliografia">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="space-y-space-sm max-w-2xl">
+<div class="inline-flex items-center gap-space-sm bg-tertiary/15 text-tertiary px-space-sm py-space-xs rounded-lg font-label-eyebrow text-label-eyebrow uppercase">
+<span class="material-symbols-outlined text-[16px]">history_edu</span>
+<span>Archivio Storico &amp; Fonti</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+            Bibliografia Accademica &amp; Brevetti Storici
+          </h2>
+<p class="font-body-editorial text-body-editorial text-on-surface-variant">
+            Selezione ragionata di brevetti fondamentali e 32 fonti accademiche per lo studio della tecnologia musicale, dell'acustica e della sintesi sonora.
+          </p>
+</div>
+<!-- Filter Pills -->
+<div aria-label="Filtra bibliografia" class="flex flex-wrap gap-space-xs" role="tablist">
+<button class="bib-filter-btn px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-tertiary/20 text-tertiary border border-tertiary/40 transition-colors" data-bib-filter="all" type="button">Tutte (32)</button>
+<button class="bib-filter-btn px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/40 hover:text-on-surface transition-colors" data-bib-filter="Brevetti" type="button">Brevetti</button>
+<button class="bib-filter-btn px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/40 hover:text-on-surface transition-colors" data-bib-filter="Sintesi &amp; DSP" type="button">Sintesi &amp; DSP</button>
+<button class="bib-filter-btn px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/40 hover:text-on-surface transition-colors" data-bib-filter="Storia &amp; Acustica" type="button">Storia &amp; Acustica</button>
+</div>
+</div>
+<!-- Highlighted Historical Patents -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<article class="bg-surface-container border border-outline-variant/40 border-l-4 border-l-tertiary rounded-xl p-space-lg space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded-lg bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech">US Patent 1,661,058</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">1928</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Method of and Apparatus for Producing Music</h3>
+<p class="font-body-editorial text-body-editorial text-on-surface-variant">
+            Léon Theremin — Brevetto fondamentale sul controllo capacitivo senza contatto dell'oscillatore a battimenti.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant/40 border-l-4 border-l-tertiary rounded-xl p-space-lg space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded-lg bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech">US Patent 3,475,623</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">1969</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Electronic High-Pass and Low-Pass Ladder Filter</h3>
+<p class="font-body-editorial text-body-editorial text-on-surface-variant">
+            Robert A. Moog — Il celebre filtro a scala di transistor (24 dB/ottava) alla base della sintesi sottrattiva moderna.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant/40 border-l-4 border-l-tertiary rounded-xl p-space-lg space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded-lg bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech">US Patent 4,018,121</span>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">1977</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Method of Synthesizing a Musical Sound (FM)</h3>
+<p class="font-body-editorial text-body-editorial text-on-surface-variant">
+            John M. Chowning — Sintesi a modulazione di frequenza, licenziata a Yamaha per la serie DX.
+          </p>
+</article>
+</div>
+<!-- 32 Academic Sources Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md" id="bibliographyGrid">
+<!-- 32 Sources injected by JS -->
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline-variant w-full mt-space-xl">
+<div class="w-full px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-space-md">
+<p class="font-caption-tech text-caption-tech text-on-surface-variant dark:text-on-surface-variant">
+        © A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano
+      </p>
+<div class="flex flex-wrap items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#moduli">Moduli del Corso</a>
+<a class="text-primary dark:text-primary font-label-lg text-label-lg hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#simulatore">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#bibliografia">Bibliografia Accademica</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#note-legali">Note Legali</a>
+</div>
+</div>
+</footer>
+<script>
+    // Exam Questions Data (with A, B, C, D + E fixed "Nessuna delle risposte precedenti")
+    const examQuestions = [
+      {
+        id: 1,
+        chapter: "Cap. 1 — Acustica & Psicoacustica",
+        question: "Quale legge psicoacustica descrive la relazione logaritmica tra l'intensità fisica di uno stimolo sonoro e la sensazione soggettiva di volume (loudness)?",
+        options: [
+          { letter: "A", text: "Legge di Weber-Fechner", isCorrect: true },
+          { letter: "B", text: "Teorema del campionamento di Nyquist-Shannon", isCorrect: false },
+          { letter: "C", text: "Effetto Haas (o effetto di precedenza)", isCorrect: false },
+          { letter: "D", text: "Legge di Ohm acustica", isCorrect: false },
+          { letter: "E", text: "Nessuna delle risposte precedenti", isCorrect: false }
+        ],
+        explanation: "La legge di Weber-Fechner stabilisce che la sensazione percepita cresce proporzionalmente al logaritmo dello stimolo fisico. Questo spiega perché la scala dei decibel (dB) è logaritmica e riflette la risposta dell'orecchio umano alle variazioni di pressione sonora."
+      },
+      {
+        id: 2,
+        chapter: "Cap. 3 — Sintesi Sottrattiva & Filtri",
+        question: "Nel filtro a scala di transistor brevettato da Robert Moog (US Patent 3,475,623), qual è la pendenza di attenuazione caratteristica oltre la frequenza di taglio?",
+        options: [
+          { letter: "A", text: "24 dB per ottava (4 poli)", isCorrect: true },
+          { letter: "B", text: "6 dB per ottava (1 polo)", isCorrect: false },
+          { letter: "C", text: "12 dB per ottava (2 poli)", isCorrect: false },
+          { letter: "D", text: "48 dB per ottava (8 poli)", isCorrect: false },
+          { letter: "E", text: "Nessuna delle risposte precedenti", isCorrect: false }
+        ],
+        explanation: "Il celebre Moog Ladder Filter utilizza quattro stadi di transistor in cascata, ciascuno dei quali contribuisce con 6 dB/ottava, producendo un'attenuazione complessiva di 24 dB/ottava (filtro a 4 poli) con una caratteristica saturazione calda alle alte risonanze."
+      },
+      {
+        id: 3,
+        chapter: "Cap. 4 — Sintesi FM & Digitale",
+        question: "Nella sintesi a modulazione di frequenza (FM) sviluppata da John Chowning, cosa determina principalmente la ricchezza dello spettro armonico risultante?",
+        options: [
+          { letter: "A", text: "L'indice di modulazione (rapporto tra deviazione di frequenza e frequenza modulante)", isCorrect: true },
+          { letter: "B", text: "La frequenza di campionamento del convertitore DAC", isCorrect: false },
+          { letter: "C", text: "Il tempo di rilascio (Release) dell'inviluppo ADSR", isCorrect: false },
+          { letter: "D", text: "La pendenza del filtro passa-alto in uscita", isCorrect: false },
+          { letter: "E", text: "Nessuna delle risposte precedenti", isCorrect: false }
+        ],
+        explanation: "L'indice di modulazione I = Δf / fm controlla il numero e l'ampiezza delle bande laterali generate attorno alla portante, secondo le funzioni di Bessel di prima specie. Aumentando l'indice, il timbro diventa progressivamente più brillante e complesso."
+      },
+      {
+        id: 4,
+        chapter: "Cap. 6 — Campionamento & DSP",
+        question: "Secondo il teorema di Nyquist-Shannon, qual è la frequenza minima di campionamento necessaria per ricostruire fedelmente un segnale con banda limitata a 20 kHz?",
+        options: [
+          { letter: "A", text: "40 kHz", isCorrect: true },
+          { letter: "B", text: "20 kHz", isCorrect: false },
+          { letter: "C", text: "10 kHz", isCorrect: false },
+          { letter: "D", text: "96 kHz", isCorrect: false },
+          { letter: "E", text: "Nessuna delle risposte precedenti", isCorrect: false }
+        ],
+        explanation: "La frequenza di campionamento fs deve essere strettamente maggiore del doppio della frequenza massima fmax presente nel segnale (fs > 2 * fmax). Per 20 kHz, il limite teorico è 40 kHz; lo standard CD Audio utilizza 44.1 kHz per consentire un margine di transizione al filtro anti-aliasing."
+      }
+    ];
+
+    const userAnswers = {};
+
+    function renderQuestions() {
+      const container = document.getElementById("questionsContainer");
+      container.innerHTML = "";
+
+      examQuestions.forEach((q, idx) => {
+        const selected = userAnswers[q.id];
+        const isAnswered = selected !== undefined;
+        const selectedOpt = q.options.find(o => o.letter === selected);
+        const isCorrect = selectedOpt && selectedOpt.isCorrect;
+
+        const card = document.createElement("article");
+        card.className = "bg-surface-container border border-outline-variant/40 rounded-xl p-space-lg space-y-space-md";
+
+        let statusBadge = `<span class="px-space-sm py-0.5 rounded-lg font-caption-tech text-caption-tech bg-surface-container-high text-on-surface-variant">In attesa</span>`;
+        if (isAnswered) {
+          statusBadge = isCorrect
+            ? `<span class="px-space-sm py-0.5 rounded-lg font-caption-tech text-caption-tech bg-secondary-container/40 text-secondary border border-secondary/40">+6.25 pt • Corretta</span>`
+            : `<span class="px-space-sm py-0.5 rounded-lg font-caption-tech text-caption-tech bg-error-container/60 text-error border border-error/40">0.00 pt • Errata</span>`;
+        }
+
+        const optionsHtml = q.options.map(opt => {
+          const isSelected = selected === opt.letter;
+          let optClasses = "bg-surface-container-high border-outline-variant/40 hover:border-primary/60";
+          let letterClasses = "bg-surface-container-highest text-on-surface-variant";
+
+          if (isSelected) {
+            if (opt.isCorrect) {
+              optClasses = "bg-secondary-container/25 border-secondary";
+              letterClasses = "bg-secondary text-on-secondary";
+            } else {
+              optClasses = "bg-error-container/30 border-error";
+              letterClasses = "bg-error text-on-error";
+            }
+          }
+
+          return `
+            <label class="flex items-center gap-space-md p-space-md rounded-xl border ${optClasses} cursor-pointer transition-all duration-150">
+              <input type="radio" name="q_${q.id}" value="${opt.letter}" ${isSelected ? "checked" : ""} onchange="selectAnswer(${q.id}, '${opt.letter}')" class="sr-only">
+              <span class="w-7 h-7 flex items-center justify-center rounded-lg font-label-lg text-label-lg shrink-0 ${letterClasses}">${opt.letter}</span>
+              <span class="font-body-ui text-body-ui text-on-surface">${opt.text}</span>
+            </label>
+          `;
+        }).join("");
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-space-sm">
+            <span class="font-label-eyebrow text-label-eyebrow text-primary uppercase">Domanda ${idx + 1} • ${q.chapter}</span>
+            ${statusBadge}
+          </div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface">${q.question}</h3>
+          <div class="space-y-space-sm">
+            ${optionsHtml}
+          </div>
+          <div class="pt-space-sm border-t border-outline-variant/40">
+            <button type="button" onclick="toggleExplanation(${q.id})" class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary hover:underline focus:outline-none">
+              <span class="material-symbols-outlined text-[18px]">psychology</span>
+              <span>Spiegazione Pedagogica</span>
+              <span id="expIcon_${q.id}" class="material-symbols-outlined text-[18px]">expand_more</span>
+            </button>
+            <div id="expPanel_${q.id}" class="hidden mt-space-sm p-space-md rounded-xl bg-surface-container-low border border-outline-variant/40 font-body-editorial text-body-editorial text-on-surface-variant">
+              ${q.explanation}
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+
+      updateScore();
+    }
+
+    function selectAnswer(qId, letter) {
+      userAnswers[qId] = letter;
+      renderQuestions();
+    }
+
+    function toggleExplanation(qId) {
+      const panel = document.getElementById(`expPanel_${qId}`);
+      const icon = document.getElementById(`expIcon_${qId}`);
+      if (panel.classList.contains("hidden")) {
+        panel.classList.remove("hidden");
+        icon.textContent = "expand_less";
+      } else {
+        panel.classList.add("hidden");
+        icon.textContent = "expand_more";
+      }
+    }
+
+    function updateScore() {
+      let correctCount = 0;
+      let answeredCount = Object.keys(userAnswers).length;
+      examQuestions.forEach(q => {
+        const ans = userAnswers[q.id];
+        if (ans) {
+          const opt = q.options.find(o => o.letter === ans);
+          if (opt && opt.isCorrect) correctCount++;
+        }
+      });
+
+      const points = (correctCount * 6.25).toFixed(2);
+      document.getElementById("liveScore").textContent = points;
+      document.getElementById("answeredCounter").textContent = `${answeredCount} / ${examQuestions.length} risposte fornite (Anteprima interattiva)`;
+
+      const badge = document.getElementById("passBadge");
+      if (answeredCount === 0) {
+        badge.textContent = "In corso";
+        badge.className = "ml-space-xs px-space-sm py-0.5 rounded-lg font-caption-tech text-caption-tech bg-surface-container-highest text-on-surface-variant";
+      } else if (parseFloat(points) >= 60) {
+        badge.textContent = "Idoneo (≥ 60)";
+        badge.className = "ml-space-xs px-space-sm py-0.5 rounded-lg font-caption-tech text-caption-tech bg-secondary-container/40 text-secondary";
+      } else {
+        badge.textContent = "Sotto soglia";
+        badge.className = "ml-space-xs px-space-sm py-0.5 rounded-lg font-caption-tech text-caption-tech bg-tertiary/15 text-tertiary";
+      }
+    }
+
+    // Timer Logic (25:00 countdown with 5:00 amber & 3:00 red states)
+    let remainingSeconds = 25 * 60;
+    let timerInterval = null;
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60).toString().padStart(2, "0");
+      const s = (sec % 60).toString().padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    function updateTimerUI() {
+      const display = document.getElementById("timerDisplay");
+      const pill = document.getElementById("timerPill");
+      const icon = document.getElementById("timerIcon");
+      display.textContent = formatTime(remainingSeconds);
+
+      pill.classList.remove("border-secondary/40", "border-tertiary", "border-error", "bg-tertiary/10", "bg-error-container/30");
+      display.classList.remove("text-secondary", "text-tertiary", "text-error");
+      icon.classList.remove("text-secondary", "text-tertiary", "text-error");
+
+      if (remainingSeconds <= 180) {
+        pill.classList.add("border-error", "bg-error-container/30");
+        display.classList.add("text-error");
+        icon.classList.add("text-error");
+      } else if (remainingSeconds <= 300) {
+        pill.classList.add("border-tertiary", "bg-tertiary/10");
+        display.classList.add("text-tertiary");
+        icon.classList.add("text-tertiary");
+      } else {
+        pill.classList.add("border-secondary/40");
+        display.classList.add("text-secondary");
+        icon.classList.add("text-secondary");
+      }
+    }
+
+    function setTimerSeconds(sec) {
+      remainingSeconds = sec;
+      updateTimerUI();
+    }
+
+    function toggleTimer() {
+      const icon = document.getElementById("toggleTimerIcon");
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+        icon.textContent = "play_arrow";
+      } else {
+        timerInterval = setInterval(() => {
+          if (remainingSeconds > 0) {
+            remainingSeconds--;
+            updateTimerUI();
+          } else {
+            clearInterval(timerInterval);
+            timerInterval = null;
+            icon.textContent = "play_arrow";
+          }
+        }, 1000);
+        icon.textContent = "pause";
+      }
+    }
+
+    document.getElementById("toggleTimerBtn").addEventListener("click", toggleTimer);
+    document.getElementById("resetTimerBtn").addEventListener("click", () => {
+      if (timerInterval) toggleTimer();
+      setTimerSeconds(25 * 60);
+    });
+    document.getElementById("headerStartExamBtn").addEventListener("click", () => {
+      document.getElementById("simulatore").scrollIntoView({ behavior: "smooth" });
+      if (!timerInterval) toggleTimer();
+    });
+
+    // Mode Selector
+    const modeOfficialBtn = document.getElementById("modeOfficialBtn");
+    const modeTrainingBtn = document.getElementById("modeTrainingBtn");
+
+    modeOfficialBtn.addEventListener("click", () => {
+      modeOfficialBtn.className = "flex-1 text-left p-space-md rounded-xl border border-primary bg-primary/10 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary";
+      modeTrainingBtn.className = "flex-1 text-left p-space-md rounded-xl border border-outline-variant/40 bg-surface-container-high hover:border-outline transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary";
+    });
+
+    modeTrainingBtn.addEventListener("click", () => {
+      modeTrainingBtn.className = "flex-1 text-left p-space-md rounded-xl border border-primary bg-primary/10 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary";
+      modeOfficialBtn.className = "flex-1 text-left p-space-md rounded-xl border border-outline-variant/40 bg-surface-container-high hover:border-outline transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary";
+    });
+
+    // 32 Academic Sources
+    const academicSources = [
+      { id: 1, author: "Roads, C.", year: "1996", title: "The Computer Music Tutorial", pub: "MIT Press", cat: "Sintesi & DSP" },
+      { id: 2, author: "Chowning, J. M.", year: "1973", title: "The Synthesis of Complex Audio Spectra by Means of Frequency Modulation", pub: "JAES, 21(7)", cat: "Sintesi & DSP" },
+      { id: 3, author: "Moog, R. A.", year: "1965", title: "Voltage-Controlled Electronic Music Modules", pub: "JAES, 13(3)", cat: "Brevetti" },
+      { id: 4, author: "Holmes, T.", year: "2020", title: "Electronic and Experimental Music: Technology, Music, and Culture", pub: "Routledge", cat: "Storia & Acustica" },
+      { id: 5, author: "Pinch, T., & Trocco, F.", year: "2002", title: "Analog Days: The Invention and Impact of the Moog Synthesizer", pub: "Harvard University Press", cat: "Storia & Acustica" },
+      { id: 6, author: "Smith, J. O.", year: "2010", title: "Physical Audio Signal Processing", pub: "W3K Publishing", cat: "Sintesi & DSP" },
+      { id: 7, author: "Zölzer, U.", year: "2011", title: "DAFX: Digital Audio Effects", pub: "Wiley", cat: "Sintesi & DSP" },
+      { id: 8, author: "Helmholtz, H. von", year: "1863", title: "Die Lehre von den Tonempfindungen", pub: "Vieweg", cat: "Storia & Acustica" },
+      { id: 9, author: "Schaeffer, P.", year: "1966", title: "Traité des objets musicaux", pub: "Éditions du Seuil", cat: "Storia & Acustica" },
+      { id: 10, author: "Mathews, M. V.", year: "1969", title: "The Technology of Computer Music", pub: "MIT Press", cat: "Sintesi & DSP" },
+      { id: 11, author: "Theremin, L.", year: "1928", title: "Method of and Apparatus for Producing Music (US 1,661,058)", pub: "USPTO", cat: "Brevetti" },
+      { id: 12, author: "Cahill, T.", year: "1897", title: "Art of and Apparatus for Generating and Distributing Music Electrically (US 580,035)", pub: "USPTO", cat: "Brevetti" },
+      { id: 13, author: "Hammond, L.", year: "1934", title: "Electrical Musical Instrument (US 1,956,350)", pub: "USPTO", cat: "Brevetti" },
+      { id: 14, author: "Shannon, C. E.", year: "1949", title: "Communication in the Presence of Noise", pub: "Proceedings of the IRE", cat: "Sintesi & DSP" },
+      { id: 15, author: "Moore, F. R.", year: "1990", title: "Elements of Computer Music", pub: "Prentice Hall", cat: "Sintesi & DSP" },
+      { id: 16, author: "Dodge, C., & Jerse, T. A.", year: "1997", title: "Computer Music: Synthesis, Composition, and Performance", pub: "Schirmer", cat: "Sintesi & DSP" },
+      { id: 17, author: "Russ, M.", year: "2012", title: "Sound Synthesis and Sampling", pub: "Focal Press", cat: "Sintesi & DSP" },
+      { id: 18, author: "Manning, P.", year: "2013", title: "Electronic and Computer Music", pub: "Oxford University Press", cat: "Storia & Acustica" },
+      { id: 19, author: "Puckette, M.", year: "2007", title: "The Theory and Technique of Electronic Music", pub: "World Scientific", cat: "Sintesi & DSP" },
+      { id: 20, author: "Fletcher, N. H., & Rossing, T. D.", year: "1998", title: "The Physics of Musical Instruments", pub: "Springer", cat: "Storia & Acustica" },
+      { id: 21, author: "Bregman, A. S.", year: "1990", title: "Auditory Scene Analysis", pub: "MIT Press", cat: "Storia & Acustica" },
+      { id: 22, author: "Katz, B.", year: "2014", title: "Mastering Audio: The Art and the Science", pub: "Focal Press", cat: "Sintesi & DSP" },
+      { id: 23, author: "Pohlmann, K. C.", year: "2011", title: "Principles of Digital Audio", pub: "McGraw-Hill", cat: "Sintesi & DSP" },
+      { id: 24, author: "Brandenburg, K.", year: "1999", title: "MP3 and AAC Explained", pub: "AES 17th International Conference", cat: "Sintesi & DSP" },
+      { id: 25, author: "Karplus, K., & Strong, A.", year: "1983", title: "Digital Synthesis of Plucked-String and Drum Timbres", pub: "Computer Music Journal, 7(2)", cat: "Sintesi & DSP" },
+      { id: 26, author: "Risset, J.-C.", year: "1969", title: "An Introductory Catalog of Computer Synthesized Sounds", pub: "Bell Laboratories", cat: "Storia & Acustica" },
+      { id: 27, author: "Stockhausen, K.", year: "1956", title: "Studie II — Elektronische Musik", pub: "Universal Edition", cat: "Storia & Acustica" },
+      { id: 28, author: "Xenakis, I.", year: "1971", title: "Formalized Music: Thought and Mathematics in Composition", pub: "Indiana University Press", cat: "Storia & Acustica" },
+      { id: 29, author: "Bell, A. G., & Tainter, C. S.", year: "1886", title: "Recording and Reproducing Speech and Other Sounds (US 341,214)", pub: "USPTO", cat: "Brevetti" },
+      { id: 30, author: "Poulsen, V.", year: "1900", title: "Method of Recording and Reproducing Sounds or Signals (US 661,619)", pub: "USPTO", cat: "Brevetti" },
+      { id: 31, author: "Blumlein, A. D.", year: "1931", title: "Improvements in and relating to Sound-transmission, Sound-recording and Sound-reproducing Systems (GB 394,325)", pub: "UKIPO", cat: "Brevetti" },
+      { id: 32, author: "Zavattoni, G.", year: "2026", title: "Dispense del Corso LITM — Laboratorio di Innovazione e Tecnologia Musicale", pub: "LIMEC SSML Milano", cat: "Storia & Acustica" }
+    ];
+
+    function renderBibliography(filter = "all") {
+      const grid = document.getElementById("bibliographyGrid");
+      grid.innerHTML = "";
+      const filtered = filter === "all" ? academicSources : academicSources.filter(s => s.cat === filter);
+
+      filtered.forEach(s => {
+        const item = document.createElement("div");
+        item.className = "bg-surface-container-low border border-outline-variant/40 rounded-xl p-space-md flex items-start gap-space-md hover:border-tertiary/50 transition-colors";
+        item.innerHTML = `
+          <span class="font-caption-tech text-caption-tech text-tertiary bg-tertiary/15 px-space-sm py-0.5 rounded-lg shrink-0 tabular-nums">#${s.id.toString().padStart(2, "0")}</span>
+          <div class="space-y-space-xs">
+            <p class="font-body-editorial text-body-editorial text-on-surface leading-snug">
+              <span class="font-medium">${s.author}</span> (${s.year}). <em>${s.title}</em>.
+            </p>
+            <div class="flex flex-wrap items-center gap-space-sm">
+              <span class="font-caption-tech text-caption-tech text-on-surface-variant">${s.pub}</span>
+              <span class="font-caption-tech text-caption-tech text-primary bg-primary/10 px-space-sm py-0.5 rounded-lg">${s.cat}</span>
+            </div>
+          </div>
+        `;
+        grid.appendChild(item);
+      });
+    }
+
+    document.querySelectorAll(".bib-filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".bib-filter-btn").forEach(b => {
+          b.className = "bib-filter-btn px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/40 hover:text-on-surface transition-colors";
+        });
+        btn.className = "bib-filter-btn px-space-md py-space-xs rounded-lg font-label-lg text-label-lg bg-tertiary/20 text-tertiary border border-tertiary/40 transition-colors";
+        renderBibliography(btn.dataset.bibFilter);
+      });
+    });
+
+    // Initialize
+    renderQuestions();
+    renderBibliography();
+    updateTimerUI();
+  </script>
+</body></html>

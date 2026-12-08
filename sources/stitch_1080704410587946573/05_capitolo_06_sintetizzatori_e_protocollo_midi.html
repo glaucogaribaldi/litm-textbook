@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capitolo 06 — Sintetizzatori e Protocollo MIDI | LITM</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#414753",
+            "on-surface": "#dfe2eb",
+            "surface-variant": "#31353c",
+            "outline": "#8b919f",
+            "on-error": "#690005",
+            "secondary": "#96ccff",
+            "inverse-primary": "#005cba",
+            "on-secondary": "#003353",
+            "primary-container": "#418fff",
+            "inverse-surface": "#dfe2eb",
+            "surface-container": "#1c2026",
+            "on-primary-fixed": "#001b3e",
+            "secondary-fixed": "#cee5ff",
+            "surface": "#10141a",
+            "inverse-on-surface": "#2d3137",
+            "tertiary-fixed": "#ffdf9c",
+            "error": "#ffb4ab",
+            "on-secondary-fixed-variant": "#004a76",
+            "on-primary": "#002f65",
+            "on-secondary-fixed": "#001d32",
+            "surface-tint": "#aac7ff",
+            "on-surface-variant": "#c1c6d6",
+            "surface-container-low": "#181c22",
+            "on-tertiary-fixed": "#251a00",
+            "on-tertiary": "#3f2e00",
+            "primary-fixed-dim": "#aac7ff",
+            "on-background": "#dfe2eb",
+            "error-container": "#93000a",
+            "on-primary-container": "#002959",
+            "surface-container-lowest": "#0a0e14",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "secondary-container": "#0168a2",
+            "on-primary-fixed-variant": "#00458e",
+            "surface-dim": "#10141a",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#f0c04d",
+            "surface-container-high": "#262a31",
+            "background": "#10141a",
+            "surface-bright": "#353940",
+            "tertiary": "#f0c04d",
+            "tertiary-container": "#b58a17",
+            "surface-container-highest": "#31353c",
+            "on-secondary-container": "#c9e3ff",
+            "primary-fixed": "#d7e3ff",
+            "primary": "#aac7ff",
+            "secondary-fixed-dim": "#96ccff",
+            "on-tertiary-container": "#372700"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-eyebrow": ["Inter"],
+            "body-ui": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "caption-tech": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "chapter-lead": ["Newsreader"],
+            "body-editorial": ["Newsreader"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "body-ui": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "display-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "caption-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "chapter-lead": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+            "body-editorial": ["18.5px", { "lineHeight": "32px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 9999px;
+      background: #31353c;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 18px;
+      width: 18px;
+      border-radius: 9999px;
+      background: #aac7ff;
+      margin-top: -6px;
+      border: 2px solid #10141a;
+      box-shadow: 0 0 0 2px rgba(170, 199, 255, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-ui text-body-ui antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant">
+<div class="flex justify-between items-center w-full px-space-md md:px-space-xl py-space-md max-w-7xl mx-auto">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface font-bold tracking-tight truncate max-w-[260px] md:max-w-none" href="#">
+        LITM — Laboratorio di Innovazione e Tecnologia Musicale
+      </a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-150" href="#">Home</a>
+<a class="text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 font-label-lg text-label-lg" href="#">Moduli</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface transition-colors duration-150" href="#">Bibliografia</a>
+</nav>
+<div class="flex items-center gap-space-sm">
+<button aria-label="menu_book" class="p-space-sm rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-150" type="button">
+<span class="material-symbols-outlined">menu_book</span>
+</button>
+<a class="px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-90 active:scale-98 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" href="#">
+          Inizia Esame
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Reading Column (760–960px centered) -->
+<main class="max-w-[880px] mx-auto px-space-md md:px-space-xl py-space-xl space-y-16">
+<!-- Editorial Banner -->
+<section class="space-y-space-lg border-b border-outline-variant pb-space-xl">
+<div class="inline-flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary">
+<span class="font-label-eyebrow text-label-eyebrow">CAPITOLO 06 · LABORATORIO LITM</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+        Sintetizzatori e Protocollo MIDI
+      </h1>
+<p class="font-chapter-lead text-chapter-lead italic text-on-surface-variant">
+        Sintesi sottrattiva, modulazione di frequenza, Moog, Yamaha DX7 e lo standard MIDI 1983: la rivoluzione della musica elettronica.
+      </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm text-on-surface-variant font-caption-tech text-caption-tech">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+          Tempo di lettura: 18 min
+        </span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">tune</span>
+          1 Laboratorio DSP Interattivo
+        </span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container border border-outline-variant">
+<span class="material-symbols-outlined text-[16px] text-tertiary">headphones</span>
+          3 Analisi d'ascolto
+        </span>
+</div>
+</section>
+<!-- Sezione 01: Il Problema Creativo -->
+<section class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 01 · IL PROBLEMA CREATIVO</span>
+</div>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+        Creare timbri inesistenti: dal controllo in tensione al linguaggio digitale
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface-variant">
+<p>
+          Per secoli, la creazione musicale è stata vincolata alla fisica dei corpi vibranti: corde pizzicate, colonne d'aria in risonanza, membrane percosse. Con l'avvento dell'elettronica nel XX secolo, il compositore si trovò di fronte a una domanda radicale: è possibile scolpire il suono partendo da zero, generando timbri che non esistono in natura?
+        </p>
+<p>
+          La risposta arrivò attraverso due paradigmi complementari. Il primo fu il <strong class="text-on-surface font-medium">controllo in tensione (Control Voltage)</strong>, che permise ai circuiti analogici di dialogare tramite variazioni elettriche continue. Il secondo fu la <strong class="text-on-surface font-medium">standardizzazione digitale</strong> del 1983, quando il protocollo MIDI trasformò strumenti di produttori diversi in un'unica orchestra interconnessa.
+        </p>
+</div>
+</section>
+<!-- Sezione 02: La Storia e i Protagonisti -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 02 · LA STORIA E I PROTAGONISTI</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+          Da Robert Moog e Don Buchla a John Chowning e Dave Smith
+        </h2>
+</div>
+<p class="font-body-editorial text-body-editorial text-on-surface-variant">
+        Negli anni Sessanta, sulla costa orientale degli Stati Uniti, Robert Moog progettò moduli controllati in tensione abbinati a una tastiera tradizionale, rendendo la sintesi accessibile ai musicisti pop e rock. Contemporaneamente, in California, Don Buchla esplorava interfacce non lineari e sequenziatori sperimentali. Nel decennio successivo, John Chowning scoprì alla Stanford University la sintesi a modulazione di frequenza (FM), poi industrializzata da Yamaha nel 1983, mentre Dave Smith (Sequential Circuits) e Ikutaro Kakehashi (Roland) posero le basi per il protocollo MIDI.
+      </p>
+<!-- Framed Historical Figure -->
+<figure class="rounded-full bg-surface-container border border-outline-variant p-space-md md:p-space-lg space-y-space-md">
+<div class="overflow-hidden rounded-xl border border-outline-variant bg-surface-container-lowest">
+<img class="w-full h-72 md:h-96 object-cover" data-alt="A high-contrast archival-inspired studio photograph of a vintage Moog modular synthesizer wall with patch cables and glowing amber indicators beside a classic 1983 Yamaha DX7 digital FM keyboard synthesizer. The scene is set in a dimly lit, moody recording studio with deep obsidian shadows, brushed aluminum panels, warm tube-gold highlights, and cool electric blue LED accents, evoking tactile studio hardware precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD36SRkZmZ7rRfHddDclLvnf67IuBvwJvZPoejQKMxUhRtTFPkfLBloEItZlQVVYTm0eTf_fGzodzy59iYNCpLfFReHnDWmsQJK0rqBAHnG0ZIvRHA-RcI_h5U0bLfRtZCnMVxN5BM-1bDRLNBiMntiz-aDQLBFUpjL5nK21lbdU2Dw2ohmZirIkCjM3lXF1GRpXVrLR20VoBIX0ocoTOwxlpSw7hlSIsQS_NJ6hMM"/>
+</div>
+<figcaption class="font-caption-tech text-caption-tech text-on-surface-variant flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">photo_library</span>
+          Figura 6.1 — Sintetizzatore modulare Moog e tastiera Yamaha DX7 a sintesi FM
+        </figcaption>
+</figure>
+</section>
+<!-- Sezione 03: Principi e Strumenti -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 03 · PRINCIPI E STRUMENTI</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+          Architettura della Sintesi e Pietre Miliari Hardware
+        </h2>
+</div>
+<!-- Diagramma 6.1 -->
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-md md:p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-caption-tech text-caption-tech text-secondary">Diagramma 6.1 — Architettura Sintesi Sottrattiva: VCO → VCF → VCA + ADSR</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-caption-tech text-caption-tech">SVG 1040×480</span>
+</div>
+<div class="w-full overflow-hidden rounded-xl bg-surface-container-lowest border border-outline-variant p-space-sm">
+<svg aria-label="Diagramma 6.1 — Architettura Sintesi Sottrattiva" class="w-full h-auto" role="img" viewbox="0 0 1040 480">
+<rect fill="#0a0e14" height="480" width="1040"></rect>
+<!-- Grid lines -->
+<g stroke="#1c2026" stroke-width="1">
+<line x1="0" x2="1040" y1="120" y2="120"></line>
+<line x1="0" x2="1040" y1="240" y2="240"></line>
+<line x1="0" x2="1040" y1="360" y2="360"></line>
+</g>
+<!-- VCO -->
+<rect fill="#181c22" height="140" rx="12" stroke="#96ccff" stroke-width="2" width="210" x="60" y="100"></rect>
+<text fill="#96ccff" font-family="Inter, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="165" y="145">VCO</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="14" text-anchor="middle" x="165" y="175">Oscillatore</text>
+<polyline fill="none" points="105,215 135,190 135,215 165,190 165,215 195,190 195,215 225,190" stroke="#aac7ff" stroke-width="2.5"></polyline>
+<!-- Arrow VCO -> VCF -->
+<line stroke="#aac7ff" stroke-width="2.5" x1="270" x2="365" y1="170" y2="170"></line>
+<polygon fill="#aac7ff" points="365,163 380,170 365,177"></polygon>
+<!-- VCF -->
+<rect fill="#181c22" height="140" rx="12" stroke="#f0c04d" stroke-width="2" width="210" x="380" y="100"></rect>
+<text fill="#f0c04d" font-family="Inter, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="485" y="145">VCF</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="14" text-anchor="middle" x="485" y="175">Filtro 24dB/oct</text>
+<path d="M415 215 L475 215 Q495 215 510 195 L555 225" fill="none" stroke="#f0c04d" stroke-width="2.5"></path>
+<!-- Arrow VCF -> VCA -->
+<line stroke="#aac7ff" stroke-width="2.5" x1="590" x2="685" y1="170" y2="170"></line>
+<polygon fill="#aac7ff" points="685,163 700,170 685,177"></polygon>
+<!-- VCA -->
+<rect fill="#181c22" height="140" rx="12" stroke="#aac7ff" stroke-width="2" width="210" x="700" y="100"></rect>
+<text fill="#aac7ff" font-family="Inter, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="805" y="145">VCA</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="14" text-anchor="middle" x="805" y="175">Amplificatore</text>
+<text fill="#96ccff" font-family="Inter, sans-serif" font-size="13" text-anchor="middle" x="805" y="210">OUT AUDIO →</text>
+<!-- ADSR -->
+<rect fill="#1c2026" height="120" rx="12" stroke="#414753" stroke-width="2" width="530" x="380" y="300"></rect>
+<text fill="#dfe2eb" font-family="Inter, sans-serif" font-size="18" font-weight="700" x="420" y="340">Generatore d'Inviluppo (ADSR)</text>
+<polyline fill="none" points="420,395 470,350 530,375 650,375 720,395" stroke="#96ccff" stroke-width="3"></polyline>
+<text fill="#8b919f" font-family="Inter, sans-serif" font-size="12" x="445" y="410">A</text>
+<text fill="#8b919f" font-family="Inter, sans-serif" font-size="12" x="500" y="410">D</text>
+<text fill="#8b919f" font-family="Inter, sans-serif" font-size="12" x="590" y="410">S</text>
+<text fill="#8b919f" font-family="Inter, sans-serif" font-size="12" x="685" y="410">R</text>
+<!-- Modulation arrows -->
+<line stroke="#f0c04d" stroke-dasharray="5,5" stroke-width="2" x1="485" x2="485" y1="300" y2="245"></line>
+<line stroke="#96ccff" stroke-dasharray="5,5" stroke-width="2" x1="805" x2="805" y1="300" y2="245"></line>
+</svg>
+</div>
+</div>
+<!-- Diagramma 6.2 -->
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-md md:p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-caption-tech text-caption-tech text-secondary">Diagramma 6.2 — Sintesi FM: Portante, Modulante e Indice di Modulazione</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-caption-tech text-caption-tech">SVG 1040×480</span>
+</div>
+<div class="w-full overflow-hidden rounded-xl bg-surface-container-lowest border border-outline-variant p-space-sm">
+<svg aria-label="Diagramma 6.2 — Sintesi FM" class="w-full h-auto" role="img" viewbox="0 0 1040 480">
+<rect fill="#0a0e14" height="480" width="1040"></rect>
+<!-- Modulator -->
+<rect fill="#181c22" height="160" rx="12" stroke="#f0c04d" stroke-width="2" width="220" x="80" y="150"></rect>
+<text fill="#f0c04d" font-family="Inter, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="190" y="195">MODULANTE (M)</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="14" text-anchor="middle" x="190" y="225">Frequenza fm · Ampiezza I</text>
+<path d="M120 270 Q155 235 190 270 T260 270" fill="none" stroke="#f0c04d" stroke-width="2.5"></path>
+<!-- Arrow -->
+<line stroke="#f0c04d" stroke-width="2.5" x1="300" x2="410" y1="230" y2="230"></line>
+<polygon fill="#f0c04d" points="410,223 425,230 410,237"></polygon>
+<text fill="#f0c04d" font-family="Inter, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="362" y="212">Indice I (β)</text>
+<!-- Carrier -->
+<rect fill="#181c22" height="160" rx="12" stroke="#96ccff" stroke-width="2" width="220" x="425" y="150"></rect>
+<text fill="#96ccff" font-family="Inter, sans-serif" font-size="20" font-weight="700" text-anchor="middle" x="535" y="195">PORTANTE (C)</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="14" text-anchor="middle" x="535" y="225">Frequenza fc</text>
+<path d="M465 270 Q482 240 500 270 T535 270 T570 270 T605 270" fill="none" stroke="#96ccff" stroke-width="2.5"></path>
+<!-- Arrow to Spectrum -->
+<line stroke="#aac7ff" stroke-width="2.5" x1="645" x2="735" y1="230" y2="230"></line>
+<polygon fill="#aac7ff" points="735,223 750,230 735,237"></polygon>
+<!-- Sidebands Spectrum -->
+<rect fill="#1c2026" height="220" rx="12" stroke="#414753" stroke-width="2" width="230" x="750" y="120"></rect>
+<text fill="#dfe2eb" font-family="Inter, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="865" y="155">Spettro Bande Laterali</text>
+<line stroke="#8b919f" stroke-width="1.5" x1="780" x2="950" y1="295" y2="295"></line>
+<!-- Bars -->
+<line stroke="#aac7ff" stroke-width="6" x1="805" x2="805" y1="295" y2="255"></line>
+<line stroke="#aac7ff" stroke-width="6" x1="835" x2="835" y1="295" y2="215"></line>
+<line stroke="#96ccff" stroke-width="8" x1="865" x2="865" y1="295" y2="180"></line>
+<line stroke="#aac7ff" stroke-width="6" x1="895" x2="895" y1="295" y2="215"></line>
+<line stroke="#aac7ff" stroke-width="6" x1="925" x2="925" y1="295" y2="255"></line>
+<text fill="#8b919f" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" x="865" y="320">fc ± n·fm</text>
+</svg>
+</div>
+</div>
+<!-- 3 Hardware Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<article class="rounded-full bg-surface-container border border-outline-variant border-l-[3px] border-l-tertiary p-space-lg space-y-space-sm">
+<span class="inline-block px-space-sm py-space-xs rounded-lg bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech">1970 · ANALOGICO</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Minimoog Model D</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Primo sintetizzatore portatile con percorso del segnale pre-cablato: 3 VCO, filtro ladder da 24 dB/ottava e ruote di pitch/modulation.
+          </p>
+</article>
+<article class="rounded-full bg-surface-container border border-outline-variant border-l-[3px] border-l-secondary p-space-lg space-y-space-sm">
+<span class="inline-block px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-caption-tech text-caption-tech">1983 · DIGITALE FM</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Yamaha DX7</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            6 operatori FM, 32 algoritmi e polifonia a 16 voci. Definì il suono degli anni '80 con piani elettrici cristallini e bassi percussivi.
+          </p>
+</article>
+<article class="rounded-full bg-surface-container border border-outline-variant border-l-[3px] border-l-primary p-space-lg space-y-space-sm">
+<span class="inline-block px-space-sm py-space-xs rounded-lg bg-primary/15 text-primary font-caption-tech text-caption-tech">1983 · PROTOCOLLO</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Protocollo MIDI 1.0</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Linguaggio seriale a 31.250 baud su 16 canali indipendenti. Trasmette eventi (Note On/Off, Velocity, Control Change), non audio.
+          </p>
+</article>
+</div>
+</section>
+<!-- Sezione 04: Casi Studio: Dalla Tecnica allo Stile -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 04 · CASI STUDIO: DALLA TECNICA ALLO STILE</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+          Dal Laboratorio al Palcoscenico: Analisi Timbrica Comparata
+        </h2>
+</div>
+<!-- 16:9 YouTube nocookie embed placeholder -->
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-md space-y-space-sm">
+<div class="aspect-video w-full rounded-xl bg-surface-container-lowest border border-outline-variant flex flex-col items-center justify-center text-center p-space-lg space-y-space-sm">
+<span class="material-symbols-outlined text-[48px] text-primary">smart_display</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Video Analisi — Sintesi Sottrattiva vs. Modulazione di Frequenza</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">Embed YouTube (youtube-nocookie.com) · Modalità Privacy Avanzata</p>
+</div>
+</div>
+<!-- Custom HTML5 WAV Lab Audio Player -->
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-lg space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">LABORATORIO AUDIO WAV</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Confronto: Filtro Ladder 24dB/oct vs. Timbro Metallico FM</h3>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-sm py-space-xs rounded-lg bg-primary-container text-on-primary-container font-caption-tech text-caption-tech" id="btn-mode-ladder" type="button">Ladder 24dB</button>
+<button class="px-space-sm py-space-xs rounded-lg bg-surface-container-high text-on-surface-variant font-caption-tech text-caption-tech hover:text-on-surface" id="btn-mode-fm" type="button">FM Campana</button>
+</div>
+</div>
+<div class="flex items-center gap-space-md bg-surface-container-lowest rounded-xl p-space-md border border-outline-variant">
+<button class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:opacity-90 transition-opacity" id="btn-lab-play" type="button">
+<span class="material-symbols-outlined" id="icon-lab-play">play_arrow</span>
+</button>
+<div class="flex-1 space-y-space-xs">
+<div class="h-2 w-full rounded-full bg-surface-variant overflow-hidden">
+<div class="h-full w-0 bg-secondary transition-all duration-150" id="lab-progress"></div>
+</div>
+<div class="flex justify-between font-caption-tech text-caption-tech text-on-surface-variant tabular-nums">
+<span id="lab-status">Pronto · 44.1 kHz / 24-bit</span>
+<span id="lab-time">00:00 / 00:04</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 05: Guida all'Ascolto -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 05 · GUIDA ALL'ASCOLTO</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+          Tre Brani Fondamentali nella Storia della Sintesi
+        </h2>
+</div>
+<div class="space-y-space-md">
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-lg flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<span class="px-space-sm py-space-xs rounded-lg bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech tabular-nums">0:00</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Wendy Carlos — Switched-On Bach (1968)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Dimostrazione della versatilità espressiva del Moog modulare applicato al contrappunto barocco.</p>
+</div>
+</div>
+</div>
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-lg flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<span class="px-space-sm py-space-xs rounded-lg bg-secondary/15 text-secondary font-caption-tech text-caption-tech tabular-nums">1:15</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Kraftwerk — Autobahn (1974)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Uso strutturale di Minimoog, ARP Odyssey e sequenziatori analogici per evocare il paesaggio motorizzato.</p>
+</div>
+</div>
+</div>
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-lg flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<span class="px-space-sm py-space-xs rounded-lg bg-primary/15 text-primary font-caption-tech text-caption-tech tabular-nums">2:30</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Herbie Hancock — Rockit (1983)</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Sintesi digitale, Fairlight CMI e sincronizzazione ritmica all'alba dell'era MIDI.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 06: La Playlist del Capitolo -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 06 · LA PLAYLIST DEL CAPITOLO</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+          Ascolto Guidato su Spotify
+        </h2>
+</div>
+<div class="rounded-full border border-outline-variant p-space-lg space-y-space-lg" style="background-color: #121212;">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<span class="inline-block px-space-sm py-space-xs rounded-lg font-caption-tech text-caption-tech" style="background-color: rgba(29, 185, 84, 0.15); color: #1DB954;">
+              18 BRANI CERTIFICATI ISRC
+            </span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Sintesi Analogica, FM &amp; Era MIDI</h3>
+</div>
+<a class="inline-flex items-center justify-center px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-primary-fixed transition-opacity hover:opacity-90" href="https://open.spotify.com" rel="noopener noreferrer" style="background-color: #1DB954;" target="_blank">
+            APRI IN SPOTIFY ↗
+          </a>
+</div>
+<div class="w-full h-[352px] rounded-xl bg-surface-container-lowest border border-outline-variant flex flex-col items-center justify-center text-center p-space-lg space-y-space-sm">
+<span class="material-symbols-outlined text-[40px]" style="color: #1DB954;">library_music</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Spotify Master Console Embed (352px)</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">Playlist accademica LITM · Capitolo 06</p>
+</div>
+</div>
+</section>
+<!-- Sezione 07: Laboratorio Interattivo -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 07 · LABORATORIO INTERATTIVO</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+          Simulatore DSP: Sintetizzatore Sottrattivo VCO + Filtro Passa-Basso
+        </h2>
+</div>
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-lg space-y-space-lg">
+<!-- Real-time Waveform Canvas -->
+<div class="rounded-xl bg-surface-container-lowest border border-outline-variant p-space-md space-y-space-sm">
+<div class="flex items-center justify-between font-caption-tech text-caption-tech text-on-surface-variant">
+<span>OSCILLOSCOPIO IN TEMPO REALE</span>
+<span class="text-secondary tabular-nums" id="dsp-readout">Cutoff: 1200 Hz · Q: 4.0 · Env: 0.45 s</span>
+</div>
+<canvas class="w-full h-44 rounded-lg bg-surface-container-lowest" height="180" id="dsp-canvas" width="800"></canvas>
+</div>
+<!-- Tactile Sliders -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="rounded-xl bg-surface-container-high p-space-md space-y-space-sm border border-outline-variant">
+<div class="flex justify-between font-label-lg text-label-lg">
+<label class="text-on-surface" for="slider-cutoff">Cutoff Hz</label>
+<span class="text-secondary tabular-nums" id="val-cutoff">1200 Hz</span>
+</div>
+<input class="w-full" id="slider-cutoff" max="6000" min="120" type="range" value="1200"/>
+</div>
+<div class="rounded-xl bg-surface-container-high p-space-md space-y-space-sm border border-outline-variant">
+<div class="flex justify-between font-label-lg text-label-lg">
+<label class="text-on-surface" for="slider-resonance">Resonance Q</label>
+<span class="text-secondary tabular-nums" id="val-resonance">4.0</span>
+</div>
+<input class="w-full" id="slider-resonance" max="18" min="0.5" step="0.5" type="range" value="4"/>
+</div>
+<div class="rounded-xl bg-surface-container-high p-space-md space-y-space-sm border border-outline-variant">
+<div class="flex justify-between font-label-lg text-label-lg">
+<label class="text-on-surface" for="slider-envelope">Envelope</label>
+<span class="text-secondary tabular-nums" id="val-envelope">0.45 s</span>
+</div>
+<input class="w-full" id="slider-envelope" max="2.0" min="0.05" step="0.05" type="range" value="0.45"/>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<button class="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-90 transition-opacity" id="btn-dsp-start" type="button">
+<span class="material-symbols-outlined">graphic_eq</span>
+<span id="label-dsp-start">Avvia Audio</span>
+</button>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">Web Audio API · Sawtooth VCO → Biquad Lowpass</span>
+</div>
+<!-- 3-step experimentation guide -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-sm border-t border-outline-variant">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">PASSO 01</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Avvia l'audio e abbassa il Cutoff sotto i 400 Hz per osservare l'attenuazione delle armoniche superiori.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">PASSO 02</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Aumenta la Resonance Q oltre 10 e muovi lentamente il Cutoff per sentire il picco di risonanza.</p>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">PASSO 03</span>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Regola l'Envelope per passare da un attacco percussivo breve a un decadimento morbido.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 08: Sintesi e Glossario -->
+<section class="space-y-space-lg">
+<div class="space-y-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 08 · SINTESI E GLOSSARIO</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">
+          Concetti Chiave e Terminologia Tecnica
+        </h2>
+</div>
+<!-- 5 Key Takeaways Card -->
+<div class="rounded-full bg-surface-container border border-outline-variant p-space-lg space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">5 Punti Chiave del Capitolo</h3>
+<ul class="space-y-space-sm font-body-editorial text-body-editorial text-on-surface-variant list-disc pl-space-lg">
+<li>La sintesi sottrattiva parte da forme d'onda ricche di armoniche (VCO) e le modella tramite un filtro (VCF).</li>
+<li>Il filtro Ladder Moog a 24 dB/ottava introduce una pendenza ripida e una risonanza calda e musicale.</li>
+<li>La sintesi FM (Chowning / Yamaha DX7) genera spettri complessi modulando la frequenza di una portante tramite una modulante.</li>
+<li>Il protocollo MIDI 1.0 (1983) trasmette messaggi di controllo digitali, separando l'esecuzione dalla generazione sonora.</li>
+<li>L'inviluppo ADSR controlla l'evoluzione temporale di ampiezza e timbro lungo quattro fasi distinte.</li>
+</ul>
+</div>
+<!-- 6-term Glossary -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="rounded-xl bg-surface-container border border-outline-variant p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">VCO</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Voltage Controlled Oscillator: generatore di forme d'onda periodiche la cui frequenza varia in base alla tensione in ingresso.</p>
+</div>
+<div class="rounded-xl bg-surface-container border border-outline-variant p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Filtro Passa-Basso 24dB</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Circuito a 4 poli che attenua le frequenze superiori alla soglia di taglio (Cutoff) con pendenza di 24 dB per ottava.</p>
+</div>
+<div class="rounded-xl bg-surface-container border border-outline-variant p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Inviluppo ADSR</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Modulatore temporale articolato in Attack, Decay, Sustain e Release, applicato tipicamente a VCA o VCF.</p>
+</div>
+<div class="rounded-xl bg-surface-container border border-outline-variant p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Sintesi FM</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Modulazione di frequenza in cui un oscillatore modulante altera la frequenza di un oscillatore portante generando bande laterali.</p>
+</div>
+<div class="rounded-xl bg-surface-container border border-outline-variant p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">Control Voltage</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Segnale elettrico analogico continuo (tipicamente 1V/ottava) usato per controllare parametri di sintesi.</p>
+</div>
+<div class="rounded-xl bg-surface-container border border-outline-variant p-space-md space-y-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-primary">MIDI</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Musical Instrument Digital Interface: standard di comunicazione digitale per strumenti elettronici, computer e sequencer.</p>
+</div>
+</div>
+<!-- 2-column bottom navigation footer linking to Capitolo 07 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-lg border-t border-outline-variant">
+<a class="rounded-xl bg-surface-container border border-outline-variant p-space-lg hover:bg-surface-container-high transition-colors flex items-center justify-between" href="#">
+<div>
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">CAPITOLO PRECEDENTE</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Capitolo 05 — Campionamento e Audio Digitale</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">arrow_back</span>
+</a>
+<a class="rounded-xl bg-surface-container border border-outline-variant p-space-lg hover:bg-surface-container-high transition-colors flex items-center justify-between text-right" href="#">
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+<div>
+<span class="font-caption-tech text-caption-tech text-primary">PROSSIMO CAPITOLO</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Capitolo 07 — DAW, Sequencer e Produzione</p>
+</div>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline-variant mt-space-xl">
+<div class="w-full px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-space-md">
+<p class="font-caption-tech text-caption-tech text-on-surface-variant dark:text-on-surface-variant">
+        © A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano
+      </p>
+<div class="flex flex-wrap items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Moduli del Corso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Bibliografia Accademica</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Note Legali</a>
+</div>
+</div>
+</footer>
+<script>
+    (function () {
+      // Lab Audio Player (Section 04)
+      let labMode = 'ladder';
+      let labPlaying = false;
+      let labTimer = null;
+      const btnLadder = document.getElementById('btn-mode-ladder');
+      const btnFm = document.getElementById('btn-mode-fm');
+      const btnLabPlay = document.getElementById('btn-lab-play');
+      const iconLabPlay = document.getElementById('icon-lab-play');
+      const labProgress = document.getElementById('lab-progress');
+      const labStatus = document.getElementById('lab-status');
+
+      function setLabMode(mode) {
+        labMode = mode;
+        if (mode === 'ladder') {
+          btnLadder.className = 'px-space-sm py-space-xs rounded-lg bg-primary-container text-on-primary-container font-caption-tech text-caption-tech';
+          btnFm.className = 'px-space-sm py-space-xs rounded-lg bg-surface-container-high text-on-surface-variant font-caption-tech text-caption-tech hover:text-on-surface';
+        } else {
+          btnFm.className = 'px-space-sm py-space-xs rounded-lg bg-primary-container text-on-primary-container font-caption-tech text-caption-tech';
+          btnLadder.className = 'px-space-sm py-space-xs rounded-lg bg-surface-container-high text-on-surface-variant font-caption-tech text-caption-tech hover:text-on-surface';
+        }
+      }
+      btnLadder.addEventListener('click', () => setLabMode('ladder'));
+      btnFm.addEventListener('click', () => setLabMode('fm'));
+
+      btnLabPlay.addEventListener('click', () => {
+        if (labPlaying) {
+          clearInterval(labTimer);
+          labPlaying = false;
+          iconLabPlay.textContent = 'play_arrow';
+          labProgress.style.width = '0%';
+          labStatus.textContent = 'Pronto · 44.1 kHz / 24-bit';
+          return;
+        }
+        labPlaying = true;
+        iconLabPlay.textContent = 'stop';
+        labStatus.textContent = labMode === 'ladder' ? 'Riproduzione: Filtro Ladder 24dB/oct' : 'Riproduzione: Timbro Metallico FM';
+        let pct = 0;
+        labTimer = setInterval(() => {
+          pct += 5;
+          labProgress.style.width = pct + '%';
+          if (pct >= 100) {
+            clearInterval(labTimer);
+            labPlaying = false;
+            iconLabPlay.textContent = 'play_arrow';
+            labProgress.style.width = '0%';
+            labStatus.textContent = 'Pronto · 44.1 kHz / 24-bit';
+          }
+        }, 200);
+      });
+
+      // DSP Subtractive Synth (Section 07)
+      const canvas = document.getElementById('dsp-canvas');
+      const ctx = canvas.getContext('2d');
+      const sliderCutoff = document.getElementById('slider-cutoff');
+      const sliderRes = document.getElementById('slider-resonance');
+      const sliderEnv = document.getElementById('slider-envelope');
+      const valCutoff = document.getElementById('val-cutoff');
+      const valRes = document.getElementById('val-resonance');
+      const valEnv = document.getElementById('val-envelope');
+      const readout = document.getElementById('dsp-readout');
+      const btnStart = document.getElementById('btn-dsp-start');
+      const labelStart = document.getElementById('label-dsp-start');
+
+      let audioCtx = null;
+      let osc = null;
+      let filter = null;
+      let gainNode = null;
+      let analyser = null;
+      let isRunning = false;
+      let animId = null;
+
+      function updateReadout() {
+        valCutoff.textContent = sliderCutoff.value + ' Hz';
+        valRes.textContent = parseFloat(sliderRes.value).toFixed(1);
+        valEnv.textContent = parseFloat(sliderEnv.value).toFixed(2) + ' s';
+        readout.textContent = `Cutoff: ${sliderCutoff.value} Hz · Q: ${parseFloat(sliderRes.value).toFixed(1)} · Env: ${parseFloat(sliderEnv.value).toFixed(2)} s`;
+        if (filter && audioCtx) {
+          filter.frequency.setTargetAtTime(parseFloat(sliderCutoff.value), audioCtx.currentTime, 0.02);
+          filter.Q.setTargetAtTime(parseFloat(sliderRes.value), audioCtx.currentTime, 0.02);
+        }
+      }
+
+      sliderCutoff.addEventListener('input', updateReadout);
+      sliderRes.addEventListener('input', updateReadout);
+      sliderEnv.addEventListener('input', updateReadout);
+
+      function drawIdleWave() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.strokeStyle = '#31353c';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(0, canvas.height / 2);
+        ctx.lineTo(canvas.width, canvas.height / 2);
+        ctx.stroke();
+      }
+      drawIdleWave();
+
+      function drawLiveWave() {
+        if (!isRunning || !analyser) return;
+        animId = requestAnimationFrame(drawLiveWave);
+        const bufferLength = analyser.fftSize;
+        const dataArray = new Uint8Array(bufferLength);
+        analyser.getByteTimeDomainData(dataArray);
+
+        ctx.fillStyle = '#0a0e14';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = '#96ccff';
+        ctx.beginPath();
+
+        const sliceWidth = canvas.width / bufferLength;
+        let x = 0;
+        for (let i = 0; i < bufferLength; i++) {
+          const v = dataArray[i] / 128.0;
+          const y = (v * canvas.height) / 2;
+          if (i === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+          x += sliceWidth;
+        }
+        ctx.lineTo(canvas.width, canvas.height / 2);
+        ctx.stroke();
+      }
+
+      btnStart.addEventListener('click', () => {
+        if (isRunning) {
+          if (osc) osc.stop();
+          if (audioCtx) audioCtx.close();
+          cancelAnimationFrame(animId);
+          isRunning = false;
+          labelStart.textContent = 'Avvia Audio';
+          drawIdleWave();
+          return;
+        }
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContext();
+        osc = audioCtx.createOscillator();
+        osc.type = 'sawtooth';
+        osc.frequency.value = 110;
+
+        filter = audioCtx.createBiquadFilter();
+        filter.type = 'lowpass';
+        filter.frequency.value = parseFloat(sliderCutoff.value);
+        filter.Q.value = parseFloat(sliderRes.value);
+
+        gainNode = audioCtx.createGain();
+        gainNode.gain.setValueAtTime(0.001, audioCtx.currentTime);
+        gainNode.gain.exponentialRampToValueAtTime(0.25, audioCtx.currentTime + parseFloat(sliderEnv.value));
+
+        analyser = audioCtx.createAnalyser();
+        analyser.fftSize = 1024;
+
+        osc.connect(filter);
+        filter.connect(gainNode);
+        gainNode.connect(analyser);
+        analyser.connect(audioCtx.destination);
+
+        osc.start();
+        isRunning = true;
+        labelStart.textContent = 'Ferma Audio';
+        drawLiveWave();
+      });
+    })();
+  </script>
+</body></html>

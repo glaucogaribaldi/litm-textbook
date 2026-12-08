@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capitolo 02 — Notazione e Stampa Musicale | LITM</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#414753",
+            "on-surface": "#dfe2eb",
+            "surface-variant": "#31353c",
+            "outline": "#8b919f",
+            "on-error": "#690005",
+            "secondary": "#96ccff",
+            "inverse-primary": "#005cba",
+            "on-secondary": "#003353",
+            "primary-container": "#418fff",
+            "inverse-surface": "#dfe2eb",
+            "surface-container": "#1c2026",
+            "on-primary-fixed": "#001b3e",
+            "secondary-fixed": "#cee5ff",
+            "surface": "#10141a",
+            "inverse-on-surface": "#2d3137",
+            "tertiary-fixed": "#ffdf9c",
+            "error": "#ffb4ab",
+            "on-secondary-fixed-variant": "#004a76",
+            "on-primary": "#002f65",
+            "on-secondary-fixed": "#001d32",
+            "surface-tint": "#aac7ff",
+            "on-surface-variant": "#c1c6d6",
+            "surface-container-low": "#181c22",
+            "on-tertiary-fixed": "#251a00",
+            "on-tertiary": "#3f2e00",
+            "primary-fixed-dim": "#aac7ff",
+            "on-background": "#dfe2eb",
+            "error-container": "#93000a",
+            "on-primary-container": "#002959",
+            "surface-container-lowest": "#0a0e14",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "secondary-container": "#0168a2",
+            "on-primary-fixed-variant": "#00458e",
+            "surface-dim": "#10141a",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#f0c04d",
+            "surface-container-high": "#262a31",
+            "background": "#10141a",
+            "surface-bright": "#353940",
+            "tertiary": "#f0c04d",
+            "tertiary-container": "#b58a17",
+            "surface-container-highest": "#31353c",
+            "on-secondary-container": "#c9e3ff",
+            "primary-fixed": "#d7e3ff",
+            "primary": "#aac7ff",
+            "secondary-fixed-dim": "#96ccff",
+            "on-tertiary-container": "#372700"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-eyebrow": ["Inter"],
+            "body-ui": ["Inter"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "caption-tech": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "chapter-lead": ["Newsreader"],
+            "body-editorial": ["Newsreader"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "body-ui": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "display-lg": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "caption-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "chapter-lead": ["22px", { "lineHeight": "34px", "fontWeight": "400" }],
+            "body-editorial": ["18.5px", { "lineHeight": "32px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-ui text-body-ui antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant sticky top-0 z-50 w-full">
+<div class="flex justify-between items-center w-full px-space-xl py-space-md max-w-7xl mx-auto">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight truncate pr-space-md" href="#">
+        LITM — Laboratorio di Innovazione e Tecnologia Musicale
+      </a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Home</a>
+<a class="text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 font-label-lg text-label-lg" href="#">Moduli</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high px-space-sm py-space-xs rounded-lg transition-all duration-150" href="#">Bibliografia</a>
+</nav>
+<div class="flex items-center gap-space-sm">
+<button aria-label="Bibliografia" class="p-space-sm rounded-xl text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary" type="button">
+<span class="material-symbols-outlined align-middle">menu_book</span>
+</button>
+<a class="bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 active:scale-98 transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-primary whitespace-nowrap" href="#">
+          Inizia Esame
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Centered Reading Column (760px - 960px) -->
+<main class="max-w-[880px] mx-auto px-space-md md:px-space-xl py-space-xl space-y-16">
+<!-- Editorial Banner -->
+<section class="space-y-space-lg border-b border-outline-variant pb-space-xl">
+<div class="inline-flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg bg-secondary-container/25 border border-secondary/30">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">CAPITOLO 02 · LABORATORIO LITM</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+        Notazione e Stampa Musicale
+      </h1>
+<p class="font-chapter-lead text-chapter-lead italic text-on-surface-variant max-w-[70ch]">
+        Dalla scrittura neumatica ai caratteri mobili di Ottaviano Petrucci: come la codifica visiva del suono ha reso possibile la polifonia e la riproducibilità musicale.
+      </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm text-on-surface-variant font-caption-tech text-caption-tech">
+<span class="inline-flex items-center gap-space-xs bg-surface-container px-space-sm py-space-xs rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-primary text-[16px]">schedule</span>
+          Tempo di lettura: 15 min
+        </span>
+<span class="inline-flex items-center gap-space-xs bg-surface-container px-space-sm py-space-xs rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-secondary text-[16px]">graphic_eq</span>
+          1 Laboratorio DSP Interattivo
+        </span>
+<span class="inline-flex items-center gap-space-xs bg-surface-container px-space-sm py-space-xs rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-tertiary text-[16px]">headphones</span>
+          3 Analisi d'ascolto
+        </span>
+</div>
+</section>
+<!-- Sezione 01: Il Problema Creativo -->
+<section class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 01 · IL PROBLEMA CREATIVO</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Fissare l'effimero: la sfida della trasmissione musicale
+      </h2>
+<div class="space-y-space-md font-body-editorial text-body-editorial text-on-surface max-w-[72ch]">
+<p>
+          Prima dell'avvento di un sistema di codifica grafica condiviso, la musica esisteva esclusivamente nell'istante della sua esecuzione. La memoria orale garantiva la sopravvivenza del repertorio liturgico e profano, ma esponeva ogni melodia a inevitabili derive, varianti locali e dimenticanze. Con l'espansione dell'Impero Carolingio e la necessità di unificare il canto liturgico in tutta Europa, fissare l'altezza e la durata dei suoni divenne un'urgenza politica oltre che artistica.
+        </p>
+<p>
+          I primi <em>neumi</em> altomedievali agivano come promemoria chironomici: indicavano l'andamento ascendente o discendente della voce, ma non potevano comunicare con precisione gli intervalli a chi non conoscesse già il brano. Solo trasformando lo spazio bidimensionale della pergamena in una griglia cartesiana ante litteram — dove l'asse verticale rappresenta la frequenza e quello orizzontale il tempo — la musica occidentale poté compiere il salto verso la polifonia complessa e la composizione autonoma.
+        </p>
+</div>
+</section>
+<!-- Sezione 02: La Storia e i Protagonisti -->
+<section class="space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 02 · LA STORIA E I PROTAGONISTI</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        Da Guido d'Arezzo a Ottaviano Petrucci
+      </h2>
+<p class="font-body-editorial text-body-editorial text-on-surface max-w-[72ch]">
+        Nell'XI secolo, il monaco benedettino Guido d'Arezzo introdusse il tetragramma con linee colorate di riferimento (rosso per il Fa, giallo per il Do), consentendo per la prima volta la lettura a prima vista. Cinque secoli più tardi, a Venezia nel 1501, Ottaviano Petrucci applicò l'invenzione gutenberghiana dei caratteri mobili alla musica polifonica, pubblicando l'<em>Harmonice Musices Odhecaton A</em> e inaugurando l'era dell'editoria musicale riproducibile.
+      </p>
+<figure class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-sm">
+<div class="overflow-hidden rounded-lg border border-outline-variant">
+<img class="w-full h-72 md:h-96 object-cover" data-alt="An authentic Renaissance-era printed music book page from Ottaviano Petrucci's Harmonice Musices Odhecaton A (Venice, 1501) resting on a dark studio oak desk. Crisp black mensural musical notation and ornate woodcut initials are printed on warm aged parchment paper. Subtle, moody directional studio lighting highlights the tactile texture of the paper and ink, set against a deep obsidian dark-mode background with subtle cool blue and warm gold ambient reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgaYcMlSoCM2TYm_f_zmxHUrvf-QykxRh9G5EZutW1CGZG3wSAUKYtpJpi1O2uFXeX84PiTgfHNDMTdPAVSjM7eb3NsnZDDLhWs-E9VG5td3f9CyckqyR7QEv4z1NVyM6xHTXANRjOQucVho3IvQHd0skuMyLokBy8-f162XPKXjHUFqz2Ho61QaWhHctn1qhkDZ-HfskQ4j2-gc4WjWRgxleR8NVsK90JbGpDOKk"/>
+</div>
+<figcaption class="text-center font-caption-tech text-caption-tech text-on-surface-variant pt-space-xs">
+          Figura 2.1 — Harmonice Musices Odhecaton A, Ottaviano Petrucci, Venezia 1501
+        </figcaption>
+</figure>
+</section>
+<!-- Sezione 03: Principi e Strumenti -->
+<section class="space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 03 · PRINCIPI E STRUMENTI</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Architettura della Notazione e Tecniche di Stampa
+        </h2>
+</div>
+<!-- Diagramma 2.1 -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-sm">
+<svg class="w-full h-auto rounded-lg bg-surface-container-lowest border border-outline-variant" viewbox="0 0 1040 480" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#0a0e14" height="480" width="1040"></rect>
+<text fill="#aac7ff" font-family="Inter, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" x="40" y="48">DIAGRAMMA 2.1 — EVOLUZIONE DAL TETRAGRAMMA AL PENTAGRAMMA</text>
+<!-- Tetragramma -->
+<text fill="#f0c04d" font-family="Inter, sans-serif" font-size="13" font-weight="600" x="40" y="105">XI SECOLO · TETRAGRAMMA GUIDONIANO (4 LINEE)</text>
+<line stroke="#414753" stroke-width="2" x1="40" x2="980" y1="130" y2="130"></line>
+<line stroke="#ffb4ab" stroke-width="2.5" x1="40" x2="980" y1="160" y2="160"></line>
+<text fill="#ffb4ab" font-family="Inter, sans-serif" font-size="12" x="990" y="165">FA</text>
+<line stroke="#414753" stroke-width="2" x1="40" x2="980" y1="190" y2="190"></line>
+<line stroke="#f0c04d" stroke-width="2.5" x1="40" x2="980" y1="220" y2="220"></line>
+<text fill="#f0c04d" font-family="Inter, sans-serif" font-size="12" x="990" y="225">DO</text>
+<!-- Neumi -->
+<rect fill="#dfe2eb" height="24" rx="3" width="24" x="140" y="148"></rect>
+<rect fill="#dfe2eb" height="24" rx="3" width="24" x="240" y="178"></rect>
+<rect fill="#dfe2eb" height="24" rx="3" width="24" x="340" y="148"></rect>
+<rect fill="#dfe2eb" height="24" rx="3" width="24" x="440" y="208"></rect>
+<!-- Pentagramma -->
+<text fill="#96ccff" font-family="Inter, sans-serif" font-size="13" font-weight="600" x="40" y="295">XVI–XXI SECOLO · PENTAGRAMMA MODERNO (5 LINEE)</text>
+<line stroke="#8b919f" stroke-width="2" x1="40" x2="980" y1="320" y2="320"></line>
+<line stroke="#8b919f" stroke-width="2" x1="40" x2="980" y1="345" y2="345"></line>
+<line stroke="#8b919f" stroke-width="2" x1="40" x2="980" y1="370" y2="370"></line>
+<line stroke="#96ccff" stroke-width="2.5" x1="40" x2="980" y1="395" y2="395"></line>
+<line stroke="#8b919f" stroke-width="2" x1="40" x2="980" y1="420" y2="420"></line>
+<circle cx="160" cy="395" fill="#aac7ff" r="10"></circle>
+<line stroke="#aac7ff" stroke-width="2.5" x1="170" x2="170" y1="395" y2="335"></line>
+<circle cx="280" cy="370" fill="#aac7ff" r="10"></circle>
+<line stroke="#aac7ff" stroke-width="2.5" x1="290" x2="290" y1="370" y2="310"></line>
+<circle cx="400" cy="345" fill="#aac7ff" r="10"></circle>
+<line stroke="#aac7ff" stroke-width="2.5" x1="410" x2="410" y1="345" y2="285"></line>
+</svg>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant text-center">
+          Diagramma 2.1 — Evoluzione dal Tetragramma al Pentagramma
+        </p>
+</div>
+<!-- Diagramma 2.2 -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-sm">
+<svg class="w-full h-auto rounded-lg bg-surface-container-lowest border border-outline-variant" viewbox="0 0 1040 480" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#0a0e14" height="480" width="1040"></rect>
+<text fill="#aac7ff" font-family="Inter, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" x="40" y="48">DIAGRAMMA 2.2 — PROCESSO DI STAMPA A DOPPIA/TRIPLA IMPRESSIONE (PETRUCCI, 1501)</text>
+<!-- Step 1 -->
+<rect fill="#181c22" height="280" rx="12" stroke="#414753" stroke-width="2" width="280" x="40" y="100"></rect>
+<text fill="#96ccff" font-family="Inter, sans-serif" font-size="14" font-weight="700" x="64" y="140">1ª IMPRESSIONE</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="13" x="64" y="165">Stampa dei righi musicali</text>
+<line stroke="#8b919f" stroke-width="2" x1="64" x2="296" y1="220" y2="220"></line>
+<line stroke="#8b919f" stroke-width="2" x1="64" x2="296" y1="240" y2="240"></line>
+<line stroke="#8b919f" stroke-width="2" x1="64" x2="296" y1="260" y2="260"></line>
+<line stroke="#8b919f" stroke-width="2" x1="64" x2="296" y1="280" y2="280"></line>
+<line stroke="#8b919f" stroke-width="2" x1="64" x2="296" y1="300" y2="300"></line>
+<!-- Arrow 1 -->
+<line stroke="#aac7ff" stroke-width="3" x1="335" x2="365" y1="240" y2="240"></line>
+<polygon fill="#aac7ff" points="365,233 378,240 365,247"></polygon>
+<!-- Step 2 -->
+<rect fill="#181c22" height="280" rx="12" stroke="#414753" stroke-width="2" width="280" x="380" y="100"></rect>
+<text fill="#f0c04d" font-family="Inter, sans-serif" font-size="14" font-weight="700" x="404" y="140">2ª IMPRESSIONE</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="13" x="404" y="165">Sovrapposizione delle note</text>
+<line stroke="#414753" stroke-width="2" x1="404" x2="636" y1="220" y2="220"></line>
+<line stroke="#414753" stroke-width="2" x1="404" x2="636" y1="240" y2="240"></line>
+<line stroke="#414753" stroke-width="2" x1="404" x2="636" y1="260" y2="260"></line>
+<line stroke="#414753" stroke-width="2" x1="404" x2="636" y1="280" y2="280"></line>
+<line stroke="#414753" stroke-width="2" x1="404" x2="636" y1="300" y2="300"></line>
+<circle cx="450" cy="260" fill="#f0c04d" r="9"></circle>
+<circle cx="510" cy="240" fill="#f0c04d" r="9"></circle>
+<circle cx="570" cy="280" fill="#f0c04d" r="9"></circle>
+<!-- Arrow 2 -->
+<line stroke="#aac7ff" stroke-width="3" x1="675" x2="705" y1="240" y2="240"></line>
+<polygon fill="#aac7ff" points="705,233 718,240 705,247"></polygon>
+<!-- Step 3 -->
+<rect fill="#181c22" height="280" rx="12" stroke="#aac7ff" stroke-width="2" width="280" x="720" y="100"></rect>
+<text fill="#aac7ff" font-family="Inter, sans-serif" font-size="14" font-weight="700" x="744" y="140">3ª IMPRESSIONE</text>
+<text fill="#c1c6d6" font-family="Inter, sans-serif" font-size="13" x="744" y="165">Testo, chiavi e capilettera</text>
+<line stroke="#8b919f" stroke-width="2" x1="744" x2="976" y1="220" y2="220"></line>
+<line stroke="#8b919f" stroke-width="2" x1="744" x2="976" y1="240" y2="240"></line>
+<line stroke="#8b919f" stroke-width="2" x1="744" x2="976" y1="260" y2="260"></line>
+<line stroke="#8b919f" stroke-width="2" x1="744" x2="976" y1="280" y2="280"></line>
+<line stroke="#8b919f" stroke-width="2" x1="744" x2="976" y1="300" y2="300"></line>
+<circle cx="790" cy="260" fill="#dfe2eb" r="9"></circle>
+<circle cx="850" cy="240" fill="#dfe2eb" r="9"></circle>
+<circle cx="910" cy="280" fill="#dfe2eb" r="9"></circle>
+<text fill="#dfe2eb" font-family="Newsreader, serif" font-size="16" font-style="italic" x="775" y="340">Ave Ma-ri-a...</text>
+</svg>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant text-center">
+          Diagramma 2.2 — Processo di Stampa a Doppia/Tripla Impressione
+        </p>
+</div>
+<!-- 3 Hardware/Tool Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container border border-outline-variant border-l-4 border-l-tertiary rounded-xl p-space-lg space-y-space-sm">
+<span class="inline-block px-space-xs py-0.5 rounded bg-tertiary/15 text-tertiary font-caption-tech text-caption-tech">XI SECOLO</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Tetragramma Guidoniano</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Sistema a quattro linee con chiavi mobili e linee colorate (Fa rosso, Do giallo) per codificare le altezze assolute.
+          </p>
+</div>
+<div class="bg-surface-container border border-outline-variant border-l-4 border-l-primary rounded-xl p-space-lg space-y-space-sm">
+<span class="inline-block px-space-xs py-0.5 rounded bg-primary/15 text-primary font-caption-tech text-caption-tech">1501 · VENEZIA</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Torchio a Caratteri Mobili Petrucci</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Tecnica a tripla impressione che separava pentagrammi, note mensurali e testo per una nitidezza tipografica senza precedenti.
+          </p>
+</div>
+<div class="bg-surface-container border border-outline-variant border-l-4 border-l-secondary rounded-xl p-space-lg space-y-space-sm">
+<span class="inline-block px-space-xs py-0.5 rounded bg-secondary/15 text-secondary font-caption-tech text-caption-tech">XVII–XIX SECOLO</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Incisione su Lastra di Rame</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">
+            Punzonatura e bulino su lastre metalliche per gestire legature, dinamiche e dense partiture orchestrali.
+          </p>
+</div>
+</div>
+</section>
+<!-- Sezione 04: Casi Studio: Dalla Tecnica allo Stile -->
+<section class="space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 04 · CASI STUDIO: DALLA TECNICA ALLO STILE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Dalla Monodia al Contrappunto Stampato
+        </h2>
+</div>
+<!-- 16:9 YouTube nocookie embed placeholder -->
+<div class="bg-surface-container border border-outline-variant rounded-xl overflow-hidden">
+<div class="aspect-video w-full bg-surface-container-lowest flex flex-col items-center justify-center p-space-lg text-center space-y-space-sm">
+<span class="material-symbols-outlined text-primary text-[48px]">smart_display</span>
+<p class="font-label-lg text-label-lg text-on-surface">Video Analisi: L'Odhecaton di Petrucci e la Polifonia Rinascimentale</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">Embed YouTube Nocookie (16:9) · Sorgente didattica LITM</p>
+</div>
+</div>
+<!-- Custom HTML5 WAV Lab Audio Player -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">LABORATORIO AUDIO WAV · 48 KHZ / 24 BIT</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Confronto: Canto Gregoriano Monodico vs. Polifonia Fiamminga</h3>
+</div>
+<span class="font-caption-tech text-caption-tech text-secondary tabular-nums bg-surface-container-high px-space-sm py-space-xs rounded-lg border border-outline-variant" id="lab-audio-time">
+            00:00 / 00:12
+          </span>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="inline-flex items-center gap-space-xs bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 transition-all" id="lab-audio-btn" type="button">
+<span class="material-symbols-outlined" id="lab-audio-icon">play_arrow</span>
+<span id="lab-audio-label">Riproduci Confronto</span>
+</button>
+<div class="flex-1 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-0 transition-all duration-150" id="lab-audio-progress"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 05: Guida all'Ascolto -->
+<section class="space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 05 · GUIDA ALL'ASCOLTO</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Tre Tappe Fondamentali
+        </h2>
+</div>
+<div class="space-y-space-md">
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md flex items-start gap-space-md">
+<span class="font-caption-tech text-caption-tech tabular-nums bg-surface-container-high text-primary px-space-sm py-space-xs rounded-lg border border-outline-variant">0:00</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Guido d'Arezzo / Canto Gregoriano</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Struttura monodica su tetragramma: intervalli di quinta e quarta puri senza misura ritmica rigida.</p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md flex items-start gap-space-md">
+<span class="font-caption-tech text-caption-tech tabular-nums bg-surface-container-high text-primary px-space-sm py-space-xs rounded-lg border border-outline-variant">1:15</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Josquin des Prez — Ave Maria</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Polifonia imitativa a quattro voci resa possibile dalla notazione mensurale e diffusa dalle stampe di Petrucci.</p>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md flex items-start gap-space-md">
+<span class="font-caption-tech text-caption-tech tabular-nums bg-surface-container-high text-primary px-space-sm py-space-xs rounded-lg border border-outline-variant">2:30</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">J.S. Bach — L'Arte della Fuga</h3>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Apice della scrittura contrappuntistica su partitura aperta a quattro pentagrammi incisi su lastra.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione 06: La Playlist del Capitolo -->
+<section class="space-y-space-md">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<span class="inline-block px-space-sm py-0.5 rounded bg-secondary-container/30 text-secondary font-caption-tech text-caption-tech">
+              18 BRANI CERTIFICATI ISRC
+            </span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Notazione, Polifonia &amp; Stampa</h2>
+</div>
+<a class="inline-flex items-center justify-center gap-space-xs bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 transition-all" href="#">
+            APRI IN SPOTIFY ↗
+          </a>
+</div>
+<div class="h-[352px] w-full bg-surface-container rounded-xl border border-outline-variant flex flex-col items-center justify-center text-center p-space-lg space-y-space-sm">
+<span class="material-symbols-outlined text-secondary text-[44px]">queue_music</span>
+<p class="font-label-lg text-label-lg text-on-surface">Spotify Master Console · Playlist Didattica Capitolo 02</p>
+<p class="font-caption-tech text-caption-tech text-on-surface-variant">Area player embedded (352px) · Repertorio dal Canto Gregoriano al Contrappunto Barocco</p>
+</div>
+</div>
+</section>
+<!-- Sezione 07: Laboratorio Interattivo -->
+<section class="space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-secondary">SEZIONE 07 · LABORATORIO INTERATTIVO</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Simulatore DSP: Sequencer Polifonico &amp; Lettura su Pentagramma
+        </h2>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg space-y-space-lg">
+<canvas class="w-full h-56 bg-surface-container-lowest rounded-lg border border-outline-variant" height="220" id="dsp-canvas" width="800"></canvas>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md items-end">
+<div class="space-y-space-xs">
+<label class="block font-label-lg text-label-lg text-on-surface" for="dsp-bpm">
+              BPM: <span class="text-primary tabular-nums" id="dsp-bpm-val">96</span>
+</label>
+<input class="w-full accent-primary-container" id="dsp-bpm" max="140" min="60" type="range" value="96"/>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-lg text-label-lg text-on-surface" for="dsp-voices">
+              Voci Polifoniche: <span class="text-secondary tabular-nums" id="dsp-voices-val">3</span>
+</label>
+<input class="w-full accent-primary-container" id="dsp-voices" max="4" min="1" type="range" value="3"/>
+</div>
+<div>
+<button class="w-full inline-flex items-center justify-center gap-space-xs bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-md py-space-sm rounded-xl hover:opacity-90 transition-all" id="dsp-toggle-btn" type="button">
+<span class="material-symbols-outlined" id="dsp-toggle-icon">play_arrow</span>
+<span id="dsp-toggle-label">Avvia Audio</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md space-y-space-sm">
+<p class="font-label-eyebrow text-label-eyebrow text-tertiary">GUIDA ALLA SPERIMENTAZIONE IN 3 PASSI</p>
+<ol class="list-decimal list-inside space-y-space-xs font-body-ui text-body-ui text-on-surface-variant">
+<li>Imposta <strong>1 Voce Polifonica</strong> per ascoltare l'andamento monodico lineare simile al canto gregoriano.</li>
+<li>Aumenta progressivamente a <strong>3 o 4 Voci</strong> per osservare la sovrapposizione contrappuntistica sul pentagramma.</li>
+<li>Varia il <strong>BPM</strong> per verificare come la griglia temporale mensurale regoli la densità ritmica.</li>
+</ol>
+</div>
+</div>
+</section>
+<!-- Sezione 08: Sintesi e Glossario -->
+<section class="space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-eyebrow text-label-eyebrow text-primary">SEZIONE 08 · SINTESI E GLOSSARIO</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Punti Chiave e Terminologia Tecnica
+        </h2>
+</div>
+<!-- 5 Key Takeaways Card -->
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-lg space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">5 Concetti Fondamentali</h3>
+<ul class="space-y-space-sm font-body-ui text-body-ui text-on-surface-variant list-disc list-inside">
+<li>La notazione trasforma il suono effimero in un oggetto visivo analizzabile nello spazio bidimensionale.</li>
+<li>Il tetragramma di Guido d'Arezzo ha reso possibile la lettura a prima vista grazie a linee di riferimento fisse.</li>
+<li>La notazione mensurale ha introdotto la misurazione esatta delle durate, indispensabile per la polifonia.</li>
+<li>Ottaviano Petrucci (1501) ha inaugurato l'editoria musicale a caratteri mobili con l'<em>Odhecaton</em>.</li>
+<li>L'incisione su lastra di rame ha permesso la stampa di partiture orchestrali complesse e dinamiche dettagliate.</li>
+</ul>
+</div>
+<!-- 6-Term Glossary -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Neuma</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Segno grafico medievale che indicava il profilo melodico (ascendente o discendente) di una o più note.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Tetragramma</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Rigo musicale a quattro linee codificato da Guido d'Arezzo per il canto liturgico.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Stampa a Caratteri Mobili</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Tecnica tipografica applicata alla musica da Petrucci tramite impressioni successive di righi, note e testo.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Notazione Mensurale</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Sistema che assegna valori di durata proporzionali alle figure musicali per sincronizzare più voci.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Partitura</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Disposizione verticale sincronizzata di tutti i pentagrammi delle voci o degli strumenti di un brano.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-xl p-space-md space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-primary">Incisione Calcografica</h4>
+<p class="font-body-ui text-body-ui text-on-surface-variant">Tecnica di stampa su lastra di rame o stagno incisa a bulino, ideale per legature e grafiche complesse.</p>
+</div>
+</div>
+<!-- 2-Column Bottom Navigation -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-md border-t border-outline-variant">
+<a class="bg-surface-container hover:bg-surface-container-high border border-outline-variant rounded-xl p-space-md transition-all" href="#">
+<span class="font-caption-tech text-caption-tech text-on-surface-variant">← CAPITOLO PRECEDENTE</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Capitolo 01 — Acustica e Percezione</p>
+</a>
+<a class="bg-surface-container hover:bg-surface-container-high border border-outline-variant rounded-xl p-space-md text-right transition-all" href="#">
+<span class="font-caption-tech text-caption-tech text-primary">CAPITOLO SUCCESSIVO →</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Capitolo 03 — Organologia e Sintesi</p>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline-variant w-full mt-space-xl">
+<div class="w-full px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-space-md">
+<p class="font-caption-tech text-caption-tech text-on-surface-variant dark:text-on-surface-variant">
+        © A.A. 2026/2027 Prof. Giacomo Zavattoni — LIMEC SSML Milano
+      </p>
+<div class="flex flex-wrap items-center gap-space-lg">
+<a class="text-primary dark:text-primary font-label-lg text-label-lg hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Moduli del Corso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Simulatore Esame</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Bibliografia Accademica</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-caption-tech text-caption-tech hover:text-primary dark:hover:text-primary transition-colors duration-150" href="#">Note Legali</a>
+</div>
+</div>
+</footer>
+<script>
+    // Lab Audio Player (simulated 12s playback)
+    const labBtn = document.getElementById('lab-audio-btn');
+    const labIcon = document.getElementById('lab-audio-icon');
+    const labLabel = document.getElementById('lab-audio-label');
+    const labProgress = document.getElementById('lab-audio-progress');
+    const labTime = document.getElementById('lab-audio-time');
+    let labPlaying = false;
+    let labSec = 0;
+    let labTimer = null;
+
+    labBtn.addEventListener('click', () => {
+      labPlaying = !labPlaying;
+      if (labPlaying) {
+        labIcon.textContent = 'pause';
+        labLabel.textContent = 'Pausa';
+        labTimer = setInterval(() => {
+          labSec = (labSec + 1) % 13;
+          labProgress.style.width = `${(labSec / 12) * 100}%`;
+          labTime.textContent = `00:${String(labSec).padStart(2, '0')} / 00:12`;
+        }, 1000);
+      } else {
+        labIcon.textContent = 'play_arrow';
+        labLabel.textContent = 'Riproduci Confronto';
+        clearInterval(labTimer);
+      }
+    });
+
+    // DSP Polyphonic Sequencer & Staff Canvas
+    const canvas = document.getElementById('dsp-canvas');
+    const ctx = canvas.getContext('2d');
+    const bpmInput = document.getElementById('dsp-bpm');
+    const bpmVal = document.getElementById('dsp-bpm-val');
+    const voicesInput = document.getElementById('dsp-voices');
+    const voicesVal = document.getElementById('dsp-voices-val');
+    const dspBtn = document.getElementById('dsp-toggle-btn');
+    const dspIcon = document.getElementById('dsp-toggle-icon');
+    const dspLabel = document.getElementById('dsp-toggle-label');
+
+    let audioCtx = null;
+    let isRunning = false;
+    let step = 0;
+    let seqTimer = null;
+    const scale = [261.63, 293.66, 329.63, 349.23, 392.00, 440.00, 493.88, 523.25];
+
+    function drawStaff(activeStep, voices) {
+      ctx.fillStyle = '#0a0e14';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // 5 staff lines
+      ctx.strokeStyle = '#414753';
+      ctx.lineWidth = 1.5;
+      for (let i = 0; i < 5; i++) {
+        const y = 60 + i * 24;
+        ctx.beginPath();
+        ctx.moveTo(30, y);
+        ctx.lineTo(canvas.width - 30, y);
+        ctx.stroke();
+      }
+
+      // Notes across 8 steps
+      for (let s = 0; s < 8; s++) {
+        const x = 80 + s * 90;
+        const isActive = s === activeStep && isRunning;
+        for (let v = 0; v < voices; v++) {
+          const y = 156 - ((s + v * 2) % 5) * 24;
+          ctx.fillStyle = isActive ? '#aac7ff' : '#8b919f';
+          ctx.beginPath();
+          ctx.arc(x, y, isActive ? 9 : 7, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+    }
+
+    function playStep() {
+      if (!audioCtx) return;
+      const voices = parseInt(voicesInput.value, 10);
+      const now = audioCtx.currentTime;
+      for (let v = 0; v < voices; v++) {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = v === 0 ? 'triangle' : 'sine';
+        osc.frequency.value = scale[(step + v * 2) % scale.length];
+        gain.gain.setValueAtTime(0.08 / voices, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.26);
+      }
+      drawStaff(step, voices);
+      step = (step + 1) % 8;
+    }
+
+    function startSeq() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const interval = (60 / parseInt(bpmInput.value, 10)) * 500;
+      clearInterval(seqTimer);
+      playStep();
+      seqTimer = setInterval(playStep, interval);
+    }
+
+    dspBtn.addEventListener('click', () => {
+      isRunning = !isRunning;
+      if (isRunning) {
+        dspIcon.textContent = 'stop';
+        dspLabel.textContent = 'Ferma Audio';
+        startSeq();
+      } else {
+        dspIcon.textContent = 'play_arrow';
+        dspLabel.textContent = 'Avvia Audio';
+        clearInterval(seqTimer);
+        drawStaff(-1, parseInt(voicesInput.value, 10));
+      }
+    });
+
+    bpmInput.addEventListener('input', () => {
+      bpmVal.textContent = bpmInput.value;
+      if (isRunning) startSeq();
+    });
+
+    voicesInput.addEventListener('input', () => {
+      voicesVal.textContent = voicesInput.value;
+      drawStaff(step, parseInt(voicesInput.value, 10));
+    });
+
+    drawStaff(-1, 3);
+  </script>
+</body></html>

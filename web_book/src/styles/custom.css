@@ -1,147 +1,305 @@
 /* ==========================================================================
-   LITM DIGITAL UNIVERSITY TEXTBOOK — ACADEMIC DESIGN SYSTEM v2.0.0
-   Docente: Prof. Giacomo Zavattoni | LIMEC SSML Milano | A.A. 2026/2027
+   GOOGLE STITCH DESIGN SYSTEM: "STUDIO EDITORIAL" (Project 1080704410587946573)
+   LITM — Laboratorio di Innovazione e Tecnologia Musicale (LIMEC SSML Milano)
    ========================================================================== */
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@700;800&display=swap");
 
 :root {
-  --sl-color-accent-low: #102038;
-  --sl-color-accent: #388bfd;
-  --sl-color-accent-high: #79c0ff;
   --sl-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --sl-font-serif: "Newsreader", Charter, "Bitstream Charter", Georgia, serif;
-  --sl-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --sl-content-width: 52rem;
+  --sl-font-heading: "Plus Jakarta Sans", "Inter", sans-serif;
+  --sl-font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sl-font-mono: "JetBrains Mono", "Fira Code", Consolas, monospace;
+
+  /* Stitch Studio Editorial Tokens */
+  --stitch-bg: #10141a;
+  --stitch-obsidian: #0d1117;
+  --stitch-surface-lowest: #0a0e14;
+  --stitch-surface-low: #181c22;
+  --stitch-surface: #1c2026;
+  --stitch-surface-high: #262a31;
+  --stitch-surface-highest: #31353c;
+  --stitch-on-surface: #dfe2eb;
+  --stitch-on-surface-variant: #c1c6d6;
+  --stitch-outline: #8b919f;
+  --stitch-outline-variant: #414753;
+  --stitch-primary: #aac7ff;
+  --stitch-primary-container: #418fff;
+  --stitch-studio-blue: #388bfd;
+  --stitch-secondary: #96ccff;
+  --stitch-cyan: #79c0ff;
+  --stitch-tertiary: #f0c04d;
+  --stitch-gold: #e2b341;
+  --stitch-spotify: #1db954;
+  --stitch-emerald: #2ea043;
+
+  /* Override Starlight core surface & text variables for Studio Editorial consistency */
+  --sl-color-bg: #10141a;
+  --sl-color-bg-nav: #1c2026;
+  --sl-color-bg-sidebar: #181c22;
+  --sl-color-hairline-light: #414753;
+  --sl-color-hairline: #414753;
+  --sl-color-text: #dfe2eb;
+  --sl-color-white: #ffffff;
+  --sl-color-accent-low: rgba(65, 143, 255, 0.16);
+  --sl-color-accent: #418fff;
+  --sl-color-accent-high: #aac7ff;
+  --sl-content-width: 58rem;
 }
 
-/* Tipografia Accademica del Corpo Capitoli */
+body, .page {
+  background-color: var(--stitch-bg) !important;
+  color: var(--stitch-on-surface) !important;
+}
+
+header.header {
+  background-color: rgba(28, 32, 38, 0.94) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--stitch-outline-variant) !important;
+}
+
+.site-title {
+  font-family: var(--sl-font-heading) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.015em !important;
+  color: var(--stitch-on-surface) !important;
+}
+
+/* Full-width centered academic reading column (hide fixed sidebars on chapter pages) */
+nav.sidebar, .sidebar-pane, .right-sidebar-container, .right-sidebar-panel {
+  display: none !important;
+}
+
+.main-frame {
+  padding-inline-start: 0 !important;
+}
+
+.main-pane {
+  width: 100% !important;
+  max-width: 940px !important;
+  margin: 0 auto !important;
+}
+
+.content-panel {
+  max-width: 920px !important;
+  margin: 0 auto !important;
+  padding: 1.5rem 1.75rem !important;
+}
+
+/* Hide duplicate raw Starlight H1 when Stitch Chapter Editorial Banner is present */
+.content-panel:has(+ .content-panel .litm-chapter-banner) {
+  display: none !important;
+}
+
+/* Editorial Typography (Newsreader 18.5px / 32px + Plus Jakarta Sans Headings) */
 .sl-markdown-content {
   font-family: var(--sl-font-serif);
-  font-size: 1.14rem;
-  line-height: 1.82;
-  color: var(--sl-color-gray-1);
+  font-size: 18.5px;
+  line-height: 32px;
+  color: var(--stitch-on-surface);
+}
+
+.sl-markdown-content p {
+  margin-bottom: 1.35rem;
+  color: rgba(223, 226, 235, 0.94);
 }
 
 .sl-markdown-content h1,
 .sl-markdown-content h2,
 .sl-markdown-content h3,
 .sl-markdown-content h4 {
-  font-family: var(--sl-font);
-  letter-spacing: -0.022em;
-  font-weight: 700;
-  color: var(--sl-color-white);
+  font-family: var(--sl-font-heading) !important;
+  color: #ffffff !important;
 }
 
 .sl-markdown-content h2 {
-  font-size: 1.62rem;
-  padding-bottom: 0.55rem;
-  border-bottom: 1px solid var(--sl-color-gray-5);
-  margin-top: 3.2rem;
+  font-size: 30px !important;
+  line-height: 38px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.015em !important;
+  margin-top: 3.25rem !important;
+  margin-bottom: 1.25rem !important;
+  padding-bottom: 0.65rem !important;
+  border-bottom: 1px solid var(--stitch-outline-variant) !important;
 }
 
 .sl-markdown-content h3 {
-  font-size: 1.26rem;
-  color: var(--sl-color-accent-high);
-  margin-top: 2.1rem;
+  font-size: 21px !important;
+  line-height: 29px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+  color: var(--stitch-primary) !important;
+  margin-top: 2.1rem !important;
+  margin-bottom: 0.75rem !important;
 }
 
-/* Blocchi Matematici ed Equazioni Elettroacustiche */
-.litm-math-block {
-  font-family: var(--sl-font-mono);
-  font-size: 1.04rem;
-  background: linear-gradient(145deg, rgba(22, 27, 34, 0.95), rgba(13, 17, 23, 0.98));
-  border: 1px solid rgba(56, 139, 253, 0.35);
-  border-left: 4px solid var(--sl-color-accent);
-  border-radius: 10px;
-  padding: 1.15rem 1.4rem;
-  margin: 1.5rem 0;
-  color: #e6edf3;
-  overflow-x: auto;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
-}
-
-/* Callout Accademici & Summary Box */
-.litm-callout,
-.litm-summary-box {
-  font-family: var(--sl-font);
-  font-size: 0.98rem;
-  line-height: 1.65;
-  background: rgba(22, 27, 34, 0.85);
-  border: 1px solid var(--sl-color-gray-5);
-  border-left: 4px solid var(--sl-color-accent);
-  border-radius: 10px;
-  padding: 1.25rem 1.5rem;
-  margin: 1.8rem 0;
-}
-
-.litm-callout-tip {
-  border-left-color: #2ea043;
-  background: rgba(35, 134, 54, 0.1);
-}
-
-.litm-summary-box {
-  border-left-color: #d29922;
-  background: rgba(210, 153, 34, 0.08);
-}
-
-/* Schede Tecniche Strumenti e Macchine */
-.litm-tech-spec {
-  font-family: var(--sl-font);
-  font-size: 0.96rem;
-  background: rgba(17, 23, 34, 0.92);
-  border: 1px solid rgba(121, 192, 255, 0.25);
+/* Stitch Chapter Editorial Banner */
+.litm-chapter-banner {
+  background: linear-gradient(135deg, #181c22 0%, #0a0e14 100%);
+  border: 1px solid var(--stitch-outline-variant);
+  border-left: 4px solid var(--stitch-primary-container);
   border-radius: 12px;
-  padding: 1.35rem 1.5rem;
-  margin: 1.6rem 0;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+  padding: 2.1rem 2.3rem;
+  margin: 0.5rem 0 2.5rem 0;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38);
 }
 
-/* Video YouTube Responsive (16:9 Cinema Frame) */
+.litm-chapter-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--sl-font);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--stitch-secondary);
+  background: rgba(1, 104, 162, 0.22);
+  border: 1px solid rgba(150, 204, 255, 0.3);
+  padding: 0.28rem 0.7rem;
+  border-radius: 6px;
+  margin-bottom: 0.9rem;
+}
+
+.litm-chapter-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--stitch-secondary);
+}
+
+.litm-chapter-main-title {
+  font-family: var(--sl-font-heading) !important;
+  font-size: 40px !important;
+  line-height: 48px !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+  color: #ffffff !important;
+  margin: 0 0 0.85rem 0 !important;
+}
+
+.litm-chapter-lead {
+  font-family: var(--sl-font-serif) !important;
+  font-size: 21px !important;
+  line-height: 33px !important;
+  font-style: italic;
+  color: var(--stitch-on-surface-variant) !important;
+  margin: 0 !important;
+}
+
+/* Stitch Console & Machine Specification Cards */
+.litm-tech-spec {
+  background: var(--stitch-surface);
+  border: 1px solid var(--stitch-outline-variant);
+  border-left: 3px solid var(--stitch-primary-container);
+  border-radius: 12px;
+  padding: 1.35rem 1.6rem;
+  margin: 1.25rem 0;
+  font-family: var(--sl-font);
+  font-size: 15px;
+  line-height: 23px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.litm-tech-spec:hover {
+  border-color: var(--stitch-primary);
+  background: var(--stitch-surface-high);
+}
+
+.litm-tech-spec h3, .litm-tech-spec h4 {
+  font-family: var(--sl-font-heading) !important;
+  font-size: 19px !important;
+  line-height: 26px !important;
+  font-weight: 700 !important;
+  color: var(--stitch-primary) !important;
+  margin: 0 0 0.55rem 0 !important;
+}
+
+.litm-tech-spec p {
+  font-family: var(--sl-font);
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--stitch-on-surface-variant) !important;
+  margin: 0.4rem 0 0 0 !important;
+}
+
+/* Stitch Historical Figure Frame */
+figure.litm-figure {
+  background: var(--stitch-surface);
+  border: 1px solid var(--stitch-outline-variant);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 2rem auto;
+  padding: 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+figure.litm-figure img {
+  max-height: 400px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto !important;
+  padding: 1rem;
+  background: var(--stitch-surface-lowest);
+}
+
+figure.litm-figure figcaption {
+  font-family: var(--sl-font);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--stitch-on-surface-variant);
+  background: var(--stitch-surface-low);
+  border-top: 1px solid var(--stitch-outline-variant);
+  padding: 0.85rem 1.25rem;
+  text-align: center;
+  margin: 0;
+}
+
+/* Stitch SVG Technical Diagram Frame */
+img.litm-diagram, img[src*="/assets/diagrams/"] {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.75rem auto;
+  background: var(--stitch-surface-lowest);
+  border: 1px solid var(--stitch-outline-variant);
+  border-radius: 12px;
+  padding: 0.85rem;
+}
+
+/* Stitch 16:9 YouTube Embed Container */
 .video-responsive {
   position: relative;
   padding-bottom: 56.25%;
   height: 0;
   overflow: hidden;
   border-radius: 12px;
-  margin: 1.75rem 0;
-  border: 1px solid var(--sl-color-gray-5);
+  border: 1px solid var(--stitch-outline-variant);
+  margin: 1.65rem 0;
   background: #000;
-  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
 }
 
 .video-responsive iframe {
   position: absolute;
   top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
+  width: 100% !important;
+  height: 100% !important;
   border: 0;
 }
 
-/* Simulatori Web Audio API Embedded */
-.litm-sim-iframe {
-  width: 100%;
-  min-height: 360px;
-  border: 1px solid rgba(56, 139, 253, 0.4);
-  border-radius: 12px;
-  background: #0b0f17;
-  margin: 1.5rem 0;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
-}
-
-/* ==========================================================================
-   MASTER SPOTIFY PLAYLIST CONSOLE & TRACK CARDS (SEZIONE 13)
-   ========================================================================== */
-
+/* Stitch Spotify Official Course Console (352px locked height) */
 .litm-spotify-console {
-  background: linear-gradient(165deg, #0d1512 0%, #0b0f17 45%, #111823 100%);
-  border: 1px solid rgba(29, 185, 84, 0.38);
-  border-radius: 16px;
+  background: var(--stitch-surface);
+  border: 1px solid var(--stitch-outline-variant);
+  border-top: 3px solid var(--stitch-spotify);
+  border-radius: 12px;
   padding: 1.5rem;
-  margin: 2.2rem 0;
-  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55);
-  font-family: var(--sl-font);
+  margin: 2rem 0;
 }
 
 .litm-spotify-header {
@@ -150,416 +308,148 @@
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  margin-bottom: 1.25rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 1.15rem;
 }
 
 .litm-spotify-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  background: rgba(29, 185, 84, 0.16);
-  color: #1ed760;
-  font-size: 0.75rem;
-  font-weight: 800;
+  display: inline-block;
+  font-family: var(--sl-font);
+  font-size: 11.5px;
+  font-weight: 700;
   letter-spacing: 0.08em;
+  color: var(--stitch-spotify);
   text-transform: uppercase;
-  padding: 0.3rem 0.75rem;
-  border-radius: 999px;
-  border: 1px solid rgba(29, 185, 84, 0.35);
 }
 
 .litm-spotify-title {
-  font-size: 1.35rem;
-  font-weight: 800;
+  font-family: var(--sl-font-heading);
+  font-size: 20px;
+  font-weight: 700;
   color: #ffffff;
-  margin: 0.35rem 0 0.2rem;
+  margin: 0.25rem 0;
 }
 
 .litm-spotify-meta {
-  font-size: 0.86rem;
-  color: #8b949e;
-  margin: 0;
+  font-family: var(--sl-font);
+  font-size: 13px;
+  color: var(--stitch-on-surface-variant) !important;
+  margin: 0 !important;
+}
+
+.litm-spotify-meta code {
+  background: var(--stitch-surface-high) !important;
+  color: var(--stitch-on-surface) !important;
+  padding: 0.15rem 0.45rem !important;
+  border-radius: 4px !important;
+  border: 1px solid var(--stitch-outline-variant) !important;
 }
 
 .litm-spotify-open-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  background: #1DB954;
-  color: #000000 !important;
-  font-size: 0.82rem;
-  font-weight: 800;
-  padding: 0.6rem 1.15rem;
-  border-radius: 999px;
-  text-decoration: none !important;
-  transition: transform 0.15s ease, background 0.15s ease;
-  white-space: nowrap;
-}
-
-.litm-spotify-open-btn:hover {
-  background: #1ed760;
-  transform: translateY(-1px);
-}
-
-.litm-spotify-master-iframe {
-  border-radius: 12px;
-  overflow: hidden;
-  background: #000;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  margin-bottom: 1.5rem;
-}
-
-/* Griglia Repertorio Critico (18 Tracce con Copertina Album, ISRC e Note) */
-.litm-tracklist-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.75rem;
-  margin-top: 1rem;
-}
-
-.litm-track-row {
-  display: grid;
-  grid-template-columns: 56px 1fr auto;
-  align-items: center;
-  gap: 1rem;
-  background: rgba(22, 29, 41, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 10px;
-  padding: 0.75rem 1rem;
-  transition: border-color 0.15s ease, background 0.15s ease;
-}
-
-.litm-track-row:hover {
-  border-color: rgba(29, 185, 84, 0.45);
-  background: rgba(28, 37, 52, 0.95);
-}
-
-.litm-track-cover {
-  width: 56px;
-  height: 56px;
-  border-radius: 8px;
-  object-fit: cover;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  margin: 0 !important;
-}
-
-.litm-track-main {
-  min-width: 0;
-}
-
-.litm-track-title-line {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-}
-
-.litm-track-num {
-  font-family: var(--sl-font-mono);
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: #1ed760;
-}
-
-.litm-track-name {
-  font-weight: 700;
-  font-size: 0.98rem;
-  color: #ffffff !important;
-  text-decoration: none !important;
-}
-
-.litm-track-name:hover {
-  color: #1ed760 !important;
-}
-
-.litm-track-sub {
-  font-size: 0.82rem;
-  color: #8b949e;
-  margin-top: 0.15rem;
-}
-
-.litm-track-note {
-  font-family: var(--sl-font-serif);
-  font-style: italic;
-  font-size: 0.9rem;
-  color: #c9d1d9;
-  margin-top: 0.35rem;
-  line-height: 1.45;
-}
-
-.litm-track-badges {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.35rem;
-}
-
-.litm-isrc-pill {
-  font-family: var(--sl-font-mono);
-  font-size: 0.7rem;
-  background: rgba(255, 255, 255, 0.06);
-  color: #79c0ff;
-  padding: 0.18rem 0.5rem;
-  border-radius: 4px;
-  border: 1px solid rgba(121, 192, 255, 0.2);
-  white-space: nowrap;
-}
-
-.litm-dur-pill {
-  font-family: var(--sl-font-mono);
-  font-size: 0.72rem;
-  color: #8b949e;
-}
-
-@media (max-width: 640px) {
-  .litm-track-row {
-    grid-template-columns: 48px 1fr;
-  }
-  .litm-track-cover {
-    width: 48px;
-    height: 48px;
-  }
-  .litm-track-badges {
-    grid-column: 1 / -1;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    border-top: 1px solid rgba(255,255,255,0.06);
-    padding-top: 0.4rem;
-  }
-}
-
-/* Quiz Formativi Interattivi */
-details.litm-quiz-item {
+  background: var(--stitch-spotify);
+  color: #0a0e14 !important;
   font-family: var(--sl-font);
-  font-size: 0.92rem;
-  background: rgba(22, 27, 34, 0.8);
-  border: 1px solid var(--sl-color-gray-5);
-  border-radius: 8px;
-  padding: 0.75rem 1rem;
-  margin: 0.75rem 0 1.5rem;
-}
-
-details.litm-quiz-item summary {
-  cursor: pointer;
+  font-size: 13px;
   font-weight: 700;
-  color: var(--sl-color-accent-high);
-}
-
-
-/* ==========================================================================
-   FIX LAYOUT v3.1.0: FULL-WIDTH BOOK VIEW, SPOTIFY IFRAME & BOTTOM REFERENCE
-   ========================================================================== */
-
-/* 1. Nascondi la sidebar sinistra fissa e la colonna destra "On this page" su desktop,
-      espandendo e centrando la pagina del capitolo come un vero libro */
-@media (min-width: 50rem) {
-  .sidebar-pane {
-    display: none !important;
-  }
-  .right-sidebar-container {
-    display: none !important;
-  }
-  .main-frame {
-    padding-inline-start: 0 !important;
-  }
-  .content-panel .sl-container {
-    max-width: 56rem !important;
-    margin-inline: auto !important;
-  }
-}
-
-/* 2. Fix Barra Bianca Spotify Embed: forza altezza esatta CSS sull'iframe
-      (sovrascrivendo il reset height:auto di Starlight che lo faceva collassare a 150px con 80px di player e 70px bianchi!) */
-.litm-spotify-console {
-  background: linear-gradient(165deg, #101915 0%, #0d121a 100%);
-  border: 1px solid rgba(29, 185, 84, 0.35);
-  border-radius: 16px;
-  padding: 1.35rem 1.5rem;
-  margin: 2rem 0;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  padding: 0.6rem 1.15rem;
+  border-radius: 9999px;
+  text-decoration: none !important;
 }
 
 .litm-spotify-master-iframe {
+  width: 100%;
+  height: 352px !important;
   border-radius: 12px;
   overflow: hidden;
   background: #121212;
-  border: none;
-  margin: 0 !important;
-  line-height: 0;
 }
 
 .litm-spotify-master-iframe iframe {
   width: 100% !important;
   height: 352px !important;
   min-height: 352px !important;
-  border: 0 !important;
-  border-radius: 12px !important;
+  max-height: 352px !important;
   display: block !important;
-  margin: 0 !important;
-  background: #121212 !important;
+  border: 0 !important;
 }
 
-/* 3. Box Finale Ridotto (Stile Bibliografia / Sommario del Capitolo & Indice Manuale) */
-.litm-bottom-reference {
-  margin-top: 3.5rem;
-  padding: 1.35rem 1.6rem;
-  background: rgba(17, 23, 34, 0.75);
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  border-top: 2px solid rgba(56, 139, 253, 0.45);
+/* Stitch Web Audio API DSP Simulator Container */
+.litm-sim-iframe {
+  width: 100%;
+  height: 540px;
+  border: 1px solid var(--stitch-outline-variant);
   border-radius: 12px;
+  background: var(--stitch-surface-lowest);
+  margin: 1.35rem 0;
+}
+
+/* Stitch Summary Takeaways Box & Callouts */
+.litm-summary-box, .litm-callout {
+  background: var(--stitch-surface);
+  border: 1px solid var(--stitch-outline-variant);
+  border-left: 4px solid var(--stitch-tertiary);
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  margin: 1.75rem 0;
   font-family: var(--sl-font);
-  font-size: 0.84rem;
-  line-height: 1.55;
-  color: #8b949e;
+  font-size: 15.5px;
+  line-height: 24px;
+}
+
+.litm-summary-box h4 {
+  font-family: var(--sl-font-heading) !important;
+  font-size: 18px !important;
+  color: var(--stitch-tertiary) !important;
+  margin-top: 0 !important;
+}
+
+/* Stitch 2-Column Bibliography-Style Bottom Navigation Footer */
+.litm-bottom-reference {
+  background: var(--stitch-surface-low);
+  border: 1px solid var(--stitch-outline-variant);
+  border-radius: 12px;
+  padding: 1.65rem 1.85rem;
+  margin-top: 3rem;
+  font-family: var(--sl-font);
 }
 
 .litm-bottom-ref-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.75rem;
 }
 
 .litm-bottom-ref-col h4 {
-  font-size: 0.78rem !important;
+  font-family: var(--sl-font) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #79c0ff !important;
-  margin: 0 0 0.65rem 0 !important;
-  padding-bottom: 0.35rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--stitch-secondary) !important;
+  margin: 0 0 0.85rem 0 !important;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--stitch-outline-variant);
 }
 
 .litm-bottom-list {
+  list-style: none !important;
+  padding-left: 0 !important;
   margin: 0 !important;
-  padding-left: 1.1rem !important;
+  font-size: 13.5px;
+  line-height: 1.65;
 }
 
 .litm-bottom-list li {
-  margin-bottom: 0.28rem !important;
+  margin-bottom: 0.35rem;
 }
 
 .litm-bottom-list a {
-  color: #c9d1d9 !important;
+  color: var(--stitch-on-surface-variant) !important;
   text-decoration: none !important;
-  transition: color 0.15s;
 }
 
-.litm-bottom-list a:hover,
-.litm-bottom-list a.active-chap {
-  color: #58a6ff !important;
+.litm-bottom-list a:hover, .litm-bottom-list a.active-chap {
+  color: var(--stitch-primary) !important;
   font-weight: 600;
-}
-
-.litm-spotify-meta code {
-  background: rgba(255, 255, 255, 0.1) !important;
-  color: #c9d1d9 !important;
-  padding: 0.15rem 0.45rem !important;
-  border-radius: 4px !important;
-  border: 1px solid rgba(255, 255, 255, 0.12) !important;
-}
-
-
-/* ==========================================================================
-   HARMONIZED CHAPTER HEADER & FIGURE STYLING v3.2.0
-   ========================================================================== */
-
-/* Nascondi il titolo standard grezzo di Starlight quando è presente il nostro banner di capitolo */
-.content-panel:has(+ .content-panel .litm-chapter-banner) {
-  display: none !important;
-}
-
-.litm-chapter-banner {
-  background: linear-gradient(135deg, rgba(20, 29, 43, 0.95) 0%, rgba(13, 18, 28, 0.98) 100%);
-  border: 1px solid rgba(121, 192, 255, 0.22);
-  border-left: 5px solid #388bfd;
-  border-radius: 14px;
-  padding: 1.85rem 2.1rem;
-  margin: 0.5rem 0 2.5rem 0;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-}
-
-.litm-chapter-eyebrow {
-  display: inline-block;
-  font-family: var(--sl-font);
-  font-size: 0.76rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  color: #58a6ff;
-  text-transform: uppercase;
-  margin-bottom: 0.45rem;
-}
-
-.litm-chapter-main-title {
-  font-family: var(--sl-font) !important;
-  font-size: 2.1rem !important;
-  font-weight: 800 !important;
-  line-height: 1.22 !important;
-  color: #ffffff !important;
-  margin: 0 0 0.65rem 0 !important;
-  letter-spacing: -0.025em !important;
-}
-
-.litm-chapter-lead {
-  font-family: var(--sl-font-serif) !important;
-  font-size: 1.15rem !important;
-  font-style: italic;
-  line-height: 1.55 !important;
-  color: #a5b4c4 !important;
-  margin: 0 !important;
-}
-
-/* Intestazioni di sezione (H2) più pulite ed editoriali */
-.sl-markdown-content h2 {
-  font-family: var(--sl-font) !important;
-  font-size: 1.48rem !important;
-  font-weight: 700 !important;
-  color: var(--sl-color-white) !important;
-  margin-top: 2.8rem !important;
-  margin-bottom: 1.1rem !important;
-  padding-bottom: 0.5rem !important;
-  border-bottom: 1px solid rgba(121, 192, 255, 0.18) !important;
-}
-
-/* Cornici uniformi per tutte le immagini storiche con didascalia */
-figure.litm-figure {
-  background: rgba(17, 23, 34, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 12px;
-  padding: 1rem;
-  margin: 1.85rem auto;
-  text-align: center;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
-}
-
-figure.litm-figure img {
-  max-height: 400px !important;
-  width: auto !important;
-  max-width: 100% !important;
-  object-fit: contain;
-  border-radius: 8px;
-  margin: 0 auto !important;
-  display: block;
-}
-
-figure.litm-figure figcaption {
-  font-family: var(--sl-font);
-  font-size: 0.84rem;
-  color: #8b949e;
-  margin-top: 0.75rem;
-  line-height: 1.45;
-}
-
-/* Supporto automatico Dark & Light mode per h2, h3 e testo */
-:root[data-theme="light"] .sl-markdown-content {
-  color: #1f2328 !important;
-}
-:root[data-theme="light"] .sl-markdown-content h2 {
-  color: #0d1117 !important;
-  border-bottom-color: rgba(13, 17, 23, 0.15) !important;
-}
-:root[data-theme="light"] .sl-markdown-content h3 {
-  color: #0969da !important;
 }
