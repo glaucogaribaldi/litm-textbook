@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" width="100%" height="auto" class="litm-diagram" role="img" aria-label="Incisione Verticale (Hill-and-Dale) vs Incisione Laterale (Berliner)">
+  <style>
+    .litm-diagram { background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; }
+    @media (prefers-color-scheme: light) {
+      .litm-diagram { background-color: #ffffff; border: 1px solid #d0d7de; }
+      text { fill: #24292f !important; }
+      rect[fill="#161b22"] { fill: #f6f8fa !important; stroke: #d0d7de !important; }
+      rect[fill="#21262d"] { fill: #eaeef2 !important; stroke: #d0d7de !important; }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c9d1d9" />
+    </marker>
+  </defs>
+  <!-- Titolo Diagramma -->
+  <text x="40" y="50" font-size="18" font-weight="bold" fill="#ffffff">Incisione Verticale (Hill-and-Dale) vs Incisione Laterale (Berliner)</text>
+  <line x1="40" y1="70" x2="920" y2="70" stroke="#30363d" stroke-width="1.5"/>
+  
+      <rect x="80" y="100" width="380" height="300" fill="#161b22" stroke="#ff7b72" stroke-width="2"/>
+      <text x="100" y="135" fill="#ff7b72" font-size="16" font-weight="bold">Cilindro Edison: Verticale (Hill-and-Dale)</text>
+      <path d="M 120 250 C 160 210 200 310 240 250 C 280 200 320 280 360 250" fill="none" stroke="#ff7b72" stroke-width="6"/>
+      <text x="100" y="340" fill="#c9d1d9" font-size="12">Modulazione in profondità: usura rapida solco</text>
+
+      <rect x="500" y="100" width="380" height="300" fill="#161b22" stroke="#79c0ff" stroke-width="2"/>
+      <text x="520" y="135" fill="#79c0ff" font-size="16" font-weight="bold">Disco Berliner: Laterale (Ampiezza Costante)</text>
+      <path d="M 540 250 Q 580 210 620 250 T 700 250 T 780 250 T 840 250" fill="none" stroke="#79c0ff" stroke-width="6"/>
+      <text x="520" y="340" fill="#c9d1d9" font-size="12">Profondità costante: duplicazione a matrice metallica</text>
+    
+</svg>

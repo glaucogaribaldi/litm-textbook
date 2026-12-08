@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>LITM Sim 01 — Battimenti Acustici e Serie Armonica</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; background: #0d1117; color: #c9d1d9; padding: 20px; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; max-width: 600px; margin: auto; }
+    .slider { width: 100%; margin: 10px 0; }
+    button { background: #238636; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    .val { color: #58a6ff; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>LITM Sim 01: Battimenti Acustici e Serie Armonica</h2>
+    <p>Ascolta l'interferenza di fase tra due oscillatori sinusoidali puri (f1 ed f2).</p>
+    <button id="btnPlay">Avvia Oscillatori</button>
+    <div>
+      <label>Frequenza F1 (Fondamentale): <span id="f1Val" class="val">440</span> Hz</label>
+      <input type="range" id="f1" class="slider" min="100" max="880" value="440">
+    </div>
+    <div>
+      <label>Frequenza F2 (Battimento / Armonico): <span id="f2Val" class="val">442</span> Hz</label>
+      <input type="range" id="f2" class="slider" min="100" max="880" value="442">
+    </div>
+    <div>
+      <label>Frequenza del Battimento (|f1 - f2|): <span id="beatVal" class="val">2</span> Hz</label>
+    </div>
+  </div>
+  <script>
+    let ctx, osc1, osc2, gainNode;
+    let isPlaying = false;
+    const btn = document.getElementById("btnPlay");
+    const f1Slider = document.getElementById("f1");
+    const f2Slider = document.getElementById("f2");
+    const f1Val = document.getElementById("f1Val");
+    const f2Val = document.getElementById("f2Val");
+    const beatVal = document.getElementById("beatVal");
+
+    btn.onclick = () => {
+      if (!isPlaying) {
+        ctx = new (window.AudioContext || window.webkitAudioContext)();
+        gainNode = ctx.createGain();
+        gainNode.gain.value = 0.25;
+        gainNode.connect(ctx.destination);
+        osc1 = ctx.createOscillator();
+        osc2 = ctx.createOscillator();
+        osc1.type = "sine"; osc2.type = "sine";
+        osc1.frequency.value = parseFloat(f1Slider.value);
+        osc2.frequency.value = parseFloat(f2Slider.value);
+        osc1.connect(gainNode); osc2.connect(gainNode);
+        osc1.start(); osc2.start();
+        btn.innerText = "Ferma Oscillatori";
+        btn.style.background = "#da3633";
+        isPlaying = true;
+      } else {
+        osc1.stop(); osc2.stop(); ctx.close();
+        btn.innerText = "Avvia Oscillatori";
+        btn.style.background = "#238636";
+        isPlaying = false;
+      }
+    };
+    function update() {
+      f1Val.innerText = f1Slider.value;
+      f2Val.innerText = f2Slider.value;
+      beatVal.innerText = Math.abs(f1Slider.value - f2Slider.value);
+      if (isPlaying) {
+        osc1.frequency.setValueAtTime(parseFloat(f1Slider.value), ctx.currentTime);
+        osc2.frequency.setValueAtTime(parseFloat(f2Slider.value), ctx.currentTime);
+      }
+    }
+    f1Slider.oninput = update; f2Slider.oninput = update;
+  </script>
+</body>
+</html>

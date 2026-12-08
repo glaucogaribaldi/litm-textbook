@@ -1,0 +1,10 @@
+node_modules/
+web_book/node_modules/
+web_book/dist/
+web_book/.astro/
+.playwright-mcp/
+__pycache__/
+*.pyc
+*.png
+databases/spotify_user_tokens.json
+.DS_Store

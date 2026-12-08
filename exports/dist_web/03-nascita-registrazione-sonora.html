@@ -2,72 +2,162 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>La nascita della registrazione sonora — LITM Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
   <style>
     :root {
-      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
-      --text-bright: #ffffff; --accent: #58a6ff;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      --bg-base: #0B0F17; --bg-surface: #141B26; --bg-elevated: #1B2433; --border: #242F42;
+      --text-main: #DCE3ED; --text-muted: #8E9BAE; --text-heading: #FFFFFF;
+      --accent: #388BFD; --accent-glow: rgba(56, 139, 253, 0.15); --accent-hover: #58A6FF;
+      --success: #238636; --warn: #E3B341;
+      --font-ui: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Newsreader", Georgia, serif;
+      --font-mono: "JetBrains Mono", monospace;
     }
-    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
-    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
-    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
-    nav.top-nav a:hover { color: var(--accent); }
-    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
-    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
-    h1 { font-size: 2.2rem; }
-    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
-    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
-    p, li { font-size: 16px; color: #a5b4c4; }
-    strong { color: #fff; }
-    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
-    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
-    th { background: #21262d; color: #fff; font-weight: 600; }
-    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
-    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
-    code { padding: 2px 5px; }
-    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
-    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
-    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
-    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
-    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; padding: 0; background: var(--bg-base); color: var(--text-main); font-family: var(--font-body); font-size: 19px; line-height: 1.78; }
+    
+    /* HEADER & MOBILE NAV STICKY */
+    header.site-header {
+      position: sticky; top: 0; z-index: 1000; background: rgba(11, 15, 23, 0.94);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-top {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 16px;
+    }
+    .brand { font-family: var(--font-ui); font-size: 14px; font-weight: 800; letter-spacing: 1.5px; color: #FFF; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .brand span { color: var(--accent); }
+    .docente-pill { font-family: var(--font-ui); font-size: 11px; background: var(--accent-glow); color: var(--accent); padding: 3px 8px; border-radius: 12px; font-weight: 600; }
+    
+    /* SCROLL ORIZZONTALE MOBILE PER CAPITOLI */
+    nav.chapters-bar {
+      display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      padding: 6px 14px 10px; scrollbar-width: none;
+    }
+    nav.chapters-bar::-webkit-scrollbar { display: none; }
+    nav.chapters-bar a {
+      flex-shrink: 0; font-family: var(--font-ui); font-size: 13px; font-weight: 600;
+      padding: 6px 14px; border-radius: 20px; text-decoration: none; color: var(--text-muted);
+      background: var(--bg-surface); border: 1px solid var(--border); transition: all 0.15s ease;
+    }
+    nav.chapters-bar a.active, nav.chapters-bar a:hover {
+      background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+    }
+
+    /* LAYOUT CENTRALE */
+    main.book-container {
+      max-width: 820px; margin: 0 auto; padding: 24px 18px 80px;
+    }
+    
+    /* TIPOGRAFIA HERO */
+    .module-hero { margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .badge-hero { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+    h1.hero-title { font-family: var(--font-ui); font-size: 32px; font-weight: 800; line-height: 1.25; color: var(--text-heading); margin: 0 0 12px; letter-spacing: -0.5px; }
+    p.hero-subtitle { font-family: var(--font-ui); font-size: 17px; line-height: 1.5; color: var(--text-muted); margin: 0; }
+
+    /* HEADINGS */
+    h2 { font-family: var(--font-ui); font-size: 24px; font-weight: 700; color: var(--text-heading); margin: 52px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    h3 { font-family: var(--font-ui); font-size: 19px; font-weight: 600; color: var(--accent); margin: 32px 0 12px; }
+    p, ul, ol { margin: 0 0 20px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-heading); font-weight: 600; }
+
+    /* IMMAGINI E COPERTINE */
+    .media-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin: 28px 0; text-align: center; }
+    .media-card img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 8px; }
+    .media-caption { font-family: var(--font-ui); font-size: 13px; color: var(--text-muted); margin-top: 10px; }
+
+    /* VIDEO YOUTUBE RESPONSIVE */
+    .video-frame { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--border); margin: 24px 0; background: #000; }
+    .video-frame iframe { position: absolute; top:0; left:0; width:100%; height:100%; border:0; }
+
+    /* CARD SPOTIFY CANONE */
+    .track-grid { display: flex; flex-direction: column; gap: 12px; margin: 24px 0; }
+    .track-item {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .track-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .track-title { font-family: var(--font-ui); font-size: 16px; font-weight: 700; color: #FFF; text-decoration: none; }
+    .track-title:hover { color: var(--accent); }
+    .track-artist { font-family: var(--font-ui); font-size: 13px; color: var(--accent); font-weight: 500; }
+    .isrc-tag { font-family: var(--font-mono); font-size: 11px; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #8E9BAE; }
+    .track-note { font-family: var(--font-body); font-size: 14px; font-style: italic; color: #A4B2C5; margin-top: 4px; line-height: 1.45; }
+
+    /* CALLOUT BOXES */
+    .callout {
+      background: var(--bg-surface); border-left: 4px solid var(--accent);
+      padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 24px 0;
+      font-size: 16px; line-height: 1.6; font-family: var(--font-ui);
+    }
+    .callout-title { font-weight: 700; color: #FFF; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+
+    /* AUDIO PLAYER HTML5 CUSTOM */
+    .audio-box { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+    .audio-box audio { width: 100%; margin-top: 8px; filter: invert(0.9) hue-rotate(180deg); }
+
+    /* SIMULATORE IFRAME BUTTON */
+    .sim-button {
+      display: inline-flex; align-items: center; gap: 8px; background: #238636; color: #FFF;
+      font-family: var(--font-ui); font-size: 14px; font-weight: 700; padding: 10px 18px;
+      border-radius: 8px; text-decoration: none; margin: 12px 0 24px;
+    }
+    .sim-button:hover { background: #2EA043; }
+
+    /* QUIZ & GLOSSARIO */
+    .quiz-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin: 20px 0; font-family: var(--font-ui); font-size: 15px; }
+    .quiz-q { font-weight: 700; color: #FFF; margin-bottom: 12px; font-size: 16px; }
+    .quiz-opt { padding: 8px 12px; margin-bottom: 6px; border-radius: 6px; background: rgba(255,255,255,0.03); }
+    .quiz-opt.correct { background: rgba(35, 134, 54, 0.2); border-left: 3px solid #238636; color: #7EE787; }
+    .quiz-expl { font-size: 13px; color: var(--text-muted); margin-top: 10px; font-style: italic; }
+
+    /* FOOTER */
+    footer.site-footer {
+      border-top: 1px solid var(--border); padding: 40px 16px; text-align: center;
+      font-family: var(--font-ui); font-size: 13px; color: var(--text-muted);
+    }
   </style>
 </head>
 <body>
-  <nav class="top-nav">
-    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
-    <div>
-      <a href="01-musica-tecnica-origini.html">Cap 01</a>
-      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
-      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
-      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
-      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
-      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
-      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
-      <a href="08-audio-digitale-daw.html">Cap 08</a>
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="brand">LITM <span>TEXTBOOK</span></a>
+      <div class="docente-pill">Prof. Zavattoni · LIMEC</div>
     </div>
-  </nav>
-  <div class="container">
+    <nav class="chapters-bar">
+      <a href="index.html" class="">Indice</a>
+      <a href="01-musica-tecnica-origini.html" class="">01 Origini</a>
+      <a href="02-tradizione-orale-notazione.html" class="">02 Notazione</a>
+      <a href="03-nascita-registrazione-sonora.html" class="active">03 Registrazione</a>
+      <a href="04-nastro-magnetico-studio.html" class="">04 Nastro</a>
+      <a href="05-laboratorio-studio-segnale.html" class="">05 Studio</a>
+      <a href="06-strumenti-elettronici-synth-midi.html" class="">06 Sintesi</a>
+      <a href="07-campionamento-remix-riuso.html" class="">07 Sampling</a>
+      <a href="08-audio-digitale-daw.html" class="">08 DAW</a>
+    </nav>
+  </header>
+  <main class="book-container">
+<div class="module-hero">
+  <div class="badge-hero">MODULO 03 · LITM TEXTBOOK</div>
+  <h1 class="hero-title">La nascita della registrazione sonora</h1>
+  <p class="hero-subtitle">Dal fonografo a cilindro al grammofono a disco: la cattura acustica meccanica e la nascita dell'industria fonografica</p>
+</div>
 
 
-<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
-<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
-<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
-<p>import QuizModule from '../../components/QuizModule.astro';</p>
-<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
 
-<p><header className="litm-chapter-hero"></p>
-<p>  <div className="litm-hero-badge">MODULO 03 · LITM TEXTBOOK</div></p>
 <p>  <h1 className="litm-hero-title">La nascita della registrazione sonora</h1></p>
 <p>  <p className="litm-hero-subtitle">Dal fonografo a cilindro al grammofono a disco: la cattura acustica meccanica e la nascita dell'industria fonografica</p></p>
-<p>  <div className="litm-hero-meta"></p>
 <p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
 <p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
 <p>    <span>A.A. 2026/2027</span></p>
 <p>  </div></p>
-<p></header></p>
 
 <p>---</p>
 
@@ -75,7 +165,12 @@
 
 <p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
 
-<div style="text-align:center;"><img src="/assets/covers/litm_03_cover.svg" alt="Copertina Ufficiale Modulo 03" class="hero-img" /></div>
+
+              <div class="media-card">
+                <img src="assets/covers/litm_03_cover.svg" alt="Copertina Modulo 03" />
+                <div class="media-caption">Copertina Ufficiale Modulo 03 · Canone LITM Swiss Style</div>
+              </div>
+            
 
 <p>---</p>
 
@@ -126,10 +221,18 @@
 <p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
 
 <h3>Diagramma A: Diag 03 Hill And Dale Vs Lateral</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_03_hill_and_dale_vs_lateral.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_03_hill_and_dale_vs_lateral.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <h3>Diagramma B: Diag 03 Acoustic Horn Response</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_03_acoustic_horn_response.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_03_acoustic_horn_response.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <p>---</p>
 
@@ -198,17 +301,29 @@
 <li>**Meet Edison's Tinfoil Phonograph from 1877** (Canale: *National Museum of American History*)</li>
 <p>  Contesto didattico: YOUTUBE · apri il video dello Smithsonian</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=KRnTFiXkNFw></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/KRnTFiXkNFw" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/KRnTFiXkNFw" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Making A Record (1918-1924)** (Canale: *British Pathé*)</li>
 <p>  Contesto didattico: YOUTUBE · Making a Record</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=Pn1r2-t59gA></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/Pn1r2-t59gA" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/Pn1r2-t59gA" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Capturing Sound: How Technology Has Changed Music** (Canale: *Library of Congress*)</li>
 <p>  Contesto didattico: https://www.youtube.com/watch?v=18Wl6ws9Als</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=18Wl6ws9Als></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/18Wl6ws9Als" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/18Wl6ws9Als" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <p>---</p>
 
@@ -216,28 +331,231 @@
 
 <p>Canone d'ascolto ufficiale del Modulo 03 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
 
-<p><SpotifyPlaylistWidget moduleId="03" trackCount="18" /></p>
 
-<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
-<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
-<p>| 01 | **Pagliacci: Recitar "Vesti la Giubba"** | Enrico Caruso | The Gramophone Classics, Vol. 1 (2011) | `ITA731100422` | 1902: il primo disco a vendere un milione di copie (Victor Talking Machine) |</p>
-<p>| 02 | **L'Elisir d'amore: Una furtiva lagrima** | Gaetano Donizetti, Enrico Caruso, ORF Radio-Symphonieorchester Wien, Gottfried Rabl | Caruso - Le récital rêvé (2007) | `ATB150300033` | Incisione meccanica tramite tromba acustica e diaframma in mica |</p>
-<p>| 03 | **Il Trovatore (1997 - Remaster), Act III Scene Two: Di quella pira l'orrendo foco (Manrico/Ruiz/Coro)** | Giuseppe Verdi, Giuseppe Di Stefano, Renato Ercolani, Coro Del Teatro Alla Scala Di Milano, Orchestra del Teatro alla Scala, Milano, Herbert von Karajan | Il trovatore - Verdi (1957) | `ITD009700414` | La proiezione vocale calibrata per vincere l'attrito meccanico dell'ago |</p>
-<p>| 04 | **Maple Leaf Rag** | Scott Joplin, Alessandro Simonetto | Joplin: Rags (2026) | `ITBZ82403991` | Piano roll e prime registrazioni pianistiche meccaniche |</p>
-<p>| 05 | **Tiger Rag** | Original Dixieland Jazz Band | 1917-36 (1992) | `USBB19201237` | 1917: prima registrazione jazz pubblicata nella storia del disco |</p>
-<p>| 06 | **Livery Stable Blues** | Original Dixieland Jazz Band | 1917-36 (1992) | `USBB19201213` | Effetti acustici registrati direttamente tramite campana meccanica |</p>
-<p>| 07 | **St. Louis Blues** | Bessie Smith, Louis Armstrong | Portrait Of The Artist As A Young Man 1923-1934 (1994) | `USSM19927766` | 1925: transizione storica dall'incisione meccanica all'elettrica |</p>
-<p>| 08 | **Crazy Blues** | Mamie Smith | Mamie Smith Vol. 1 (1920-1921) (1995) | `USA560565344` | 1920: nascita del mercato dei race records e della musica popolare incisa |</p>
-<p>| 09 | **West End Blues** | Louis Armstrong | Essence of Armstrong (1994) | `SEVCE2400612` | 1928: la registrazione elettrica a 78 giri cattura la dinamica della tromba |</p>
-<p>| 10 | **Black and Tan Fantasy - Okeh session** | Duke Ellington | The Essential Duke Ellington (2007) | `USSM12700058` | Microfonazione d'orchestra nelle prime incisioni elettriche Victor |</p>
-<p>| 11 | **Dark Was the Night, Cold Was the Ground** | Blind Willie Johnson | Dark Was The Night (Mojo Workin'- Blues For The Next Generation) (1928) | `USSM12700035` | Incisione su disco portatile 1927 inserita nel Voyager Golden Record |</p>
-<p>| 12 | **Cross Road Blues** | Robert Johnson | King Of The Delta Blues Singers (1937) | `USSM13600025` | Sessione in camera d'albergo a San Antonio 1936 con tornio a cera |</p>
-<p>| 13 | **Sing Sing Sing (With a Swing) - Live** | Benny Goodman | Live At Carnegie Hall-1938 Complete (1938) | `USSM19908593` | 1937: il 78 giri swing da 12 pollici a dinamica estesa |</p>
-<p>| 14 | **Rhapsody In Blue** | George Gershwin, Paul Whiteman Concert Orchestra, Paul Whiteman | GERSHWIN, George: Gershwin Plays Gershwin (1919-1931) (2001) | `HKI190022212` | 1924: registrazione con tromba acustica acustica di grande orchestra |</p>
-<p>| 15 | **Over The Rainbow** | Judy Garland | The Wizard of Oz (Original Motion Picture Soundtrack) [Deluxe Edition] (1939) | `USNLR1500393` | 1939: standard industriale della registrazione a 78 giri in lacca |</p>
-<p>| 16 | **Strange Fruit** | Billie Holiday | Billie Holiday (1957) | `USMC13924403` | 1939: Commodore Records e la registrazione indipendente a forte impatto sociale |</p>
-<p>| 17 | **Ko-Ko** | Duke Ellington | The Essential Duke Ellington (2007) | `USBB10400437` | 1940: master disc cut su nitrocellulosa presso gli studi RCA Victor |</p>
-<p>| 18 | **Take the "A" Train** | Duke Ellington | Jazz Profiles (2008) | `USSM10307459` | 1941: apogeo dell'era del 78 giri prima dello sciopero AFM e dell'arrivo del nastro |</p>
+              <div class="callout" style="border-left-color: #1DB954; background: rgba(29,185,84,0.1);">
+                <div class="callout-title" style="color: #1DB954;">🎧 Playlist Spotify Ufficiale: LITM 03</div>
+                <p style="margin: 0; font-size: 14px;">18 brani verificati con codice ISRC discografico e note didattiche di guida all'ascolto.</p>
+              </div>
+              <div class="track-grid">
+            
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5Jtqn2UfllfzuYSexG94Ra" target="_blank" class="track-title">01. Pagliacci: Recitar "Vesti la Giubba"</a>
+                        <div class="track-artist">Enrico Caruso · The Gramophone Classics, Vol. 1 (2011)</div>
+                      </div>
+                      <span class="isrc-tag">ITA731100422</span>
+                    </div>
+                    <div class="track-note">1902: il primo disco a vendere un milione di copie (Victor Talking Machine)</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0h1RhjonrGdFoDqd99ouQU" target="_blank" class="track-title">02. L'Elisir d'amore: Una furtiva lagrima</a>
+                        <div class="track-artist">Gaetano Donizetti, Enrico Caruso, ORF Radio-Symphonieorchester Wien, Gottfried Rabl · Caruso - Le récital rêvé (2007)</div>
+                      </div>
+                      <span class="isrc-tag">ATB150300033</span>
+                    </div>
+                    <div class="track-note">Incisione meccanica tramite tromba acustica e diaframma in mica</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/4hWiVEFCEF91kjCQQCMq1p" target="_blank" class="track-title">03. Il Trovatore (1997 - Remaster), Act III Scene Two: Di quella pira l'orrendo foco (Manrico/Ruiz/Coro)</a>
+                        <div class="track-artist">Giuseppe Verdi, Giuseppe Di Stefano, Renato Ercolani, Coro Del Teatro Alla Scala Di Milano, Orchestra del Teatro alla Scala, Milano, Herbert von Karajan · Il trovatore - Verdi (1957)</div>
+                      </div>
+                      <span class="isrc-tag">ITD009700414</span>
+                    </div>
+                    <div class="track-note">La proiezione vocale calibrata per vincere l'attrito meccanico dell'ago</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/46RW2ZWjHjDOzEUKHTpLqc" target="_blank" class="track-title">04. Maple Leaf Rag</a>
+                        <div class="track-artist">Scott Joplin, Alessandro Simonetto · Joplin: Rags (2026)</div>
+                      </div>
+                      <span class="isrc-tag">ITBZ82403991</span>
+                    </div>
+                    <div class="track-note">Piano roll e prime registrazioni pianistiche meccaniche</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/4lpABAEz6pviy9jbCRyEhU" target="_blank" class="track-title">05. Tiger Rag</a>
+                        <div class="track-artist">Original Dixieland Jazz Band · 1917-36 (1992)</div>
+                      </div>
+                      <span class="isrc-tag">USBB19201237</span>
+                    </div>
+                    <div class="track-note">1917: prima registrazione jazz pubblicata nella storia del disco</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/4xR1tOO9p4cnDNmIEttfaZ" target="_blank" class="track-title">06. Livery Stable Blues</a>
+                        <div class="track-artist">Original Dixieland Jazz Band · 1917-36 (1992)</div>
+                      </div>
+                      <span class="isrc-tag">USBB19201213</span>
+                    </div>
+                    <div class="track-note">Effetti acustici registrati direttamente tramite campana meccanica</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3cw8eL6EI64aCw9Mw6Ipgd" target="_blank" class="track-title">07. St. Louis Blues</a>
+                        <div class="track-artist">Bessie Smith, Louis Armstrong · Portrait Of The Artist As A Young Man 1923-1934 (1994)</div>
+                      </div>
+                      <span class="isrc-tag">USSM19927766</span>
+                    </div>
+                    <div class="track-note">1925: transizione storica dall'incisione meccanica all'elettrica</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5j6tQBJnNG4wLLdVISJ5g2" target="_blank" class="track-title">08. Crazy Blues</a>
+                        <div class="track-artist">Mamie Smith · Mamie Smith Vol. 1 (1920-1921) (1995)</div>
+                      </div>
+                      <span class="isrc-tag">USA560565344</span>
+                    </div>
+                    <div class="track-note">1920: nascita del mercato dei race records e della musica popolare incisa</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1fcHyenlOvYHnF3xMz2wDB" target="_blank" class="track-title">09. West End Blues</a>
+                        <div class="track-artist">Louis Armstrong · Essence of Armstrong (1994)</div>
+                      </div>
+                      <span class="isrc-tag">SEVCE2400612</span>
+                    </div>
+                    <div class="track-note">1928: la registrazione elettrica a 78 giri cattura la dinamica della tromba</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5iltwljBW1H5ScLeeiB9ZB" target="_blank" class="track-title">10. Black and Tan Fantasy - Okeh session</a>
+                        <div class="track-artist">Duke Ellington · The Essential Duke Ellington (2007)</div>
+                      </div>
+                      <span class="isrc-tag">USSM12700058</span>
+                    </div>
+                    <div class="track-note">Microfonazione d'orchestra nelle prime incisioni elettriche Victor</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/2P9nh9pTK96dE0b6NBbTSs" target="_blank" class="track-title">11. Dark Was the Night, Cold Was the Ground</a>
+                        <div class="track-artist">Blind Willie Johnson · Dark Was The Night (Mojo Workin'- Blues For The Next Generation) (1928)</div>
+                      </div>
+                      <span class="isrc-tag">USSM12700035</span>
+                    </div>
+                    <div class="track-note">Incisione su disco portatile 1927 inserita nel Voyager Golden Record</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1TrGdXSgiBm8W68D2K1COG" target="_blank" class="track-title">12. Cross Road Blues</a>
+                        <div class="track-artist">Robert Johnson · King Of The Delta Blues Singers (1937)</div>
+                      </div>
+                      <span class="isrc-tag">USSM13600025</span>
+                    </div>
+                    <div class="track-note">Sessione in camera d'albergo a San Antonio 1936 con tornio a cera</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/7uMH3LhITNf4xq4eDrfdah" target="_blank" class="track-title">13. Sing Sing Sing (With a Swing) - Live</a>
+                        <div class="track-artist">Benny Goodman · Live At Carnegie Hall-1938 Complete (1938)</div>
+                      </div>
+                      <span class="isrc-tag">USSM19908593</span>
+                    </div>
+                    <div class="track-note">1937: il 78 giri swing da 12 pollici a dinamica estesa</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/282cdI4DK8zmlRx6metzFp" target="_blank" class="track-title">14. Rhapsody In Blue</a>
+                        <div class="track-artist">George Gershwin, Paul Whiteman Concert Orchestra, Paul Whiteman · GERSHWIN, George: Gershwin Plays Gershwin (1919-1931) (2001)</div>
+                      </div>
+                      <span class="isrc-tag">HKI190022212</span>
+                    </div>
+                    <div class="track-note">1924: registrazione con tromba acustica acustica di grande orchestra</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/568SEFtDjKr7N2PytpA6D5" target="_blank" class="track-title">15. Over The Rainbow</a>
+                        <div class="track-artist">Judy Garland · The Wizard of Oz (Original Motion Picture Soundtrack) [Deluxe Edition] (1939)</div>
+                      </div>
+                      <span class="isrc-tag">USNLR1500393</span>
+                    </div>
+                    <div class="track-note">1939: standard industriale della registrazione a 78 giri in lacca</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1CTex49P0iWwzUGsMNjgaV" target="_blank" class="track-title">16. Strange Fruit</a>
+                        <div class="track-artist">Billie Holiday · Billie Holiday (1957)</div>
+                      </div>
+                      <span class="isrc-tag">USMC13924403</span>
+                    </div>
+                    <div class="track-note">1939: Commodore Records e la registrazione indipendente a forte impatto sociale</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/6RCkhBKMXZwKlQQwKiyeuQ" target="_blank" class="track-title">17. Ko-Ko</a>
+                        <div class="track-artist">Duke Ellington · The Essential Duke Ellington (2007)</div>
+                      </div>
+                      <span class="isrc-tag">USBB10400437</span>
+                    </div>
+                    <div class="track-note">1940: master disc cut su nitrocellulosa presso gli studi RCA Victor</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/4p4XgwnZJCYOWSvz8ruiOY" target="_blank" class="track-title">18. Take the "A" Train</a>
+                        <div class="track-artist">Duke Ellington · Jazz Profiles (2008)</div>
+                      </div>
+                      <span class="isrc-tag">USSM10307459</span>
+                    </div>
+                    <div class="track-note">1941: apogeo dell'era del 78 giri prima dello sciopero AFM e dell'arrivo del nastro</div>
+                  </div>
+                
+</div>
+
 
 <p>---</p>
 
@@ -333,11 +651,11 @@
 
 <h2>17. Box di Sintesi / Key Takeaways</h2>
 
-<p>:::tip[Punti Chiave del Modulo 03]</p>
+<div class="callout"><div class="callout-title">💡 Punti Chiave da Ricordare</div><ul>
 <li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
 <li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
 <li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
-<p>:::</p>
+</ul></div>
 
 <p>---</p>
 
@@ -371,11 +689,11 @@
 <p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
 <li>**Presentazione Google Slides Modulo 03:** [Accedi alla presentazione ufficiale (ID: `1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo`)](https://docs.google.com/presentation/d/1bOp2lurUa70liU7g8gx1ACIu3yTSurtoqb82bofZEWo/edit)</li>
 <li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
-    <footer>
-      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
-      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
-      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
-    </footer>
-  </div>
+  </main>
+  <footer class="site-footer">
+    <p><strong>Laboratorio di Innovazione e Tecnologia Musicale (LITM)</strong></p>
+    <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+    <p>Edizione Digitale Mobile-Ready v1.1.0 · Certificata CC_GodMode</p>
+  </footer>
 </body>
 </html>

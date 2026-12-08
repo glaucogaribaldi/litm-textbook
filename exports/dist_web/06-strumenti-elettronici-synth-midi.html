@@ -2,72 +2,162 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Strumenti elettronici, sintetizzatori e MIDI — LITM Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
   <style>
     :root {
-      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
-      --text-bright: #ffffff; --accent: #58a6ff;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      --bg-base: #0B0F17; --bg-surface: #141B26; --bg-elevated: #1B2433; --border: #242F42;
+      --text-main: #DCE3ED; --text-muted: #8E9BAE; --text-heading: #FFFFFF;
+      --accent: #388BFD; --accent-glow: rgba(56, 139, 253, 0.15); --accent-hover: #58A6FF;
+      --success: #238636; --warn: #E3B341;
+      --font-ui: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Newsreader", Georgia, serif;
+      --font-mono: "JetBrains Mono", monospace;
     }
-    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
-    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
-    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
-    nav.top-nav a:hover { color: var(--accent); }
-    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
-    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
-    h1 { font-size: 2.2rem; }
-    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
-    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
-    p, li { font-size: 16px; color: #a5b4c4; }
-    strong { color: #fff; }
-    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
-    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
-    th { background: #21262d; color: #fff; font-weight: 600; }
-    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
-    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
-    code { padding: 2px 5px; }
-    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
-    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
-    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
-    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
-    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; padding: 0; background: var(--bg-base); color: var(--text-main); font-family: var(--font-body); font-size: 19px; line-height: 1.78; }
+    
+    /* HEADER & MOBILE NAV STICKY */
+    header.site-header {
+      position: sticky; top: 0; z-index: 1000; background: rgba(11, 15, 23, 0.94);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-top {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 16px;
+    }
+    .brand { font-family: var(--font-ui); font-size: 14px; font-weight: 800; letter-spacing: 1.5px; color: #FFF; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .brand span { color: var(--accent); }
+    .docente-pill { font-family: var(--font-ui); font-size: 11px; background: var(--accent-glow); color: var(--accent); padding: 3px 8px; border-radius: 12px; font-weight: 600; }
+    
+    /* SCROLL ORIZZONTALE MOBILE PER CAPITOLI */
+    nav.chapters-bar {
+      display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      padding: 6px 14px 10px; scrollbar-width: none;
+    }
+    nav.chapters-bar::-webkit-scrollbar { display: none; }
+    nav.chapters-bar a {
+      flex-shrink: 0; font-family: var(--font-ui); font-size: 13px; font-weight: 600;
+      padding: 6px 14px; border-radius: 20px; text-decoration: none; color: var(--text-muted);
+      background: var(--bg-surface); border: 1px solid var(--border); transition: all 0.15s ease;
+    }
+    nav.chapters-bar a.active, nav.chapters-bar a:hover {
+      background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+    }
+
+    /* LAYOUT CENTRALE */
+    main.book-container {
+      max-width: 820px; margin: 0 auto; padding: 24px 18px 80px;
+    }
+    
+    /* TIPOGRAFIA HERO */
+    .module-hero { margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .badge-hero { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+    h1.hero-title { font-family: var(--font-ui); font-size: 32px; font-weight: 800; line-height: 1.25; color: var(--text-heading); margin: 0 0 12px; letter-spacing: -0.5px; }
+    p.hero-subtitle { font-family: var(--font-ui); font-size: 17px; line-height: 1.5; color: var(--text-muted); margin: 0; }
+
+    /* HEADINGS */
+    h2 { font-family: var(--font-ui); font-size: 24px; font-weight: 700; color: var(--text-heading); margin: 52px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    h3 { font-family: var(--font-ui); font-size: 19px; font-weight: 600; color: var(--accent); margin: 32px 0 12px; }
+    p, ul, ol { margin: 0 0 20px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-heading); font-weight: 600; }
+
+    /* IMMAGINI E COPERTINE */
+    .media-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin: 28px 0; text-align: center; }
+    .media-card img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 8px; }
+    .media-caption { font-family: var(--font-ui); font-size: 13px; color: var(--text-muted); margin-top: 10px; }
+
+    /* VIDEO YOUTUBE RESPONSIVE */
+    .video-frame { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--border); margin: 24px 0; background: #000; }
+    .video-frame iframe { position: absolute; top:0; left:0; width:100%; height:100%; border:0; }
+
+    /* CARD SPOTIFY CANONE */
+    .track-grid { display: flex; flex-direction: column; gap: 12px; margin: 24px 0; }
+    .track-item {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .track-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .track-title { font-family: var(--font-ui); font-size: 16px; font-weight: 700; color: #FFF; text-decoration: none; }
+    .track-title:hover { color: var(--accent); }
+    .track-artist { font-family: var(--font-ui); font-size: 13px; color: var(--accent); font-weight: 500; }
+    .isrc-tag { font-family: var(--font-mono); font-size: 11px; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #8E9BAE; }
+    .track-note { font-family: var(--font-body); font-size: 14px; font-style: italic; color: #A4B2C5; margin-top: 4px; line-height: 1.45; }
+
+    /* CALLOUT BOXES */
+    .callout {
+      background: var(--bg-surface); border-left: 4px solid var(--accent);
+      padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 24px 0;
+      font-size: 16px; line-height: 1.6; font-family: var(--font-ui);
+    }
+    .callout-title { font-weight: 700; color: #FFF; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+
+    /* AUDIO PLAYER HTML5 CUSTOM */
+    .audio-box { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+    .audio-box audio { width: 100%; margin-top: 8px; filter: invert(0.9) hue-rotate(180deg); }
+
+    /* SIMULATORE IFRAME BUTTON */
+    .sim-button {
+      display: inline-flex; align-items: center; gap: 8px; background: #238636; color: #FFF;
+      font-family: var(--font-ui); font-size: 14px; font-weight: 700; padding: 10px 18px;
+      border-radius: 8px; text-decoration: none; margin: 12px 0 24px;
+    }
+    .sim-button:hover { background: #2EA043; }
+
+    /* QUIZ & GLOSSARIO */
+    .quiz-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin: 20px 0; font-family: var(--font-ui); font-size: 15px; }
+    .quiz-q { font-weight: 700; color: #FFF; margin-bottom: 12px; font-size: 16px; }
+    .quiz-opt { padding: 8px 12px; margin-bottom: 6px; border-radius: 6px; background: rgba(255,255,255,0.03); }
+    .quiz-opt.correct { background: rgba(35, 134, 54, 0.2); border-left: 3px solid #238636; color: #7EE787; }
+    .quiz-expl { font-size: 13px; color: var(--text-muted); margin-top: 10px; font-style: italic; }
+
+    /* FOOTER */
+    footer.site-footer {
+      border-top: 1px solid var(--border); padding: 40px 16px; text-align: center;
+      font-family: var(--font-ui); font-size: 13px; color: var(--text-muted);
+    }
   </style>
 </head>
 <body>
-  <nav class="top-nav">
-    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
-    <div>
-      <a href="01-musica-tecnica-origini.html">Cap 01</a>
-      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
-      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
-      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
-      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
-      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
-      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
-      <a href="08-audio-digitale-daw.html">Cap 08</a>
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="brand">LITM <span>TEXTBOOK</span></a>
+      <div class="docente-pill">Prof. Zavattoni · LIMEC</div>
     </div>
-  </nav>
-  <div class="container">
+    <nav class="chapters-bar">
+      <a href="index.html" class="">Indice</a>
+      <a href="01-musica-tecnica-origini.html" class="">01 Origini</a>
+      <a href="02-tradizione-orale-notazione.html" class="">02 Notazione</a>
+      <a href="03-nascita-registrazione-sonora.html" class="">03 Registrazione</a>
+      <a href="04-nastro-magnetico-studio.html" class="">04 Nastro</a>
+      <a href="05-laboratorio-studio-segnale.html" class="">05 Studio</a>
+      <a href="06-strumenti-elettronici-synth-midi.html" class="active">06 Sintesi</a>
+      <a href="07-campionamento-remix-riuso.html" class="">07 Sampling</a>
+      <a href="08-audio-digitale-daw.html" class="">08 DAW</a>
+    </nav>
+  </header>
+  <main class="book-container">
+<div class="module-hero">
+  <div class="badge-hero">MODULO 06 · LITM TEXTBOOK</div>
+  <h1 class="hero-title">Strumenti elettronici, sintetizzatori e MIDI</h1>
+  <p class="hero-subtitle">Dagli albori elettromeccanici al sintetizzatore modulare a controllo di tensione (VCO-VCF-VCA), sintesi FM e standard MIDI</p>
+</div>
 
 
-<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
-<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
-<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
-<p>import QuizModule from '../../components/QuizModule.astro';</p>
-<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
 
-<p><header className="litm-chapter-hero"></p>
-<p>  <div className="litm-hero-badge">MODULO 06 · LITM TEXTBOOK</div></p>
 <p>  <h1 className="litm-hero-title">Strumenti elettronici, sintetizzatori e MIDI</h1></p>
 <p>  <p className="litm-hero-subtitle">Dagli albori elettromeccanici al sintetizzatore modulare a controllo di tensione (VCO-VCF-VCA), sintesi FM e standard MIDI</p></p>
-<p>  <div className="litm-hero-meta"></p>
 <p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
 <p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
 <p>    <span>A.A. 2026/2027</span></p>
 <p>  </div></p>
-<p></header></p>
 
 <p>---</p>
 
@@ -75,7 +165,12 @@
 
 <p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
 
-<div style="text-align:center;"><img src="/assets/covers/litm_06_cover.svg" alt="Copertina Ufficiale Modulo 06" class="hero-img" /></div>
+
+              <div class="media-card">
+                <img src="assets/covers/litm_06_cover.svg" alt="Copertina Modulo 06" />
+                <div class="media-caption">Copertina Ufficiale Modulo 06 · Canone LITM Swiss Style</div>
+              </div>
+            
 
 <p>---</p>
 
@@ -126,10 +221,18 @@
 <p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
 
 <h3>Diagramma A: Diag 06 Subtractive Synthesis Flow</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_06_subtractive_synthesis_flow.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_06_subtractive_synthesis_flow.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <h3>Diagramma B: Diag 06 Fm Synthesis Operator</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_06_fm_synthesis_operator.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_06_fm_synthesis_operator.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <p>---</p>
 
@@ -198,22 +301,38 @@
 <li>**Mellotron MkII insides** (Canale: *MrMellotronman*)</li>
 <p>  Contesto didattico: Dentro un Mellotron Mk II</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=N26Um8yA11E></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/N26Um8yA11E" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/N26Um8yA11E" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Emerson, Lake & Palmer - Lucky Man (Official Audio)** (Canale: *Emerson, Lake and Palmer*)</li>
 <p>  Contesto didattico: ELP · Lucky Man | ascolto del disco</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=yRvljAT4O6Q></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/yRvljAT4O6Q" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/yRvljAT4O6Q" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**EMEAPP: KEITH EMERSON'S MOOG MODULAR SYNTH DEMO** (Canale: *Museum of Music Technology-EMEAPP*)</li>
 <p>  Contesto didattico: Il Moog modulare di Keith Emerson | dimostrazione</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=xeLnOkYWQ_k></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/xeLnOkYWQ_k" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/xeLnOkYWQ_k" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Pink Floyd - On The Run (2023 Remaster)** (Canale: *Pink Floyd*)</li>
 <p>  Contesto didattico: Pink Floyd · On the Run</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=G0wOOlwXLgA></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/G0wOOlwXLgA" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/G0wOOlwXLgA" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <p>---</p>
 
@@ -221,28 +340,231 @@
 
 <p>Canone d'ascolto ufficiale del Modulo 06 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
 
-<p><SpotifyPlaylistWidget moduleId="06" trackCount="18" /></p>
 
-<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
-<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
-<p>| 01 | **I Feel Love** | Donna Summer, Giorgio Moroder, Pete Bellotte, Vanessa-Mae | Storm (1997) | `GBAYE9701221` | 1977: linea di basso sequenziata con Moog Modular sincronizzato a click track |</p>
-<p>| 02 | **From Here to Eternity - Remastered** | Giorgio Moroder | From Here to Eternity (Remastered) (1977) | `DED461300416` | Intera architettura ritmica e armonica generata da sintetizzatori elettronici |</p>
-<p>| 03 | **The Model - 2009 Remaster** | Kraftwerk | The Man-Machine (2009 Remaster) (1978) | `USCA20903078` | Minimoog per la linea di basso, vocoder Roland e sintetizzatori melodici analogici |</p>
-<p>| 04 | **Autobahn - 2009 Remaster** | Kraftwerk | Autobahn (2009 Remaster) (1974) | `GB01A0900374` | Minimoog, ARP Odyssey e vocoder applicati alla narrativa del viaggio automobilistico |</p>
-<p>| 05 | **Trans-Europe Express - 2009 Remaster** | Kraftwerk | Trans-Europe Express (2009 Remaster) (1977) | `USCA20903075` | Ritmica metallica sequenziata e sintetizzatori polifonici analogici |</p>
-<p>| 06 | **Lucky Man - 2012 Remaster** | Emerson, Lake & Palmer | Emerson, Lake & Palmer (1970) | `GBAJE0502693` | 1970: il celebre assolo finale di Keith Emerson su Moog Modular con portamento |</p>
-<p>| 07 | **On the Run** | Pink Floyd | The Dark Side of the Moon (1973) | `GBN9Y1100078` | Sequenza a 8 note programmata sull'EMS Synthi AKS con modulazione di filtro |</p>
-<p>| 08 | **Shine On You Crazy Diamond (Pts. 1-5)** | Pink Floyd | Wish You Were Here (1975) | `GBN9Y1100085` | Minimoog per l'assolo solista e organo Hammond con amplificatore Leslie |</p>
-<p>| 09 | **Axel F** | Harold Faltermeyer | Harold F (1988) | `USMC18416586` | Sintesi ibrida: Roland Jupiter-8, LinnDrum, Yamaha DX7 e Moog Modular |</p>
-<p>| 10 | **Rockit** | Herbie Hancock | Future Shock (1983) | `USSM19804808` | 1983: fusione tra tastiere elettroniche Fairlight CMI, campionatore e giradischi scratch |</p>
-<p>| 11 | **Blue Monday** | New Order | Substance (1987) | `GBAAP0001115` | Powertran transcendent sequencer, Oberheim DMX drum machine ed emulazione synth |</p>
-<p>| 12 | **Enola Gay - Remastered 2003** | Orchestral Manoeuvres In The Dark | Organisation (1980) | `GBAAA0300048` | Roland CR-78 drum machine e Korg Micro-Preset con melodie sintetiche pure |</p>
-<p>| 13 | **Don't You Want Me** | The Human League | Don't You Want Me (2009) | `GBAAA0200924` | Album Dare: prodotto esclusivamente con sintetizzatori analogici e Linn LM-1 |</p>
-<p>| 14 | **What's Love Got to Do with It - 2015 Remaster** | Tina Turner | Private Dancer (30th Anniversary Issue) (1984) | `GBAYE1401507` | 1984: il suono pervasivo del piano elettrico e dei pad FM dello Yamaha DX7 |</p>
-<p>| 15 | **Chariots Of Fire** | Vangelis | Chariots Of Fire - The Play (2012) | `GBUM71204411` | Sintetizzatore polifonico analogico Yamaha CS-80 con touch response espressivo |</p>
-<p>| 16 | **Blade Runner Blues** | Vangelis | Blade Runner (Music From The Original Soundtrack) (1994) | `GBAHS0104437` | Yamaha CS-80: glissandi e aftertouch polifonico applicati all'estetica noir |</p>
-<p>| 17 | **Sirius** | The Alan Parsons Project | Eye In The Sky (1982) | `USAR19700018` | Sequenze arpeggiate su Roland Jupiter-8 e Fairlight CMI |</p>
-<p>| 18 | **Jump - 2015 Remaster** | Van Halen | 1984 (Remastered) (1984) | `USWB11403680` | Il celebre riff eseguito sul sintetizzatore polifonico analogico Oberheim OB-Xa |</p>
+              <div class="callout" style="border-left-color: #1DB954; background: rgba(29,185,84,0.1);">
+                <div class="callout-title" style="color: #1DB954;">🎧 Playlist Spotify Ufficiale: LITM 06</div>
+                <p style="margin: 0; font-size: 14px;">18 brani verificati con codice ISRC discografico e note didattiche di guida all'ascolto.</p>
+              </div>
+              <div class="track-grid">
+            
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3EYorcQeArOClUtcl4HyM3" target="_blank" class="track-title">01. I Feel Love</a>
+                        <div class="track-artist">Donna Summer, Giorgio Moroder, Pete Bellotte, Vanessa-Mae · Storm (1997)</div>
+                      </div>
+                      <span class="isrc-tag">GBAYE9701221</span>
+                    </div>
+                    <div class="track-note">1977: linea di basso sequenziata con Moog Modular sincronizzato a click track</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/51zxKJSrZwbOnsrb3yYMZ2" target="_blank" class="track-title">02. From Here to Eternity - Remastered</a>
+                        <div class="track-artist">Giorgio Moroder · From Here to Eternity (Remastered) (1977)</div>
+                      </div>
+                      <span class="isrc-tag">DED461300416</span>
+                    </div>
+                    <div class="track-note">Intera architettura ritmica e armonica generata da sintetizzatori elettronici</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1FL9DHDSED6lxNMDJUJQvB" target="_blank" class="track-title">03. The Model - 2009 Remaster</a>
+                        <div class="track-artist">Kraftwerk · The Man-Machine (2009 Remaster) (1978)</div>
+                      </div>
+                      <span class="isrc-tag">USCA20903078</span>
+                    </div>
+                    <div class="track-note">Minimoog per la linea di basso, vocoder Roland e sintetizzatori melodici analogici</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/31uidLEHAcF8Cw1cX1VCS8" target="_blank" class="track-title">04. Autobahn - 2009 Remaster</a>
+                        <div class="track-artist">Kraftwerk · Autobahn (2009 Remaster) (1974)</div>
+                      </div>
+                      <span class="isrc-tag">GB01A0900374</span>
+                    </div>
+                    <div class="track-note">Minimoog, ARP Odyssey e vocoder applicati alla narrativa del viaggio automobilistico</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3UjH6apk0ogZeIqhHbjrRU" target="_blank" class="track-title">05. Trans-Europe Express - 2009 Remaster</a>
+                        <div class="track-artist">Kraftwerk · Trans-Europe Express (2009 Remaster) (1977)</div>
+                      </div>
+                      <span class="isrc-tag">USCA20903075</span>
+                    </div>
+                    <div class="track-note">Ritmica metallica sequenziata e sintetizzatori polifonici analogici</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3JQMYznbHf068xIaWI9GRy" target="_blank" class="track-title">06. Lucky Man - 2012 Remaster</a>
+                        <div class="track-artist">Emerson, Lake & Palmer · Emerson, Lake & Palmer (1970)</div>
+                      </div>
+                      <span class="isrc-tag">GBAJE0502693</span>
+                    </div>
+                    <div class="track-note">1970: il celebre assolo finale di Keith Emerson su Moog Modular con portamento</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/73OIUNKRi2y24Cu9cOLrzM" target="_blank" class="track-title">07. On the Run</a>
+                        <div class="track-artist">Pink Floyd · The Dark Side of the Moon (1973)</div>
+                      </div>
+                      <span class="isrc-tag">GBN9Y1100078</span>
+                    </div>
+                    <div class="track-note">Sequenza a 8 note programmata sull'EMS Synthi AKS con modulazione di filtro</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/6pnwfWyaWjQiHCKTiZLItr" target="_blank" class="track-title">08. Shine On You Crazy Diamond (Pts. 1-5)</a>
+                        <div class="track-artist">Pink Floyd · Wish You Were Here (1975)</div>
+                      </div>
+                      <span class="isrc-tag">GBN9Y1100085</span>
+                    </div>
+                    <div class="track-note">Minimoog per l'assolo solista e organo Hammond con amplificatore Leslie</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/2kgqupahrJpYB4r1poTXEY" target="_blank" class="track-title">09. Axel F</a>
+                        <div class="track-artist">Harold Faltermeyer · Harold F (1988)</div>
+                      </div>
+                      <span class="isrc-tag">USMC18416586</span>
+                    </div>
+                    <div class="track-note">Sintesi ibrida: Roland Jupiter-8, LinnDrum, Yamaha DX7 e Moog Modular</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/2nWHzbBWBOePUvAImQv2So" target="_blank" class="track-title">10. Rockit</a>
+                        <div class="track-artist">Herbie Hancock · Future Shock (1983)</div>
+                      </div>
+                      <span class="isrc-tag">USSM19804808</span>
+                    </div>
+                    <div class="track-note">1983: fusione tra tastiere elettroniche Fairlight CMI, campionatore e giradischi scratch</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/6hHc7Pks7wtBIW8Z6A0iFq" target="_blank" class="track-title">11. Blue Monday</a>
+                        <div class="track-artist">New Order · Substance (1987)</div>
+                      </div>
+                      <span class="isrc-tag">GBAAP0001115</span>
+                    </div>
+                    <div class="track-note">Powertran transcendent sequencer, Oberheim DMX drum machine ed emulazione synth</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3NYCaxkggl0Hh8vQptSUvV" target="_blank" class="track-title">12. Enola Gay - Remastered 2003</a>
+                        <div class="track-artist">Orchestral Manoeuvres In The Dark · Organisation (1980)</div>
+                      </div>
+                      <span class="isrc-tag">GBAAA0300048</span>
+                    </div>
+                    <div class="track-note">Roland CR-78 drum machine e Korg Micro-Preset con melodie sintetiche pure</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3AIEEEIDJFnqv8rozNVCRZ" target="_blank" class="track-title">13. Don't You Want Me</a>
+                        <div class="track-artist">The Human League · Don't You Want Me (2009)</div>
+                      </div>
+                      <span class="isrc-tag">GBAAA0200924</span>
+                    </div>
+                    <div class="track-note">Album Dare: prodotto esclusivamente con sintetizzatori analogici e Linn LM-1</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3ErsOxqe2RmXkR65wkygDz" target="_blank" class="track-title">14. What's Love Got to Do with It - 2015 Remaster</a>
+                        <div class="track-artist">Tina Turner · Private Dancer (30th Anniversary Issue) (1984)</div>
+                      </div>
+                      <span class="isrc-tag">GBAYE1401507</span>
+                    </div>
+                    <div class="track-note">1984: il suono pervasivo del piano elettrico e dei pad FM dello Yamaha DX7</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/6GxhckZeqoWNF9n9XS91HS" target="_blank" class="track-title">15. Chariots Of Fire</a>
+                        <div class="track-artist">Vangelis · Chariots Of Fire - The Play (2012)</div>
+                      </div>
+                      <span class="isrc-tag">GBUM71204411</span>
+                    </div>
+                    <div class="track-note">Sintetizzatore polifonico analogico Yamaha CS-80 con touch response espressivo</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/575blCgesVtCu0HEYaIcas" target="_blank" class="track-title">16. Blade Runner Blues</a>
+                        <div class="track-artist">Vangelis · Blade Runner (Music From The Original Soundtrack) (1994)</div>
+                      </div>
+                      <span class="isrc-tag">GBAHS0104437</span>
+                    </div>
+                    <div class="track-note">Yamaha CS-80: glissandi e aftertouch polifonico applicati all'estetica noir</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0hSs4vOZo1OkRiAOoLafrT" target="_blank" class="track-title">17. Sirius</a>
+                        <div class="track-artist">The Alan Parsons Project · Eye In The Sky (1982)</div>
+                      </div>
+                      <span class="isrc-tag">USAR19700018</span>
+                    </div>
+                    <div class="track-note">Sequenze arpeggiate su Roland Jupiter-8 e Fairlight CMI</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j" target="_blank" class="track-title">18. Jump - 2015 Remaster</a>
+                        <div class="track-artist">Van Halen · 1984 (Remastered) (1984)</div>
+                      </div>
+                      <span class="isrc-tag">USWB11403680</span>
+                    </div>
+                    <div class="track-note">Il celebre riff eseguito sul sintetizzatore polifonico analogico Oberheim OB-Xa</div>
+                  </div>
+                
+</div>
+
 
 <p>---</p>
 
@@ -338,11 +660,11 @@
 
 <h2>17. Box di Sintesi / Key Takeaways</h2>
 
-<p>:::tip[Punti Chiave del Modulo 06]</p>
+<div class="callout"><div class="callout-title">💡 Punti Chiave da Ricordare</div><ul>
 <li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
 <li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
 <li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
-<p>:::</p>
+</ul></div>
 
 <p>---</p>
 
@@ -373,11 +695,11 @@
 <p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
 <li>**Presentazione Google Slides Modulo 06:** [Accedi alla presentazione ufficiale (ID: `1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw`)](https://docs.google.com/presentation/d/1Ut4b0wg0YkxG57CJXmwQjCqx39-fi7atJ8ZJd_8OxZw/edit)</li>
 <li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
-    <footer>
-      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
-      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
-      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
-    </footer>
-  </div>
+  </main>
+  <footer class="site-footer">
+    <p><strong>Laboratorio di Innovazione e Tecnologia Musicale (LITM)</strong></p>
+    <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+    <p>Edizione Digitale Mobile-Ready v1.1.0 · Certificata CC_GodMode</p>
+  </footer>
 </body>
 </html>

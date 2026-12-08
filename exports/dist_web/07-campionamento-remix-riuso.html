@@ -2,72 +2,162 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Campionamento, remix e cultura del riuso — LITM Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
   <style>
     :root {
-      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
-      --text-bright: #ffffff; --accent: #58a6ff;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      --bg-base: #0B0F17; --bg-surface: #141B26; --bg-elevated: #1B2433; --border: #242F42;
+      --text-main: #DCE3ED; --text-muted: #8E9BAE; --text-heading: #FFFFFF;
+      --accent: #388BFD; --accent-glow: rgba(56, 139, 253, 0.15); --accent-hover: #58A6FF;
+      --success: #238636; --warn: #E3B341;
+      --font-ui: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Newsreader", Georgia, serif;
+      --font-mono: "JetBrains Mono", monospace;
     }
-    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
-    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
-    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
-    nav.top-nav a:hover { color: var(--accent); }
-    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
-    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
-    h1 { font-size: 2.2rem; }
-    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
-    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
-    p, li { font-size: 16px; color: #a5b4c4; }
-    strong { color: #fff; }
-    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
-    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
-    th { background: #21262d; color: #fff; font-weight: 600; }
-    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
-    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
-    code { padding: 2px 5px; }
-    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
-    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
-    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
-    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
-    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; padding: 0; background: var(--bg-base); color: var(--text-main); font-family: var(--font-body); font-size: 19px; line-height: 1.78; }
+    
+    /* HEADER & MOBILE NAV STICKY */
+    header.site-header {
+      position: sticky; top: 0; z-index: 1000; background: rgba(11, 15, 23, 0.94);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-top {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 16px;
+    }
+    .brand { font-family: var(--font-ui); font-size: 14px; font-weight: 800; letter-spacing: 1.5px; color: #FFF; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .brand span { color: var(--accent); }
+    .docente-pill { font-family: var(--font-ui); font-size: 11px; background: var(--accent-glow); color: var(--accent); padding: 3px 8px; border-radius: 12px; font-weight: 600; }
+    
+    /* SCROLL ORIZZONTALE MOBILE PER CAPITOLI */
+    nav.chapters-bar {
+      display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      padding: 6px 14px 10px; scrollbar-width: none;
+    }
+    nav.chapters-bar::-webkit-scrollbar { display: none; }
+    nav.chapters-bar a {
+      flex-shrink: 0; font-family: var(--font-ui); font-size: 13px; font-weight: 600;
+      padding: 6px 14px; border-radius: 20px; text-decoration: none; color: var(--text-muted);
+      background: var(--bg-surface); border: 1px solid var(--border); transition: all 0.15s ease;
+    }
+    nav.chapters-bar a.active, nav.chapters-bar a:hover {
+      background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+    }
+
+    /* LAYOUT CENTRALE */
+    main.book-container {
+      max-width: 820px; margin: 0 auto; padding: 24px 18px 80px;
+    }
+    
+    /* TIPOGRAFIA HERO */
+    .module-hero { margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .badge-hero { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+    h1.hero-title { font-family: var(--font-ui); font-size: 32px; font-weight: 800; line-height: 1.25; color: var(--text-heading); margin: 0 0 12px; letter-spacing: -0.5px; }
+    p.hero-subtitle { font-family: var(--font-ui); font-size: 17px; line-height: 1.5; color: var(--text-muted); margin: 0; }
+
+    /* HEADINGS */
+    h2 { font-family: var(--font-ui); font-size: 24px; font-weight: 700; color: var(--text-heading); margin: 52px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    h3 { font-family: var(--font-ui); font-size: 19px; font-weight: 600; color: var(--accent); margin: 32px 0 12px; }
+    p, ul, ol { margin: 0 0 20px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-heading); font-weight: 600; }
+
+    /* IMMAGINI E COPERTINE */
+    .media-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin: 28px 0; text-align: center; }
+    .media-card img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 8px; }
+    .media-caption { font-family: var(--font-ui); font-size: 13px; color: var(--text-muted); margin-top: 10px; }
+
+    /* VIDEO YOUTUBE RESPONSIVE */
+    .video-frame { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--border); margin: 24px 0; background: #000; }
+    .video-frame iframe { position: absolute; top:0; left:0; width:100%; height:100%; border:0; }
+
+    /* CARD SPOTIFY CANONE */
+    .track-grid { display: flex; flex-direction: column; gap: 12px; margin: 24px 0; }
+    .track-item {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .track-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .track-title { font-family: var(--font-ui); font-size: 16px; font-weight: 700; color: #FFF; text-decoration: none; }
+    .track-title:hover { color: var(--accent); }
+    .track-artist { font-family: var(--font-ui); font-size: 13px; color: var(--accent); font-weight: 500; }
+    .isrc-tag { font-family: var(--font-mono); font-size: 11px; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #8E9BAE; }
+    .track-note { font-family: var(--font-body); font-size: 14px; font-style: italic; color: #A4B2C5; margin-top: 4px; line-height: 1.45; }
+
+    /* CALLOUT BOXES */
+    .callout {
+      background: var(--bg-surface); border-left: 4px solid var(--accent);
+      padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 24px 0;
+      font-size: 16px; line-height: 1.6; font-family: var(--font-ui);
+    }
+    .callout-title { font-weight: 700; color: #FFF; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+
+    /* AUDIO PLAYER HTML5 CUSTOM */
+    .audio-box { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+    .audio-box audio { width: 100%; margin-top: 8px; filter: invert(0.9) hue-rotate(180deg); }
+
+    /* SIMULATORE IFRAME BUTTON */
+    .sim-button {
+      display: inline-flex; align-items: center; gap: 8px; background: #238636; color: #FFF;
+      font-family: var(--font-ui); font-size: 14px; font-weight: 700; padding: 10px 18px;
+      border-radius: 8px; text-decoration: none; margin: 12px 0 24px;
+    }
+    .sim-button:hover { background: #2EA043; }
+
+    /* QUIZ & GLOSSARIO */
+    .quiz-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin: 20px 0; font-family: var(--font-ui); font-size: 15px; }
+    .quiz-q { font-weight: 700; color: #FFF; margin-bottom: 12px; font-size: 16px; }
+    .quiz-opt { padding: 8px 12px; margin-bottom: 6px; border-radius: 6px; background: rgba(255,255,255,0.03); }
+    .quiz-opt.correct { background: rgba(35, 134, 54, 0.2); border-left: 3px solid #238636; color: #7EE787; }
+    .quiz-expl { font-size: 13px; color: var(--text-muted); margin-top: 10px; font-style: italic; }
+
+    /* FOOTER */
+    footer.site-footer {
+      border-top: 1px solid var(--border); padding: 40px 16px; text-align: center;
+      font-family: var(--font-ui); font-size: 13px; color: var(--text-muted);
+    }
   </style>
 </head>
 <body>
-  <nav class="top-nav">
-    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
-    <div>
-      <a href="01-musica-tecnica-origini.html">Cap 01</a>
-      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
-      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
-      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
-      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
-      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
-      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
-      <a href="08-audio-digitale-daw.html">Cap 08</a>
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="brand">LITM <span>TEXTBOOK</span></a>
+      <div class="docente-pill">Prof. Zavattoni · LIMEC</div>
     </div>
-  </nav>
-  <div class="container">
+    <nav class="chapters-bar">
+      <a href="index.html" class="">Indice</a>
+      <a href="01-musica-tecnica-origini.html" class="">01 Origini</a>
+      <a href="02-tradizione-orale-notazione.html" class="">02 Notazione</a>
+      <a href="03-nascita-registrazione-sonora.html" class="">03 Registrazione</a>
+      <a href="04-nastro-magnetico-studio.html" class="">04 Nastro</a>
+      <a href="05-laboratorio-studio-segnale.html" class="">05 Studio</a>
+      <a href="06-strumenti-elettronici-synth-midi.html" class="">06 Sintesi</a>
+      <a href="07-campionamento-remix-riuso.html" class="active">07 Sampling</a>
+      <a href="08-audio-digitale-daw.html" class="">08 DAW</a>
+    </nav>
+  </header>
+  <main class="book-container">
+<div class="module-hero">
+  <div class="badge-hero">MODULO 07 · LITM TEXTBOOK</div>
+  <h1 class="hero-title">Campionamento, remix e cultura del riuso</h1>
+  <p class="hero-subtitle">Dalla breakbeat culture ai campionatori SP-1200 e MPC: micro-chopping, time stretching, mash-up e ridefinizione dell'autorialità</p>
+</div>
 
 
-<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
-<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
-<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
-<p>import QuizModule from '../../components/QuizModule.astro';</p>
-<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
 
-<p><header className="litm-chapter-hero"></p>
-<p>  <div className="litm-hero-badge">MODULO 07 · LITM TEXTBOOK</div></p>
 <p>  <h1 className="litm-hero-title">Campionamento, remix e cultura del riuso</h1></p>
 <p>  <p className="litm-hero-subtitle">Dalla breakbeat culture ai campionatori SP-1200 e MPC: micro-chopping, time stretching, mash-up e ridefinizione dell'autorialità</p></p>
-<p>  <div className="litm-hero-meta"></p>
 <p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
 <p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
 <p>    <span>A.A. 2026/2027</span></p>
 <p>  </div></p>
-<p></header></p>
 
 <p>---</p>
 
@@ -75,7 +165,12 @@
 
 <p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
 
-<div style="text-align:center;"><img src="/assets/covers/litm_07_cover.svg" alt="Copertina Ufficiale Modulo 07" class="hero-img" /></div>
+
+              <div class="media-card">
+                <img src="assets/covers/litm_07_cover.svg" alt="Copertina Modulo 07" />
+                <div class="media-caption">Copertina Ufficiale Modulo 07 · Canone LITM Swiss Style</div>
+              </div>
+            
 
 <p>---</p>
 
@@ -126,10 +221,18 @@
 <p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
 
 <h3>Diagramma A: Diag 07 Sp1200 Chopping Grid</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_07_sp1200_chopping_grid.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_07_sp1200_chopping_grid.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <h3>Diagramma B: Diag 07 Time Stretch Granular</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_07_time_stretch_granular.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_07_time_stretch_granular.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <p>---</p>
 
@@ -198,22 +301,38 @@
 <li>**Funky Drummer** (Canale: *James Brown - Topic*)</li>
 <p>  Contesto didattico: James Brown · Funky Drummer</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=t5C1lqBR8uw></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/t5C1lqBR8uw" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/t5C1lqBR8uw" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Incredible Bongo Band – Apache** (Canale: *Mr Bongo*)</li>
 <p>  Contesto didattico: Incredible Bongo Band · Apache</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=WY-Z6wm6TMQ></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/WY-Z6wm6TMQ" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/WY-Z6wm6TMQ" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**🔥 Grandmaster Flash demonstrates the “Quick Mix Theory”! | DRINK CHAMPS** (Canale: *Drink Champs*)</li>
 <p>  Contesto didattico: Grandmaster Flash · dimostrazione Quick Mix Theory ↗</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=OgSZM3SQj1I></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/OgSZM3SQj1I" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/OgSZM3SQj1I" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**The Adventures of Grandmaster Flash on the Wheels of Steel** (Canale: *Grandmaster Flash - Topic*)</li>
 <p>  Contesto didattico: Grandmaster Flash · The Adventures… on the Wheels of Steel</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=JArJLBBEDVk></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/JArJLBBEDVk" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/JArJLBBEDVk" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <p>---</p>
 
@@ -221,28 +340,231 @@
 
 <p>Canone d'ascolto ufficiale del Modulo 07 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
 
-<p><SpotifyPlaylistWidget moduleId="07" trackCount="18" /></p>
 
-<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
-<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
-<p>| 01 | **Funky Drummer - Pt. 1 & 2** | James Brown | In The Jungle Groove (1986) | `USF068600080` | Clyde Stubblefield: il break di 20 secondi piu campionato nella storia della musica |</p>
-<p>| 02 | **Apache** | Incredible Bongo Band | 40 Years of the Incredible Bongo Band (2014) | `FR4GL1040255` | Il bongo break fondamentale suonato da Michael Viner, pietra angolare dell'hip-hop |</p>
-<p>| 03 | **The Adventures of Grandmaster Flash on the Wheels of Steel** | Grandmaster Flash & The Furious Five | The Message - EP (1982) | `GBAJE8100130` | 1981: manifesto del quick mix theory e del live turntable collage |</p>
-<p>| 04 | **Fight The Power** | Public Enemy | Fear Of A Black Planet (1990) | `USDJ29000034` | The Bomb Squad: stratificazione polifonica di dozzine di frammenti di sample su E-mu SP-1200 |</p>
-<p>| 05 | **Don't Believe The Hype** | Public Enemy | It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition) (1988) | `USDJ28800015` | Campionamento come collage acusmatico denso e ribellione timbrica |</p>
-<p>| 06 | **Mass Appeal** | Gang Starr | Hard To Earn (1994) | `USCH39400036` | DJ Premier: tecnica del chop millimetrico di sample jazz su Akai MPC60 a 12-bit |</p>
-<p>| 07 | **Don't Cry** | J Dilla | Donuts (2006) | `US2S70626018` | Donuts: manipolazione chirurgica del sample degli Escorts, pitch shift e micro-timing senza quantizzazione |</p>
-<p>| 08 | **Workinonit** | J Dilla | Donuts (2006) | `US2S70626002` | Campionamento della chitarra dei 10cc accelerata e decostruita ritmicamente |</p>
-<p>| 09 | **Walk On the Wild Side** | Lou Reed | Transformer (1972) | `USRC17201948` | Il celebre doppio contrabbasso/basso elettrico campionato dagli A Tribe Called Quest |</p>
-<p>| 10 | **Can I Kick It?** | A Tribe Called Quest | People's Instinctive Travels and the Paths of Rhythm (25th Anniversary Edition) (1990) | `USJI10300400` | Q-Tip: campionamento del riff di Lou Reed con MPC per la ridefinizione dell'hip hop jazz |</p>
-<p>| 11 | **Good Times** | CHIC | Risqué (1979) | `USAT20001676` | Bernard Edwards: la linea di basso fondamentale riusata in Rapper's Delight e decine di brani hip hop |</p>
-<p>| 12 | **Rapper's Delight** | The Sugarhill Gang | The Sugarhill Gang - 30th Anniversary Edition (Expanded Version) (2010) | `GBUM71021600` | 1979: ri-suonare il groove di Good Times per il primo disco commerciale hip hop |</p>
-<p>| 13 | **Straight Outta Compton** | N.W.A. | Straight Outta Compton (1988) | `USPO10000872` | Dr. Dre: uso del break Amen Brother dei Winstons con campionatore SP-1200 |</p>
-<p>| 14 | **Firestarter** | The Prodigy | The Fat of the Land (1997) | `GBBKS9700080` | Liam Howlett: campionamento chitarristico dei Breeders e loop Close to the Edit degli Art of Noise |</p>
-<p>| 15 | **Smack My Bitch Up** | The Prodigy | The Fat of the Land (1997) | `GBBKS9700073` | Decostruzione di sample di Kool & The Gang, Ultramagnetic MCs e voce araba |</p>
-<p>| 16 | **Since I Left You** | The Avalanches | Since I Left You (20th Anniversary Deluxe Edition) (2000) | `AUMP00100095` | Costruito interamente su oltre 3.500 campioni in vinile cuciti insieme senza strumenti registrati |</p>
-<p>| 17 | **Frontier Psychiatrist** | The Avalanches | Since I Left You (20th Anniversary Deluxe Edition) (2000) | `AUMP00100108` | Collage di dischi per l'apprendimento delle lingue e dialoghi vintage |</p>
-<p>| 18 | **Bloody 98 (Feat. Ghostemane)** | $uicideboy$, Ghostemane | YIN YANG TAPES: Summer Season (1989-1990) (2023) | `QZAPK2000360` | The Grey Album 2004: mash-up illegale tra acapella di Jay-Z e campioni del White Album dei Beatles |</p>
+              <div class="callout" style="border-left-color: #1DB954; background: rgba(29,185,84,0.1);">
+                <div class="callout-title" style="color: #1DB954;">🎧 Playlist Spotify Ufficiale: LITM 07</div>
+                <p style="margin: 0; font-size: 14px;">18 brani verificati con codice ISRC discografico e note didattiche di guida all'ascolto.</p>
+              </div>
+              <div class="track-grid">
+            
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3iAufGxOfonBxbW2tsD64i" target="_blank" class="track-title">01. Funky Drummer - Pt. 1 & 2</a>
+                        <div class="track-artist">James Brown · In The Jungle Groove (1986)</div>
+                      </div>
+                      <span class="isrc-tag">USF068600080</span>
+                    </div>
+                    <div class="track-note">Clyde Stubblefield: il break di 20 secondi piu campionato nella storia della musica</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/51ml2bJs9zDLv1PbzNQzPP" target="_blank" class="track-title">02. Apache</a>
+                        <div class="track-artist">Incredible Bongo Band · 40 Years of the Incredible Bongo Band (2014)</div>
+                      </div>
+                      <span class="isrc-tag">FR4GL1040255</span>
+                    </div>
+                    <div class="track-note">Il bongo break fondamentale suonato da Michael Viner, pietra angolare dell'hip-hop</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1bepOZcfyEuQyhOQRQMnkO" target="_blank" class="track-title">03. The Adventures of Grandmaster Flash on the Wheels of Steel</a>
+                        <div class="track-artist">Grandmaster Flash & The Furious Five · The Message - EP (1982)</div>
+                      </div>
+                      <span class="isrc-tag">GBAJE8100130</span>
+                    </div>
+                    <div class="track-note">1981: manifesto del quick mix theory e del live turntable collage</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1yo16b3u0lptm6Cs7lx4AD" target="_blank" class="track-title">04. Fight The Power</a>
+                        <div class="track-artist">Public Enemy · Fear Of A Black Planet (1990)</div>
+                      </div>
+                      <span class="isrc-tag">USDJ29000034</span>
+                    </div>
+                    <div class="track-note">The Bomb Squad: stratificazione polifonica di dozzine di frammenti di sample su E-mu SP-1200</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5k8dJvnLKfv1YN9W3bO79x" target="_blank" class="track-title">05. Don't Believe The Hype</a>
+                        <div class="track-artist">Public Enemy · It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition) (1988)</div>
+                      </div>
+                      <span class="isrc-tag">USDJ28800015</span>
+                    </div>
+                    <div class="track-note">Campionamento come collage acusmatico denso e ribellione timbrica</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3lGBvPUgO7MJltUnBlOpe9" target="_blank" class="track-title">06. Mass Appeal</a>
+                        <div class="track-artist">Gang Starr · Hard To Earn (1994)</div>
+                      </div>
+                      <span class="isrc-tag">USCH39400036</span>
+                    </div>
+                    <div class="track-note">DJ Premier: tecnica del chop millimetrico di sample jazz su Akai MPC60 a 12-bit</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/67c5M9gVWemCV5SGH5cc4v" target="_blank" class="track-title">07. Don't Cry</a>
+                        <div class="track-artist">J Dilla · Donuts (2006)</div>
+                      </div>
+                      <span class="isrc-tag">US2S70626018</span>
+                    </div>
+                    <div class="track-note">Donuts: manipolazione chirurgica del sample degli Escorts, pitch shift e micro-timing senza quantizzazione</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/33T6ABvdB3P2iYOWJnBjsQ" target="_blank" class="track-title">08. Workinonit</a>
+                        <div class="track-artist">J Dilla · Donuts (2006)</div>
+                      </div>
+                      <span class="isrc-tag">US2S70626002</span>
+                    </div>
+                    <div class="track-note">Campionamento della chitarra dei 10cc accelerata e decostruita ritmicamente</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5p3JunprHCxClJjOmcLV8G" target="_blank" class="track-title">09. Walk On the Wild Side</a>
+                        <div class="track-artist">Lou Reed · Transformer (1972)</div>
+                      </div>
+                      <span class="isrc-tag">USRC17201948</span>
+                    </div>
+                    <div class="track-note">Il celebre doppio contrabbasso/basso elettrico campionato dagli A Tribe Called Quest</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1gSDTZHemEViEBiXysrlo0" target="_blank" class="track-title">10. Can I Kick It?</a>
+                        <div class="track-artist">A Tribe Called Quest · People's Instinctive Travels and the Paths of Rhythm (25th Anniversary Edition) (1990)</div>
+                      </div>
+                      <span class="isrc-tag">USJI10300400</span>
+                    </div>
+                    <div class="track-note">Q-Tip: campionamento del riff di Lou Reed con MPC per la ridefinizione dell'hip hop jazz</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0G3fbPbE1vGeABDEZF0jeG" target="_blank" class="track-title">11. Good Times</a>
+                        <div class="track-artist">CHIC · Risqué (1979)</div>
+                      </div>
+                      <span class="isrc-tag">USAT20001676</span>
+                    </div>
+                    <div class="track-note">Bernard Edwards: la linea di basso fondamentale riusata in Rapper's Delight e decine di brani hip hop</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/2XbwFs07dfm2MGQuYmRMZT" target="_blank" class="track-title">12. Rapper's Delight</a>
+                        <div class="track-artist">The Sugarhill Gang · The Sugarhill Gang - 30th Anniversary Edition (Expanded Version) (2010)</div>
+                      </div>
+                      <span class="isrc-tag">GBUM71021600</span>
+                    </div>
+                    <div class="track-note">1979: ri-suonare il groove di Good Times per il primo disco commerciale hip hop</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/6KIKRz9eSTXdNsGUnomdtW" target="_blank" class="track-title">13. Straight Outta Compton</a>
+                        <div class="track-artist">N.W.A. · Straight Outta Compton (1988)</div>
+                      </div>
+                      <span class="isrc-tag">USPO10000872</span>
+                    </div>
+                    <div class="track-note">Dr. Dre: uso del break Amen Brother dei Winstons con campionatore SP-1200</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/79CUrU5o2KAVDTNm4x3eGU" target="_blank" class="track-title">14. Firestarter</a>
+                        <div class="track-artist">The Prodigy · The Fat of the Land (1997)</div>
+                      </div>
+                      <span class="isrc-tag">GBBKS9700080</span>
+                    </div>
+                    <div class="track-note">Liam Howlett: campionamento chitarristico dei Breeders e loop Close to the Edit degli Art of Noise</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/48vDCZIRmrFO33fH4QU4ij" target="_blank" class="track-title">15. Smack My Bitch Up</a>
+                        <div class="track-artist">The Prodigy · The Fat of the Land (1997)</div>
+                      </div>
+                      <span class="isrc-tag">GBBKS9700073</span>
+                    </div>
+                    <div class="track-note">Decostruzione di sample di Kool & The Gang, Ultramagnetic MCs e voce araba</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1AAYbsAIgEJMbxgLgpjE9y" target="_blank" class="track-title">16. Since I Left You</a>
+                        <div class="track-artist">The Avalanches · Since I Left You (20th Anniversary Deluxe Edition) (2000)</div>
+                      </div>
+                      <span class="isrc-tag">AUMP00100095</span>
+                    </div>
+                    <div class="track-note">Costruito interamente su oltre 3.500 campioni in vinile cuciti insieme senza strumenti registrati</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3mPJHVpCvzykoxmWnYdnFq" target="_blank" class="track-title">17. Frontier Psychiatrist</a>
+                        <div class="track-artist">The Avalanches · Since I Left You (20th Anniversary Deluxe Edition) (2000)</div>
+                      </div>
+                      <span class="isrc-tag">AUMP00100108</span>
+                    </div>
+                    <div class="track-note">Collage di dischi per l'apprendimento delle lingue e dialoghi vintage</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/70MJkbp0HYWKYfcizNrubO" target="_blank" class="track-title">18. Bloody 98 (Feat. Ghostemane)</a>
+                        <div class="track-artist">$uicideboy$, Ghostemane · YIN YANG TAPES: Summer Season (1989-1990) (2023)</div>
+                      </div>
+                      <span class="isrc-tag">QZAPK2000360</span>
+                    </div>
+                    <div class="track-note">The Grey Album 2004: mash-up illegale tra acapella di Jay-Z e campioni del White Album dei Beatles</div>
+                  </div>
+                
+</div>
+
 
 <p>---</p>
 
@@ -338,11 +660,11 @@
 
 <h2>17. Box di Sintesi / Key Takeaways</h2>
 
-<p>:::tip[Punti Chiave del Modulo 07]</p>
+<div class="callout"><div class="callout-title">💡 Punti Chiave da Ricordare</div><ul>
 <li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
 <li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
 <li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
-<p>:::</p>
+</ul></div>
 
 <p>---</p>
 
@@ -375,11 +697,11 @@
 <p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
 <li>**Presentazione Google Slides Modulo 07:** [Accedi alla presentazione ufficiale (ID: `1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc`)](https://docs.google.com/presentation/d/1qER-qhE5AaHoHlWnovpxc6JngsQLJldSBBlJ8rYGtfc/edit)</li>
 <li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
-    <footer>
-      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
-      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
-      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
-    </footer>
-  </div>
+  </main>
+  <footer class="site-footer">
+    <p><strong>Laboratorio di Innovazione e Tecnologia Musicale (LITM)</strong></p>
+    <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+    <p>Edizione Digitale Mobile-Ready v1.1.0 · Certificata CC_GodMode</p>
+  </footer>
 </body>
 </html>

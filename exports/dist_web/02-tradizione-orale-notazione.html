@@ -2,72 +2,162 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Dalla tradizione orale alla notazione musicale — LITM Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
   <style>
     :root {
-      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
-      --text-bright: #ffffff; --accent: #58a6ff;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      --bg-base: #0B0F17; --bg-surface: #141B26; --bg-elevated: #1B2433; --border: #242F42;
+      --text-main: #DCE3ED; --text-muted: #8E9BAE; --text-heading: #FFFFFF;
+      --accent: #388BFD; --accent-glow: rgba(56, 139, 253, 0.15); --accent-hover: #58A6FF;
+      --success: #238636; --warn: #E3B341;
+      --font-ui: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Newsreader", Georgia, serif;
+      --font-mono: "JetBrains Mono", monospace;
     }
-    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
-    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
-    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
-    nav.top-nav a:hover { color: var(--accent); }
-    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
-    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
-    h1 { font-size: 2.2rem; }
-    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
-    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
-    p, li { font-size: 16px; color: #a5b4c4; }
-    strong { color: #fff; }
-    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
-    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
-    th { background: #21262d; color: #fff; font-weight: 600; }
-    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
-    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
-    code { padding: 2px 5px; }
-    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
-    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
-    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
-    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
-    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; padding: 0; background: var(--bg-base); color: var(--text-main); font-family: var(--font-body); font-size: 19px; line-height: 1.78; }
+    
+    /* HEADER & MOBILE NAV STICKY */
+    header.site-header {
+      position: sticky; top: 0; z-index: 1000; background: rgba(11, 15, 23, 0.94);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-top {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 16px;
+    }
+    .brand { font-family: var(--font-ui); font-size: 14px; font-weight: 800; letter-spacing: 1.5px; color: #FFF; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .brand span { color: var(--accent); }
+    .docente-pill { font-family: var(--font-ui); font-size: 11px; background: var(--accent-glow); color: var(--accent); padding: 3px 8px; border-radius: 12px; font-weight: 600; }
+    
+    /* SCROLL ORIZZONTALE MOBILE PER CAPITOLI */
+    nav.chapters-bar {
+      display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      padding: 6px 14px 10px; scrollbar-width: none;
+    }
+    nav.chapters-bar::-webkit-scrollbar { display: none; }
+    nav.chapters-bar a {
+      flex-shrink: 0; font-family: var(--font-ui); font-size: 13px; font-weight: 600;
+      padding: 6px 14px; border-radius: 20px; text-decoration: none; color: var(--text-muted);
+      background: var(--bg-surface); border: 1px solid var(--border); transition: all 0.15s ease;
+    }
+    nav.chapters-bar a.active, nav.chapters-bar a:hover {
+      background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+    }
+
+    /* LAYOUT CENTRALE */
+    main.book-container {
+      max-width: 820px; margin: 0 auto; padding: 24px 18px 80px;
+    }
+    
+    /* TIPOGRAFIA HERO */
+    .module-hero { margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .badge-hero { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+    h1.hero-title { font-family: var(--font-ui); font-size: 32px; font-weight: 800; line-height: 1.25; color: var(--text-heading); margin: 0 0 12px; letter-spacing: -0.5px; }
+    p.hero-subtitle { font-family: var(--font-ui); font-size: 17px; line-height: 1.5; color: var(--text-muted); margin: 0; }
+
+    /* HEADINGS */
+    h2 { font-family: var(--font-ui); font-size: 24px; font-weight: 700; color: var(--text-heading); margin: 52px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    h3 { font-family: var(--font-ui); font-size: 19px; font-weight: 600; color: var(--accent); margin: 32px 0 12px; }
+    p, ul, ol { margin: 0 0 20px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-heading); font-weight: 600; }
+
+    /* IMMAGINI E COPERTINE */
+    .media-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin: 28px 0; text-align: center; }
+    .media-card img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 8px; }
+    .media-caption { font-family: var(--font-ui); font-size: 13px; color: var(--text-muted); margin-top: 10px; }
+
+    /* VIDEO YOUTUBE RESPONSIVE */
+    .video-frame { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--border); margin: 24px 0; background: #000; }
+    .video-frame iframe { position: absolute; top:0; left:0; width:100%; height:100%; border:0; }
+
+    /* CARD SPOTIFY CANONE */
+    .track-grid { display: flex; flex-direction: column; gap: 12px; margin: 24px 0; }
+    .track-item {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .track-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .track-title { font-family: var(--font-ui); font-size: 16px; font-weight: 700; color: #FFF; text-decoration: none; }
+    .track-title:hover { color: var(--accent); }
+    .track-artist { font-family: var(--font-ui); font-size: 13px; color: var(--accent); font-weight: 500; }
+    .isrc-tag { font-family: var(--font-mono); font-size: 11px; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #8E9BAE; }
+    .track-note { font-family: var(--font-body); font-size: 14px; font-style: italic; color: #A4B2C5; margin-top: 4px; line-height: 1.45; }
+
+    /* CALLOUT BOXES */
+    .callout {
+      background: var(--bg-surface); border-left: 4px solid var(--accent);
+      padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 24px 0;
+      font-size: 16px; line-height: 1.6; font-family: var(--font-ui);
+    }
+    .callout-title { font-weight: 700; color: #FFF; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+
+    /* AUDIO PLAYER HTML5 CUSTOM */
+    .audio-box { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+    .audio-box audio { width: 100%; margin-top: 8px; filter: invert(0.9) hue-rotate(180deg); }
+
+    /* SIMULATORE IFRAME BUTTON */
+    .sim-button {
+      display: inline-flex; align-items: center; gap: 8px; background: #238636; color: #FFF;
+      font-family: var(--font-ui); font-size: 14px; font-weight: 700; padding: 10px 18px;
+      border-radius: 8px; text-decoration: none; margin: 12px 0 24px;
+    }
+    .sim-button:hover { background: #2EA043; }
+
+    /* QUIZ & GLOSSARIO */
+    .quiz-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin: 20px 0; font-family: var(--font-ui); font-size: 15px; }
+    .quiz-q { font-weight: 700; color: #FFF; margin-bottom: 12px; font-size: 16px; }
+    .quiz-opt { padding: 8px 12px; margin-bottom: 6px; border-radius: 6px; background: rgba(255,255,255,0.03); }
+    .quiz-opt.correct { background: rgba(35, 134, 54, 0.2); border-left: 3px solid #238636; color: #7EE787; }
+    .quiz-expl { font-size: 13px; color: var(--text-muted); margin-top: 10px; font-style: italic; }
+
+    /* FOOTER */
+    footer.site-footer {
+      border-top: 1px solid var(--border); padding: 40px 16px; text-align: center;
+      font-family: var(--font-ui); font-size: 13px; color: var(--text-muted);
+    }
   </style>
 </head>
 <body>
-  <nav class="top-nav">
-    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
-    <div>
-      <a href="01-musica-tecnica-origini.html">Cap 01</a>
-      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
-      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
-      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
-      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
-      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
-      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
-      <a href="08-audio-digitale-daw.html">Cap 08</a>
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="brand">LITM <span>TEXTBOOK</span></a>
+      <div class="docente-pill">Prof. Zavattoni · LIMEC</div>
     </div>
-  </nav>
-  <div class="container">
+    <nav class="chapters-bar">
+      <a href="index.html" class="">Indice</a>
+      <a href="01-musica-tecnica-origini.html" class="">01 Origini</a>
+      <a href="02-tradizione-orale-notazione.html" class="active">02 Notazione</a>
+      <a href="03-nascita-registrazione-sonora.html" class="">03 Registrazione</a>
+      <a href="04-nastro-magnetico-studio.html" class="">04 Nastro</a>
+      <a href="05-laboratorio-studio-segnale.html" class="">05 Studio</a>
+      <a href="06-strumenti-elettronici-synth-midi.html" class="">06 Sintesi</a>
+      <a href="07-campionamento-remix-riuso.html" class="">07 Sampling</a>
+      <a href="08-audio-digitale-daw.html" class="">08 DAW</a>
+    </nav>
+  </header>
+  <main class="book-container">
+<div class="module-hero">
+  <div class="badge-hero">MODULO 02 · LITM TEXTBOOK</div>
+  <h1 class="hero-title">Dalla tradizione orale alla notazione musicale</h1>
+  <p class="hero-subtitle">La partitura come primo codice computazionale: chironomia, neumi, solmisazione e stampa a caratteri mobili</p>
+</div>
 
 
-<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
-<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
-<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
-<p>import QuizModule from '../../components/QuizModule.astro';</p>
-<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
 
-<p><header className="litm-chapter-hero"></p>
-<p>  <div className="litm-hero-badge">MODULO 02 · LITM TEXTBOOK</div></p>
 <p>  <h1 className="litm-hero-title">Dalla tradizione orale alla notazione musicale</h1></p>
 <p>  <p className="litm-hero-subtitle">La partitura come primo codice computazionale: chironomia, neumi, solmisazione e stampa a caratteri mobili</p></p>
-<p>  <div className="litm-hero-meta"></p>
 <p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
 <p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
 <p>    <span>A.A. 2026/2027</span></p>
 <p>  </div></p>
-<p></header></p>
 
 <p>---</p>
 
@@ -75,7 +165,12 @@
 
 <p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
 
-<div style="text-align:center;"><img src="/assets/covers/litm_02_cover.svg" alt="Copertina Ufficiale Modulo 02" class="hero-img" /></div>
+
+              <div class="media-card">
+                <img src="assets/covers/litm_02_cover.svg" alt="Copertina Modulo 02" />
+                <div class="media-caption">Copertina Ufficiale Modulo 02 · Canone LITM Swiss Style</div>
+              </div>
+            
 
 <p>---</p>
 
@@ -126,10 +221,18 @@
 <p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
 
 <h3>Diagramma A: Diag 02 Guidonian Hand</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_02_guidonian_hand.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_02_guidonian_hand.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <h3>Diagramma B: Diag 02 Petrucci Movable Type</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_02_petrucci_movable_type.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_02_petrucci_movable_type.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <p>---</p>
 
@@ -198,17 +301,29 @@
 <li>**How to Read Neumes - Early Music Sources** (Canale: *Early Music Sources*)</li>
 <p>  Contesto didattico: Dalla notazione adiastematica chironomica alle linee a secco e ai neumi sangallesi e beneventani</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=T8phmZ6b_oE></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/T8phmZ6b_oE" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/T8phmZ6b_oE" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**The Guidonian Hand and Solmization Explained** (Canale: *Early Music Sources*)</li>
 <p>  Contesto didattico: La mano guidoniana come interfaccia aptica e mnemonica per la mutazione tra gli esacordi medievali</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=0j4WJg4Xq8A></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/0j4WJg4Xq8A" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/0j4WJg4Xq8A" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Petrucci and the Invention of Music Printing (1501)** (Canale: *British Library*)</li>
 <p>  Contesto didattico: Ottaviano Petrucci a Venezia e la tecnica a tripla impressione (righi, note, testo)</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=Z7o9eF1N-h4></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/Z7o9eF1N-h4" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/Z7o9eF1N-h4" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <p>---</p>
 
@@ -216,28 +331,231 @@
 
 <p>Canone d'ascolto ufficiale del Modulo 02 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
 
-<p><SpotifyPlaylistWidget moduleId="02" trackCount="18" /></p>
 
-<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
-<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
-<p>| 01 | **Labu Reatum** | Aggelos | Mantos Purpureos (2016) | `USACX1600122` | L'inno a San Giovanni Battista da cui Guido d'Arezzo ha derivato le sillabe solfeggio |</p>
-<p>| 02 | **Viderunt omnes** | Pérotin, The Hilliard Ensemble | Perotin (1989) | `DEB338838501` | Organum quadruplum: la scuola di Notre-Dame e la prima notazione modale del ritmo |</p>
-<p>| 03 | **La Messe de Nostre Dame: Kyrie** | Guillaume de Machaut, Oxford Camerata, Jeremy Summerly | Machaut: Messe De Nostre Dame (La) - Le Voir Dit (1996) | `HKI199626101` | Ars Nova e notazione mensurale complessa |</p>
-<p>| 04 | **Mille regretz** | Josquin des Prez, Dudok Quartet Amsterdam | Solitude: Mendelssohn, Weinberg & Shostakovich (2018) | `GBC3S1821505` | La polifonia franco-fiamminga diffusa dalla stampa musicale di Petrucci |</p>
-<p>| 05 | **Missa Papae Marcelli: I. Kyrie** | Giovanni Pierluigi da Palestrina, Sistine Chapel Choir, Massimo Palombella | Palestrina (2016) | `DEN961630201` | Riforma tridentina e leggibilita intelligibile del testo polifonico notato |</p>
-<p>| 06 | **O magnum mysterium** | Tomás Luis de Victoria, The Cambridge Singers, John Rutter | Cambridge Singers Christmas Album (2003) | `GBAKR8911113` | Trascrizione contrappuntistica rinascimentale e partitura vocale |</p>
-<p>| 07 | **L'Orfeo: Toccata** | Claudio Monteverdi, Jordi Savall, Le Concert Des Nations | Claudio Monteverdi: L'Orfeo (2015) | `QM4TW1565522` | Passaggio dalla polifonia alla monodia accompagnata e basso continuo numerato |</p>
-<p>| 08 | **Dido and Aeneas, Z. 626 / Act III: "When I Am Laid in Earth" Dido's Lamento (Arr. by Mathieu Herzog for Cello and Strings)** | Henry Purcell, Camille Thomas, Brussels Philharmonic, Mathieu Herzog | Voice Of Hope (2020) | `DEN961903650` | Basso ostinato come griglia compositiva modulare |</p>
-<p>| 09 | **Canon and Gigue in D Major, P. 37: Canon in D Major, P. 37/1 (Orch. Seiffert) - Recorded 1983** | Johann Pachelbel, Frank Maus, Berliner Philharmoniker, Herbert von Karajan | Pachelbel: Canon & Fugue (2025) | `DEF058300611` | Struttura modulare ad incastro polifonico e regole formali algoritmiche |</p>
-<p>| 10 | **The Art of Fugue, BWV 1080: Contrapunctus 9 - Alla Duodecima** | Johann Sebastian Bach, Jimin Oh-Havenith | J.S. Bach: The Art of Fugue, BWV 1080: Contrapunctus 9 - Alla Duodecima (2026) | `DEE212146811` | Puro codice contrappuntistico astratto indipendente dallo strumento esecutivo |</p>
-<p>| 11 | **The Musical Offering, BWV 1079 (Excerpts): III. Ricercare a 6 in C minor** | Johann Sebastian Bach, Claudio Abbado, Orchestra Alessandro Scarlatti di Napoli della Rai | Abbado: The Rai recordings (Restored in 2026) (2026) | `USB8U2603617` | Complessita computazionale della notazione a canone enigmatico |</p>
-<p>| 12 | **Piano Sonata No. 16 in C Major, K. 545 "Sonata facile": I. Allegro** | Wolfgang Amadeus Mozart, Lang Lang | Mozart: Piano Sonata No. 16 in C Major, K. 545 "Sonata facile" (2020) | `DEN961801870` | Notazione galante: basso albertino e frasi simmetriche |</p>
-<p>| 13 | **Symphony No. 9 in D Minor, Op. 125 "Choral": IV. Presto - Allegro assai** | Ludwig van Beethoven, Serge Koussevitzky, Boston Symphony Orchestra, Frances Yeend, Eunice Alberts, David Lloyd, James Pease, Berkshire Music Festival Chorus | Beethoven: Symphony No. 9 in D Minor, Op. 125 "Choral" (2026 Remastered) (2026) | `USSM12504339` | La partitura sinfonica moderna a grandissimo organico con coro |</p>
-<p>| 14 | **The Rite of Spring: Part One: Adoration of the Earth: The Augurs of Spring - Dance of the Young Girls** | Igor Stravinsky, Teodor Currentzis, musicAeterna | Stravinsky: Le Sacre du Printemps (2015) | `USSM11504520` | Notazione di metri variabili e poliritmie estreme |</p>
-<p>| 15 | **Pierrot Lunaire, Op. 21, Pt. 1: I. Mondestrunken** | Arnold Schoenberg, Christine Schäfer, Ensemble Intercontemporain, Pierre Boulez | Schoenberg: Pierrot Lunaire; Herzgewächse; Ode to Napoleon (1998) | `DEF059731401` | Sprechstimme e notazione seriale dodecafonica |</p>
-<p>| 16 | **Ionisation** | Edgard Varèse, Polish National Radio Symphony Orchestra, Christopher Lyndon-Gee | Varese: Orchestral Works, Vol. 2 - Ameriques / Equatorial / Nocturnal / Ionisation (2008) | `HKI190703809` | Prima partitura interamente notata per ensemble di 13 percussionisti |</p>
-<p>| 17 | **Klavierstück XI, Nr. 7, Version 1** | Karlheinz Stockhausen, Sabine Liebner | Karlheinz Stockhausen: Klavierstücke | Piano Pieces I-XI (2018) | `DEC441809875` | Partitura aleatoria mobile: frammenti grafici da combinare |</p>
-<p>| 18 | **Treatise (1963-67): I** | Cornelius Cardew, Jim Baker, Carrie Biolo, Guillermo Gregorio, Fred Lonberg-Holm, Jim O'Rourke, Art Lange | Cornelius Cardew: Treatise (1963-1967) (1999) | `QM4TW1545637` | Notazione grafica astratta senza istruzioni verbali ne rigo |</p>
+              <div class="callout" style="border-left-color: #1DB954; background: rgba(29,185,84,0.1);">
+                <div class="callout-title" style="color: #1DB954;">🎧 Playlist Spotify Ufficiale: LITM 02</div>
+                <p style="margin: 0; font-size: 14px;">18 brani verificati con codice ISRC discografico e note didattiche di guida all'ascolto.</p>
+              </div>
+              <div class="track-grid">
+            
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/4V0ZeeuhwvknSFL5DfiSz3" target="_blank" class="track-title">01. Labu Reatum</a>
+                        <div class="track-artist">Aggelos · Mantos Purpureos (2016)</div>
+                      </div>
+                      <span class="isrc-tag">USACX1600122</span>
+                    </div>
+                    <div class="track-note">L'inno a San Giovanni Battista da cui Guido d'Arezzo ha derivato le sillabe solfeggio</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3DPvIw6xupTvdJ6bxXxYZV" target="_blank" class="track-title">02. Viderunt omnes</a>
+                        <div class="track-artist">Pérotin, The Hilliard Ensemble · Perotin (1989)</div>
+                      </div>
+                      <span class="isrc-tag">DEB338838501</span>
+                    </div>
+                    <div class="track-note">Organum quadruplum: la scuola di Notre-Dame e la prima notazione modale del ritmo</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5FM4LwfMfM2p6DbgxCIpZz" target="_blank" class="track-title">03. La Messe de Nostre Dame: Kyrie</a>
+                        <div class="track-artist">Guillaume de Machaut, Oxford Camerata, Jeremy Summerly · Machaut: Messe De Nostre Dame (La) - Le Voir Dit (1996)</div>
+                      </div>
+                      <span class="isrc-tag">HKI199626101</span>
+                    </div>
+                    <div class="track-note">Ars Nova e notazione mensurale complessa</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3KrV1ahb2QSvS15rDNFA17" target="_blank" class="track-title">04. Mille regretz</a>
+                        <div class="track-artist">Josquin des Prez, Dudok Quartet Amsterdam · Solitude: Mendelssohn, Weinberg & Shostakovich (2018)</div>
+                      </div>
+                      <span class="isrc-tag">GBC3S1821505</span>
+                    </div>
+                    <div class="track-note">La polifonia franco-fiamminga diffusa dalla stampa musicale di Petrucci</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/7C5egNfLY7qELLhPnQIFtP" target="_blank" class="track-title">05. Missa Papae Marcelli: I. Kyrie</a>
+                        <div class="track-artist">Giovanni Pierluigi da Palestrina, Sistine Chapel Choir, Massimo Palombella · Palestrina (2016)</div>
+                      </div>
+                      <span class="isrc-tag">DEN961630201</span>
+                    </div>
+                    <div class="track-note">Riforma tridentina e leggibilita intelligibile del testo polifonico notato</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1K5U0owVgXZ9JEMAMEz4Jz" target="_blank" class="track-title">06. O magnum mysterium</a>
+                        <div class="track-artist">Tomás Luis de Victoria, The Cambridge Singers, John Rutter · Cambridge Singers Christmas Album (2003)</div>
+                      </div>
+                      <span class="isrc-tag">GBAKR8911113</span>
+                    </div>
+                    <div class="track-note">Trascrizione contrappuntistica rinascimentale e partitura vocale</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3bsGu9uiwqybcfXD4zKYmf" target="_blank" class="track-title">07. L'Orfeo: Toccata</a>
+                        <div class="track-artist">Claudio Monteverdi, Jordi Savall, Le Concert Des Nations · Claudio Monteverdi: L'Orfeo (2015)</div>
+                      </div>
+                      <span class="isrc-tag">QM4TW1565522</span>
+                    </div>
+                    <div class="track-note">Passaggio dalla polifonia alla monodia accompagnata e basso continuo numerato</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/06O078Zw6xX8iMh4lpWn01" target="_blank" class="track-title">08. Dido and Aeneas, Z. 626 / Act III: "When I Am Laid in Earth" Dido's Lamento (Arr. by Mathieu Herzog for Cello and Strings)</a>
+                        <div class="track-artist">Henry Purcell, Camille Thomas, Brussels Philharmonic, Mathieu Herzog · Voice Of Hope (2020)</div>
+                      </div>
+                      <span class="isrc-tag">DEN961903650</span>
+                    </div>
+                    <div class="track-note">Basso ostinato come griglia compositiva modulare</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5VZlnBc4CTL3YXcVhjPncj" target="_blank" class="track-title">09. Canon and Gigue in D Major, P. 37: Canon in D Major, P. 37/1 (Orch. Seiffert) - Recorded 1983</a>
+                        <div class="track-artist">Johann Pachelbel, Frank Maus, Berliner Philharmoniker, Herbert von Karajan · Pachelbel: Canon & Fugue (2025)</div>
+                      </div>
+                      <span class="isrc-tag">DEF058300611</span>
+                    </div>
+                    <div class="track-note">Struttura modulare ad incastro polifonico e regole formali algoritmiche</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/55Y2OjQkslEVBeraKhnWSX" target="_blank" class="track-title">10. The Art of Fugue, BWV 1080: Contrapunctus 9 - Alla Duodecima</a>
+                        <div class="track-artist">Johann Sebastian Bach, Jimin Oh-Havenith · J.S. Bach: The Art of Fugue, BWV 1080: Contrapunctus 9 - Alla Duodecima (2026)</div>
+                      </div>
+                      <span class="isrc-tag">DEE212146811</span>
+                    </div>
+                    <div class="track-note">Puro codice contrappuntistico astratto indipendente dallo strumento esecutivo</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/59Y2Xv3wnXtFeFmM9IOkre" target="_blank" class="track-title">11. The Musical Offering, BWV 1079 (Excerpts): III. Ricercare a 6 in C minor</a>
+                        <div class="track-artist">Johann Sebastian Bach, Claudio Abbado, Orchestra Alessandro Scarlatti di Napoli della Rai · Abbado: The Rai recordings (Restored in 2026) (2026)</div>
+                      </div>
+                      <span class="isrc-tag">USB8U2603617</span>
+                    </div>
+                    <div class="track-note">Complessita computazionale della notazione a canone enigmatico</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0iGDZom5WctL4eSQogMhMp" target="_blank" class="track-title">12. Piano Sonata No. 16 in C Major, K. 545 "Sonata facile": I. Allegro</a>
+                        <div class="track-artist">Wolfgang Amadeus Mozart, Lang Lang · Mozart: Piano Sonata No. 16 in C Major, K. 545 "Sonata facile" (2020)</div>
+                      </div>
+                      <span class="isrc-tag">DEN961801870</span>
+                    </div>
+                    <div class="track-note">Notazione galante: basso albertino e frasi simmetriche</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/4nO2JoWgg4Ns1UZHAvhuie" target="_blank" class="track-title">13. Symphony No. 9 in D Minor, Op. 125 "Choral": IV. Presto - Allegro assai</a>
+                        <div class="track-artist">Ludwig van Beethoven, Serge Koussevitzky, Boston Symphony Orchestra, Frances Yeend, Eunice Alberts, David Lloyd, James Pease, Berkshire Music Festival Chorus · Beethoven: Symphony No. 9 in D Minor, Op. 125 "Choral" (2026 Remastered) (2026)</div>
+                      </div>
+                      <span class="isrc-tag">USSM12504339</span>
+                    </div>
+                    <div class="track-note">La partitura sinfonica moderna a grandissimo organico con coro</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5MSHxf0zVSajZknoxJC9Nj" target="_blank" class="track-title">14. The Rite of Spring: Part One: Adoration of the Earth: The Augurs of Spring - Dance of the Young Girls</a>
+                        <div class="track-artist">Igor Stravinsky, Teodor Currentzis, musicAeterna · Stravinsky: Le Sacre du Printemps (2015)</div>
+                      </div>
+                      <span class="isrc-tag">USSM11504520</span>
+                    </div>
+                    <div class="track-note">Notazione di metri variabili e poliritmie estreme</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3Y20te0LPl7TbVgtufN28A" target="_blank" class="track-title">15. Pierrot Lunaire, Op. 21, Pt. 1: I. Mondestrunken</a>
+                        <div class="track-artist">Arnold Schoenberg, Christine Schäfer, Ensemble Intercontemporain, Pierre Boulez · Schoenberg: Pierrot Lunaire; Herzgewächse; Ode to Napoleon (1998)</div>
+                      </div>
+                      <span class="isrc-tag">DEF059731401</span>
+                    </div>
+                    <div class="track-note">Sprechstimme e notazione seriale dodecafonica</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3bf0ENTAe3YpL3gx05vyUg" target="_blank" class="track-title">16. Ionisation</a>
+                        <div class="track-artist">Edgard Varèse, Polish National Radio Symphony Orchestra, Christopher Lyndon-Gee · Varese: Orchestral Works, Vol. 2 - Ameriques / Equatorial / Nocturnal / Ionisation (2008)</div>
+                      </div>
+                      <span class="isrc-tag">HKI190703809</span>
+                    </div>
+                    <div class="track-note">Prima partitura interamente notata per ensemble di 13 percussionisti</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1FK4PfJeiMFgGnvzUcjtCE" target="_blank" class="track-title">17. Klavierstück XI, Nr. 7, Version 1</a>
+                        <div class="track-artist">Karlheinz Stockhausen, Sabine Liebner · Karlheinz Stockhausen: Klavierstücke | Piano Pieces I-XI (2018)</div>
+                      </div>
+                      <span class="isrc-tag">DEC441809875</span>
+                    </div>
+                    <div class="track-note">Partitura aleatoria mobile: frammenti grafici da combinare</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/7mAPVNed2eOkNNT0lbhXmg" target="_blank" class="track-title">18. Treatise (1963-67): I</a>
+                        <div class="track-artist">Cornelius Cardew, Jim Baker, Carrie Biolo, Guillermo Gregorio, Fred Lonberg-Holm, Jim O'Rourke, Art Lange · Cornelius Cardew: Treatise (1963-1967) (1999)</div>
+                      </div>
+                      <span class="isrc-tag">QM4TW1545637</span>
+                    </div>
+                    <div class="track-note">Notazione grafica astratta senza istruzioni verbali ne rigo</div>
+                  </div>
+                
+</div>
+
 
 <p>---</p>
 
@@ -333,11 +651,11 @@
 
 <h2>17. Box di Sintesi / Key Takeaways</h2>
 
-<p>:::tip[Punti Chiave del Modulo 02]</p>
+<div class="callout"><div class="callout-title">💡 Punti Chiave da Ricordare</div><ul>
 <li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
 <li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
 <li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
-<p>:::</p>
+</ul></div>
 
 <p>---</p>
 
@@ -365,11 +683,11 @@
 <p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
 <li>**Presentazione Google Slides Modulo 02:** [Accedi alla presentazione ufficiale (ID: `1wj0je6DdL16GnD1XF-PuqeWQWBikatAsbbPi5oGCCPM`)](https://docs.google.com/presentation/d/1wj0je6DdL16GnD1XF-PuqeWQWBikatAsbbPi5oGCCPM/edit)</li>
 <li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
-    <footer>
-      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
-      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
-      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
-    </footer>
-  </div>
+  </main>
+  <footer class="site-footer">
+    <p><strong>Laboratorio di Innovazione e Tecnologia Musicale (LITM)</strong></p>
+    <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+    <p>Edizione Digitale Mobile-Ready v1.1.0 · Certificata CC_GodMode</p>
+  </footer>
 </body>
 </html>

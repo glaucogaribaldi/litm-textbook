@@ -1,260 +1,341 @@
 {
-  "total_entries": 16,
-  "generated_at": "2026-11-25T06:20:40Z",
-  "references": [
+  "course": "Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività",
+  "lecturer": "Prof. Giacomo Zavattoni",
+  "institution": "LIMEC SSML Milano — A.A. 2026/2027",
+  "categories": [
     {
-      "id": "rubin2023",
-      "citation_key": "Rubin, 2023",
-      "type": "book",
-      "title": "L'atto creativo. Un modo di essere",
-      "author": "Rubin, Rick",
-      "year": 2023,
-      "publisher": "Mondadori",
-      "location": "Milano",
-      "isbn": "978-8804771746",
-      "notes": "Testo trasversale di riferimento per l'intero corso LIMEC SSML",
-      "modules": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08"
+      "category": "1. Testo Trasversale Obbligatorio del Corso",
+      "items": [
+        {
+          "author": "Rubin, Rick",
+          "year": "2023",
+          "title": "L'atto creativo. Un modo di essere",
+          "publisher": "Mondadori, Milano (ed. orig. The Creative Act: A Way of Being, Penguin Press, New York)",
+          "isbn": "978-8804771746",
+          "modules": "Tutti i Capitoli (01–08)",
+          "notes": "Testo cardine del programma LIMEC SSML per l'analisi del rapporto tra ascolto, limite tecnico, sensibilità percettiva e scelta artistica nello studio di registrazione."
+        }
       ]
     },
     {
-      "id": "katz2010",
-      "citation_key": "Katz, 2010",
-      "type": "book",
-      "title": "Capturing Sound: How Technology Has Changed Music",
-      "author": "Katz, Mark",
-      "year": 2010,
-      "publisher": "University of California Press",
-      "edition": "Revised Edition",
-      "isbn": "978-0520261051",
-      "notes": "Concetti di 'phonograph effect', portabilita, ripetibilita e manipolazione del timbro",
-      "modules": [
-        "03",
-        "04",
-        "07"
+      "category": "2. Monografie, Storia delle Tecnologie Musicali e Sound Studies",
+      "items": [
+        {
+          "author": "Conard, Nicholas J., Malina, Maria & Münzel, Susanne C.",
+          "year": "2009",
+          "title": "New flutes document the earliest musical traditions in southwestern Germany",
+          "publisher": "Nature, 460, pp. 737–740",
+          "isbn": "DOI: 10.1038/nature08169",
+          "modules": "Capitolo 01",
+          "notes": "Pubblicazione archeoacustica sui flauti paleolitici in osso di grifone e avorio di mammut (~40.000 anni fa) rinvenuti nelle grotte di Hohle Fels e Geißenklösterle."
+        },
+        {
+          "author": "Isacoff, Stuart",
+          "year": "2001",
+          "title": "Temperamento. Storia di un enigma musicale",
+          "publisher": "EDT, Torino (ed. orig. Temperament: How Music Became a Battleground for the Great Minds of Western Civilization, Knopf)",
+          "isbn": "978-8870638387",
+          "modules": "Capitolo 01",
+          "notes": "Storia matematica e culturale dal monocordo pitagorico e dal comma pitagorico fino ai temperamenti equabili e a Il clavicembalo ben temperato di J.S. Bach."
+        },
+        {
+          "author": "Pollens, Stewart",
+          "year": "1995",
+          "title": "The Early Pianoforte",
+          "publisher": "Cambridge University Press, Cambridge",
+          "isbn": "978-0521111553",
+          "modules": "Capitolo 01",
+          "notes": "Studio organologico sugli inventari medicei del 1700 e sulla meccanica a martelletti con scappamento del 'gravecembalo col piano e forte' di Bartolomeo Cristofori."
+        },
+        {
+          "author": "Kelly, Thomas Forrest",
+          "year": "2014",
+          "title": "Catturare la musica. L'invenzione della notazione",
+          "publisher": "Il Saggiatore, Milano (ed. orig. Capturing Music: The Story of Notation, W. W. Norton)",
+          "isbn": "978-8842824053",
+          "modules": "Capitolo 02",
+          "notes": "Dalla chironomia e dai neumi in campo aperto al tetragramma di Guido d'Arezzo, alla solmisazione (Ut–La) e alla polifonia mensurale dell'École de Notre-Dame."
+        },
+        {
+          "author": "Boorman, Stanley",
+          "year": "2006",
+          "title": "Ottaviano Petrucci: Catalogue Raisonné",
+          "publisher": "Oxford University Press, Oxford",
+          "isbn": "978-0195142075",
+          "modules": "Capitolo 02",
+          "notes": "Documentazione storica dell'Harmonice Musices Odhecaton A (Venezia, 1501), della stampa musicale a tripla impressione con caratteri mobili e della nascita del mercato editoriale."
+        },
+        {
+          "author": "Cardew, Cornelius",
+          "year": "1971",
+          "title": "Treatise Handbook",
+          "publisher": "Edition Peters (EP 7129a), London",
+          "isbn": "ISMN 979-0577081502",
+          "modules": "Capitolo 02",
+          "notes": "Analisi teorica ed esecutiva della partitura grafica Treatise (1963–1967, 193 pagine) e del superamento del pentagramma tradizionale."
+        },
+        {
+          "author": "Katz, Mark",
+          "year": "2010",
+          "title": "Capturing Sound: How Technology Has Changed Music (Revised Edition)",
+          "publisher": "University of California Press, Berkeley",
+          "isbn": "978-0520261051",
+          "modules": "Capitoli 03, 04, 07, 08",
+          "notes": "Teoria dei 'phonograph effects' (tangibilità, portabilità, visibilità, ripetibilità, temporaneità dei 3 minuti sul 78 giri, ricettività e manipolazione)."
+        },
+        {
+          "author": "Chanan, Michael",
+          "year": "1995",
+          "title": "Repeated Takes: A Short History of Recording and its Effects on Music",
+          "publisher": "Verso Books, London",
+          "isbn": "978-1859840245",
+          "modules": "Capitoli 03, 04, 05",
+          "notes": "Impatto sociale, economico ed estetico dell'industria fonografica dall'era acustica (Edison, Berliner, Caruso) al microfono elettrico Western Electric del 1925."
+        },
+        {
+          "author": "Milner, Greg",
+          "year": "2009",
+          "title": "Perfecting Sound Forever: An Aural History of Recorded Music",
+          "publisher": "Faber & Faber / Granta Books, New York–London",
+          "isbn": "978-0865479388",
+          "modules": "Capitoli 03, 04, 05, 08",
+          "notes": "Dalle Tone Tests di Edison alla scoperta dell'AC Bias sul Magnetophon tedesco, da Jack Mullin e Ampex fino al digitale PCM e alla dinamica contemporanea."
+        },
+        {
+          "author": "Schaeffer, Pierre",
+          "year": "1966",
+          "title": "Traité des objets musicaux: Essai interdisciplines",
+          "publisher": "Éditions du Seuil, Paris",
+          "isbn": "978-2020026086",
+          "modules": "Capitolo 04",
+          "notes": "Fondazione teorica della Musique Concrète (1948), del solfeggio dell'oggetto sonoro, dell'ascolto ridotto (écoute réduite) e della manipolazione su nastro magnetico."
+        },
+        {
+          "author": "Lewisohn, Mark",
+          "year": "1988",
+          "title": "The Complete Beatles Recording Sessions: The Official Story of the Abbey Road Years 1962–1970",
+          "publisher": "EMI / Hamlyn, London",
+          "isbn": "978-0600635611",
+          "modules": "Capitoli 04, 06",
+          "notes": "Cronaca tecnica delle sessioni su Studer J37 a 4 piste con George Martin e Geoff Emerick: tape loops, ADT, varispeed in Tomorrow Never Knows, Rain e Strawberry Fields Forever."
+        },
+        {
+          "author": "Moorefield, Virgil",
+          "year": "2005",
+          "title": "The Producer as Composer: Shaping the Sounds of Popular Music",
+          "publisher": "MIT Press, Cambridge (MA)",
+          "isbn": "978-0262134576",
+          "modules": "Capitoli 04, 05, 07, 08",
+          "notes": "Trasformazione della figura del produttore da documentarista di un'esecuzione dal vivo a compositore timbrico che usa lo studio come strumento musicale."
+        },
+        {
+          "author": "Rumsey, Francis & McCormick, Tim",
+          "year": "2014",
+          "title": "Sound and Recording: Applications and Theory (7th Edition)",
+          "publisher": "Focal Press / Routledge, Oxford",
+          "isbn": "978-0415843379",
+          "modules": "Capitoli 05, 08",
+          "notes": "Trattato di ingegneria acustica: diagrammi polari microfonici, effetto di prossimità, tecniche stereo (XY, ORTF, M/S), Gain Staging, EQ, compressione e conversione A/D–D/A."
+        },
+        {
+          "author": "Owsinski, Bobby",
+          "year": "2017",
+          "title": "The Mixing Engineer's Handbook (4th Edition)",
+          "publisher": "Bobby Owsinski Media Group, Burbank",
+          "isbn": "978-0998503349",
+          "modules": "Capitolo 05",
+          "notes": "Analisi pratica dei 4 pilastri del mixaggio (Volume, Panning, Equalizzazione, Compressione/Spazio) e interviste storiche a Bruce Swedien (Thriller) e Roger Nichols (Aja)."
+        },
+        {
+          "author": "Pinch, Trevor & Trocco, Frank",
+          "year": "2002",
+          "title": "Analog Days: The Invention and Impact of the Moog Synthesizer",
+          "publisher": "Harvard University Press, Cambridge (MA)",
+          "isbn": "978-0674016170",
+          "modules": "Capitolo 06",
+          "notes": "Storia comparata della sintesi East Coast (Bob Moog, controllo a tastiera, filtro passa-basso ladder 24 dB/oct, Minimoog) e West Coast (Don Buchla, Buchla 100, wavefolding)."
+        },
+        {
+          "author": "Chowning, John M.",
+          "year": "1973",
+          "title": "The Synthesis of Complex Audio Spectra by Means of Frequency Modulation",
+          "publisher": "Journal of the Audio Engineering Society (JAES), 21(7), pp. 526–534",
+          "isbn": "ISSN 1549-4950",
+          "modules": "Capitolo 06",
+          "notes": "Articolo seminale di Stanford sulla sintesi in Modulazione di Frequenza (FM) con operatori portante (Carrier) e modulante (Modulator), alla base dello Yamaha DX7 (1983)."
+        },
+        {
+          "author": "Veal, Michael E.",
+          "year": "2007",
+          "title": "Dub: Soundscapes and Shattered Songs in Jamaican Reggae",
+          "publisher": "Wesleyan University Press, Middletown",
+          "isbn": "978-0819565723",
+          "modules": "Capitolo 07",
+          "notes": "Storia dei Sound System di Kingston, dei dubplate su acetato e delle tecniche di remix sottrattivo, riverbero a molla e tape delay di King Tubby e Lee 'Scratch' Perry."
+        },
+        {
+          "author": "Chang, Jeff",
+          "year": "2005",
+          "title": "Can't Stop Won't Stop: A History of the Hip-Hop Generation",
+          "publisher": "St. Martin's Press, New York",
+          "isbn": "978-0312425791",
+          "modules": "Capitolo 07",
+          "notes": "Ricostruzione documentale del block party dell'11 agosto 1973 al 1520 di Sedgwick Avenue (Bronx), del Merry-Go-Round di DJ Kool Herc e della Quick Mix Theory di Grandmaster Flash."
+        },
+        {
+          "author": "Schloss, Joseph G.",
+          "year": "2004",
+          "title": "Making Beats: The Art of Sample-Based Hip-Hop",
+          "publisher": "Wesleyan University Press, Middletown",
+          "isbn": "978-0819566966",
+          "modules": "Capitolo 07",
+          "notes": "Etnografia della produzione su campionatori a 12-bit (E-mu SP-1200, Akai MPC60/3000): crate digging, trucco del vinile a 45 giri, chopping e micro-timing."
+        },
+        {
+          "author": "Charnas, Dan",
+          "year": "2022",
+          "title": "Dilla Time: The Life and Afterlife of J Dilla, the Hip-Hop Producer Who Reinvented Rhythm",
+          "publisher": "MCD / Farrar, Straus and Giroux, New York",
+          "isbn": "978-0374139940",
+          "modules": "Capitolo 07",
+          "notes": "Analisi musicologica del groove non quantizzato ('drunk timefeel') programmato da J Dilla sull'Akai MPC3000 fino al capolavoro Donuts (2006)."
+        },
+        {
+          "author": "Roads, Curtis",
+          "year": "1996",
+          "title": "The Computer Music Tutorial",
+          "publisher": "MIT Press, Cambridge (MA)",
+          "isbn": "978-0262680820",
+          "modules": "Capitoli 06, 07, 08",
+          "notes": "Manuale di riferimento sul teorema del campionamento di Nyquist-Shannon, quantizzazione PCM, aliasing, time-stretching granulare, protocollo MIDI e sintesi digitale."
+        }
       ]
     },
     {
-      "id": "chanan1995",
-      "citation_key": "Chanan, 1995",
-      "type": "book",
-      "title": "Repeated Takes: A Short History of Recording and its Effects on Music",
-      "author": "Chanan, Michael",
-      "year": 1995,
-      "publisher": "Verso Books",
-      "isbn": "978-1859840245",
-      "notes": "Analisi sociologica ed estetica della registrazione acustica e del multitraccia",
-      "modules": [
-        "03",
-        "04",
-        "05"
+      "category": "3. Brevetti Storici e Standard Tecnici Internazionali",
+      "items": [
+        {
+          "author": "Scott de Martinville, Édouard-Léon",
+          "year": "1857",
+          "title": "Brevet d'Invention Français n° 17,897/31,470 — Phonautographe",
+          "publisher": "Institut National de la Propriété Industrielle (INPI), Paris (25 marzo 1857)",
+          "isbn": "FR Patent 17,897",
+          "modules": "Capitolo 03",
+          "notes": "Primo apparato della storia per la trascrizione grafica delle onde sonore su cilindro annerito dal nerofumo (ricostruito otticamente dal consorzio First Sounds nel 2008)."
+        },
+        {
+          "author": "Edison, Thomas Alva",
+          "year": "1878",
+          "title": "US Patent 200,521 — Phonograph or Speaking Machine",
+          "publisher": "United States Patent and Trademark Office (USPTO), depositato il 24 dicembre 1877, concesso il 19 febbraio 1878",
+          "isbn": "US200521A",
+          "modules": "Capitolo 03",
+          "notes": "Invenzione della registrazione e riproduzione sonora meccanica su cilindro con incisione verticale ('hill-and-dale')."
+        },
+        {
+          "author": "Berliner, Emile",
+          "year": "1887",
+          "title": "US Patent 372,786 — Gramophone",
+          "publisher": "United States Patent and Trademark Office (USPTO), concesso l'8 novembre 1887",
+          "isbn": "US372786A",
+          "modules": "Capitolo 03",
+          "notes": "Introduzione del disco piatto a incisione laterale (orizzontale) e del processo di stampaggio industriale in serie da matrice metallica."
+        },
+        {
+          "author": "Stroh, John Matthias Augustus",
+          "year": "1899",
+          "title": "UK Patent 9,418 / US Patent 644,695 — Violin or other Stringed Instrument (Stroh Violin)",
+          "publisher": "UK Patent Office / USPTO (1899–1900)",
+          "isbn": "US644695A",
+          "modules": "Capitolo 03",
+          "notes": "Violino privo di cassa armonica in legno, dotato di diaframma in alluminio e tromba direzionale in ottone per concentrare l'energia acustica nelle sessioni pre-1925."
+        },
+        {
+          "author": "Pfleumer, Fritz",
+          "year": "1928",
+          "title": "Deutsches Reichspatent DRP 500,900 — Lautschriftträger (Nastro magnetico a polvere d'ossido)",
+          "publisher": "Reichspatentamt, Berlin (31 gennaio 1928)",
+          "isbn": "DRP500900",
+          "modules": "Capitolo 04",
+          "notes": "Supporto flessibile rivestito di particelle ferromagnetiche, base dell'AEG Magnetophon K1 presentato a Berlino nel 1935 con BASF."
+        },
+        {
+          "author": "Snyder, Ross H. & Selsted, Walter T. (Ampex Corporation / Les Paul)",
+          "year": "1962",
+          "title": "US Patent 3,029,307 — Sound Recording Device and Method (Sel-Sync / Selective Synchronous Recording)",
+          "publisher": "United States Patent and Trademark Office (USPTO), depositato nel 1955",
+          "isbn": "US3029307A",
+          "modules": "Capitolo 04",
+          "notes": "Architettura di sovraincisione sincronizzata senza ritardo temporale mediante commutazione di singoli canali della testina di registrazione in modalità riproduzione."
+        },
+        {
+          "author": "Moog, Robert Arthur",
+          "year": "1969",
+          "title": "US Patent 3,475,623 — Electronic High-Pass and Low-Pass Filters Employing the Base to Emitter Resistance of Bipolar Transistors",
+          "publisher": "United States Patent and Trademark Office (USPTO), depositato il 10 ottobre 1966, concesso il 28 ottobre 1969",
+          "isbn": "US3475623A",
+          "modules": "Capitolo 06",
+          "notes": "Il celebre filtro passa-basso 'Transistor Ladder' a 4 poli (24 dB/ottava) con controllo in tensione (VCF) e risonanza, cuore timbrico dei sintetizzatori Moog."
+        },
+        {
+          "author": "MIDI Manufacturers Association (Dave Smith, Ikutaro Kakehashi et al.)",
+          "year": "1983",
+          "title": "MIDI 1.0 Detailed Specification (Musical Instrument Digital Interface)",
+          "publisher": "International MIDI Association (IMA), Los Angeles (agosto 1983)",
+          "isbn": "MIDI-1.0-1983",
+          "modules": "Capitoli 06, 08",
+          "notes": "Protocollo seriale universale a 31.250 baud per la trasmissione di eventi musicali numerici (Note On/Off, Velocity, Control Change, Clock) distinto dal segnale audio."
+        },
+        {
+          "author": "Steinberg Media Technologies (Karl Steinberg & Charlie Steinberg)",
+          "year": "1996",
+          "title": "VST (Virtual Studio Technology) SDK 1.0 & ASIO Specification",
+          "publisher": "Steinberg Soft- und Hardware GmbH, Hamburg",
+          "isbn": "VST-1.0-1996",
+          "modules": "Capitolo 08",
+          "notes": "Standard aperto per l'integrazione di effetti DSP ed emulazioni di sintetizzatori (VSTi) in tempo reale a bassa latenza all'interno delle Digital Audio Workstation."
+        },
+        {
+          "author": "Hildebrand, Harold A. (Andy Hildebrand / Antares Audio Technologies)",
+          "year": "1999",
+          "title": "US Patent 5,974,379 — Pitch Detection and Intonation Correction Apparatus and Method (Auto-Tune)",
+          "publisher": "United States Patent and Trademark Office (USPTO), depositato il 20 ottobre 1997, concesso il 26 ottobre 1999",
+          "isbn": "US5974379A",
+          "modules": "Capitolo 08",
+          "notes": "Algoritmo di stima del periodo fondamentale tramite autocorrelazione (derivato dalla geofisica sismica) e correzione d'intonazione a latenza minima."
+        }
       ]
     },
     {
-      "id": "milner2009",
-      "citation_key": "Milner, 2009",
-      "type": "book",
-      "title": "Perfecting Sound Forever: An Aural History of Recorded Music",
-      "author": "Milner, Greg",
-      "year": 2009,
-      "publisher": "Faber & Faber",
-      "isbn": "978-0865479388",
-      "notes": "Evoluzione della fedelta sonora, dai test a confronto di Edison alla Loudness War",
-      "modules": [
-        "03",
-        "04",
-        "05",
-        "08"
-      ]
-    },
-    {
-      "id": "moorefield2005",
-      "citation_key": "Moorefield, 2005",
-      "type": "book",
-      "title": "The Producer as Composer: Shaping the Sounds of Popular Music",
-      "author": "Moorefield, Virgil",
-      "year": 2005,
-      "publisher": "MIT Press",
-      "isbn": "978-0262134576",
-      "notes": "Lo studio di registrazione come strumento compositivo: da Phil Spector e George Martin a Brian Eno e Dr. Dre",
-      "modules": [
-        "04",
-        "05",
-        "07",
-        "08"
-      ]
-    },
-    {
-      "id": "lewisohn1988",
-      "citation_key": "Lewisohn, 1988",
-      "type": "book",
-      "title": "The Beatles Recording Sessions: The Official Abbey Road Studio Session Notes 1962-1970",
-      "author": "Lewisohn, Mark",
-      "year": 1988,
-      "publisher": "Harmony Books",
-      "isbn": "978-0517570661",
-      "notes": "Documentazione documentale giorno per giorno delle innovazioni tecniche di Tomorrow Never Knows e Sgt. Pepper",
-      "modules": [
-        "04"
-      ]
-    },
-    {
-      "id": "schaeffer1966",
-      "citation_key": "Schaeffer, 1966",
-      "type": "book",
-      "title": "Traite des objets musicaux",
-      "author": "Schaeffer, Pierre",
-      "year": 1966,
-      "publisher": "Editions du Seuil",
-      "location": "Paris",
-      "notes": "Fondamento teorico della Musique Concrete, dell'ascolto ridotto e dell'oggetto sonoro acusmatico",
-      "modules": [
-        "04",
-        "07"
-      ]
-    },
-    {
-      "id": "pinchtrocco2002",
-      "citation_key": "Pinch & Trocco, 2002",
-      "type": "book",
-      "title": "Analog Days: The Invention and Impact of the Moog Synthesizer",
-      "author": "Pinch, Trevor & Trocco, Frank",
-      "year": 2002,
-      "publisher": "Harvard University Press",
-      "isbn": "978-0674016170",
-      "notes": "Storia sociotecnica dell'invenzione dei sintetizzatori Moog e Buchla",
-      "modules": [
-        "06"
-      ]
-    },
-    {
-      "id": "schloss2004",
-      "citation_key": "Schloss, 2004",
-      "type": "book",
-      "title": "Making Beats: The Art of Sample-Based Hip-Hop",
-      "author": "Schloss, Joseph G.",
-      "year": 2004,
-      "publisher": "Wesleyan University Press",
-      "isbn": "978-0819566980",
-      "notes": "Etnografia e regole etiche ed estetiche del campionamento hip-hop: chopping, flipping, vinile originale",
-      "modules": [
-        "07"
-      ]
-    },
-    {
-      "id": "roads1996",
-      "citation_key": "Roads, 1996",
-      "type": "book",
-      "title": "The Computer Music Tutorial",
-      "author": "Roads, Curtis",
-      "year": 1996,
-      "publisher": "MIT Press",
-      "isbn": "978-0262680820",
-      "notes": "Il testo enciclopedico di riferimento per sintesi digitale, campionamento, filtri e audio processing",
-      "modules": [
-        "06",
-        "07",
-        "08"
-      ]
-    },
-    {
-      "id": "rumsey2014",
-      "citation_key": "Rumsey & McCormick, 2014",
-      "type": "book",
-      "title": "Sound and Recording: Applications and Theory",
-      "author": "Rumsey, Francis & McCormick, Tim",
-      "year": 2014,
-      "edition": "7th Edition",
-      "publisher": "Focal Press",
-      "isbn": "978-0415843379",
-      "notes": "Manuale tecnico di ingegneria del suono: microfoni, console, conversioni AD/DA e processori di dinamica",
-      "modules": [
-        "03",
-        "04",
-        "05",
-        "08"
-      ]
-    },
-    {
-      "id": "edison_patent_1878",
-      "citation_key": "US Patent 200,521",
-      "type": "patent",
-      "title": "Phonograph or Speaking Machine",
-      "author": "Edison, Thomas Alva",
-      "year": 1878,
-      "patent_number": "US200521A",
-      "filing_date": "1877-12-24",
-      "issue_date": "1878-02-19",
-      "notes": "Brevetto originale del fonografo a cilindro su foglio di stagno",
-      "modules": [
-        "03"
-      ]
-    },
-    {
-      "id": "berliner_patent_1887",
-      "citation_key": "US Patent 372,786",
-      "type": "patent",
-      "title": "Gramophone",
-      "author": "Berliner, Emile",
-      "year": 1887,
-      "patent_number": "US372786A",
-      "filing_date": "1887-05-04",
-      "issue_date": "1887-11-08",
-      "notes": "Brevetto del grammofono a disco piano con incisione a solco laterale",
-      "modules": [
-        "03"
-      ]
-    },
-    {
-      "id": "lespaul_patent_1961",
-      "citation_key": "US Patent 3,029,307",
-      "type": "patent",
-      "title": "Sound Recording Device and Method (Sel-Sync)",
-      "author": "Paul, Lester W.",
-      "year": 1962,
-      "patent_number": "US3029307A",
-      "filing_date": "1954-10-21",
-      "issue_date": "1962-04-10",
-      "notes": "Brevetto della commutazione delle testine di registrazione in testine di riproduzione per sovraincisioni sincronizzate",
-      "modules": [
-        "04"
-      ]
-    },
-    {
-      "id": "moog_patent_1969",
-      "citation_key": "US Patent 3,475,623",
-      "type": "patent",
-      "title": "Electronic High-Pass and Low-Pass Filters Employing the Base to Emitter Resistance of Bipolar Transistors",
-      "author": "Moog, Robert A.",
-      "year": 1969,
-      "patent_number": "US3475623A",
-      "filing_date": "1966-10-10",
-      "issue_date": "1969-10-28",
-      "notes": "Il celebre brevetto del Transistor Ladder Filter (filtro a scala risonante a 24 dB/oct)",
-      "modules": [
-        "06"
-      ]
-    },
-    {
-      "id": "hildebrand_patent_1999",
-      "citation_key": "US Patent 5,974,379",
-      "type": "patent",
-      "title": "Pitch Detection and Intonation Correction Apparatus and Method",
-      "author": "Hildebrand, Harold A.",
-      "year": 1999,
-      "patent_number": "US5974379A",
-      "filing_date": "1997-10-09",
-      "issue_date": "1999-10-26",
-      "notes": "Il brevetto fondativo dell'algoritmo Auto-Tune basato su autocorrelazione e pitch shifting in tempo reale",
-      "modules": [
-        "08"
+      "category": "4. Fonti Primarie del Corso, Archivi Audiovisivi e Repertorio Discografico",
+      "items": [
+        {
+          "author": "Zavattoni, Giacomo",
+          "year": "2026",
+          "title": "Corpus Didattico Ufficiale LITM — 8 Moduli di Presentazioni, Note del Relatore e Repertorio (231 Slide, 230 Speaker Notes)",
+          "publisher": "LIMEC SSML Milano, A.A. 2026/2027",
+          "isbn": "LITM-CORPUS-2026",
+          "modules": "Tutti i Capitoli (01–08)",
+          "notes": "Fonte primaria del manuale, strutturata negli 8 percorsi: Origini e Acustica, Notazione, Registrazione Acustica ed Elettrica, Nastro Magnetico e Studio, Laboratorio del Segnale, Sintetizzatori e MIDI, Campionamento e Riuso, Audio Digitale e DAW."
+        },
+        {
+          "author": "Zavattoni, Giacomo (Curatela)",
+          "year": "2026",
+          "title": "Antologia Discografica Ufficiale LITM 01–LITM 08 (144 Brani Certificati ISRC in 8 Playlist Spotify)",
+          "publisher": "Spotify Public Course Archive / Catalogo Ufficiale LITM (18 tracce per capitolo)",
+          "isbn": "ISRC-VERIFIED-144",
+          "modules": "Tutti i Capitoli (01–08)",
+          "notes": "Repertorio d'ascolto integrale verificato tramite codici internazionali ISRC (da Pérotin, Bach e Caruso fino a The Beatles, Pink Floyd, Donna Summer, J Dilla, Cher e Billie Eilish)."
+        },
+        {
+          "author": "First Sounds Collaborative, Smithsonian Institution, Library of Congress & Metropolitan Museum of Art",
+          "year": "2008–2026",
+          "title": "Archivio Documentale e Videoteca Storica (68 Documenti Audiovisivi Certificati)",
+          "publisher": "Rassegna multimediale integrata nel manuale (Sezione Videoteca d'Archivio)",
+          "isbn": "LITM-VIDEO-68",
+          "modules": "Tutti i Capitoli (01–08)",
+          "notes": "Include le ricostruzioni del flauto paleolitico (Wulf Hein), il fortepiano Cristofori 1720 del Met Museum, i saggi di Early Music Sources, il fonografo Edison 1877 dello Smithsonian, i filmati British Pathé, le sessioni di Abbey Road e i documenti su SP-1200, MPC e Auto-Tune."
+        }
       ]
     }
   ]

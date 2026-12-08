@@ -2,72 +2,162 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Laboratorio in studio: ascolto, segnale e costruzione del suono — LITM Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
   <style>
     :root {
-      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
-      --text-bright: #ffffff; --accent: #58a6ff;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      --bg-base: #0B0F17; --bg-surface: #141B26; --bg-elevated: #1B2433; --border: #242F42;
+      --text-main: #DCE3ED; --text-muted: #8E9BAE; --text-heading: #FFFFFF;
+      --accent: #388BFD; --accent-glow: rgba(56, 139, 253, 0.15); --accent-hover: #58A6FF;
+      --success: #238636; --warn: #E3B341;
+      --font-ui: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Newsreader", Georgia, serif;
+      --font-mono: "JetBrains Mono", monospace;
     }
-    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
-    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
-    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
-    nav.top-nav a:hover { color: var(--accent); }
-    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
-    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
-    h1 { font-size: 2.2rem; }
-    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
-    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
-    p, li { font-size: 16px; color: #a5b4c4; }
-    strong { color: #fff; }
-    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
-    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
-    th { background: #21262d; color: #fff; font-weight: 600; }
-    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
-    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
-    code { padding: 2px 5px; }
-    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
-    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
-    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
-    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
-    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; padding: 0; background: var(--bg-base); color: var(--text-main); font-family: var(--font-body); font-size: 19px; line-height: 1.78; }
+    
+    /* HEADER & MOBILE NAV STICKY */
+    header.site-header {
+      position: sticky; top: 0; z-index: 1000; background: rgba(11, 15, 23, 0.94);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-top {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 16px;
+    }
+    .brand { font-family: var(--font-ui); font-size: 14px; font-weight: 800; letter-spacing: 1.5px; color: #FFF; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .brand span { color: var(--accent); }
+    .docente-pill { font-family: var(--font-ui); font-size: 11px; background: var(--accent-glow); color: var(--accent); padding: 3px 8px; border-radius: 12px; font-weight: 600; }
+    
+    /* SCROLL ORIZZONTALE MOBILE PER CAPITOLI */
+    nav.chapters-bar {
+      display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      padding: 6px 14px 10px; scrollbar-width: none;
+    }
+    nav.chapters-bar::-webkit-scrollbar { display: none; }
+    nav.chapters-bar a {
+      flex-shrink: 0; font-family: var(--font-ui); font-size: 13px; font-weight: 600;
+      padding: 6px 14px; border-radius: 20px; text-decoration: none; color: var(--text-muted);
+      background: var(--bg-surface); border: 1px solid var(--border); transition: all 0.15s ease;
+    }
+    nav.chapters-bar a.active, nav.chapters-bar a:hover {
+      background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+    }
+
+    /* LAYOUT CENTRALE */
+    main.book-container {
+      max-width: 820px; margin: 0 auto; padding: 24px 18px 80px;
+    }
+    
+    /* TIPOGRAFIA HERO */
+    .module-hero { margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .badge-hero { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+    h1.hero-title { font-family: var(--font-ui); font-size: 32px; font-weight: 800; line-height: 1.25; color: var(--text-heading); margin: 0 0 12px; letter-spacing: -0.5px; }
+    p.hero-subtitle { font-family: var(--font-ui); font-size: 17px; line-height: 1.5; color: var(--text-muted); margin: 0; }
+
+    /* HEADINGS */
+    h2 { font-family: var(--font-ui); font-size: 24px; font-weight: 700; color: var(--text-heading); margin: 52px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    h3 { font-family: var(--font-ui); font-size: 19px; font-weight: 600; color: var(--accent); margin: 32px 0 12px; }
+    p, ul, ol { margin: 0 0 20px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-heading); font-weight: 600; }
+
+    /* IMMAGINI E COPERTINE */
+    .media-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin: 28px 0; text-align: center; }
+    .media-card img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 8px; }
+    .media-caption { font-family: var(--font-ui); font-size: 13px; color: var(--text-muted); margin-top: 10px; }
+
+    /* VIDEO YOUTUBE RESPONSIVE */
+    .video-frame { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--border); margin: 24px 0; background: #000; }
+    .video-frame iframe { position: absolute; top:0; left:0; width:100%; height:100%; border:0; }
+
+    /* CARD SPOTIFY CANONE */
+    .track-grid { display: flex; flex-direction: column; gap: 12px; margin: 24px 0; }
+    .track-item {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .track-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .track-title { font-family: var(--font-ui); font-size: 16px; font-weight: 700; color: #FFF; text-decoration: none; }
+    .track-title:hover { color: var(--accent); }
+    .track-artist { font-family: var(--font-ui); font-size: 13px; color: var(--accent); font-weight: 500; }
+    .isrc-tag { font-family: var(--font-mono); font-size: 11px; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #8E9BAE; }
+    .track-note { font-family: var(--font-body); font-size: 14px; font-style: italic; color: #A4B2C5; margin-top: 4px; line-height: 1.45; }
+
+    /* CALLOUT BOXES */
+    .callout {
+      background: var(--bg-surface); border-left: 4px solid var(--accent);
+      padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 24px 0;
+      font-size: 16px; line-height: 1.6; font-family: var(--font-ui);
+    }
+    .callout-title { font-weight: 700; color: #FFF; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+
+    /* AUDIO PLAYER HTML5 CUSTOM */
+    .audio-box { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+    .audio-box audio { width: 100%; margin-top: 8px; filter: invert(0.9) hue-rotate(180deg); }
+
+    /* SIMULATORE IFRAME BUTTON */
+    .sim-button {
+      display: inline-flex; align-items: center; gap: 8px; background: #238636; color: #FFF;
+      font-family: var(--font-ui); font-size: 14px; font-weight: 700; padding: 10px 18px;
+      border-radius: 8px; text-decoration: none; margin: 12px 0 24px;
+    }
+    .sim-button:hover { background: #2EA043; }
+
+    /* QUIZ & GLOSSARIO */
+    .quiz-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin: 20px 0; font-family: var(--font-ui); font-size: 15px; }
+    .quiz-q { font-weight: 700; color: #FFF; margin-bottom: 12px; font-size: 16px; }
+    .quiz-opt { padding: 8px 12px; margin-bottom: 6px; border-radius: 6px; background: rgba(255,255,255,0.03); }
+    .quiz-opt.correct { background: rgba(35, 134, 54, 0.2); border-left: 3px solid #238636; color: #7EE787; }
+    .quiz-expl { font-size: 13px; color: var(--text-muted); margin-top: 10px; font-style: italic; }
+
+    /* FOOTER */
+    footer.site-footer {
+      border-top: 1px solid var(--border); padding: 40px 16px; text-align: center;
+      font-family: var(--font-ui); font-size: 13px; color: var(--text-muted);
+    }
   </style>
 </head>
 <body>
-  <nav class="top-nav">
-    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
-    <div>
-      <a href="01-musica-tecnica-origini.html">Cap 01</a>
-      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
-      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
-      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
-      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
-      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
-      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
-      <a href="08-audio-digitale-daw.html">Cap 08</a>
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="brand">LITM <span>TEXTBOOK</span></a>
+      <div class="docente-pill">Prof. Zavattoni · LIMEC</div>
     </div>
-  </nav>
-  <div class="container">
+    <nav class="chapters-bar">
+      <a href="index.html" class="">Indice</a>
+      <a href="01-musica-tecnica-origini.html" class="">01 Origini</a>
+      <a href="02-tradizione-orale-notazione.html" class="">02 Notazione</a>
+      <a href="03-nascita-registrazione-sonora.html" class="">03 Registrazione</a>
+      <a href="04-nastro-magnetico-studio.html" class="">04 Nastro</a>
+      <a href="05-laboratorio-studio-segnale.html" class="active">05 Studio</a>
+      <a href="06-strumenti-elettronici-synth-midi.html" class="">06 Sintesi</a>
+      <a href="07-campionamento-remix-riuso.html" class="">07 Sampling</a>
+      <a href="08-audio-digitale-daw.html" class="">08 DAW</a>
+    </nav>
+  </header>
+  <main class="book-container">
+<div class="module-hero">
+  <div class="badge-hero">MODULO 05 · LITM TEXTBOOK</div>
+  <h1 class="hero-title">Laboratorio in studio: ascolto, segnale e costruzione del suono</h1>
+  <p class="hero-subtitle">Fisica del segnale audio, trasduttori microfonici, tecniche stereofoniche, elaborazione della dinamica ed equalizzazione</p>
+</div>
 
 
-<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
-<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
-<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
-<p>import QuizModule from '../../components/QuizModule.astro';</p>
-<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
 
-<p><header className="litm-chapter-hero"></p>
-<p>  <div className="litm-hero-badge">MODULO 05 · LITM TEXTBOOK</div></p>
 <p>  <h1 className="litm-hero-title">Laboratorio in studio: ascolto, segnale e costruzione del suono</h1></p>
 <p>  <p className="litm-hero-subtitle">Fisica del segnale audio, trasduttori microfonici, tecniche stereofoniche, elaborazione della dinamica ed equalizzazione</p></p>
-<p>  <div className="litm-hero-meta"></p>
 <p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
 <p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
 <p>    <span>A.A. 2026/2027</span></p>
 <p>  </div></p>
-<p></header></p>
 
 <p>---</p>
 
@@ -75,7 +165,12 @@
 
 <p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
 
-<div style="text-align:center;"><img src="/assets/covers/litm_05_cover.svg" alt="Copertina Ufficiale Modulo 05" class="hero-img" /></div>
+
+              <div class="media-card">
+                <img src="assets/covers/litm_05_cover.svg" alt="Copertina Modulo 05" />
+                <div class="media-caption">Copertina Ufficiale Modulo 05 · Canone LITM Swiss Style</div>
+              </div>
+            
 
 <p>---</p>
 
@@ -126,10 +221,18 @@
 <p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
 
 <h3>Diagramma A: Diag 05 Microphone Polar Patterns</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_05_microphone_polar_patterns.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_05_microphone_polar_patterns.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <h3>Diagramma B: Diag 05 Compressor Transfer Curve</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_05_compressor_transfer_curve.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_05_compressor_transfer_curve.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <p>---</p>
 
@@ -198,12 +301,20 @@
 <li>**Stereo Miking Techniques: XY, ORTF, Mid-Side and Blumlein** (Canale: *Sound On Sound*)</li>
 <p>  Contesto didattico: Differenze di intensita (ILD) vs differenze di tempo di arrivo (ITD) e compatibilita mono</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=w3HkM2s9_oQ></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/w3HkM2s9_oQ" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/w3HkM2s9_oQ" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Audio Compression: How Threshold, Ratio, Attack and Release Shape Tone** (Canale: *Universal Audio*)</li>
 <p>  Contesto didattico: Controllo dell'inviluppo dinamico: circuiti VCA, ottici, FET (1176) e valvolari delta-mu (Fairchild 670)</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=y9w0K0A3vYk></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/y9w0K0A3vYk" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/y9w0K0A3vYk" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <p>---</p>
 
@@ -211,28 +322,231 @@
 
 <p>Canone d'ascolto ufficiale del Modulo 05 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
 
-<p><SpotifyPlaylistWidget moduleId="05" trackCount="18" /></p>
 
-<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
-<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
-<p>| 01 | **Aja** | Steely Dan | Aja (1977) | `USMC17647229` | Riferimento mondiale per accuratezza timbrica, microfonazione e headroom |</p>
-<p>| 02 | **Peg** | Steely Dan | Aja (1977) | `USMC17647230` | Filtri parametrici, compressione parallela delle voci e spazializzazione stereo |</p>
-<p>| 03 | **Money** | Pink Floyd | The Dark Side of the Moon (1973) | `GBN9Y1100081` | Loop a nastro per gli effetti di cassa e monete, automazione mixer Abbey Road |</p>
-<p>| 04 | **Time** | Pink Floyd | The Dark Side of the Moon (1973) | `GBN9Y1100079` | Trattamento d'eco a nastro Binson Echorec su rullante e chitarra di David Gilmour |</p>
-<p>| 05 | **Hotel California - 2013 Remaster** | Eagles | Hotel California (2013 Remaster) (1976) | `USEE11300353` | Microfonazione acustica di chitarre 12 corde a condensatore a diaframma stretto |</p>
-<p>| 06 | **Sultans Of Swing** | Dire Straits | Dire Straits (1978) | `GBF089601041` | Chitarra Fender Stratocaster pulita registrata con preamplificatore trasparente |</p>
-<p>| 07 | **Billie Jean** | Michael Jackson | Thriller (1982) | `USSM19902991` | Bruce Swedien: tecnica Acusonic Recording Process, Blumlein stereo su ottoni |</p>
-<p>| 08 | **Beat It** | Michael Jackson | Thriller (1982) | `USSM19902990` | Bilanciamento dinamico tra riff rock saturato ed elementi funk elettronici |</p>
-<p>| 09 | **Bohemian Rhapsody** | Queen | A Night At The Opera (1975) | `GBUM71029604` | Oltre 180 sovraincisioni vocali su nastro a 24 tracce con nastro consumato dai passaggi |</p>
-<p>| 10 | **Subdivisions** | Rush | Signals (1982) | `USMR18210018` | Separazione chirurgica di frequenze tra sintetizzatore analogico Roland e basso Rickenbacker |</p>
-<p>| 11 | **Tom Sawyer** | Rush | Moving Pictures (2011 Remaster) (1981) | `USMR18180103` | Dinamica del drum kit di Neil Peart catturato con array di microfoni multipli |</p>
-<p>| 12 | **In the Air Tonight - 2015 Remaster** | Phil Collins | Face Value (Deluxe Editon) (1981) | `USAT21502120` | L'invenzione del gated reverb tramite il listen mic compressor della console SSL 4000E |</p>
-<p>| 13 | **So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)** | Miles Davis, John Coltrane, Cannonball Adderley, Bill Evans | Kind Of Blue (Legacy Edition) (1959) | `USSM15900113` | Columbia 30th Street Studio: microfoni a nastro e riverbero a camera naturale |</p>
-<p>| 14 | **Blue in Green (feat. John Coltrane & Bill Evans)** | Miles Davis, John Coltrane, Bill Evans | Kind Of Blue (Legacy Edition) (1959) | `USSM15900115` | Timbro della tromba con sordina Harmon posizionata a pochi centimetri dal microfono |</p>
-<p>| 15 | **Dreams - 2004 Remaster** | Fleetwood Mac | Rumours (Super Deluxe) (1977) | `USWB11301111` | Ken Caillat: microfonazione del drum kit e isolamento acustico delle cabine |</p>
-<p>| 16 | **Babylon Sisters** | Steely Dan | Gaucho (1980) | `USMC17847236` | Riferimento di bilanciamento delle basse frequenze e trasparenza nei transienti |</p>
-<p>| 17 | **Black Cow** | Steely Dan | Aja (1977) | `USMC17647228` | Compressione del basso elettrico e bilanciamento dei fiati nel panorama stereofonico |</p>
-<p>| 18 | **Come Away With Me** | Norah Jones | Come Away With Me (Super Deluxe Edition) (2002) | `USBN20100889` | Registrazione audiophile minimalista: voce e pianoforte senza enfasi di mastering |</p>
+              <div class="callout" style="border-left-color: #1DB954; background: rgba(29,185,84,0.1);">
+                <div class="callout-title" style="color: #1DB954;">🎧 Playlist Spotify Ufficiale: LITM 05</div>
+                <p style="margin: 0; font-size: 14px;">18 brani verificati con codice ISRC discografico e note didattiche di guida all'ascolto.</p>
+              </div>
+              <div class="track-grid">
+            
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/2cgNpsfZcBzdgeNPEeCnue" target="_blank" class="track-title">01. Aja</a>
+                        <div class="track-artist">Steely Dan · Aja (1977)</div>
+                      </div>
+                      <span class="isrc-tag">USMC17647229</span>
+                    </div>
+                    <div class="track-note">Riferimento mondiale per accuratezza timbrica, microfonazione e headroom</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5emxp4RqsF6QoAWXW2Afrk" target="_blank" class="track-title">02. Peg</a>
+                        <div class="track-artist">Steely Dan · Aja (1977)</div>
+                      </div>
+                      <span class="isrc-tag">USMC17647230</span>
+                    </div>
+                    <div class="track-note">Filtri parametrici, compressione parallela delle voci e spazializzazione stereo</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0vFOzaXqZHahrZp6enQwQb" target="_blank" class="track-title">03. Money</a>
+                        <div class="track-artist">Pink Floyd · The Dark Side of the Moon (1973)</div>
+                      </div>
+                      <span class="isrc-tag">GBN9Y1100081</span>
+                    </div>
+                    <div class="track-note">Loop a nastro per gli effetti di cassa e monete, automazione mixer Abbey Road</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3TO7bbrUKrOSPGRTB5MeCz" target="_blank" class="track-title">04. Time</a>
+                        <div class="track-artist">Pink Floyd · The Dark Side of the Moon (1973)</div>
+                      </div>
+                      <span class="isrc-tag">GBN9Y1100079</span>
+                    </div>
+                    <div class="track-note">Trattamento d'eco a nastro Binson Echorec su rullante e chitarra di David Gilmour</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv" target="_blank" class="track-title">05. Hotel California - 2013 Remaster</a>
+                        <div class="track-artist">Eagles · Hotel California (2013 Remaster) (1976)</div>
+                      </div>
+                      <span class="isrc-tag">USEE11300353</span>
+                    </div>
+                    <div class="track-note">Microfonazione acustica di chitarre 12 corde a condensatore a diaframma stretto</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/37Tmv4NnfQeb0ZgUC4fOJj" target="_blank" class="track-title">06. Sultans Of Swing</a>
+                        <div class="track-artist">Dire Straits · Dire Straits (1978)</div>
+                      </div>
+                      <span class="isrc-tag">GBF089601041</span>
+                    </div>
+                    <div class="track-note">Chitarra Fender Stratocaster pulita registrata con preamplificatore trasparente</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj" target="_blank" class="track-title">07. Billie Jean</a>
+                        <div class="track-artist">Michael Jackson · Thriller (1982)</div>
+                      </div>
+                      <span class="isrc-tag">USSM19902991</span>
+                    </div>
+                    <div class="track-note">Bruce Swedien: tecnica Acusonic Recording Process, Blumlein stereo su ottoni</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3BovdzfaX4jb5KFQwoPfAw" target="_blank" class="track-title">08. Beat It</a>
+                        <div class="track-artist">Michael Jackson · Thriller (1982)</div>
+                      </div>
+                      <span class="isrc-tag">USSM19902990</span>
+                    </div>
+                    <div class="track-note">Bilanciamento dinamico tra riff rock saturato ed elementi funk elettronici</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt" target="_blank" class="track-title">09. Bohemian Rhapsody</a>
+                        <div class="track-artist">Queen · A Night At The Opera (1975)</div>
+                      </div>
+                      <span class="isrc-tag">GBUM71029604</span>
+                    </div>
+                    <div class="track-note">Oltre 180 sovraincisioni vocali su nastro a 24 tracce con nastro consumato dai passaggi</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0Z0s6dw0zw2ENU1gVjlLV6" target="_blank" class="track-title">10. Subdivisions</a>
+                        <div class="track-artist">Rush · Signals (1982)</div>
+                      </div>
+                      <span class="isrc-tag">USMR18210018</span>
+                    </div>
+                    <div class="track-note">Separazione chirurgica di frequenze tra sintetizzatore analogico Roland e basso Rickenbacker</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D" target="_blank" class="track-title">11. Tom Sawyer</a>
+                        <div class="track-artist">Rush · Moving Pictures (2011 Remaster) (1981)</div>
+                      </div>
+                      <span class="isrc-tag">USMR18180103</span>
+                    </div>
+                    <div class="track-note">Dinamica del drum kit di Neil Peart catturato con array di microfoni multipli</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/18AXbzPzBS8Y3AkgSxzJPb" target="_blank" class="track-title">12. In the Air Tonight - 2015 Remaster</a>
+                        <div class="track-artist">Phil Collins · Face Value (Deluxe Editon) (1981)</div>
+                      </div>
+                      <span class="isrc-tag">USAT21502120</span>
+                    </div>
+                    <div class="track-note">L'invenzione del gated reverb tramite il listen mic compressor della console SSL 4000E</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/4vLYewWIvqHfKtJDk8c8tq" target="_blank" class="track-title">13. So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)</a>
+                        <div class="track-artist">Miles Davis, John Coltrane, Cannonball Adderley, Bill Evans · Kind Of Blue (Legacy Edition) (1959)</div>
+                      </div>
+                      <span class="isrc-tag">USSM15900113</span>
+                    </div>
+                    <div class="track-note">Columbia 30th Street Studio: microfoni a nastro e riverbero a camera naturale</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0aWMVrwxPNYkKmFthzmpRi" target="_blank" class="track-title">14. Blue in Green (feat. John Coltrane & Bill Evans)</a>
+                        <div class="track-artist">Miles Davis, John Coltrane, Bill Evans · Kind Of Blue (Legacy Edition) (1959)</div>
+                      </div>
+                      <span class="isrc-tag">USSM15900115</span>
+                    </div>
+                    <div class="track-note">Timbro della tromba con sordina Harmon posizionata a pochi centimetri dal microfono</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz" target="_blank" class="track-title">15. Dreams - 2004 Remaster</a>
+                        <div class="track-artist">Fleetwood Mac · Rumours (Super Deluxe) (1977)</div>
+                      </div>
+                      <span class="isrc-tag">USWB11301111</span>
+                    </div>
+                    <div class="track-note">Ken Caillat: microfonazione del drum kit e isolamento acustico delle cabine</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/6677v7VjQsuA6BRFQxQcmG" target="_blank" class="track-title">16. Babylon Sisters</a>
+                        <div class="track-artist">Steely Dan · Gaucho (1980)</div>
+                      </div>
+                      <span class="isrc-tag">USMC17847236</span>
+                    </div>
+                    <div class="track-note">Riferimento di bilanciamento delle basse frequenze e trasparenza nei transienti</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1he20mKw1eq2OVp1BKBlpt" target="_blank" class="track-title">17. Black Cow</a>
+                        <div class="track-artist">Steely Dan · Aja (1977)</div>
+                      </div>
+                      <span class="isrc-tag">USMC17647228</span>
+                    </div>
+                    <div class="track-note">Compressione del basso elettrico e bilanciamento dei fiati nel panorama stereofonico</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/6jGnykaS6TkWp15utXSAeI" target="_blank" class="track-title">18. Come Away With Me</a>
+                        <div class="track-artist">Norah Jones · Come Away With Me (Super Deluxe Edition) (2002)</div>
+                      </div>
+                      <span class="isrc-tag">USBN20100889</span>
+                    </div>
+                    <div class="track-note">Registrazione audiophile minimalista: voce e pianoforte senza enfasi di mastering</div>
+                  </div>
+                
+</div>
+
 
 <p>---</p>
 
@@ -328,11 +642,11 @@
 
 <h2>17. Box di Sintesi / Key Takeaways</h2>
 
-<p>:::tip[Punti Chiave del Modulo 05]</p>
+<div class="callout"><div class="callout-title">💡 Punti Chiave da Ricordare</div><ul>
 <li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
 <li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
 <li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
-<p>:::</p>
+</ul></div>
 
 <p>---</p>
 
@@ -364,11 +678,11 @@
 <p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
 <li>**Presentazione Google Slides Modulo 05:** [Accedi alla presentazione ufficiale (ID: `1YXhFjYQxN_N8Nx8QWSY2fviHmziVMZkU45s1lwRdGow`)](https://docs.google.com/presentation/d/1YXhFjYQxN_N8Nx8QWSY2fviHmziVMZkU45s1lwRdGow/edit)</li>
 <li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
-    <footer>
-      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
-      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
-      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
-    </footer>
-  </div>
+  </main>
+  <footer class="site-footer">
+    <p><strong>Laboratorio di Innovazione e Tecnologia Musicale (LITM)</strong></p>
+    <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+    <p>Edizione Digitale Mobile-Ready v1.1.0 · Certificata CC_GodMode</p>
+  </footer>
 </body>
 </html>

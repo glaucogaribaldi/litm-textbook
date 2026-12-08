@@ -2,72 +2,162 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Nastro magnetico, montaggio e studio di registrazione — LITM Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
   <style>
     :root {
-      --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #c9d1d9;
-      --text-bright: #ffffff; --accent: #58a6ff;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      --bg-base: #0B0F17; --bg-surface: #141B26; --bg-elevated: #1B2433; --border: #242F42;
+      --text-main: #DCE3ED; --text-muted: #8E9BAE; --text-heading: #FFFFFF;
+      --accent: #388BFD; --accent-glow: rgba(56, 139, 253, 0.15); --accent-hover: #58A6FF;
+      --success: #238636; --warn: #E3B341;
+      --font-ui: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Newsreader", Georgia, serif;
+      --font-mono: "JetBrains Mono", monospace;
     }
-    body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.68; font-size: 16px; }
-    nav.top-nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
-    nav.top-nav a { color: var(--text); text-decoration: none; margin-right: 18px; font-weight: 500; font-size: 14px; }
-    nav.top-nav a:hover { color: var(--accent); }
-    .container { max-width: 900px; margin: 40px auto; padding: 0 24px; }
-    h1, h2, h3 { color: var(--text-bright); font-weight: 700; }
-    h1 { font-size: 2.2rem; }
-    h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 40px; }
-    h3 { font-size: 1.2rem; color: var(--accent); margin-top: 24px; }
-    p, li { font-size: 16px; color: #a5b4c4; }
-    strong { color: #fff; }
-    table { width: 100%; border-collapse: collapse; margin: 24px 0; background: var(--surface); border-radius: 6px; overflow: hidden; }
-    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
-    th { background: #21262d; color: #fff; font-weight: 600; }
-    pre, code { background: #0b0e14; color: #79c0ff; font-family: monospace; border-radius: 4px; }
-    pre { padding: 14px; overflow-x: auto; border: 1px solid var(--border); }
-    code { padding: 2px 5px; }
-    .badge { display: inline-block; padding: 4px 10px; background: rgba(88,166,255,0.15); color: var(--accent); border-radius: 20px; font-size: 12px; font-weight: 700; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin: 20px 0; }
-    .hero-img { width: 100%; max-height: 480px; object-fit: contain; background: #000; border-radius: 8px; border: 1px solid var(--border); margin: 20px 0; }
-    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 20px 0; border-radius: 8px; border: 1px solid var(--border); }
-    .video-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
-    footer { border-top: 1px solid var(--border); margin-top: 80px; padding: 30px 0; text-align: center; font-size: 13px; color: #8b949e; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; padding: 0; background: var(--bg-base); color: var(--text-main); font-family: var(--font-body); font-size: 19px; line-height: 1.78; }
+    
+    /* HEADER & MOBILE NAV STICKY */
+    header.site-header {
+      position: sticky; top: 0; z-index: 1000; background: rgba(11, 15, 23, 0.94);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-top {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 16px;
+    }
+    .brand { font-family: var(--font-ui); font-size: 14px; font-weight: 800; letter-spacing: 1.5px; color: #FFF; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .brand span { color: var(--accent); }
+    .docente-pill { font-family: var(--font-ui); font-size: 11px; background: var(--accent-glow); color: var(--accent); padding: 3px 8px; border-radius: 12px; font-weight: 600; }
+    
+    /* SCROLL ORIZZONTALE MOBILE PER CAPITOLI */
+    nav.chapters-bar {
+      display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      padding: 6px 14px 10px; scrollbar-width: none;
+    }
+    nav.chapters-bar::-webkit-scrollbar { display: none; }
+    nav.chapters-bar a {
+      flex-shrink: 0; font-family: var(--font-ui); font-size: 13px; font-weight: 600;
+      padding: 6px 14px; border-radius: 20px; text-decoration: none; color: var(--text-muted);
+      background: var(--bg-surface); border: 1px solid var(--border); transition: all 0.15s ease;
+    }
+    nav.chapters-bar a.active, nav.chapters-bar a:hover {
+      background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+    }
+
+    /* LAYOUT CENTRALE */
+    main.book-container {
+      max-width: 820px; margin: 0 auto; padding: 24px 18px 80px;
+    }
+    
+    /* TIPOGRAFIA HERO */
+    .module-hero { margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .badge-hero { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+    h1.hero-title { font-family: var(--font-ui); font-size: 32px; font-weight: 800; line-height: 1.25; color: var(--text-heading); margin: 0 0 12px; letter-spacing: -0.5px; }
+    p.hero-subtitle { font-family: var(--font-ui); font-size: 17px; line-height: 1.5; color: var(--text-muted); margin: 0; }
+
+    /* HEADINGS */
+    h2 { font-family: var(--font-ui); font-size: 24px; font-weight: 700; color: var(--text-heading); margin: 52px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    h3 { font-family: var(--font-ui); font-size: 19px; font-weight: 600; color: var(--accent); margin: 32px 0 12px; }
+    p, ul, ol { margin: 0 0 20px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-heading); font-weight: 600; }
+
+    /* IMMAGINI E COPERTINE */
+    .media-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin: 28px 0; text-align: center; }
+    .media-card img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 8px; }
+    .media-caption { font-family: var(--font-ui); font-size: 13px; color: var(--text-muted); margin-top: 10px; }
+
+    /* VIDEO YOUTUBE RESPONSIVE */
+    .video-frame { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--border); margin: 24px 0; background: #000; }
+    .video-frame iframe { position: absolute; top:0; left:0; width:100%; height:100%; border:0; }
+
+    /* CARD SPOTIFY CANONE */
+    .track-grid { display: flex; flex-direction: column; gap: 12px; margin: 24px 0; }
+    .track-item {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .track-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .track-title { font-family: var(--font-ui); font-size: 16px; font-weight: 700; color: #FFF; text-decoration: none; }
+    .track-title:hover { color: var(--accent); }
+    .track-artist { font-family: var(--font-ui); font-size: 13px; color: var(--accent); font-weight: 500; }
+    .isrc-tag { font-family: var(--font-mono); font-size: 11px; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #8E9BAE; }
+    .track-note { font-family: var(--font-body); font-size: 14px; font-style: italic; color: #A4B2C5; margin-top: 4px; line-height: 1.45; }
+
+    /* CALLOUT BOXES */
+    .callout {
+      background: var(--bg-surface); border-left: 4px solid var(--accent);
+      padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 24px 0;
+      font-size: 16px; line-height: 1.6; font-family: var(--font-ui);
+    }
+    .callout-title { font-weight: 700; color: #FFF; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+
+    /* AUDIO PLAYER HTML5 CUSTOM */
+    .audio-box { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+    .audio-box audio { width: 100%; margin-top: 8px; filter: invert(0.9) hue-rotate(180deg); }
+
+    /* SIMULATORE IFRAME BUTTON */
+    .sim-button {
+      display: inline-flex; align-items: center; gap: 8px; background: #238636; color: #FFF;
+      font-family: var(--font-ui); font-size: 14px; font-weight: 700; padding: 10px 18px;
+      border-radius: 8px; text-decoration: none; margin: 12px 0 24px;
+    }
+    .sim-button:hover { background: #2EA043; }
+
+    /* QUIZ & GLOSSARIO */
+    .quiz-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin: 20px 0; font-family: var(--font-ui); font-size: 15px; }
+    .quiz-q { font-weight: 700; color: #FFF; margin-bottom: 12px; font-size: 16px; }
+    .quiz-opt { padding: 8px 12px; margin-bottom: 6px; border-radius: 6px; background: rgba(255,255,255,0.03); }
+    .quiz-opt.correct { background: rgba(35, 134, 54, 0.2); border-left: 3px solid #238636; color: #7EE787; }
+    .quiz-expl { font-size: 13px; color: var(--text-muted); margin-top: 10px; font-style: italic; }
+
+    /* FOOTER */
+    footer.site-footer {
+      border-top: 1px solid var(--border); padding: 40px 16px; text-align: center;
+      font-family: var(--font-ui); font-size: 13px; color: var(--text-muted);
+    }
   </style>
 </head>
 <body>
-  <nav class="top-nav">
-    <div><strong><a href="index.html" style="color:#fff;">LITM TEXTBOOK</a></strong></div>
-    <div>
-      <a href="01-musica-tecnica-origini.html">Cap 01</a>
-      <a href="02-tradizione-orale-notazione.html">Cap 02</a>
-      <a href="03-nascita-registrazione-sonora.html">Cap 03</a>
-      <a href="04-nastro-magnetico-studio.html">Cap 04</a>
-      <a href="05-laboratorio-studio-segnale.html">Cap 05</a>
-      <a href="06-strumenti-elettronici-synth-midi.html">Cap 06</a>
-      <a href="07-campionamento-remix-riuso.html">Cap 07</a>
-      <a href="08-audio-digitale-daw.html">Cap 08</a>
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="brand">LITM <span>TEXTBOOK</span></a>
+      <div class="docente-pill">Prof. Zavattoni · LIMEC</div>
     </div>
-  </nav>
-  <div class="container">
+    <nav class="chapters-bar">
+      <a href="index.html" class="">Indice</a>
+      <a href="01-musica-tecnica-origini.html" class="">01 Origini</a>
+      <a href="02-tradizione-orale-notazione.html" class="">02 Notazione</a>
+      <a href="03-nascita-registrazione-sonora.html" class="">03 Registrazione</a>
+      <a href="04-nastro-magnetico-studio.html" class="active">04 Nastro</a>
+      <a href="05-laboratorio-studio-segnale.html" class="">05 Studio</a>
+      <a href="06-strumenti-elettronici-synth-midi.html" class="">06 Sintesi</a>
+      <a href="07-campionamento-remix-riuso.html" class="">07 Sampling</a>
+      <a href="08-audio-digitale-daw.html" class="">08 DAW</a>
+    </nav>
+  </header>
+  <main class="book-container">
+<div class="module-hero">
+  <div class="badge-hero">MODULO 04 · LITM TEXTBOOK</div>
+  <h1 class="hero-title">Nastro magnetico, montaggio e studio di registrazione</h1>
+  <p class="hero-subtitle">Dal magnetofono a bobine al multitraccia e alle tecniche di Abbey Road: lo studio di registrazione come strumento compositivo</p>
+</div>
 
 
-<p>import DiagramViewer from '../../components/DiagramViewer.astro';</p>
-<p>import AudioPlayer from '../../components/AudioPlayer.astro';</p>
-<p>import VideoPlayer from '../../components/VideoPlayer.astro';</p>
-<p>import QuizModule from '../../components/QuizModule.astro';</p>
-<p>import SpotifyPlaylistWidget from '../../components/SpotifyPlaylistWidget.astro';</p>
 
-<p><header className="litm-chapter-hero"></p>
-<p>  <div className="litm-hero-badge">MODULO 04 · LITM TEXTBOOK</div></p>
 <p>  <h1 className="litm-hero-title">Nastro magnetico, montaggio e studio di registrazione</h1></p>
 <p>  <p className="litm-hero-subtitle">Dal magnetofono a bobine al multitraccia e alle tecniche di Abbey Road: lo studio di registrazione come strumento compositivo</p></p>
-<p>  <div className="litm-hero-meta"></p>
 <p>    <span>Docente: <strong>Giacomo Zavattoni</strong></span> · </p>
 <p>    <span>Istituzione: <strong>LIMEC SSML Milano</strong></span> · </p>
 <p>    <span>A.A. 2026/2027</span></p>
 <p>  </div></p>
-<p></header></p>
 
 <p>---</p>
 
@@ -75,7 +165,12 @@
 
 <p>La tecnologia musicale non è un mero corredo accessorio dell'espressione artistica, ma l'impalcatura materiale che definisce ciò che è possibile immaginare, comporre, fissare e ascoltare. Nel passaggio dalle prime modulazioni dell'aria attraverso un corpo risonante fino alle architetture neurali generative, ogni svolta stilistica è stata innescata da una trasformazione degli strumenti di mediazione tecnica.</p>
 
-<div style="text-align:center;"><img src="/assets/covers/litm_04_cover.svg" alt="Copertina Ufficiale Modulo 04" class="hero-img" /></div>
+
+              <div class="media-card">
+                <img src="assets/covers/litm_04_cover.svg" alt="Copertina Modulo 04" />
+                <div class="media-caption">Copertina Ufficiale Modulo 04 · Canone LITM Swiss Style</div>
+              </div>
+            
 
 <p>---</p>
 
@@ -126,10 +221,18 @@
 <p>I diagrammi seguenti illustrano analiticamente il flusso di segnale e i principi costruttivi esaminati nel modulo:</p>
 
 <h3>Diagramma A: Diag 04 Tape Head Transport</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_04_tape_head_transport.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_04_tape_head_transport.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <h3>Diagramma B: Diag 04 Sel Sync Overdub</h3>
-<div style="text-align:center; margin: 24px 0;"><img src="/assets/diagrams/diag_04_sel_sync_overdub.svg" style="width:100%; border-radius:8px; border:1px solid #30363d;" /></div>
+
+                  <div class="media-card" style="padding: 6px;">
+                    <img src="assets/diagrams/diag_04_sel_sync_overdub.svg" alt="Diagramma Tecnico" style="max-height: none;" />
+                  </div>
+                
 
 <p>---</p>
 
@@ -198,22 +301,38 @@
 <li>**Little Junior's Blue Flames - Mystery Train** (Canale: *Sun Records*)</li>
 <p>  Contesto didattico: Junior Parker · 1953</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=rsLhbFq7O5g></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/rsLhbFq7O5g" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/rsLhbFq7O5g" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Elvis Presley - Mystery Train (Official Audio)** (Canale: *ElvisPresleyVEVO*)</li>
 <p>  Contesto didattico: Elvis Presley · 1955</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=njw2oB8oRTs></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/njw2oB8oRTs" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/njw2oB8oRTs" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**Dynamic, Condenser and Ribbon Microphones Explained | Shure** (Canale: *Shure Creators*)</li>
 <p>  Contesto didattico: Video facoltativo · Shure, tipi di microfono</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=NVbFS8kM2Ms></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/NVbFS8kM2Ms" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/NVbFS8kM2Ms" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <li>**How High the Moon (feat. Mary Ford)** (Canale: *Les Paul - Topic*)</li>
 <p>  Contesto didattico: ASCOLTO · How High the Moon</p>
 <p>  Link diretto: <https://www.youtube.com/watch?v=vaAgiEcBMHI></p>
-<div class="video-container"><iframe src="https://www.youtube-nocookie.com/embed/vaAgiEcBMHI" allowfullscreen></iframe></div>
+
+                  <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/vaAgiEcBMHI" allowfullscreen loading="lazy"></iframe>
+                  </div>
+                
 
 <p>---</p>
 
@@ -221,28 +340,231 @@
 
 <p>Canone d'ascolto ufficiale del Modulo 04 composto da **18 brani certificati** con codice ISRC e metadati discografici:</p>
 
-<p><SpotifyPlaylistWidget moduleId="04" trackCount="18" /></p>
 
-<p>| # | Titolo Brano | Artista | Album / Anno | Codice ISRC | Nota Critica d'Ascolto |</p>
-<p>| :-: | :--- | :--- | :--- | :--- | :--- |</p>
-<p>| 01 | **Tomorrow Never Knows - Remastered 2009** | The Beatles | Revolver (Remastered 2009) (1966) | `GBAYE0601506` | Capitolo pilota: tape loops a mano libera, altoparlante Leslie, varispeed e montaggio |</p>
-<p>| 02 | **Strawberry Fields Forever - Remastered 2009** | The Beatles | Magical Mystery Tour (Remastered 2009) (1967) | `GBAYE0601640` | Due take differenti per tempo e tonalita unite con taglio nastro a 1:00 |</p>
-<p>| 03 | **Rain - Remastered 2009** | The Beatles | Past Masters (Vols. 1 & 2 / Remastered 2009) (1988) | `GBAYE0900593` | 1966: chitarre e voce registrate con varispeed e nastri riprodotti al contrario (backmasking) |</p>
-<p>| 04 | **A Day In The Life - Remastered 2009** | The Beatles | Sgt. Pepper's Lonely Hearts Club Band (Remastered 2009) (1967) | `GBAYE0601519` | Sync tra due registratori Studer J37 4 piste tramite impulso di tono a 50 Hz |</p>
-<p>| 05 | **How High The Moon** | Les Paul, Mary Ford | The Hit Makers (1953) | `USCA29000187` | 1951: Sound-on-sound pionieristico con testina ausiliaria su nastro Ampex |</p>
-<p>| 06 | **SOS (Live)** | The Pulltops | Live En Route (2017) | `QM9A91658289` | 1948: primi esperimenti di stratificazione multitraccia su dischi di acetato |</p>
-<p>| 07 | **Mystery Train** | Elvis Presley | For LP Fans Only (1959) | `USRC15505812` | 1955: Sam Phillips e lo slapback tape echo generato su registratore Ampex 350 |</p>
-<p>| 08 | **That's All Right** | Elvis Presley | For LP Fans Only (1959) | `USRC15405810` | Sun Studio Memphis: nastro nudo, microfoni RCA 77-DX e compressione naturale del nastro |</p>
-<p>| 09 | **Good Vibrations - Remastered 2001** | The Beach Boys | Smiley Smile (Remastered) (1967) | `USCA20100360` | Brian Wilson: composizione modulare per frammenti di nastro montati insieme |</p>
-<p>| 10 | **God Only Knows** | The Beach Boys | Pet Sounds (1966) | `USCA29600662` | Pet Sounds: sessioni orchestrali a 8 piste ridotte su 4 piste con bounce e overdubs |</p>
-<p>| 11 | **Be My Baby** | The Ronettes | Presenting the Fabulous Ronettes Featuring Veronica (1964) | `USQX91100088` | Phil Spector: Gold Star Studios, Wall of Sound, camere d'eco a piastre e tape bounce |</p>
-<p>| 12 | **You've Lost That Lovin' Feelin' - Single Version** | The Righteous Brothers | You've Lost That Lovin' Feelin' (1965) | `USPG19090022` | Saturazione controllata dei preamplificatori valvolari e compressione del nastro |</p>
-<p>| 13 | **Cinq etudes de bruits - Etude aux chemins de fer** | Pierre Schaeffer | The French Avant-Garde in the 20th Century (2014) | `GBHBR0405557` | 1948: nascita della Musique Concrete su disco e nastro magnetico a Parigi |</p>
-<p>| 14 | **Symphonie pour un homme seul: Erotica** | Pierre Henry, Pierre Schaeffer | Mix Pierre Henry 02.1-Symphonie Pour Un Homme Seul-Le Voyage (2000) | `FRF159800100` | Loop di nastro, montaggio a lametta e manipolazione spettrale delle voci |</p>
-<p>| 15 | **Gesang Der Juenglinge** | Karlheinz Stockhausen | Etude (2015) | `QM4TW1508401` | 1956: fusione tra oscillatori sinusoidali e voce infantile su nastro a 5 canali |</p>
-<p>| 16 | **Williams Mix** | n/a, John Cage, Earle Brown | Cage: The 25-Year Retrospective Concert of the Music of John Cage (2012) | `DEC445800835` | 1952: partitura di 192 pagine per il taglio millimetrico manuale di centinaia di spezzoni di nastro |</p>
-<p>| 17 | **Revolution 9 - Remastered 2009** | The Beatles | The Beatles (Remastered 2009) (1968) | `GBAYE0601672` | White Album: collage acusmatico puro di loop di nastro e nastri d'archivio EMI |</p>
-<p>| 18 | **I am sitting in a room** | Alvin Lucier | I am sitting in a room (1990) | `USZBJ0610101` | 1969: risonanze spaziali della stanza estratte tramite ri-registrazione a nastro a catena |</p>
+              <div class="callout" style="border-left-color: #1DB954; background: rgba(29,185,84,0.1);">
+                <div class="callout-title" style="color: #1DB954;">🎧 Playlist Spotify Ufficiale: LITM 04</div>
+                <p style="margin: 0; font-size: 14px;">18 brani verificati con codice ISRC discografico e note didattiche di guida all'ascolto.</p>
+              </div>
+              <div class="track-grid">
+            
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/00oZhqZIQfL9P5CjOP6JsO" target="_blank" class="track-title">01. Tomorrow Never Knows - Remastered 2009</a>
+                        <div class="track-artist">The Beatles · Revolver (Remastered 2009) (1966)</div>
+                      </div>
+                      <span class="isrc-tag">GBAYE0601506</span>
+                    </div>
+                    <div class="track-note">Capitolo pilota: tape loops a mano libera, altoparlante Leslie, varispeed e montaggio</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/3Am0IbOxmvlSXro7N5iSfZ" target="_blank" class="track-title">02. Strawberry Fields Forever - Remastered 2009</a>
+                        <div class="track-artist">The Beatles · Magical Mystery Tour (Remastered 2009) (1967)</div>
+                      </div>
+                      <span class="isrc-tag">GBAYE0601640</span>
+                    </div>
+                    <div class="track-note">Due take differenti per tempo e tonalita unite con taglio nastro a 1:00</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/48TNLcToLs8DWkdj5vYdiW" target="_blank" class="track-title">03. Rain - Remastered 2009</a>
+                        <div class="track-artist">The Beatles · Past Masters (Vols. 1 & 2 / Remastered 2009) (1988)</div>
+                      </div>
+                      <span class="isrc-tag">GBAYE0900593</span>
+                    </div>
+                    <div class="track-note">1966: chitarre e voce registrate con varispeed e nastri riprodotti al contrario (backmasking)</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0hKRSZhUGEhKU6aNSPBACZ" target="_blank" class="track-title">04. A Day In The Life - Remastered 2009</a>
+                        <div class="track-artist">The Beatles · Sgt. Pepper's Lonely Hearts Club Band (Remastered 2009) (1967)</div>
+                      </div>
+                      <span class="isrc-tag">GBAYE0601519</span>
+                    </div>
+                    <div class="track-note">Sync tra due registratori Studer J37 4 piste tramite impulso di tono a 50 Hz</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0onHzLoj8yQbjbHtJzwjBx" target="_blank" class="track-title">05. How High The Moon</a>
+                        <div class="track-artist">Les Paul, Mary Ford · The Hit Makers (1953)</div>
+                      </div>
+                      <span class="isrc-tag">USCA29000187</span>
+                    </div>
+                    <div class="track-note">1951: Sound-on-sound pionieristico con testina ausiliaria su nastro Ampex</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0vOEZcVNpCLko4OmG4eRNh" target="_blank" class="track-title">06. SOS (Live)</a>
+                        <div class="track-artist">The Pulltops · Live En Route (2017)</div>
+                      </div>
+                      <span class="isrc-tag">QM9A91658289</span>
+                    </div>
+                    <div class="track-note">1948: primi esperimenti di stratificazione multitraccia su dischi di acetato</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0GvhHQbWSnGltjl0je61dI" target="_blank" class="track-title">07. Mystery Train</a>
+                        <div class="track-artist">Elvis Presley · For LP Fans Only (1959)</div>
+                      </div>
+                      <span class="isrc-tag">USRC15505812</span>
+                    </div>
+                    <div class="track-note">1955: Sam Phillips e lo slapback tape echo generato su registratore Ampex 350</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0tHcXWIYt99GY8BONrPIfA" target="_blank" class="track-title">08. That's All Right</a>
+                        <div class="track-artist">Elvis Presley · For LP Fans Only (1959)</div>
+                      </div>
+                      <span class="isrc-tag">USRC15405810</span>
+                    </div>
+                    <div class="track-note">Sun Studio Memphis: nastro nudo, microfoni RCA 77-DX e compressione naturale del nastro</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5t9KYe0Fhd5cW6UYT4qP8f" target="_blank" class="track-title">09. Good Vibrations - Remastered 2001</a>
+                        <div class="track-artist">The Beach Boys · Smiley Smile (Remastered) (1967)</div>
+                      </div>
+                      <span class="isrc-tag">USCA20100360</span>
+                    </div>
+                    <div class="track-note">Brian Wilson: composizione modulare per frammenti di nastro montati insieme</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/17QTsL4K9B9v4rI8CAIdfC" target="_blank" class="track-title">10. God Only Knows</a>
+                        <div class="track-artist">The Beach Boys · Pet Sounds (1966)</div>
+                      </div>
+                      <span class="isrc-tag">USCA29600662</span>
+                    </div>
+                    <div class="track-note">Pet Sounds: sessioni orchestrali a 8 piste ridotte su 4 piste con bounce e overdubs</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/1WN4uNclrDuczTO3bCr8s1" target="_blank" class="track-title">11. Be My Baby</a>
+                        <div class="track-artist">The Ronettes · Presenting the Fabulous Ronettes Featuring Veronica (1964)</div>
+                      </div>
+                      <span class="isrc-tag">USQX91100088</span>
+                    </div>
+                    <div class="track-note">Phil Spector: Gold Star Studios, Wall of Sound, camere d'eco a piastre e tape bounce</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/6AeyHqzNHJthYJbn0tvJ4b" target="_blank" class="track-title">12. You've Lost That Lovin' Feelin' - Single Version</a>
+                        <div class="track-artist">The Righteous Brothers · You've Lost That Lovin' Feelin' (1965)</div>
+                      </div>
+                      <span class="isrc-tag">USPG19090022</span>
+                    </div>
+                    <div class="track-note">Saturazione controllata dei preamplificatori valvolari e compressione del nastro</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/7ci9Uaau3XOCSzZB6x5Unj" target="_blank" class="track-title">13. Cinq etudes de bruits - Etude aux chemins de fer</a>
+                        <div class="track-artist">Pierre Schaeffer · The French Avant-Garde in the 20th Century (2014)</div>
+                      </div>
+                      <span class="isrc-tag">GBHBR0405557</span>
+                    </div>
+                    <div class="track-note">1948: nascita della Musique Concrete su disco e nastro magnetico a Parigi</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0VmQlzlDUnX7YIcYgUq7Ma" target="_blank" class="track-title">14. Symphonie pour un homme seul: Erotica</a>
+                        <div class="track-artist">Pierre Henry, Pierre Schaeffer · Mix Pierre Henry 02.1-Symphonie Pour Un Homme Seul-Le Voyage (2000)</div>
+                      </div>
+                      <span class="isrc-tag">FRF159800100</span>
+                    </div>
+                    <div class="track-note">Loop di nastro, montaggio a lametta e manipolazione spettrale delle voci</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/2doBBR6YxkhHalV8Xe86rK" target="_blank" class="track-title">15. Gesang Der Juenglinge</a>
+                        <div class="track-artist">Karlheinz Stockhausen · Etude (2015)</div>
+                      </div>
+                      <span class="isrc-tag">QM4TW1508401</span>
+                    </div>
+                    <div class="track-note">1956: fusione tra oscillatori sinusoidali e voce infantile su nastro a 5 canali</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/0pCVvBmmzcBs3FAADvJOKM" target="_blank" class="track-title">16. Williams Mix</a>
+                        <div class="track-artist">n/a, John Cage, Earle Brown · Cage: The 25-Year Retrospective Concert of the Music of John Cage (2012)</div>
+                      </div>
+                      <span class="isrc-tag">DEC445800835</span>
+                    </div>
+                    <div class="track-note">1952: partitura di 192 pagine per il taglio millimetrico manuale di centinaia di spezzoni di nastro</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5dZ8PeKKZJLIQAWNTdp8WX" target="_blank" class="track-title">17. Revolution 9 - Remastered 2009</a>
+                        <div class="track-artist">The Beatles · The Beatles (Remastered 2009) (1968)</div>
+                      </div>
+                      <span class="isrc-tag">GBAYE0601672</span>
+                    </div>
+                    <div class="track-note">White Album: collage acusmatico puro di loop di nastro e nastri d'archivio EMI</div>
+                  </div>
+                
+
+                  <div class="track-item">
+                    <div class="track-head">
+                      <div>
+                        <a href="https://open.spotify.com/track/5PREBbtubEl2QeOR0VxJVg" target="_blank" class="track-title">18. I am sitting in a room</a>
+                        <div class="track-artist">Alvin Lucier · I am sitting in a room (1990)</div>
+                      </div>
+                      <span class="isrc-tag">USZBJ0610101</span>
+                    </div>
+                    <div class="track-note">1969: risonanze spaziali della stanza estratte tramite ri-registrazione a nastro a catena</div>
+                  </div>
+                
+</div>
+
 
 <p>---</p>
 
@@ -338,11 +660,11 @@
 
 <h2>17. Box di Sintesi / Key Takeaways</h2>
 
-<p>:::tip[Punti Chiave del Modulo 04]</p>
+<div class="callout"><div class="callout-title">💡 Punti Chiave da Ricordare</div><ul>
 <li>**Il primato della materia:** Il suono registrato o manipolato non è astratto, ma è sempre legato al comportamento elettromeccanico dei trasduttori.</li>
 <li>**La fine dell'evento unico:** Con la fissazione del suono, l'ascolto cessa di essere legato alla compresenza fisica tra esecutore e pubblico.</li>
 <li>**Il medium è linguaggio:** Le caratteristiche intrinseche dello strumento determinano i generi musicali emergenti.</li>
-<p>:::</p>
+</ul></div>
 
 <p>---</p>
 
@@ -378,11 +700,11 @@
 <p>Per seguire le lezioni in aula e visualizzare le slide ufficiali proiettate dal docente Giacomo Zavattoni:</p>
 <li>**Presentazione Google Slides Modulo 04:** [Accedi alla presentazione ufficiale (ID: `1aBxzvyfbAKJExaRd0fhROM8STCM7E3Wj7PDdtYCT05E`)](https://docs.google.com/presentation/d/1aBxzvyfbAKJExaRd0fhROM8STCM7E3Wj7PDdtYCT05E/edit)</li>
 <li>**Raccordo Didattico:** Le slide costituiscono la traccia visiva sintetica per la discussione seminariale; il presente capitolo MDX offre la trattazione universitaria analitica, le formule matematiche e i laboratori interattivi completi.</li>
-    <footer>
-      <p>Laboratorio di Innovazione e Tecnologia Musicale (LITM) — Tecnologia e Creatività</p>
-      <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
-      <p>Edizione Digitale Certificata v1.0.0 · Generato con OpenClaw CC_GodMode</p>
-    </footer>
-  </div>
+  </main>
+  <footer class="site-footer">
+    <p><strong>Laboratorio di Innovazione e Tecnologia Musicale (LITM)</strong></p>
+    <p>Docente: <strong>Giacomo Zavattoni</strong> · LIMEC SSML Milano · A.A. 2026/2027</p>
+    <p>Edizione Digitale Mobile-Ready v1.1.0 · Certificata CC_GodMode</p>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>LITM Sim 02 — Mano Guidoniana & Esacordo Naturale (Ut-Re-Mi-Fa-Sol-La)</title>
+  <style>
+    body { font-family: "Inter", -apple-system, sans-serif; background: #0b0f17; color: #e6edf3; padding: 18px; margin: 0; }
+    .card { background: #141b26; border: 1px solid #263345; border-radius: 12px; padding: 20px; max-width: 680px; margin: auto; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #d2a8ff; }
+    .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin: 16px 0; }
+    button.note-btn { background: #1f293a; border: 1px solid #3b4c66; color: #fff; padding: 14px 6px; border-radius: 8px; cursor: pointer; font-weight: 700; transition: transform 0.1s; }
+    button.note-btn:hover, button.note-btn.active { background: #8957e5; border-color: #d2a8ff; transform: translateY(-2px); }
+    .meta { font-size: 0.85rem; color: #8b949e; margin-top: 10px; line-height: 1.5; }
+    .status { background: #0d1117; border: 1px solid #30363d; padding: 10px 14px; border-radius: 8px; font-family: monospace; color: #79c0ff; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>LITM Sim 02: Esacordo Guidoniano & Solmisazione (Inno Ut Queant Laxis)</h2>
+    <p style="font-size:0.9rem;color:#a5b4c4;">Suona i 6 gradi dell'esacordo naturale codificati da Guido d'Arezzo (~1025) con intonazione pitagorica pura rispetto al Temperamento Equabile moderno.</p>
+    <div class="grid" id="noteGrid"></div>
+    <div class="status" id="infoBox">Seleziona una sillaba guidoniana per ascoltare il grado dell'esacordo...</div>
+    <div class="meta">Notare il semitono diatonico centrale tra <strong>Mi e Fa</strong> (rapporto pitagorico 256/243 ≈ 90.2 cent), cuore del sistema di mutazione esacordale.</div>
+  </div>
+  <script>
+    const notes = [
+      { syl: "UT (Do)", verse: "Ut queant laxis", freq: 261.63, ratio: "1:1 (Unisono)" },
+      { syl: "RE", verse: "Resonare fibris", freq: 294.33, ratio: "9:8 (Tono Maggiore)" },
+      { syl: "MI", verse: "Mira gestorum", freq: 331.12, ratio: "81:64 (Ditono Pitagorico)" },
+      { syl: "FA", verse: "Famuli tuorum", freq: 348.83, ratio: "4:3 (Quarta Giusta)" },
+      { syl: "SOL", verse: "Solve polluti", freq: 392.44, ratio: "3:2 (Quinta Giusta)" },
+      { syl: "LA", verse: "Labii reatum", freq: 441.49, ratio: "27:16 (Sesta Pitagorica)" }
+    ];
+    let ctx;
+    const grid = document.getElementById("noteGrid");
+    const info = document.getElementById("infoBox");
+    notes.forEach(n => {
+      const b = document.createElement("button");
+      b.className = "note-btn";
+      b.innerHTML = `<div style="font-size:1.05rem;">${n.syl}</div><div style="font-size:0.72rem;color:#c9d1d9;font-weight:400;margin-top:4px;">${n.freq.toFixed(1)} Hz</div>`;
+      b.onclick = () => {
+        if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = ctx.createOscillator();
+        const g = ctx.createGain();
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(n.freq, ctx.currentTime);
+        g.gain.setValueAtTime(0.45, ctx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 1.1);
+        osc.connect(g); g.connect(ctx.destination);
+        osc.start(); osc.stop(ctx.currentTime + 1.15);
+        info.innerText = `${n.syl} | Emistichio: "${n.verse}" | Rapporto: ${n.ratio} (${n.freq} Hz)`;
+      };
+      grid.appendChild(b);
+    });
+  </script>
+</body>
+</html>
