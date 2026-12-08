@@ -1,0 +1,568 @@
+{
+  "timestamp": 1796743438,
+  "routes": {
+    "/": {
+      "status": 200,
+      "title": "LITM — Laboratorio di Innovazione e Tecnologia Musicale | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": false,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 0,
+      "imgsMissingAlt": 0,
+      "iframeCount": 0,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [],
+      "youtubeCount": 0,
+      "simFrames": [],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/capitoli/01-musica-tecnica-origini/": {
+      "status": 200,
+      "title": "Capitolo 01 — Musica, tecnica e creatività: le origini | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 6,
+      "imgsMissingAlt": 0,
+      "iframeCount": 5,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352
+      ],
+      "youtubeCount": 3,
+      "simFrames": [
+        "/audiocorso/simulators/sim_01_beats.html"
+      ],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/capitoli/02-tradizione-orale-notazione/": {
+      "status": 200,
+      "title": "Capitolo 02 — Dalla tradizione orale alla notazione musicale | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 6,
+      "imgsMissingAlt": 0,
+      "iframeCount": 5,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352
+      ],
+      "youtubeCount": 3,
+      "simFrames": [
+        "/audiocorso/simulators/sim_02_guidonian.html"
+      ],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/capitoli/03-nascita-registrazione-sonora/": {
+      "status": 200,
+      "title": "Capitolo 03 — La nascita della registrazione sonora | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 8,
+      "imgsMissingAlt": 0,
+      "iframeCount": 5,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352
+      ],
+      "youtubeCount": 3,
+      "simFrames": [
+        "/audiocorso/simulators/sim_03_acoustic_horn.html"
+      ],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/capitoli/04-nastro-magnetico-studio/": {
+      "status": 200,
+      "title": "Capitolo 04 — Nastro magnetico, montaggio e studio di registrazione | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 9,
+      "imgsMissingAlt": 0,
+      "iframeCount": 6,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352
+      ],
+      "youtubeCount": 4,
+      "simFrames": [
+        "/audiocorso/simulators/sim_04_tape_echo.html"
+      ],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/capitoli/05-laboratorio-studio-segnale/": {
+      "status": 200,
+      "title": "Capitolo 05 — Laboratorio in studio: ascolto, segnale e costruzione del suono | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 4,
+      "imgsMissingAlt": 0,
+      "iframeCount": 5,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352
+      ],
+      "youtubeCount": 3,
+      "simFrames": [
+        "/audiocorso/simulators/sim_05_stereo_pan.html"
+      ],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/capitoli/06-strumenti-elettronici-synth-midi/": {
+      "status": 200,
+      "title": "Capitolo 06 — Strumenti elettronici, sintetizzatori e MIDI | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 6,
+      "imgsMissingAlt": 0,
+      "iframeCount": 6,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352
+      ],
+      "youtubeCount": 4,
+      "simFrames": [
+        "/audiocorso/simulators/sim_06_moog_synth.html"
+      ],
+      "audioCount": 1,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": [
+        "net::ERR_ABORTED -> https://www.pianodivino.com/audiocorso/assets/audio_demos/Otto_note_due_timbri.wav"
+      ]
+    },
+    "/capitoli/07-campionamento-remix-riuso/": {
+      "status": 200,
+      "title": "Capitolo 07 — Campionamento, remix e cultura del riuso | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 6,
+      "imgsMissingAlt": 0,
+      "iframeCount": 6,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352
+      ],
+      "youtubeCount": 4,
+      "simFrames": [
+        "/audiocorso/simulators/sim_07_mpc_chopper.html"
+      ],
+      "audioCount": 4,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": [
+        "net::ERR_ABORTED -> https://www.pianodivino.com/audiocorso/assets/audio_demos/02_Velocita_e_stretch.wav",
+        "net::ERR_ABORTED -> https://www.pianodivino.com/audiocorso/assets/audio_demos/03_Loop_e_chopping.wav",
+        "net::ERR_ABORTED -> https://www.pianodivino.com/audiocorso/assets/audio_demos/01_Taglio_e_fade.wav",
+        "net::ERR_ABORTED -> https://www.pianodivino.com/audiocorso/assets/audio_demos/04_Griglia_swing_variazioni.wav"
+      ]
+    },
+    "/capitoli/08-audio-digitale-daw/": {
+      "status": 200,
+      "title": "Capitolo 08 — Audio digitale, DAW e home studio | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 6,
+      "imgsMissingAlt": 0,
+      "iframeCount": 6,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352
+      ],
+      "youtubeCount": 4,
+      "simFrames": [
+        "/audiocorso/simulators/sim_08_bit_depth.html"
+      ],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/test-esame/": {
+      "status": 200,
+      "title": "Simulazione d'Esame e Test di Autovalutazione | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": false,
+      "hasStitchHero": true,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 0,
+      "imgsMissingAlt": 0,
+      "iframeCount": 1,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [],
+      "youtubeCount": 0,
+      "simFrames": [
+        "/audiocorso/simulators/sim_exam.html"
+      ],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/simulatori/": {
+      "status": 200,
+      "title": "Simulatori Interattivi Web Audio API (8 Laboratori) | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": true,
+      "hasStitchHero": false,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 0,
+      "imgsMissingAlt": 0,
+      "iframeCount": 8,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [],
+      "youtubeCount": 0,
+      "simFrames": [
+        "/audiocorso/simulators/sim_01_beats.html",
+        "/audiocorso/simulators/sim_02_guidonian.html",
+        "/audiocorso/simulators/sim_03_acoustic_horn.html",
+        "/audiocorso/simulators/sim_04_tape_echo.html",
+        "/audiocorso/simulators/sim_05_stereo_pan.html",
+        "/audiocorso/simulators/sim_06_moog_synth.html",
+        "/audiocorso/simulators/sim_07_mpc_chopper.html",
+        "/audiocorso/simulators/sim_08_bit_depth.html"
+      ],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/discografia/": {
+      "status": 200,
+      "title": "Le 8 Playlist Spotify del Corso | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": true,
+      "hasStitchHero": false,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 0,
+      "imgsMissingAlt": 0,
+      "iframeCount": 8,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [
+        352,
+        352,
+        352,
+        352,
+        352,
+        352,
+        352,
+        352
+      ],
+      "youtubeCount": 0,
+      "simFrames": [],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/videoteca/": {
+      "status": 200,
+      "title": "Videoteca d'Archivio del Corso (68 Video) | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": true,
+      "hasStitchHero": false,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 0,
+      "imgsMissingAlt": 0,
+      "iframeCount": 68,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [],
+      "youtubeCount": 68,
+      "simFrames": [],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/bibliografia/": {
+      "status": 200,
+      "title": "Bibliografia Generale, Fonti e Brevetti Storici | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": true,
+      "hasStitchHero": false,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 0,
+      "imgsMissingAlt": 0,
+      "iframeCount": 0,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [],
+      "youtubeCount": 0,
+      "simFrames": [],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    },
+    "/programma/": {
+      "status": 200,
+      "title": "Il Percorso del Laboratorio | LITM — Tecnologia e Creatività",
+      "h1Count": 2,
+      "overflow_desktop": false,
+      "hasLegacyBanner": true,
+      "hasStitchHero": false,
+      "hasOgImage": false,
+      "hasMetaDesc": true,
+      "imgCount": 0,
+      "imgsMissingAlt": 0,
+      "iframeCount": 0,
+      "iframesMissingTitle": 0,
+      "spotifyFrames": [],
+      "youtubeCount": 0,
+      "simFrames": [],
+      "audioCount": 0,
+      "page_errors": [],
+      "console_errors": [],
+      "failed_local_requests": []
+    }
+  },
+  "simulators": {
+    "/simulators/sim_01_beats.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "btns": 1,
+      "inputs": 2,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)"
+    },
+    "/simulators/sim_02_guidonian.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [],
+      "btns": 6,
+      "inputs": 0,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)"
+    },
+    "/simulators/sim_03_acoustic_horn.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [],
+      "btns": 2,
+      "inputs": 1,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)"
+    },
+    "/simulators/sim_04_tape_echo.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [],
+      "btns": 1,
+      "inputs": 2,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)"
+    },
+    "/simulators/sim_05_stereo_pan.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [],
+      "btns": 1,
+      "inputs": 1,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)"
+    },
+    "/simulators/sim_06_moog_synth.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [],
+      "btns": 1,
+      "inputs": 2,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)"
+    },
+    "/simulators/sim_07_mpc_chopper.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [],
+      "btns": 0,
+      "inputs": 1,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)"
+    },
+    "/simulators/sim_08_bit_depth.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [],
+      "btns": 0,
+      "inputs": 1,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)"
+    },
+    "/simulators/sim_exam.html": {
+      "status": 200,
+      "page_errors": [],
+      "console_errors": [],
+      "btns": 3,
+      "inputs": 81,
+      "canvases": 0,
+      "overflow": false,
+      "bg": "rgb(16, 20, 26)",
+      "submit_works": false,
+      "score_sample": "",
+      "chapter_06_mode_count": 15
+    }
+  },
+  "assets": {
+    "checked": 71,
+    "ok": 71,
+    "broken": []
+  },
+  "external_links": {
+    "checked": 0,
+    "ok": 0,
+    "broken": []
+  },
+  "seo_a11y": {
+    "/sitemap-index.xml": {
+      "status": 200,
+      "content_type": "application/xml"
+    },
+    "/robots.txt": {
+      "status": 404,
+      "content_type": ""
+    },
+    "/favicon.svg": {
+      "status": 200,
+      "content_type": "image/svg+xml"
+    }
+  },
+  "pagefind": {
+    "siteSearchEl": true,
+    "searchButton": true,
+    "pagefindJsExists": null,
+    "pagefindJsStatus": 200
+  },
+  "mobile": {
+    "/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "/capitoli/01-musica-tecnica-origini/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "/capitoli/06-strumenti-elettronici-synth-midi/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "/test-esame/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "/discografia/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "/videoteca/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "/bibliografia/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "/programma/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "/simulatori/": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false
+    },
+    "drawer_works": false
+  },
+  "pdf_downloads": {
+    "/pdf/LITM_Manuale_Completo.pdf": {
+      "status": 404,
+      "len": ""
+    },
+    "/assets/pdf/LITM_Manuale_Completo.pdf": {
+      "status": 404,
+      "len": ""
+    },
+    "/LITM_Manuale_Completo.pdf": {
+      "status": 404,
+      "len": ""
+    }
+  }
+}

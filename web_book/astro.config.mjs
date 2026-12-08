@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-  site: 'https://pianodivino.com',
+  site: 'https://www.pianodivino.com',
   base: '/audiocorso',
   integrations: [
     starlight({
@@ -20,6 +20,34 @@ export default defineConfig({
         replacesTitle: false,
       },
       head: [
+        {
+          tag: 'meta',
+          attrs: { property: 'og:type', content: 'website' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:site_name', content: 'LITM — Tecnologia e Creatività (LIMEC SSML Milano)' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image', content: 'https://www.pianodivino.com/audiocorso/og-cover.png' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:width', content: '1200' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:height', content: '630' },
+        },
+        {
+          tag: 'meta',
+          attrs: { name: 'twitter:card', content: 'summary_large_image' },
+        },
+        {
+          tag: 'meta',
+          attrs: { name: 'twitter:image', content: 'https://www.pianodivino.com/audiocorso/og-cover.png' },
+        },
         {
           tag: 'link',
           attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
@@ -46,6 +74,7 @@ export default defineConfig({
       components: {
         Header: './src/components/Header.astro',
         Footer: './src/components/Footer.astro',
+        PageTitle: './src/components/PageTitle.astro',
         ThemeProvider: './src/components/ThemeProvider.astro',
       },
       sidebar: [

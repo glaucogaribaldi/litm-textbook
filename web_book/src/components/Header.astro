@@ -95,32 +95,111 @@ const navLinks = [
 			</a>
 		</nav>
 	</div>
+	<div id="litm-read-progress" class="litm-read-progress" aria-hidden="true"><div id="litm-read-progress-fill" class="litm-read-progress-fill"></div></div>
 </div>
 
 <script is:inline>
 	(() => {
+		// 1. Mobile Drawer Toggle
 		const btn = document.getElementById('litm-mobile-toggle');
 		const drawer = document.getElementById('litm-mobile-drawer');
 		const icon = document.getElementById('litm-mobile-icon');
-		if (!btn || !drawer) return;
-		btn.addEventListener('click', () => {
-			const open = !drawer.hasAttribute('hidden');
-			if (open) {
-				drawer.setAttribute('hidden', '');
-				btn.setAttribute('aria-expanded', 'false');
-				if (icon) icon.textContent = 'menu';
-			} else {
-				drawer.removeAttribute('hidden');
-				btn.setAttribute('aria-expanded', 'true');
-				if (icon) icon.textContent = 'close';
-			}
-		});
-		drawer.querySelectorAll('a').forEach((a) => {
-			a.addEventListener('click', () => {
-				drawer.setAttribute('hidden', '');
-				btn.setAttribute('aria-expanded', 'false');
-				if (icon) icon.textContent = 'menu';
+		if (btn && drawer) {
+			btn.addEventListener('click', () => {
+				const open = !drawer.hasAttribute('hidden');
+				if (open) {
+					drawer.setAttribute('hidden', '');
+					btn.setAttribute('aria-expanded', 'false');
+					if (icon) icon.textContent = 'menu';
+				} else {
+					drawer.removeAttribute('hidden');
+					btn.setAttribute('aria-expanded', 'true');
+					if (icon) icon.textContent = 'close';
+				}
 			});
+			drawer.querySelectorAll('a').forEach((a) => {
+				a.addEventListener('click', () => {
+					drawer.setAttribute('hidden', '');
+					btn.setAttribute('aria-expanded', 'false');
+					if (icon) icon.textContent = 'menu';
+				});
+			});
+		}
+
+		// 2. Chapter Reading Progress Bar + localStorage Tracker (zero cookies)
+		const match = window.location.pathname.match(/\/capitoli\/(0[1-8])-[^/]+/);
+		const bar = document.getElementById('litm-read-progress');
+		const fill = document.getElementById('litm-read-progress-fill');
+		if (match && bar && fill) {
+			const chapNum = match[1];
+			bar.classList.add('is-visible');
+			const titleEl = document.querySelector('h1.litm-chapter-main-title') || document.querySelector('h1');
+			const chapTitle = titleEl ? titleEl.textContent.trim() : 'Capitolo ' + chapNum;
+			const href = window.location.pathname;
+
+			const loadProg = () => {
+				try {
+					return JSON.parse(localStorage.getItem('litm_progress_v1') || '{"chapters":{}}');
+				} catch {
+					return { chapters: {} };
+				}
+			};
+			const saveProg = (data) => {
+				try {
+					localStorage.setItem('litm_progress_v1', JSON.stringify(data));
+				} catch {}
+			};
+
+			const data = loadProg();
+			if (!data.chapters) data.chapters = {};
+			if (!data.chapters[chapNum]) {
+				data.chapters[chapNum] = { status: 'in_progress', pct: 0 };
+			}
+			data.last = { num: chapNum, title: chapTitle, href: href };
+			saveProg(data);
+
+			let rafPending = false;
+			const onScroll = () => {
+				if (rafPending) return;
+				rafPending = true;
+				requestAnimationFrame(() => {
+					rafPending = false;
+					const docH = document.documentElement.scrollHeight - window.innerHeight;
+					const pct = docH > 0 ? Math.min(100, Math.max(0, Math.round((window.scrollY / docH) * 100))) : 100;
+					fill.style.width = pct + '%';
+					const cur = loadProg();
+					if (!cur.chapters) cur.chapters = {};
+					const prev = cur.chapters[chapNum] || { status: 'in_progress', pct: 0 };
+					const nextStatus = prev.status === 'read' || pct >= 75 ? 'read' : 'in_progress';
+					const nextPct = Math.max(prev.pct || 0, pct);
+					if (nextStatus !== prev.status || Math.abs(nextPct - (prev.pct || 0)) >= 10) {
+						cur.chapters[chapNum] = { status: nextStatus, pct: nextPct };
+						cur.last = { num: chapNum, title: chapTitle, href: href };
+						saveProg(cur);
+					}
+				});
+			};
+			window.addEventListener('scroll', onScroll, { passive: true });
+			onScroll();
+		}
+
+		// 3. YouTube Lazy Facade Click-to-Play Hydration (Videoteca 68 videos)
+		document.addEventListener('click', (ev) => {
+			const trigger = ev.target && ev.target.closest ? ev.target.closest('.litm-yt-trigger') : null;
+			if (!trigger) return;
+			const wrap = trigger.closest('.litm-yt-facade');
+			if (!wrap) return;
+			const id = wrap.getAttribute('data-yt-id');
+			const title = wrap.getAttribute('data-yt-title') || 'Video YouTube';
+			if (!id) return;
+			const iframe = document.createElement('iframe');
+			iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+			iframe.title = title;
+			iframe.setAttribute('allowfullscreen', '');
+			iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+			wrap.innerHTML = '';
+			wrap.classList.remove('litm-yt-facade');
+			wrap.appendChild(iframe);
 		});
 	})();
 </script>

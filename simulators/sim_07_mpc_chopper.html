@@ -3,20 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <title>LITM Sim 07 — Campionatore Breakbeat Chopper 12-bit (MPC / SP-1200 Style)</title>
-  <style>
-    body { font-family: "Inter", -apple-system, sans-serif; background: #0b0f17; color: #e6edf3; padding: 18px; margin: 0; }
-    .card { background: #141b26; border: 1px solid #263345; border-radius: 12px; padding: 20px; max-width: 680px; margin: auto; }
-    h2 { margin-top: 0; font-size: 1.2rem; color: #e3b341; }
-    .pads { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0; }
-    .pad { background: #212836; border: 2px solid #485468; border-radius: 10px; height: 84px; display: flex; flex-direction: column; justify-content: center; align-items: center; cursor: pointer; user-select: none; font-weight: 800; color: #fff; transition: all 0.08s; }
-    .pad:active, .pad.hit { background: #e3b341; color: #000; border-color: #fff; transform: scale(0.96); }
-    .slider { width: 100%; }
-  </style>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
   <style>
-    /* DAW_MATRIX_OVERRIDES */
     * { box-sizing: border-box; }
     body {
       margin: 0;
@@ -26,123 +16,198 @@
       color: #dfe2eb;
       line-height: 1.55;
     }
-    .card, .panel, .container {
-      background: #1c2026 !important;
-      border: 1px solid #414753 !important;
-      border-top: 3px solid #418fff !important;
-      border-radius: 14px !important;
-      padding: 22px 24px !important;
-      max-width: 760px !important;
-      margin: 0 auto !important;
+    .card {
+      background: #1c2026;
+      border: 1px solid #414753;
+      border-top: 3px solid #418fff;
+      border-radius: 14px;
+      padding: 22px 24px;
+      max-width: 760px;
+      margin: 0 auto;
       box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
     }
-    h1, h2, h3 {
-      font-family: "Plus Jakarta Sans", "Inter", sans-serif !important;
-      color: #ffffff !important;
-      margin-top: 0 !important;
+    h2 {
+      font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+      color: #ffffff;
+      margin: 0 0 8px 0;
+      font-size: 1.2rem;
       letter-spacing: -0.015em;
     }
     p, label {
-      color: #c1c6d6 !important;
+      color: #c1c6d6;
       font-size: 14.5px;
     }
-    .val, .value, span[id*="Val"], span[id*="val"], output {
-      color: #96ccff !important;
-      font-weight: 700 !important;
+    .pads {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+    @media (max-width: 520px) {
+      .pads { grid-template-columns: repeat(2, 1fr); }
+    }
+    button.pad {
+      font-family: "Inter", sans-serif;
+      background: #262a31;
+      border: 2px solid #414753;
+      border-radius: 10px;
+      height: 92px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      user-select: none;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: #ffffff;
+      transition: all 0.08s ease;
+    }
+    button.pad:hover {
+      background: rgba(65, 143, 255, 0.2);
+      border-color: #96ccff;
+    }
+    button.pad:focus-visible {
+      outline: 3px solid #96ccff;
+      outline-offset: 2px;
+    }
+    button.pad:active, button.pad.hit {
+      background: #f0c04d;
+      color: #10141a;
+      border-color: #ffffff;
+      transform: scale(0.96);
+    }
+    .pad-sub {
+      font-size: 0.74rem;
+      font-weight: 600;
+      opacity: 0.88;
+    }
+    .pad-key {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: #96ccff;
+      background: rgba(150, 204, 255, 0.14);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    button.pad.hit .pad-key {
+      color: #10141a;
+      background: rgba(16, 20, 26, 0.18);
+    }
+    .val {
+      color: #96ccff;
+      font-weight: 700;
       font-variant-numeric: tabular-nums;
     }
     input[type="range"] {
       width: 100%;
       accent-color: #418fff;
       cursor: pointer;
-      margin: 8px 0 14px 0;
+      margin: 8px 0 6px 0;
     }
-    button {
-      font-family: "Inter", sans-serif !important;
-      background: #418fff !important;
-      color: #001b3e !important;
-      border: 1px solid #418fff !important;
-      padding: 10px 18px !important;
-      border-radius: 10px !important;
-      cursor: pointer !important;
-      font-weight: 700 !important;
-      font-size: 14px !important;
-      transition: all 0.15s ease;
-    }
-    button:hover {
-      background: #aac7ff !important;
-      border-color: #aac7ff !important;
-    }
-    button.pad, .pad-btn, .note-btn, .key-btn {
-      background: #262a31 !important;
-      color: #dfe2eb !important;
-      border: 1px solid #414753 !important;
-    }
-    button.pad:hover, .pad-btn:hover, .note-btn:hover, .key-btn:hover,
-    button.pad.active, .pad-btn.active {
-      background: rgba(65, 143, 255, 0.24) !important;
-      border-color: #96ccff !important;
-      color: #ffffff !important;
-    }
-    canvas {
-      background: #0a0e14 !important;
-      border: 1px solid #414753 !important;
-      border-radius: 10px !important;
-      max-width: 100%;
+    .hint {
+      font-size: 0.8rem;
+      color: #8b919f;
+      margin: 6px 0 0 0;
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <h2>LITM Sim 07: Breakbeat Chopper & 12-Bit Pitch/Filter (SP-1200 / Akai MPC60)</h2>
-    <p style="font-size:0.9rem;color:#a5b4c4;">Suona i 4 Slice del Breakbeat sintetizzato in tempo reale o modifica il Pitch Tuning (+/- 12 semitoni) e il filtro analogico Low-Pass SSM2044.</p>
-    <div class="pads">
-      <div class="pad" id="pad1">PAD 1<span style="font-size:0.72rem;font-weight:500;margin-top:4px;">Kick Chop</span></div>
-      <div class="pad" id="pad2">PAD 2<span style="font-size:0.72rem;font-weight:500;margin-top:4px;">Snare Crack</span></div>
-      <div class="pad" id="pad3">PAD 3<span style="font-size:0.72rem;font-weight:500;margin-top:4px;">Closed Hat</span></div>
-      <div class="pad" id="pad4">PAD 4<span style="font-size:0.72rem;font-weight:500;margin-top:4px;">Jazz Chord Stab</span></div>
+    <h2>LITM Sim 07: Breakbeat Chopper &amp; 12-Bit Pitch/Filter (SP-1200 / Akai MPC60)</h2>
+    <p>Suona i 4 Slice del Breakbeat con il mouse, il touch o i tasti <strong>1–4</strong> della tastiera, modificando il Pitch Tuning dell'SP-1200.</p>
+    <div class="pads" role="group" aria-label="Pad campionatore MPC/SP-1200">
+      <button type="button" class="pad" id="pad1" aria-label="Pad 1 Kick Chop (tasto 1)">
+        <span>PAD 1</span>
+        <span class="pad-sub">Kick Chop</span>
+        <span class="pad-key">Tasto 1</span>
+      </button>
+      <button type="button" class="pad" id="pad2" aria-label="Pad 2 Snare Crack (tasto 2)">
+        <span>PAD 2</span>
+        <span class="pad-sub">Snare Crack</span>
+        <span class="pad-key">Tasto 2</span>
+      </button>
+      <button type="button" class="pad" id="pad3" aria-label="Pad 3 Closed Hat (tasto 3)">
+        <span>PAD 3</span>
+        <span class="pad-sub">Closed Hat</span>
+        <span class="pad-key">Tasto 3</span>
+      </button>
+      <button type="button" class="pad" id="pad4" aria-label="Pad 4 Jazz Chord Stab (tasto 4)">
+        <span>PAD 4</span>
+        <span class="pad-sub">Jazz Chord Stab</span>
+        <span class="pad-key">Tasto 4</span>
+      </button>
     </div>
     <div>
-      <label style="font-size:0.85rem;">Pitch Tuning (Velocità di Campionamento SP-1200): <span id="pVal" style="color:#e3b341;font-weight:bold;">1.00</span>x</label>
-      <input type="range" id="pitch" class="slider" min="0.6" max="1.5" step="0.05" value="1.0">
+      <label for="pitch">Pitch Tuning (Velocità di Campionamento SP-1200): <span id="pVal" class="val">1.00</span>x</label>
+      <input type="range" id="pitch" min="0.6" max="1.5" step="0.05" value="1.0">
+      <p class="hint">Suggerimento: abbassa il pitch a 0.75x per simulare il celebre trucco dei dischi a 45 giri rallentati sull'SP-1200.</p>
     </div>
   </div>
   <script>
     let ctx;
     const pitchEl = document.getElementById("pitch");
-    pitchEl.oninput = (e) => document.getElementById("pVal").innerText = parseFloat(e.target.value).toFixed(2);
+    pitchEl.oninput = (e) => {
+      document.getElementById("pVal").innerText = parseFloat(e.target.value).toFixed(2);
+    };
+    function flashPad(n) {
+      const el = document.getElementById("pad" + n);
+      if (!el) return;
+      el.classList.add("hit");
+      setTimeout(() => el.classList.remove("hit"), 120);
+    }
     function trig(type) {
+      flashPad(type);
       if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+      if (ctx.state === "suspended") ctx.resume();
       const p = parseFloat(pitchEl.value);
       const now = ctx.currentTime;
       if (type === 1) {
         const o = ctx.createOscillator(), g = ctx.createGain();
-        o.frequency.setValueAtTime(140 * p, now); o.frequency.exponentialRampToValueAtTime(42 * p, now + 0.14);
-        g.gain.setValueAtTime(0.9, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+        o.frequency.setValueAtTime(140 * p, now);
+        o.frequency.exponentialRampToValueAtTime(42 * p, now + 0.14);
+        g.gain.setValueAtTime(0.9, now);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
         o.connect(g); g.connect(ctx.destination); o.start(); o.stop(now + 0.26);
       } else if (type === 2) {
         const b = ctx.createBuffer(1, ctx.sampleRate * 0.18, ctx.sampleRate);
-        const d = b.getChannelData(0); for (let i=0;i<d.length;i++) d[i] = (Math.random()*2-1) * Math.exp(-i/(ctx.sampleRate*0.05));
+        const d = b.getChannelData(0);
+        for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ctx.sampleRate * 0.05));
         const s = ctx.createBufferSource(), f = ctx.createBiquadFilter();
-        s.buffer = b; s.playbackRate.value = p; f.type = "bandpass"; f.frequency.value = 1800 * p;
+        s.buffer = b; s.playbackRate.value = p;
+        f.type = "bandpass"; f.frequency.value = 1800 * p;
         s.connect(f); f.connect(ctx.destination); s.start();
       } else if (type === 3) {
         const b = ctx.createBuffer(1, ctx.sampleRate * 0.06, ctx.sampleRate);
-        const d = b.getChannelData(0); for (let i=0;i<d.length;i++) d[i] = (Math.random()*2-1) * Math.exp(-i/(ctx.sampleRate*0.015));
+        const d = b.getChannelData(0);
+        for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ctx.sampleRate * 0.015));
         const s = ctx.createBufferSource(), f = ctx.createBiquadFilter();
-        s.buffer = b; s.playbackRate.value = p; f.type = "highpass"; f.frequency.value = 6000;
+        s.buffer = b; s.playbackRate.value = p;
+        f.type = "highpass"; f.frequency.value = 6000;
         s.connect(f); f.connect(ctx.destination); s.start();
       } else {
         [261.6, 311.1, 392.0, 466.1].forEach(freq => {
           const o = ctx.createOscillator(), g = ctx.createGain(), f = ctx.createBiquadFilter();
           o.type = "sawtooth"; o.frequency.value = freq * p;
-          f.type = "lowpass"; f.frequency.setValueAtTime(2400 * p, now); f.frequency.exponentialRampToValueAtTime(600, now + 0.35);
-          g.gain.setValueAtTime(0.18, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
+          f.type = "lowpass";
+          f.frequency.setValueAtTime(2400 * p, now);
+          f.frequency.exponentialRampToValueAtTime(600, now + 0.35);
+          g.gain.setValueAtTime(0.18, now);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
           o.connect(f); f.connect(g); g.connect(ctx.destination); o.start(); o.stop(now + 0.42);
         });
       }
     }
-    [1,2,3,4].forEach(n => document.getElementById("pad"+n).onclick = () => trig(n));
+    [1, 2, 3, 4].forEach(n => {
+      document.getElementById("pad" + n).addEventListener("click", () => trig(n));
+    });
+    window.addEventListener("keydown", (e) => {
+      if (["1", "2", "3", "4"].includes(e.key)) {
+        trig(parseInt(e.key, 10));
+      }
+    });
   </script>
 </body>
 </html>

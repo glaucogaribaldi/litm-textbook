@@ -2,19 +2,11 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <title>LITM Sim 08 — Dimostratore Bit Depth e Teorema di Nyquist</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; background: #0d1117; color: #c9d1d9; padding: 20px; }
-    .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; max-width: 600px; margin: auto; }
-    .slider { width: 100%; margin: 10px 0; }
-    button { background: #1f6feb; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
-    .val { color: #58a6ff; font-weight: bold; }
-  </style>
+  <title>LITM Sim 08 — Dimostratore Bit Depth, Bitcrushing e Gamma Dinamica</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
   <style>
-    /* DAW_MATRIX_OVERRIDES */
     * { box-sizing: border-box; }
     body {
       margin: 0;
@@ -24,29 +16,30 @@
       color: #dfe2eb;
       line-height: 1.55;
     }
-    .card, .panel, .container {
-      background: #1c2026 !important;
-      border: 1px solid #414753 !important;
-      border-top: 3px solid #418fff !important;
-      border-radius: 14px !important;
-      padding: 22px 24px !important;
-      max-width: 760px !important;
-      margin: 0 auto !important;
+    .card {
+      background: #1c2026;
+      border: 1px solid #414753;
+      border-top: 3px solid #418fff;
+      border-radius: 14px;
+      padding: 22px 24px;
+      max-width: 760px;
+      margin: 0 auto;
       box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
     }
-    h1, h2, h3 {
-      font-family: "Plus Jakarta Sans", "Inter", sans-serif !important;
-      color: #ffffff !important;
-      margin-top: 0 !important;
+    h2 {
+      font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+      color: #ffffff;
+      margin: 0 0 8px 0;
+      font-size: 1.2rem;
       letter-spacing: -0.015em;
     }
     p, label {
-      color: #c1c6d6 !important;
+      color: #c1c6d6;
       font-size: 14.5px;
     }
-    .val, .value, span[id*="Val"], span[id*="val"], output {
-      color: #96ccff !important;
-      font-weight: 700 !important;
+    .val {
+      color: #96ccff;
+      font-weight: 700;
       font-variant-numeric: tabular-nums;
     }
     input[type="range"] {
@@ -55,66 +48,148 @@
       cursor: pointer;
       margin: 8px 0 14px 0;
     }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 16px 0;
+    }
     button {
-      font-family: "Inter", sans-serif !important;
-      background: #418fff !important;
-      color: #001b3e !important;
-      border: 1px solid #418fff !important;
-      padding: 10px 18px !important;
-      border-radius: 10px !important;
-      cursor: pointer !important;
-      font-weight: 700 !important;
-      font-size: 14px !important;
+      font-family: "Inter", sans-serif;
+      border-radius: 9px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13.5px;
       transition: all 0.15s ease;
     }
-    button:hover {
-      background: #aac7ff !important;
-      border-color: #aac7ff !important;
+    button:focus-visible {
+      outline: 3px solid #96ccff;
+      outline-offset: 2px;
     }
-    button.pad, .pad-btn, .note-btn, .key-btn {
-      background: #262a31 !important;
-      color: #dfe2eb !important;
-      border: 1px solid #414753 !important;
+    .preset-btn {
+      background: #262a31;
+      color: #dfe2eb;
+      border: 1px solid #414753;
+      padding: 7px 12px;
     }
-    button.pad:hover, .pad-btn:hover, .note-btn:hover, .key-btn:hover,
-    button.pad.active, .pad-btn.active {
-      background: rgba(65, 143, 255, 0.24) !important;
-      border-color: #96ccff !important;
-      color: #ffffff !important;
+    .preset-btn:hover, .preset-btn.active {
+      background: rgba(65, 143, 255, 0.22);
+      border-color: #96ccff;
+      color: #ffffff;
     }
-    canvas {
-      background: #0a0e14 !important;
-      border: 1px solid #414753 !important;
-      border-radius: 10px !important;
-      max-width: 100%;
+    .play-btn {
+      background: #418fff;
+      color: #001b3e;
+      border: 1px solid #418fff;
+      padding: 10px 18px;
+      margin-top: 6px;
+    }
+    .play-btn:hover {
+      background: #aac7ff;
+      border-color: #aac7ff;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .stat-box {
+      background: #14181e;
+      border: 1px solid #31353c;
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+    .stat-lbl {
+      display: block;
+      font-size: 11.5px;
+      color: #8b919f;
+      margin-bottom: 2px;
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <h2>LITM Sim 08: Quantizzazione Bit Depth e Rapporto Segnale/Rumore</h2>
-    <p>Calcolo teorico del rumore di quantizzazione: SNR ≈ 6.02 · N + 1.76 dB</p>
-    <div>
-      <label>Risoluzione in Bit (N): <span id="bitVal" class="val">16</span> bit</label>
-      <input type="range" id="bits" class="slider" min="4" max="24" step="2" value="16">
+    <h2>LITM Sim 08: Quantizzazione Bit Depth, Bitcrushing &amp; Gamma Dinamica</h2>
+    <p>Confronta la pulizia di un segnale a 16/24-bit con la distorsione a scalini (<em>bitcrushing</em>) a 4-bit e 8-bit.</p>
+
+    <div class="presets" role="group" aria-label="Preset risoluzione in bit">
+      <button type="button" class="preset-btn" data-bits="4">4-bit (Lo-Fi)</button>
+      <button type="button" class="preset-btn" data-bits="8">8-bit (Retro)</button>
+      <button type="button" class="preset-btn" data-bits="12">12-bit (SP-1200)</button>
+      <button type="button" class="preset-btn active" data-bits="16">16-bit (CD)</button>
+      <button type="button" class="preset-btn" data-bits="24">24-bit (Studio)</button>
     </div>
+
     <div>
-      <p>Livelli discreti di ampiezza: <span id="levelsVal" class="val">65.536</span></p>
-      <p>Gamma Dinamica Teorica (SNR): <span id="snrVal" class="val">98.08</span> dB</p>
+      <label for="bits">Risoluzione in Bit (N): <span id="bitVal" class="val">16</span> bit</label>
+      <input type="range" id="bits" min="4" max="24" step="2" value="16">
     </div>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <span class="stat-lbl">Livelli discreti di ampiezza (2^N)</span>
+        <span id="levelsVal" class="val">65.536</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-lbl">Gamma Dinamica Teorica (SNR)</span>
+        <span id="snrVal" class="val">98.08 dB</span>
+      </div>
+    </div>
+
+    <button type="button" class="play-btn" id="playToneBtn" aria-label="Ascolta nota quantizzata alla risoluzione selezionata">▶ Ascolta Nota Quantizzata (440 Hz)</button>
   </div>
   <script>
     const bits = document.getElementById("bits");
     const bitVal = document.getElementById("bitVal");
     const levelsVal = document.getElementById("levelsVal");
     const snrVal = document.getElementById("snrVal");
+    const presetBtns = Array.from(document.querySelectorAll(".preset-btn"));
+    let audioCtx = null;
+
     function update() {
-      const n = parseInt(bits.value);
+      const n = parseInt(bits.value, 10);
       bitVal.innerText = n;
       levelsVal.innerText = (2 ** n).toLocaleString("it-IT");
-      snrVal.innerText = (6.02 * n + 1.76).toFixed(2);
+      snrVal.innerText = (6.02 * n + 1.76).toFixed(2) + " dB";
+      presetBtns.forEach(btn => {
+        btn.classList.toggle("active", parseInt(btn.getAttribute("data-bits"), 10) === n);
+      });
     }
-    bits.oninput = update; update();
+
+    presetBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        bits.value = btn.getAttribute("data-bits");
+        update();
+      });
+    });
+
+    document.getElementById("playToneBtn").addEventListener("click", () => {
+      const n = parseInt(bits.value, 10);
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      const dur = 1.1;
+      const sr = audioCtx.sampleRate;
+      const buf = audioCtx.createBuffer(1, Math.floor(sr * dur), sr);
+      const data = buf.getChannelData(0);
+      const steps = Math.pow(2, Math.min(n, 16) - 1);
+      for (let i = 0; i < data.length; i++) {
+        const t = i / sr;
+        const env = Math.min(1, t * 25) * Math.exp(-t * 2.2);
+        const raw = (Math.sin(2 * Math.PI * 440 * t) * 0.6 + Math.sin(2 * Math.PI * 660 * t) * 0.25) * env;
+        const q = n >= 16 ? raw : Math.round(raw * steps) / steps;
+        data[i] = q * 0.55;
+      }
+      const src = audioCtx.createBufferSource();
+      src.buffer = buf;
+      src.connect(audioCtx.destination);
+      src.start();
+    });
+
+    bits.oninput = update;
+    update();
   </script>
 </body>
 </html>

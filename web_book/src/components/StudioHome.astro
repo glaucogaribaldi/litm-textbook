@@ -151,13 +151,30 @@ const barHeights = [38, 68, 86, 56, 94, 76, 48, 88, 66, 96, 58, 40, 78, 86, 50, 
 			</p>
 		</div>
 
+		<div id="daw-resume-bar" class="daw-resume-bar" hidden>
+			<div class="daw-resume-left">
+				<span class="material-symbols-outlined daw-resume-icon">bookmark_added</span>
+				<div>
+					<div class="daw-resume-kicker" id="daw-resume-stats">PROGRESSIONE DI STUDIO · 0 / 8 LETTI</div>
+					<div class="daw-resume-title" id="daw-resume-title">Riprendi da dove avevi lasciato</div>
+				</div>
+			</div>
+			<a id="daw-resume-link" href="/audiocorso/capitoli/01-musica-tecnica-origini/" class="daw-ctrl-btn">
+				<span class="material-symbols-outlined">arrow_forward</span>
+				<span>Riprendi Lettura</span>
+			</a>
+		</div>
+
 		<div class="daw-pad-grid">
 			{modules.map((mod) => (
-				<a href={mod.href} class="daw-pad">
+				<a href={mod.href} class="daw-pad" data-chapter-pad={mod.num}>
 					<div class="daw-pad-top">
 						<div class="daw-pad-meta">
 							<span class="daw-pad-num tabular-nums">{mod.num}</span>
-							<span class="material-symbols-outlined daw-pad-icon">{mod.icon}</span>
+							<div class="daw-pad-meta-right">
+								<span class="daw-pad-status" data-chapter-status={mod.num} hidden></span>
+								<span class="material-symbols-outlined daw-pad-icon">{mod.icon}</span>
+							</div>
 						</div>
 						<h3 class="daw-pad-title">{mod.title}</h3>
 						<p class="daw-pad-desc">{mod.desc}</p>
@@ -204,6 +221,7 @@ const barHeights = [38, 68, 86, 56, 94, 76, 48, 88, 66, 96, 58, 40, 78, 86, 50, 
 		</div>
 
 		<div class="daw-exam-cta-wrap">
+			<div id="daw-exam-best-pill" class="daw-exam-best-pill" hidden></div>
 			<a href="/audiocorso/test-esame/" class="daw-btn daw-btn-primary daw-btn-wide">
 				<span class="material-symbols-outlined">play_circle</span>
 				<span>Avvia Simulazione</span>
@@ -344,6 +362,47 @@ const barHeights = [38, 68, 86, 56, 94, 76, 48, 88, 66, 96, 58, 40, 78, 86, 50, 
 				}
 			});
 		}
+
+		// Hydrate Reading Progress & Best Exam Score from localStorage
+		try {
+			const prog = JSON.parse(localStorage.getItem('litm_progress_v1') || 'null');
+			if (prog && prog.chapters) {
+				let readCount = 0;
+				Object.entries(prog.chapters).forEach(([num, info]) => {
+					const badge = document.querySelector('[data-chapter-status="' + num + '"]');
+					if (!badge || !info) return;
+					if (info.status === 'read') {
+						readCount++;
+						badge.textContent = 'Letto ✓';
+						badge.className = 'daw-pad-status is-read';
+						badge.removeAttribute('hidden');
+					} else if (info.status === 'in_progress') {
+						badge.textContent = 'In corso';
+						badge.className = 'daw-pad-status is-progress';
+						badge.removeAttribute('hidden');
+					}
+				});
+				if (prog.last && prog.last.href) {
+					const rBar = document.getElementById('daw-resume-bar');
+					const rStats = document.getElementById('daw-resume-stats');
+					const rTitle = document.getElementById('daw-resume-title');
+					const rLink = document.getElementById('daw-resume-link');
+					if (rBar && rStats && rTitle && rLink) {
+						rStats.textContent = 'PROGRESSIONE DI STUDIO · ' + readCount + ' / 8 CAPITOLI LETTI';
+						rTitle.textContent = 'Ultimo capitolo aperto: ' + prog.last.title;
+						rLink.setAttribute('href', prog.last.href);
+						rBar.removeAttribute('hidden');
+					}
+				}
+			}
+			const best = JSON.parse(localStorage.getItem('litm_best_exam_score_v1') || 'null');
+			const bestPill = document.getElementById('daw-exam-best-pill');
+			if (best && typeof best.score === 'number' && bestPill) {
+				const s = Number.isInteger(best.score) ? best.score : best.score.toFixed(2);
+				bestPill.textContent = '🏆 Miglior punteggio: ' + s + ' / 100';
+				bestPill.removeAttribute('hidden');
+			}
+		} catch {}
 	})();
 </script>
 
@@ -720,6 +779,93 @@ const barHeights = [38, 68, 86, 56, 94, 76, 48, 88, 66, 96, 58, 40, 78, 86, 50, 
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
+	}
+
+	.daw-pad-meta-right {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45rem;
+	}
+
+	.daw-pad-status {
+		font-family: 'Inter', sans-serif;
+		font-size: 11px;
+		font-weight: 700;
+		padding: 0.18rem 0.5rem;
+		border-radius: 999px;
+		letter-spacing: 0.02em;
+	}
+
+	.daw-pad-status.is-read {
+		background: rgba(47, 214, 104, 0.16);
+		color: #2fd668;
+		border: 1px solid rgba(47, 214, 104, 0.35);
+	}
+
+	.daw-pad-status.is-progress {
+		background: rgba(150, 204, 255, 0.14);
+		color: #96ccff;
+		border: 1px solid rgba(150, 204, 255, 0.32);
+	}
+
+	.daw-resume-bar {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		background: #181c22;
+		border: 1px solid #414753;
+		border-left: 3px solid #96ccff;
+		border-radius: 12px;
+		padding: 0.9rem 1.15rem;
+	}
+
+	.daw-resume-bar[hidden] {
+		display: none !important;
+	}
+
+	.daw-resume-left {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+	}
+
+	.daw-resume-icon {
+		color: #96ccff;
+		font-size: 22px;
+	}
+
+	.daw-resume-kicker {
+		font-family: 'Inter', sans-serif;
+		font-size: 11px;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		color: #96ccff;
+	}
+
+	.daw-resume-title {
+		font-family: 'Inter', sans-serif;
+		font-size: 0.9rem;
+		font-weight: 600;
+		color: #dfe2eb;
+	}
+
+	.daw-exam-best-pill {
+		font-family: 'Inter', sans-serif;
+		font-size: 12px;
+		font-weight: 700;
+		color: #f0c04d;
+		background: rgba(240, 192, 77, 0.14);
+		border: 1px solid rgba(240, 192, 77, 0.35);
+		border-radius: 8px;
+		padding: 0.35rem 0.7rem;
+		margin-bottom: 0.6rem;
+		text-align: center;
+	}
+
+	.daw-exam-best-pill[hidden] {
+		display: none !important;
 	}
 
 	.daw-pad-num {

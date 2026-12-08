@@ -280,6 +280,101 @@
       border-color: rgba(248, 81, 73, 0.55);
     }
 
+
+    .best-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: rgba(240, 192, 77, 0.14);
+      color: #f0c04d;
+      border: 1px solid rgba(240, 192, 77, 0.35);
+    }
+    .btn-print {
+      background: #262a31;
+      color: #dfe2eb;
+      border: 1px solid #414753;
+    }
+    .btn-print:hover {
+      border-color: #96ccff;
+      color: #ffffff;
+    }
+    .score-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .confirm-box {
+      display: none;
+      margin-top: 14px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: rgba(240, 192, 77, 0.12);
+      border: 1px solid rgba(240, 192, 77, 0.45);
+      color: #dfe2eb;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .confirm-box.show {
+      display: flex;
+    }
+    .confirm-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn-warn {
+      background: #f0c04d;
+      color: #10141a;
+    }
+    .btn-cancel {
+      background: #262a31;
+      color: #dfe2eb;
+      border: 1px solid #414753;
+    }
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #111111 !important;
+        padding: 12px !important;
+      }
+      .exam-toolbar .toolbar-controls,
+      .footer-actions,
+      .confirm-box,
+      .score-actions {
+        display: none !important;
+      }
+      .exam-toolbar, .status-strip, .score-panel, .q-card, .opt-label, .explanation-box {
+        background: #ffffff !important;
+        color: #111111 !important;
+        border-color: #cccccc !important;
+        box-shadow: none !important;
+      }
+      .q-card {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .opt-label.is-correct {
+        background: #e6f4ea !important;
+        color: #137333 !important;
+        border-color: #137333 !important;
+      }
+      .opt-label.is-wrong {
+        background: #fce8e6 !important;
+        color: #c5221f !important;
+        border-color: #c5221f !important;
+      }
+      .score-big, .q-title, .opt-letter {
+        color: #111111 !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -305,7 +400,7 @@
   </div>
 
   <div class="status-strip">
-    <div><span class="badge" id="modeBadge">ESAME UFFICIALE · 16 QUESITI</span></div>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;"><span class="badge" id="modeBadge">ESAME UFFICIALE · 16 QUESITI</span><span class="best-badge" id="bestScoreBadge" style="display:none;">🏆 Miglior Esito: --</span></div>
     <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;"><span class="timer-badge" id="timerBadge">⏱ Tempo residuo: 25:00</span><span id="progressText" style="font-weight:600;color:#c9d1d9;">Risposte selezionate: 0 / 16</span></div>
   </div>
 
@@ -315,7 +410,8 @@
         <div class="score-big" id="scoreValue">0 / 100</div>
         <div class="score-sub" id="scoreDetails">Risposte esatte: 0 su 16</div>
       </div>
-      <div>
+      <div class="score-actions">
+        <button type="button" class="btn btn-print" onclick="window.print()">🖨 Stampa / Salva Esito PDF</button>
         <button type="button" class="btn btn-primary" onclick="startNewSession()">Nuova Simulazione Randomizzata ↻</button>
       </div>
     </div>
@@ -325,7 +421,14 @@
 
   <div class="footer-actions">
     <div id="footerHint" style="font-size:0.88rem;color:var(--muted);">Seleziona una risposta per ciascuna domanda e premi "Consegna e Calcola Voto (0–100)".</div>
-    <button type="button" id="submitBtn" class="btn btn-submit" onclick="gradeExam()">Consegna e Calcola Voto (0–100) ✓</button>
+    <button type="button" id="submitBtn" class="btn btn-submit" onclick="requestSubmit()">Consegna e Calcola Voto (0–100) ✓</button>
+  </div>
+  <div id="confirmSubmitBox" class="confirm-box" role="alertdialog" aria-live="polite">
+    <div id="confirmSubmitMsg" style="font-size:0.9rem;font-weight:600;"></div>
+    <div class="confirm-actions">
+      <button type="button" class="btn btn-cancel" id="cancelSubmitBtn" onclick="cancelSubmit()">Continua la Prova</button>
+      <button type="button" class="btn btn-warn" id="confirmSubmitBtn" onclick="gradeExam(false)">Conferma Consegna Ora ✓</button>
+    </div>
   </div>
 
   <script>
@@ -411,6 +514,9 @@
       userAnswers = {};
       isGraded = false;
       document.getElementById("scorePanel").style.display = "none";
+      const cbox = document.getElementById("confirmSubmitBox");
+      if (cbox) cbox.classList.remove("show");
+      refreshBestScoreBadge();
       document.getElementById("submitBtn").disabled = false;
       document.getElementById("submitBtn").style.opacity = "1";
 
@@ -512,7 +618,44 @@
       document.getElementById("progressText").textContent = "Risposte selezionate: " + count + " / " + total;
     }
 
+    function refreshBestScoreBadge() {
+      const badge = document.getElementById("bestScoreBadge");
+      if (!badge) return;
+      try {
+        const raw = localStorage.getItem("litm_best_exam_score_v1");
+        if (!raw) { badge.style.display = "none"; return; }
+        const data = JSON.parse(raw);
+        if (typeof data.score === "number") {
+          const s = Number.isInteger(data.score) ? data.score : data.score.toFixed(2);
+          badge.textContent = "🏆 Miglior Esito: " + s + " / 100";
+          badge.style.display = "inline-flex";
+        }
+      } catch (e) {}
+    }
+
+    function requestSubmit() {
+      if (isGraded) return;
+      const answered = Object.keys(userAnswers).length;
+      const total = currentQuestions.length;
+      const missing = total - answered;
+      if (missing > 0) {
+        const box = document.getElementById("confirmSubmitBox");
+        const msg = document.getElementById("confirmSubmitMsg");
+        msg.textContent = "Hai lasciato " + missing + " domand" + (missing === 1 ? "a" : "e") + " senza risposta su " + total + ". Vuoi consegnare comunque la prova adesso?";
+        box.classList.add("show");
+        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        return;
+      }
+      gradeExam(false);
+    }
+
+    function cancelSubmit() {
+      const box = document.getElementById("confirmSubmitBox");
+      if (box) box.classList.remove("show");
+    }
+
     function gradeExam(autoTimeout = false) {
+      cancelSubmit();
       if (isGraded) return;
       isGraded = true;
       if (timerInterval) clearInterval(timerInterval);
@@ -560,6 +703,22 @@
       panel.style.display = "block";
       document.getElementById("submitBtn").disabled = true;
       document.getElementById("submitBtn").style.opacity = "0.5";
+      try {
+        const mode = document.getElementById("modeSelect").value;
+        if (mode === "exam") {
+          const prevRaw = localStorage.getItem("litm_best_exam_score_v1");
+          const prev = prevRaw ? JSON.parse(prevRaw) : null;
+          if (!prev || rawScore >= prev.score) {
+            localStorage.setItem("litm_best_exam_score_v1", JSON.stringify({
+              score: Number(rawScore.toFixed(2)),
+              correct: correctCount,
+              total: total,
+              date: new Date().toISOString().slice(0, 10)
+            }));
+          }
+          refreshBestScoreBadge();
+        }
+      } catch (e) {}
       panel.scrollIntoView({ behavior: "smooth", block: "center" });
     }
 

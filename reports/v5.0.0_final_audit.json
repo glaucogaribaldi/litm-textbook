@@ -1,0 +1,246 @@
+{
+  "routes": {
+    "/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 0
+    },
+    "/capitoli/01-musica-tecnica-origini/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 3
+    },
+    "/capitoli/02-tradizione-orale-notazione/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 3
+    },
+    "/capitoli/03-nascita-registrazione-sonora/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 3
+    },
+    "/capitoli/04-nastro-magnetico-studio/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 4
+    },
+    "/capitoli/05-laboratorio-studio-segnale/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 3
+    },
+    "/capitoli/06-strumenti-elettronici-synth-midi/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 4
+    },
+    "/capitoli/07-campionamento-remix-riuso/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 4
+    },
+    "/capitoli/08-audio-digitale-daw/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 4
+    },
+    "/test-esame/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 0
+    },
+    "/simulatori/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 0
+    },
+    "/discografia/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 0
+    },
+    "/videoteca/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 68,
+      "ytIframes": 0
+    },
+    "/bibliografia/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 0
+    },
+    "/programma/": {
+      "status": 200,
+      "js_errors": 0,
+      "console_errors": 0,
+      "h1": 1,
+      "legacyBanner": false,
+      "ogImage": "https://www.pianodivino.com/audiocorso/og-cover.png",
+      "overflow": false,
+      "ytFacades": 0,
+      "ytIframes": 0
+    }
+  },
+  "new_files": {
+    "/og-cover.png": {
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": "327892"
+    },
+    "/robots.txt": {
+      "status": 200,
+      "content_type": "text/plain",
+      "bytes": "90"
+    },
+    "/sitemap-index.xml": {
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": "201"
+    },
+    "/pdf/LITM_Manuale_Completo_v5.pdf": {
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": "2317329"
+    }
+  },
+  "v5_features": {
+    "videoteca_lazy_facade": {
+      "facades_initial": 68,
+      "iframes_initial": 0,
+      "iframes_after_click": 1,
+      "ok": true
+    },
+    "reading_progress": {
+      "cap06_bar_width": "100%",
+      "resumeVisible": true,
+      "resumeStats": "PROGRESSIONE DI STUDIO · 1 / 8 CAPITOLI LETTI",
+      "pad06Badge": "Letto ✓",
+      "pad06Visible": true
+    },
+    "exam_upgrades": {
+      "confirm_shown": true,
+      "confirm_hidden_on_cancel": true,
+      "score": "100 / 100",
+      "printBtnVisible": true,
+      "bestBadge": "🏆 Miglior Esito: 100 / 100",
+      "home_best_pill": "🏆 Miglior punteggio: 100 / 100"
+    },
+    "sim_07_08_a11y": {
+      "sim_07": {
+        "padButtons": 4
+      },
+      "sim_08": {
+        "presetButtons": 5,
+        "playBtn": true
+      }
+    }
+  },
+  "mobile": {
+    "/": {
+      "overflow": false
+    },
+    "/programma/": {
+      "overflow": false
+    },
+    "/videoteca/": {
+      "overflow": false
+    },
+    "/discografia/": {
+      "overflow": false
+    },
+    "/bibliografia/": {
+      "overflow": false
+    },
+    "/simulatori/": {
+      "overflow": false
+    },
+    "/test-esame/": {
+      "overflow": false
+    }
+  }
+}
